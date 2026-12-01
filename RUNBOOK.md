@@ -2,14 +2,15 @@
 
 Channel: **Wait, That Happened?** (YouTube, English, cartoon Shorts about funny true stories and mishaps).
 All times are Europe/Vienna. Every run is a fresh session: follow this file step by step.
-Two runs per day: **P. Production ~10:30** (story → video → hand-off) and **U. Upload 12:00** (YouTube + Drive archive).
+**Two Shorts per day** (decision Timon 2026-12-01): slot 1 goes online at **14:00**, slot 2 at **18:00**.
+Each slot has its own **P. Production run** (slot 1 ~12:25, slot 2 ~16:25: story → video → hand-off) and its own **U. Upload run** (slot 1 ~13:57, slot 2 ~17:57: YouTube + Drive archive). **S. Statistics run** updates the Drive sheet at 14:20 and 18:20.
 
 ## Hard rules (never break)
 1. **True stories only.** Every number, date, name and quote must be confirmed by **at least two independent, reputable sources** (WebSearch/WebFetch, read the pages). If sources disagree, say "about"/"~" or drop the detail. If a key part of the story is disputed (e.g. someone denies a quote), say whose account it is ("according to …").
 2. **Funny, never cruel.** Mishaps, blunders, rejected ideas, overconfident experts, absurd coincidences, business fails, sports/tech/history/science oddities. **No** deaths, injuries, crime victims, disasters, war, tragedies, children, private persons, or punching down. Public figures and companies only, and only for what they publicly did or said.
 3. **Never mention AI, artificial voices, generators, Claude, "automated" or similar** in titles, descriptions, tags or on-screen text.
 4. **Own look only:** use the channel's own characters, palette and sets in `pipeline/scene/`. Never copy assets, characters, layouts or style of other channels. No real logos: company names may appear as plain text on signs/cards only.
-5. All uploads **public**, English only, one Short per day.
+5. All uploads **public**, English only, two Shorts per day (14:00 and 18:00).
 6. Do not repeat a story already in `log/topics.md`.
 
 ## Story format (mandatory arc, 55–80 s, ~160–220 spoken words)
@@ -32,7 +33,8 @@ sh pipeline/setup.sh        # Kokoro model (~350 MB) + deps, ~1 min. Playwright/
 Voice settings live in `pipeline/voice.py` (VOICE `am_puck:0.55+am_fenrir:0.45`, SPEED 0.95 – Timon wants it calmer than the 1.12 test, do not speed up). Do not change them in a run.
 Git commits: `git -c user.name="Wait That Happened Bot" -c user.email="noreply@anthropic.com" commit ...`, push with `git -c push.negotiate=true push`.
 
-## P. Production run (daily ~10:30)
+## P. Production run (daily, slot 1 ~12:25, slot 2 ~16:25)
+The scheduled task tells you your slot (1 or 2). Job dir `/home/claude/jobs/<DATE>-<slot>/`. **Slot 2:** `git pull` first and read today's line in `log/topics.md`: pick a clearly different story (different company/person/field) than slot 1.
 1. **Pick a story** (5–10 searches): a true, funny story that fits the arc above and the hard rules. Good sources of ideas: famous rejections, failed predictions, business blunders, record mishaps, sports/tech/science oddities, history surprises. Prefer stories people know the outcome of but not the backstory. Check `log/topics.md` for repeats.
 2. **Verify** every fact with 2 sources (read the pages, not only snippets). Note the outlet names for the description.
 3. **Write** `/home/claude/jobs/<DATE>/story.json` modeled on `pipeline/example_story.json`:
@@ -49,8 +51,8 @@ Git commits: `git -c user.name="Wait That Happened Bot" -c user.email="noreply@a
 
 ## H. Hand-off format
 Copy to `out/pending/`:
-- `<DATE>_<slug>.mp4` (= `final.mp4`)
-- `<DATE>_<slug>.json`:
+- `<DATE>_<slot>_<slug>.mp4` (= `final.mp4`)
+- `<DATE>_<slot>_<slug>.json`:
 ```json
 {"title": "... #shorts", "description": "...\n\nSources: ...\n\n💬 ...? Tell us in the comments.\n\n#Tag #Tag #shorts",
  "tags": ["...", "..."], "drive_name": "<DATE> - <Title without #shorts>"}
@@ -61,11 +63,14 @@ Metadata rules (same scheme as Deep Record):
 - **Tags:** 5–10 (names, topic, `funny true story`, `shorts`).
 Commit + push, then verify: `curl -sI https://raw.githubusercontent.com/Xamxis/wait-that-happened/main/out/pending/<file> | head -1` → 200.
 
-## U. Upload run (daily 12:00)
-1. `git pull`. Upload every `.json` in `out/pending/` that is not yet in `log/uploads.md`. If none: report in one short German sentence that today's Short is missing (production failed), then stop.
+## U. Upload run (daily, slot 1 ~13:57 → online 14:00, slot 2 ~17:57 → online 18:00)
+1. `git pull`. Upload today's pending file(s) of **your slot** (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
 2. For each (Zapier MCP; always `inspect_zapier_actions` first, and use **exactly** the connections below):
    - **YouTube** – connection_id `02a44fbb-3532-8aab-8e96-4388fc841529` ("YouTube #2" = channel "Wait, That happened?", UCCK1aprn_EqnQ6tDG8QdjNA, NEW Gmail). **Always pass this connection_id** – the default YouTube connection is Deep Record. `youtube_upload_video`: title, description, `video` = raw URL of the mp4, `privacy_status` "public", tags, `made_for_kids` "false", `default_language` "en", `default_audio_language` "en", `category_id` "23" (Comedy), `notify_subscribers` "true".
    - **Drive archive** – connection_id `023541ec-96a4-8486-a264-17a674fdf589` (xamxis12@…, the OLD Gmail account). `google_drive_upload_file`: `file` = raw URL, `folder` = `1smwZy1LIEDvcnF1clv1NB-Ga3AdFqWts` (folder "Wait That Happened Videos"), `new_name` = `drive_name` (without ".mp4").
    - Never use any other YouTube or Drive connection (e.g. Deep Record's). If the named connection is missing or fails twice, keep the files in pending and report.
 3. Append `- <DATE>: <title> → <youtube url>` to `log/uploads.md`, `git rm` the uploaded files from `out/pending/`, commit + push.
 4. Send the user a short German message: what went online + YouTube link + Drive folder link https://drive.google.com/drive/folders/1smwZy1LIEDvcnF1clv1NB-Ga3AdFqWts
+
+## S. Statistics run (daily 14:20 and 18:20)
+Google Sheet **"Wait That Happened Statistiken"** (ID `10oIofX4ZTTWvlzOXd5a4mTpYBmkvr26PY_2DBSw6rvU`, in the Drive folder "Wait That Happened Videos", a copy of the Deep Record sheet with the same layout: sheets Dashboard, Kanal, Videos, Verlauf). The scheduled task's prompt has the full steps. Read the YouTube data ONLY with YouTube connection_id `02a44fbb-3532-8aab-8e96-4388fc841529` (channel UCCK1aprn_EqnQ6tDG8QdjNA, uploads playlist UUCK1aprn_EqnQ6tDG8QdjNA; for Analytics use `ids=channel==MINE` with that connection). Write with the Drive connection `023541ec-96a4-8486-a264-17a674fdf589`. Only values, never formats/charts/Dashboard.
