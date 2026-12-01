@@ -1,0 +1,362 @@
+{
+ "slug": "blockbuster_laughed_at_netflix",
+ "highlight": [
+  "netflix",
+  "laughed",
+  "laugh",
+  "blockbuster",
+  "late",
+  "fees",
+  "bankruptcy",
+  "one"
+ ],
+ "caps": [
+  [
+   "fifty million dollars",
+   "$50 MILLION"
+  ],
+  [
+   "fifty million",
+   "$50 MILLION"
+  ],
+  [
+   "two thousand four",
+   "2004"
+  ],
+  [
+   "two thousand ten",
+   "2010"
+  ],
+  [
+   "two thousand",
+   "2000"
+  ],
+  [
+   "nine thousand",
+   "9,000"
+  ],
+  [
+   "three hundred million",
+   "300 MILLION"
+  ],
+  [
+   "eight hundred million dollars",
+   "$800 MILLION"
+  ],
+  [
+   "sixteen percent",
+   "16%"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "skin": "#f2c4a0",
+   "hair": "#2e211b",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "pants": "#2b2545",
+   "build": "round"
+  },
+  "reed": {
+   "skin": "#e9b48c",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "shirt": "#2fd6a3",
+   "pants": "#3b4f7a"
+  },
+  "marc": {
+   "skin": "#f5cfae",
+   "hair": "#2b1d14",
+   "hairStyle": "curly",
+   "shirt": "#ff8a3d",
+   "pants": "#3a3356",
+   "glasses": true
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "boardroom"
+   },
+   "shot": "mid",
+   "focus": 0,
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "laughed"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$50,000,000",
+    "sub": "TO BUY NETFLIX",
+    "at": "fifty"
+   },
+   "say": "This man could have bought Netflix for fifty million dollars. He laughed instead. And why he laughed is the best part."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "VIDEO RENTAL",
+    "poster": [
+     "NEW",
+     "RELEASES"
+    ]
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -0.4,
+     "pose": "smug",
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "2000",
+    "sub": "VIDEO STORES RULE MOVIE NIGHT",
+    "at": "two"
+   },
+   "say": "It's the year two thousand. Blockbuster rules movie night in America."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "startup",
+    "sign": [
+     "DVDs",
+     "BY MAIL"
+    ]
+   },
+   "shot": "wide",
+   "focus": -0.4,
+   "cast": [
+    {
+     "id": "reed",
+     "x": -1.3,
+     "pose": "talk"
+    },
+    {
+     "id": "marc",
+     "x": 0.6,
+     "pose": "nervous",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "TINY STARTUP",
+    "sub": "AND LOSING MONEY",
+    "at": "tiny",
+    "color": "lemon"
+   },
+   "say": "Netflix is a tiny startup that mails DVDs in envelopes, and it is losing money."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "struggling",
+     "close:boss"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "reed",
+     "x": -1.6,
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "struggling"
+     ]
+    },
+    {
+     "id": "marc",
+     "x": -0.4,
+     "pose": "idle",
+     "then": [
+      "shock",
+      "struggling"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 1.4,
+     "pose": "idle",
+     "then": [
+      "laugh",
+      "struggling",
+      "smug",
+      "dot-com"
+     ],
+     "speak": false
+    }
+   ],
+   "card": {
+    "big": "\"BUY US FOR $50M\"",
+    "at": "buy",
+    "color": "mint"
+   },
+   "say": "So founders Reed Hastings and Marc Randolph pitch a deal. Buy us for fifty million. According to Randolph, Blockbuster's boss, John Antioco, was struggling not to laugh. The dot-com hysteria, he said, is completely overblown."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "set": {
+    "type": "store",
+    "sign": "VIDEO RENTAL",
+    "poster": [
+     "NEW",
+     "RELEASES"
+    ]
+   },
+   "shot": "mid",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "cheer"
+    }
+   ],
+   "card": {
+    "big": "~9,000 STORES",
+    "sub": "BY 2004",
+    "at": "nine"
+   },
+   "say": "Blockbuster keeps growing. By two thousand four, about nine thousand stores. Still laughing."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "set": {
+    "type": "street",
+    "sign": "VIDEO RENTAL",
+    "window": "CLOSED"
+   },
+   "shot": "wide",
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.4,
+     "pose": "shock"
+    }
+   ],
+   "card": {
+    "big": "BANKRUPT",
+    "sub": "SEPTEMBER 2010",
+    "at": "bankruptcy",
+    "color": "berry"
+   },
+   "say": "Then, in two thousand ten, Blockbuster files for bankruptcy. The laughing stops."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "set": {
+    "type": "living",
+    "screen": [
+     "NOW",
+     "STREAMING"
+    ]
+   },
+   "shot": "wide",
+   "focus": -0.4,
+   "cast": [
+    {
+     "id": "reed",
+     "x": -1.4,
+     "pose": "cheer"
+    },
+    {
+     "id": "marc",
+     "x": 0.2,
+     "pose": "cheer"
+    }
+   ],
+   "card": {
+    "big": "300,000,000+",
+    "sub": "PAYING MEMBERS",
+    "at": "more"
+   },
+   "say": "And Netflix? More than three hundred million paying members."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "store",
+    "sign": "VIDEO RENTAL",
+    "poster": [
+     "LATE",
+     "FEES!"
+    ]
+   },
+   "shot": "mid",
+   "focus": 0.3,
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.3,
+     "pose": "think",
+     "then": [
+      "nervous",
+      "mailed"
+     ]
+    }
+   ],
+   "card": {
+    "big": "~$800,000,000",
+    "sub": "IN LATE FEES \u00b7 2000",
+    "at": "almost"
+   },
+   "say": "You see, in two thousand, Blockbuster made almost eight hundred million dollars from late fees alone. About sixteen percent of its money. Netflix mailed you movies with no late fees at all."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "street",
+    "night": true,
+    "sign": "BLOCKBUSTER",
+    "window": "THE LAST ONE",
+    "windowBg": "#fff4c2"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "documentary",
+     "close:boss"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.2,
+     "pose": "sad",
+     "then": [
+      "facepalm",
+      "netflix"
+     ]
+    }
+   ],
+   "card": {
+    "big": "1 STORE LEFT",
+    "sub": "BEND, OREGON",
+    "at": "exactly"
+   },
+   "say": "Today, there is exactly one Blockbuster left, in Bend, Oregon. And the documentary about that last store? It ended up on Netflix."
+  }
+ ]
+}
