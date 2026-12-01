@@ -8,7 +8,7 @@ Channel voice settings (change here only):
 import numpy as np, subprocess, tempfile, os, soundfile as sf
 SR = 24000
 VOICE = 'am_puck:0.55+am_fenrir:0.45'
-SPEED = 1.12
+SPEED = 0.95
 STUDIO = True
 STUDIO_FILTER = ('highpass=f=70,equalizer=f=180:t=q:w=1:g=3,equalizer=f=3500:t=q:w=1.5:g=3,'
                  'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2')

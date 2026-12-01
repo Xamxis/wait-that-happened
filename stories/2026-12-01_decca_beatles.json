@@ -1,0 +1,371 @@
+{
+ "slug": "decca_turned_down_the_beatles",
+ "highlight": [
+  "beatles",
+  "no",
+  "guitar",
+  "decca",
+  "local",
+  "closer",
+  "turned",
+  "fifteen"
+ ],
+ "caps": [
+  [
+   "nineteen sixty-two",
+   "1962"
+  ],
+  [
+   "nineteen sixty-four",
+   "1964"
+  ],
+  [
+   "nineteen ninety-five",
+   "1995"
+  ],
+  [
+   "seventy-three million",
+   "73 MILLION"
+  ],
+  [
+   "fifteen songs",
+   "15 SONGS"
+  ],
+  [
+   "New Year's Day",
+   "NEW YEAR'S DAY"
+  ]
+ ],
+ "cast": {
+  "rowe": {
+   "skin": "#f2c4a0",
+   "hair": "#4a3a2c",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "tie": "#ffd23f",
+   "pants": "#2b2545",
+   "mustache": true
+  },
+  "brian": {
+   "skin": "#f5d2b5",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "shirt": "#fff4e0",
+   "jacket": "#6b4de6",
+   "tie": "#ff4f7b",
+   "pants": "#3a3356",
+   "build": "slim"
+  },
+  "b1": {
+   "skin": "#f3c9a6",
+   "hair": "#3b2416",
+   "hairStyle": "swoop",
+   "shirt": "#2fd6a3",
+   "pants": "#2b2545",
+   "build": "slim"
+  },
+  "b2": {
+   "skin": "#f1c29c",
+   "hair": "#2b1d14",
+   "hairStyle": "swoop",
+   "shirt": "#ff8a3d",
+   "pants": "#2b2545",
+   "build": "slim"
+  },
+  "b3": {
+   "skin": "#f5cfae",
+   "hair": "#5a3b2a",
+   "hairStyle": "swoop",
+   "shirt": "#ff4f7b",
+   "pants": "#2b2545",
+   "build": "slim"
+  },
+  "b4": {
+   "skin": "#eab894",
+   "hair": "#1d1433",
+   "hairStyle": "curly",
+   "shirt": "#7fd3ff",
+   "pants": "#2b2545",
+   "build": "slim"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "studio",
+    "sign": "RECORDING"
+   },
+   "shot": "wide",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "b1",
+     "x": -1.65,
+     "pose": "talk"
+    },
+    {
+     "id": "b2",
+     "x": -0.55,
+     "pose": "talk"
+    },
+    {
+     "id": "b3",
+     "x": 0.55,
+     "pose": "talk"
+    },
+    {
+     "id": "b4",
+     "x": 1.65,
+     "pose": "idle",
+     "then": [
+      "shock",
+      "said"
+     ]
+    }
+   ],
+   "card": {
+    "big": "15 SONGS",
+    "sub": "AND THEN: NO THANKS",
+    "at": "fifteen"
+   },
+   "say": "A record company heard the Beatles play fifteen songs. Then it said no. And the reason why is the best part."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "RECORDING"
+   },
+   "shot": "mid",
+   "focus": -0.6,
+   "cast": [
+    {
+     "id": "b1",
+     "x": -1.3,
+     "pose": "cheer"
+    },
+    {
+     "id": "b2",
+     "x": 0.0,
+     "pose": "cheer"
+    },
+    {
+     "id": "rowe",
+     "x": 1.6,
+     "pose": "smug",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1 JAN 1962",
+    "sub": "DECCA STUDIOS, LONDON",
+    "at": "new"
+   },
+   "say": "New Year's Day, nineteen sixty-two. London. Four young musicians from Liverpool audition for Decca Records."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "RECORD LABEL"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "guitar",
+     "close:rowe"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "brian",
+     "x": -1.3,
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "guitar"
+     ]
+    },
+    {
+     "id": "rowe",
+     "x": 1.2,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "guitar",
+      "smug",
+      "denied"
+     ]
+    }
+   ],
+   "card": {
+    "big": "\"GUITAR GROUPS ARE ON THE WAY OUT\"",
+    "at": "guitar",
+    "color": "mint"
+   },
+   "say": "Their manager, Brian Epstein, later wrote what Decca told him. Guitar groups are on the way out. The line is pinned on executive Dick Rowe, who denied it for the rest of his life."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "set": {
+    "type": "studio",
+    "sign": "ANOTHER LABEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "brian",
+     "x": -1.4,
+     "pose": "cheer"
+    },
+    {
+     "id": "b1",
+     "x": 0.1,
+     "pose": "cheer"
+    },
+    {
+     "id": "b3",
+     "x": 1.5,
+     "pose": "cheer",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SIGNED!",
+    "sub": "EMI \u00b7 GEORGE MARTIN \u00b7 1962",
+    "at": "signs",
+    "color": "lemon"
+   },
+   "say": "A few months later, producer George Martin hears their demos and signs them to E M I."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "set": {
+    "type": "stage",
+    "sign": "LIVE ON TV"
+   },
+   "shot": "wide",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "b1",
+     "x": -1.65,
+     "pose": "talk"
+    },
+    {
+     "id": "b2",
+     "x": -0.55,
+     "pose": "cheer"
+    },
+    {
+     "id": "b3",
+     "x": 0.55,
+     "pose": "talk"
+    },
+    {
+     "id": "b4",
+     "x": 1.65,
+     "pose": "cheer"
+    }
+   ],
+   "card": {
+    "big": "73,000,000",
+    "sub": "VIEWERS \u00b7 FEB 1964",
+    "at": "about"
+   },
+   "say": "February nineteen sixty-four. About seventy-three million Americans watch them on The Ed Sullivan Show."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "set": {
+    "type": "living",
+    "screen": [
+     "THE DECCA",
+     "TAPES"
+    ]
+   },
+   "shot": "wide",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "rowe",
+     "x": -0.6,
+     "pose": "nervous"
+    }
+   ],
+   "card": {
+    "big": "1995",
+    "sub": "THE REJECTED SONGS, RELEASED",
+    "at": "nineteen"
+   },
+   "say": "And the songs Decca rejected? In nineteen ninety-five, five of them came out on the Beatles' Anthology album."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "RECORD LABEL"
+   },
+   "shot": "mid",
+   "focus": 0.4,
+   "cast": [
+    {
+     "id": "rowe",
+     "x": 0.4,
+     "pose": "think",
+     "then": [
+      "talk",
+      "local"
+     ]
+    }
+   ],
+   "card": {
+    "big": "TOO FAR AWAY",
+    "sub": "LIVERPOOL VS. NEAR LONDON",
+    "at": "liverpool",
+    "color": "lemon"
+   },
+   "say": "You see, Decca had auditioned another band that same day: Brian Poole and the Tremeloes. They were local, from near London, easier to work with and cheaper to bring in. Liverpool was just too far away."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "street",
+    "night": true,
+    "sign": "RECORD LABEL",
+    "window": "CLOSED"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "turned",
+     "close:rowe"
+    ]
+   ],
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "rowe",
+     "x": 0.2,
+     "pose": "sad",
+     "then": [
+      "facepalm",
+      "turned"
+     ]
+    }
+   ],
+   "card": {
+    "big": "THE MAN WHO SAID NO",
+    "sub": "TO THE BEATLES",
+    "at": "history",
+    "color": "berry"
+   },
+   "say": "So Decca picked a band because it lived closer. And Dick Rowe went down in history as the man who turned down the Beatles."
+  }
+ ]
+}

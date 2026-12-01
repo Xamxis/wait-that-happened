@@ -29,7 +29,7 @@ Short sentences, energetic tone, every beat adds a new fact. Numbers in narratio
 cd /home/claude/wait-that-happened && git pull -q
 sh pipeline/setup.sh        # Kokoro model (~350 MB) + deps, ~1 min. Playwright/Chromium are pre-installed.
 ```
-Voice settings live in `pipeline/voice.py` (VOICE `am_puck:0.55+am_fenrir:0.45`, SPEED 1.12). Do not change them in a run.
+Voice settings live in `pipeline/voice.py` (VOICE `am_puck:0.55+am_fenrir:0.45`, SPEED 0.95 – Timon wants it calmer than the 1.12 test, do not speed up). Do not change them in a run.
 Git commits: `git -c user.name="Wait That Happened Bot" -c user.email="noreply@anthropic.com" commit ...`, push with `git -c push.negotiate=true push`.
 
 ## P. Production run (daily ~10:30)

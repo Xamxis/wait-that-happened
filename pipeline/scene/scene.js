@@ -162,6 +162,38 @@ const BUILDERS = {
     cyl(g, 0.05, 2.4, INK, 1.9, 0, -2.6, { outline: false }); add(g, new THREE.ConeGeometry(0.4, 0.5, 18), PAL.lemon, 1.9, 2.55, -2.6);
     return g;
   },
+  studio(o) {          // music recording room: foam walls, mic stands, drum kit, control-room window
+    const g = new THREE.Group(); g.userData.bg = gradTex('#2a2350', '#4b3d86');
+    floorAndWall(g, '#7a5a8c', '#463978', { trim: PAL.tang });
+    for (let i = -6; i <= 6; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2 === 0) box(g, 0.9, 0.9, 0.08, '#5a4a96', i * 1.0, 0.3 + j * 1.0, -3.0, { outline: false });
+    box(g, 3.4, 1.6, 0.1, '#9fe3ff', 2.6, 2.2, -2.9, { outline: false, basic: true }); box(g, 3.6, 0.15, 0.2, INK, 2.6, 3.8, -2.85, { outline: false }); box(g, 3.6, 0.15, 0.2, INK, 2.6, 2.1, -2.85, { outline: false });
+    for (const x of [-2.6, -0.8]) { cyl(g, 0.04, 1.7, INK, x, 0, -0.9, { outline: false }); add(g, new THREE.SphereGeometry(0.14, 12, 10), '#c9c9d9', x, 1.8, -0.9); }
+    add(g, new THREE.CylinderGeometry(0.55, 0.55, 0.5, 24), PAL.berry, -3.6, 0.5, -1.9); add(g, new THREE.CylinderGeometry(0.35, 0.35, 0.3, 20), PAL.berry, -2.9, 1.0, -2.1);
+    add(g, new THREE.CylinderGeometry(0.4, 0.4, 0.03, 24), PAL.lemon, -3.0, 1.6, -2.3);
+    if (o.sign) sign(g, o.sign, 3.0, 0.7, -1.2, 4.3, -2.9, { color: PAL.berry, glow: PAL.berry, font: 'Lucky', bg: '#1d1433' });
+    return g;
+  },
+  stage(o) {           // concert / TV stage: curtains, spotlights, crowd heads in front
+    const g = new THREE.Group(); g.userData.bg = gradTex('#130d2b', '#2c1f5c');
+    box(g, 30, 0.2, 14, '#2a2147', 0, -0.2, -2, { outline: false });
+    box(g, 9, 0.6, 3.6, '#8a5a3c', 0, 0, -1.4);
+    for (let i = 0; i < 9; i++) box(g, 0.9, 7, 0.25, i % 2 ? '#c2264f' : '#a81f45', -4 + i * 1.0, 0.6, -3.1, { outline: false });
+    for (const x of [-3, 0, 3]) add(g, new THREE.ConeGeometry(1.2, 7, 24, 1, true), '#fff6b0', x, 3.6, -0.8, { basic: true, outline: false, rx: Math.PI });
+    g.children.slice(-3).forEach(m => { m.material.transparent = true; m.material.opacity = .13; m.material.depthWrite = false; });
+    if (o.sign) sign(g, o.sign, 4.0, 0.8, 0, 4.4, -2.9, { color: PAL.lemon, glow: PAL.lemon, font: 'Lucky' });
+    const r = rnd(9);
+    if (o.crowd !== false) for (let i = 0; i < 16; i++) { const x = -5.6 + i * 0.75 + r() * .2; add(g, new THREE.SphereGeometry(0.2, 12, 10), '#0d0820', x, 0.05 + r() * .12, 3.0 + (i % 2) * .3, { outline: false, basic: true }); }
+    return g;
+  },
+  phoneshop(o) {       // bright tech store: white tables with phones, big wall screen
+    const g = new THREE.Group(); g.userData.bg = gradTex('#e9f6ff', '#ffffff');
+    floorAndWall(g, '#d9dbe6', '#f4f6fb', { trim: PAL.mint });
+    for (const x of [-3.2, 3.2]) { box(g, 2.4, 0.9, 1.0, '#c9a27a', x, 0, -1.6); for (let i = 0; i < 4; i++) box(g, 0.25, 0.04, 0.45, INK, x - 0.9 + i * 0.6, 0.9, -1.6, { ow: 0.01 }); }
+    box(g, 4.6, 2.0, 0.1, INK, 0, 2.75, -2.95, { outline: false });
+    if (o.screen) sign(g, o.screen, 4.3, 1.75, 0, 3.75, -2.88, { bg: '#20184a', color: '#fff', size: 120, font: 'Lucky' });
+    for (const x of [-3, 0, 3]) box(g, 1.6, 0.08, 0.3, '#ffffff', x, 5.6, -1.5, { outline: false, basic: true });
+    return g;
+  },
 };
 
 // ---------------------------------------------------------------- 2D characters
@@ -256,7 +288,7 @@ function hair(x, L, hr) {
   x.fillStyle = L.hair; x.lineWidth = 10; x.strokeStyle = INK; const s = L.hairStyle || 'swoop';
   x.beginPath();
   if (s === 'spiky') { x.moveTo(-hr, -hr * .2); for (let i = 0; i <= 8; i++) { const a = Math.PI + i * Math.PI / 8; x.lineTo(Math.cos(a) * hr * (i % 2 ? 1.3 : 1.0), Math.sin(a) * hr * (i % 2 ? 1.3 : 1.02)); } x.lineTo(hr, -hr * .2); x.quadraticCurveTo(0, -hr * .55, -hr, -hr * .2); }
-  else if (s === 'bald') { x.ellipse(0, -hr * .1, hr * 1.0, hr * .5, 0, Math.PI * .05, Math.PI * .95); x.lineTo(-hr * .8, -hr * .25); x.quadraticCurveTo(0, -hr * .05, hr * .8, -hr * .25); }
+  else if (s === 'bald') { for (const sd of [-1, 1]) { x.moveTo(sd * hr * .99, hr * .05); x.ellipse(sd * hr * .9, -hr * .12, hr * .16, hr * .3, 0, 0, Math.PI * 2); } }
   else if (s === 'slick') { x.ellipse(0, -hr * .35, hr * 1.02, hr * .78, 0, Math.PI, 0); x.quadraticCurveTo(hr * .3, -hr * .62, -hr * 1.02, -hr * .3); }
   else if (s === 'curly') { for (let i = 0; i < 9; i++) { const a = Math.PI * (1.0 + i / 8); x.moveTo(Math.cos(a) * hr * .95 + 40, Math.sin(a) * hr * .95); x.arc(Math.cos(a) * hr * .95, Math.sin(a) * hr * .95, 40, 0, Math.PI * 2); } }
   else { x.moveTo(-hr * 1.02, -hr * .15); x.quadraticCurveTo(-hr * 1.1, -hr * 1.2, 0, -hr * 1.12); x.quadraticCurveTo(hr * 1.15, -hr * 1.05, hr * 1.02, -hr * .1); x.quadraticCurveTo(hr * .5, -hr * .8, -hr * .2, -hr * .55); x.quadraticCurveTo(-hr * .7, -hr * .45, -hr * 1.02, -hr * .15); }
