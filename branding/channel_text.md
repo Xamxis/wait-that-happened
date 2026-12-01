@@ -8,6 +8,8 @@ The CEO who laughed at the iPhone. The record label that said no to the Beatles.
 ✔ Every fact checked with at least two sources
 ✔ New Shorts every day at 14:00 and 18:00 (CET)
 
+Made with AI assistance and a computer-generated voice.
+
 Subscribe so you never miss the next "wait… that actually happened?!" moment.
 
 ## Keywords
