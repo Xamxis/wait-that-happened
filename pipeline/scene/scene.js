@@ -485,5 +485,6 @@ async function init() {
   window.DURATION = dur; window.READY = true;
 }
 window.renderFrame = renderFrame;
+window.WTH = { Toon, PAL, INK, POSES };
 window.grab = (q = .92) => out.toDataURL('image/jpeg', q);
-init().catch(e => { window.ERR = String(e.stack || e); });
+if (!window.BRAND_ONLY) init().catch(e => { window.ERR = String(e.stack || e); });

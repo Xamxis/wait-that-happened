@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:'Lucky';src:url(fonts/luckiest-guy-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Fred';font-weight:700;src:url(fonts/fredoka-latin-700-normal.woff2) format('woff2')}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c"></canvas>
+<script>window.BRAND_ONLY = true;</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module">
+import './scene.js';
+const { Toon, PAL, INK } = window.WTH;
+await document.fonts.load('100px Lucky'); await document.fonts.load('700 50px Fred');
+const CAST = {
+  boss: {skin:'#f2c4a0',hair:'#2e211b',hairStyle:'slick',shirt:'#fff4e0',jacket:'#3a3356',tie:'#ff4f7b',pants:'#2b2545',build:'round'},
+  reed: {skin:'#e9b48c',hair:'#6b4630',hairStyle:'swoop',shirt:'#2fd6a3',pants:'#3b4f7a'},
+  marc: {skin:'#f5cfae',hair:'#2b1d14',hairStyle:'curly',shirt:'#ff8a3d',pants:'#3a3356',glasses:true},
+  fan:  {skin:'#c98b5e',hair:'#1d1433',hairStyle:'curly',shirt:'#ffd23f',pants:'#3b4f7a'},
+  clerk:{skin:'#f5d2b5',hair:'#ff8a3d',hairStyle:'long',shirt:'#2fd6a3',pants:'#3a3356',glasses:true},
+};
+function toon(id, pose, t=0.7, face=1){ const c=new Toon(id, CAST[id]); c.draw(pose, t, 0, face); return c.c; }
+function stroked(x, txt, px, py, size, fill, rot=0){ x.save(); x.translate(px,py); x.rotate(rot); x.font=`${size}px Lucky`; x.textAlign='center'; x.textBaseline='middle';
+  x.lineJoin='round'; x.lineWidth=size*.22; x.strokeStyle=INK; x.strokeText(txt,0,size*.07); x.strokeText(txt,0,0); x.fillStyle=fill; x.fillText(txt,0,0); x.restore(); }
+function bg(x, W, H){ const g=x.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.7); g.addColorStop(0,'#7b5cf0'); g.addColorStop(1,'#3d2a9e'); x.fillStyle=g; x.fillRect(0,0,W,H);
+  // burst rays
+  x.save(); x.translate(W/2,H/2); for(let i=0;i<24;i++){ x.rotate(Math.PI/12); x.fillStyle=i%2?'rgba(255,255,255,.05)':'rgba(255,255,255,0)'; x.beginPath(); x.moveTo(0,0); x.lineTo(Math.max(W,H),-Math.max(W,H)*.13); x.lineTo(Math.max(W,H),Math.max(W,H)*.13); x.fill(); } x.restore();
+  // halftone dots
+  x.fillStyle='rgba(255,255,255,.07)'; for(let y=0;y<H;y+=34) for(let xx=(y/34%2)*17;xx<W;xx+=34){ x.beginPath(); x.arc(xx,y,4,0,7); x.fill(); } }
+window.makeAvatar = () => {
+  const c=document.getElementById('c'); c.width=c.height=800; const x=c.getContext('2d');
+  bg(x,800,800);
+  x.fillStyle=PAL.lemon; x.beginPath(); x.arc(400,430,300,0,7); x.fill(); x.lineWidth=14; x.strokeStyle=INK; x.stroke();
+  const t=toon('marc','shock',0.3); x.drawImage(t, 400-330, 180, 660, 1056);
+  // ?! bubble
+  x.save(); x.translate(545,230); x.rotate(.12); x.fillStyle='#fff'; x.beginPath(); x.ellipse(0,0,120,92,0,0,7); x.fill(); x.lineWidth=12; x.strokeStyle=INK; x.stroke();
+  x.beginPath(); x.moveTo(-70,58); x.lineTo(-125,125); x.lineTo(-20,78); x.fillStyle='#fff'; x.fill(); x.stroke(); x.restore();
+  stroked(x,'?!',545,235,135,PAL.berry,.12);
+  return c.toDataURL('image/png');
+};
+window.makeBanner = () => {
+  const W=2560,H=1440; const c=document.getElementById('c'); c.width=W; c.height=H; const x=c.getContext('2d');
+  bg(x,W,H);
+  // characters outside/at edges of the safe area (1546x423 centered)
+  const L=[['boss','laugh',1],['clerk','cheer',1]], R=[['marc','shock',-1],['reed','facepalm',-1]];
+  L.forEach(([id,p,f],i)=>{ const t=toon(id,p,0.4+i,f); x.drawImage(t, 70+i*240, 470, 300, 480); });
+  R.forEach(([id,p,f],i)=>{ const t=toon(id,p,0.9+i,f); x.drawImage(t, W-370-i*240, 470, 300, 480); });
+  stroked(x,'WAIT, THAT',W/2,605,150,'#fff',-.03);
+  stroked(x,'HAPPENED?',W/2,760,190,PAL.lemon,-.03);
+  x.save(); x.translate(W/2,880); x.rotate(-.03); x.font='700 54px Fred'; const s='Funny true stories · New Shorts daily'; const w=x.measureText(s).width+70;
+  x.fillStyle=INK; x.beginPath(); x.roundRect(-w/2+8,-44+8,w,88,44); x.fill(); x.fillStyle=PAL.mint; x.beginPath(); x.roundRect(-w/2,-44,w,88,44); x.fill(); x.lineWidth=7; x.strokeStyle=INK; x.stroke();
+  x.fillStyle=INK; x.textAlign='center'; x.textBaseline='middle'; x.fillText(s,0,3); x.restore();
+  return c.toDataURL('image/png');
+};
+window.READY=true;
+</script></body></html>
