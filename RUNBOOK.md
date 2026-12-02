@@ -34,6 +34,7 @@ Voice settings live in `pipeline/voice.py` (VOICE `am_puck:0.55+am_fenrir:0.45`,
 Git commits: `git -c user.name="Wait That Happened Bot" -c user.email="noreply@anthropic.com" commit ...`, push with `git -c push.negotiate=true push`.
 
 ## P. Production run (daily, slot 1 ~12:25, slot 2 ~16:25)
+**Wednesday and Sunday (Europe/Vienna): slot 1 is a ~10-minute LONG video (section L) made by its own early run.** A slot-1 Short production run on Wed/Sun does nothing and stops silently. Slot 2 stays a normal Short every day.
 The scheduled task tells you your slot (1 or 2). Job dir `/home/claude/jobs/<DATE>-<slot>/`. **Slot 2:** `git pull` first and read today's line in `log/topics.md`: pick a clearly different story (different company/person/field) than slot 1.
 1. **Pick a story** (5–10 searches): a true, funny story that fits the arc above and the hard rules. Good sources of ideas: famous rejections, failed predictions, business blunders, record mishaps, sports/tech/science oddities, history surprises. Prefer stories people know the outcome of but not the backstory. Check `log/topics.md` for repeats.
 2. **Verify** every fact with 2 sources (read the pages, not only snippets). Note the outlet names for the description.
@@ -64,6 +65,7 @@ Metadata rules (same scheme as Deep Record):
 Commit + push, then verify: `curl -sI https://raw.githubusercontent.com/Xamxis/wait-that-happened/main/out/pending/<file> | head -1` → 200.
 
 ## U. Upload run (daily, slot 1 ~13:57 → online 14:00, slot 2 ~17:57 → online 18:00)
+0. If `log/uploads.md` already has an entry for today's slot (`<DATE> [<slot>]`), stop silently.
 1. `git pull`. Upload today's pending file(s) of **your slot** (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
 2. For each (Zapier MCP; always `inspect_zapier_actions` first, and use **exactly** the connections below):
    - **YouTube** – connection_id `02a44fbb-3532-8aab-8e96-4388fc841529` ("YouTube #2" = channel "Wait, That happened?", UCCK1aprn_EqnQ6tDG8QdjNA, NEW Gmail). **Always pass this connection_id** – the default YouTube connection is Deep Record. `youtube_upload_video`: title, description, `video` = raw URL of the mp4, `privacy_status` "public", tags, `made_for_kids` "false", `default_language` "en", `default_audio_language` "en", `category_id` "23" (Comedy), `notify_subscribers` "true".
