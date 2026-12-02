@@ -3,3 +3,4 @@
 - 2026-12-01: Decca turns down the Beatles (1 Jan 1962, 15 songs, 73M Ed Sullivan viewers, Tremeloes)
 - 2026-12-01 (test, not uploaded): Blockbuster laughs at Netflix ($50M, 2000)
 - 2026-12-02: (long) Sony turned down almost every Marvel hero for ~$25M in 1998, took only Spider-Man ($7–10M); Marvel bankruptcy 1996, Merrill Lynch $525M 2005, Iron Man $585M, Disney $4B 2009, Endgame $2.79B
+- 2026-12-02: Excite turns down buying Google (1999, $1M then $750K, Page wanted Excite search replaced; Excite.com sold ~$10M 2001, Google IPO $85 2004, Alphabet $4T 2026)

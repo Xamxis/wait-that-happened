@@ -1,0 +1,416 @@
+{
+ "slug": "excite_turned_down_google",
+ "highlight": [
+  "google",
+  "excite",
+  "no",
+  "again",
+  "bankrupt",
+  "rip",
+  "trillion",
+  "million",
+  "condition"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-nine",
+   "1999"
+  ],
+  [
+   "seven hundred fifty thousand dollars",
+   "$750,000"
+  ],
+  [
+   "one million dollars",
+   "$1 MILLION"
+  ],
+  [
+   "a million dollars",
+   "$1 MILLION"
+  ],
+  [
+   "twenty-five million dollars",
+   "$25 MILLION"
+  ],
+  [
+   "ten million dollars",
+   "$10 MILLION"
+  ],
+  [
+   "two thousand one",
+   "2001"
+  ],
+  [
+   "two thousand four",
+   "2004"
+  ],
+  [
+   "eighty-five dollars",
+   "$85"
+  ],
+  [
+   "twenty twenty-six",
+   "2026"
+  ],
+  [
+   "four trillion dollars",
+   "$4 TRILLION"
+  ]
+ ],
+ "cast": {
+  "bell": {
+   "skin": "#f2c4a0",
+   "hair": "#8a8a8a",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "tie": "#2fd6a3",
+   "pants": "#2b2545",
+   "build": "round",
+   "glasses": true
+  },
+  "vinod": {
+   "skin": "#c98c62",
+   "hair": "#d9d9d9",
+   "hairStyle": "bald",
+   "shirt": "#fff4e0",
+   "jacket": "#6b4de6",
+   "pants": "#3a3356",
+   "mustache": true
+  },
+  "larry": {
+   "skin": "#f5d2b5",
+   "hair": "#3b2416",
+   "hairStyle": "spiky",
+   "shirt": "#ff8a3d",
+   "pants": "#3b4f7a",
+   "build": "slim"
+  },
+  "sergey": {
+   "skin": "#f1c29c",
+   "hair": "#2b1d14",
+   "hairStyle": "curly",
+   "shirt": "#ffd23f",
+   "pants": "#2b2545",
+   "build": "slim"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "startup",
+    "sign": "GOOGLE"
+   },
+   "shot": "wide",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "larry",
+     "x": -0.9,
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "twice"
+     ]
+    },
+    {
+     "id": "sergey",
+     "x": 0.9,
+     "pose": "cheer",
+     "face": -1,
+     "then": [
+      "shock",
+      "twice"
+     ]
+    }
+   ],
+   "card": {
+    "big": "FOR SALE",
+    "sub": "UNDER $1 MILLION",
+    "at": "sell"
+   },
+   "say": "Google once tried to sell itself for under a million dollars. The buyer said no. Twice. And the reason why is the best part."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "EXCITE"
+   },
+   "shot": "mid",
+   "focus": 0.6,
+   "cast": [
+    {
+     "id": "bell",
+     "x": 0.6,
+     "pose": "smug",
+     "then": [
+      "talk",
+      "boss"
+     ]
+    }
+   ],
+   "card": {
+    "big": "1999",
+    "sub": "EXCITE · A TOP SEARCH SITE",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "Nineteen ninety-nine. Excite is one of the biggest search sites on the web. The boss is George Bell."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "startup",
+    "sign": "GOOGLE"
+   },
+   "shot": "wide",
+   "focus": 0,
+   "cast": [
+    {
+     "id": "vinod",
+     "x": -1.4,
+     "pose": "point",
+     "then": [
+      "talk",
+      "according"
+     ]
+    },
+    {
+     "id": "larry",
+     "x": 0.2,
+     "pose": "talk"
+    },
+    {
+     "id": "sergey",
+     "x": 1.4,
+     "pose": "nervous",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$1 MILLION",
+    "sub": "THE ASKING PRICE",
+    "at": "one",
+    "color": "lemon"
+   },
+   "say": "Google is a tiny startup run by Larry Page and Sergey Brin. According to investor Vinod Khosla, the asking price is one million dollars."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "EXCITE"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "again",
+     "close:bell"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "vinod",
+     "x": -1.3,
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "again"
+     ]
+    },
+    {
+     "id": "bell",
+     "x": 1.2,
+     "pose": "smug",
+     "face": -1,
+     "then": [
+      "laugh",
+      "no",
+      "smug",
+      "again"
+     ]
+    }
+   ],
+   "card": {
+    "big": "NOPE.",
+    "sub": "EVEN AT $750,000",
+    "at": "again",
+    "color": "berry"
+   },
+   "say": "Bell says no. So Khosla talks the founders down to seven hundred fifty thousand dollars. Bell says no again."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "set": {
+    "type": "startup",
+    "sign": "GOOGLE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "larry",
+     "x": -0.9,
+     "pose": "cheer"
+    },
+    {
+     "id": "sergey",
+     "x": 0.9,
+     "pose": "cheer",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$25 MILLION",
+    "sub": "SEQUOIA + KLEINER PERKINS",
+    "at": "twenty-five",
+    "color": "lemon"
+   },
+   "say": "That same year, Google raises twenty-five million dollars from two top investors."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "set": {
+    "type": "street",
+    "sign": "EXCITE",
+    "window": "SOLD",
+    "night": true
+   },
+   "shot": "wide",
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "bell",
+     "x": 1.0,
+     "pose": "nervous",
+     "then": [
+      "shock",
+      "ten"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$10 MILLION",
+    "sub": "EXCITE.COM SOLD · 2001",
+    "at": "ten",
+    "color": "berry"
+   },
+   "say": "Meanwhile, Excite has merged with At Home, in a deal worth billions. In two thousand one, Excite at Home goes bankrupt. The Excite website is sold off for about ten million dollars."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "set": {
+    "type": "stage",
+    "sign": "GOING PUBLIC"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "larry",
+     "x": -0.9,
+     "pose": "cheer"
+    },
+    {
+     "id": "sergey",
+     "x": 0.9,
+     "pose": "cheer",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$85 A SHARE",
+    "sub": "GOOGLE IPO · AUG 2004",
+    "at": "eighty-five",
+    "color": "mint"
+   },
+   "say": "And in August two thousand four, Google goes public at eighty-five dollars a share."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "EXCITE"
+   },
+   "shot": "mid",
+   "focus": 0,
+   "cuts": [
+    [
+     "rip",
+     "close:bell"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "larry",
+     "x": -0.8,
+     "pose": "point",
+     "then": [
+      "talk",
+      "condition"
+     ]
+    },
+    {
+     "id": "bell",
+     "x": 0.8,
+     "pose": "think",
+     "face": -1,
+     "then": [
+      "shock",
+      "rip",
+      "smug",
+      "refused"
+     ]
+    }
+   ],
+   "card": {
+    "big": "ONE CONDITION",
+    "sub": "REPLACE EXCITE SEARCH",
+    "at": "condition",
+    "color": "lemon"
+   },
+   "say": "You see, Bell later said the money was never the problem. Larry Page had one condition: Excite would have to rip out its own search technology and replace it with Google's. Bell refused."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "living",
+    "screen": [
+     "$4 TRILLION",
+     "GOOGLE'S PARENT"
+    ]
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "million",
+     "close:bell"
+    ]
+   ],
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "bell",
+     "x": -0.6,
+     "pose": "sad",
+     "then": [
+      "shock",
+      "four",
+      "facepalm",
+      "million"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$4 TRILLION",
+    "sub": "ALPHABET · 2026",
+    "at": "four",
+    "color": "berry"
+   },
+   "say": "In twenty twenty-six, Google's parent company hit a value of four trillion dollars. Four trillion. For the company Excite wouldn't buy for under a million."
+  }
+ ]
+}
