@@ -2,3 +2,4 @@
 - 2026-12-01: Steve Ballmer laughs at the iPhone (2007, $500, 1 billion iPhones, $7.6B Nokia write-off)
 - 2026-12-01: Decca turns down the Beatles (1 Jan 1962, 15 songs, 73M Ed Sullivan viewers, Tremeloes)
 - 2026-12-01 (test, not uploaded): Blockbuster laughs at Netflix ($50M, 2000)
+- 2026-12-02: (long) Sony turned down almost every Marvel hero for ~$25M in 1998, took only Spider-Man ($7–10M); Marvel bankruptcy 1996, Merrill Lynch $525M 2005, Iron Man $585M, Disney $4B 2009, Endgame $2.79B
