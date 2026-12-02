@@ -1,0 +1,2364 @@
+{
+ "slug": "sony_turned_down_marvel",
+ "format": "landscape",
+ "highlight": [
+  "marvel",
+  "sony",
+  "no",
+  "bankruptcy",
+  "nobody",
+  "collateral",
+  "iron",
+  "disney",
+  "endgame",
+  "universe",
+  "billion",
+  "million",
+  "hundred"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-eight",
+   "1998"
+  ],
+  [
+   "nineteen ninety-six",
+   "1996"
+  ],
+  [
+   "twenty-five million dollars",
+   "$25 MILLION"
+  ],
+  [
+   "twenty-five thousand dollars",
+   "$25,000"
+  ],
+  [
+   "seventy million dollars",
+   "$70 MILLION"
+  ],
+  [
+   "seven and ten million dollars",
+   "$7\u201310 MILLION"
+  ],
+  [
+   "nineteen eighty-six",
+   "1986"
+  ],
+  [
+   "nineteen eighty-five",
+   "1985"
+  ],
+  [
+   "nineteen ninety",
+   "1990"
+  ],
+  [
+   "one million dollars",
+   "$1 MILLION"
+  ],
+  [
+   "two hundred twenty-five thousand dollars",
+   "$225,000"
+  ],
+  [
+   "five percent",
+   "5%"
+  ],
+  [
+   "two thousand five",
+   "2005"
+  ],
+  [
+   "five hundred twenty-five million dollars",
+   "$525 MILLION"
+  ],
+  [
+   "two thousand eight",
+   "2008"
+  ],
+  [
+   "five hundred eighty-five million dollars",
+   "$585 MILLION"
+  ],
+  [
+   "two thousand nine",
+   "2009"
+  ],
+  [
+   "four billion dollars",
+   "$4 BILLION"
+  ],
+  [
+   "one hundred sixty times",
+   "160\u00d7"
+  ],
+  [
+   "twenty twelve",
+   "2012"
+  ],
+  [
+   "twenty eighteen",
+   "2018"
+  ],
+  [
+   "thirteen billion dollars",
+   "$13 BILLION"
+  ],
+  [
+   "twenty nineteen",
+   "2019"
+  ],
+  [
+   "two point seven nine billion dollars",
+   "$2.79 BILLION"
+  ],
+  [
+   "Iron Man Two",
+   "IRON MAN 2"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "skin": "#f2c4a0",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "shirt": "#fff4e0",
+   "jacket": "#6b4de6",
+   "tie": "#ffd23f",
+   "pants": "#2b2545",
+   "glasses": true
+  },
+  "arad": {
+   "skin": "#e8b48f",
+   "hair": "#2b1d14",
+   "hairStyle": "curly",
+   "shirt": "#2fd6a3",
+   "pants": "#3a3356",
+   "beard": true,
+   "build": "round"
+  },
+  "exec": {
+   "skin": "#f3c9a6",
+   "hair": "#3b2416",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "pants": "#2b2545"
+  },
+  "banker": {
+   "skin": "#d9a27a",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#2b2545",
+   "tie": "#2fd6a3",
+   "pants": "#2b2545",
+   "mustache": true,
+   "build": "round"
+  },
+  "rich1": {
+   "skin": "#f1c29c",
+   "hair": "#cfcfcf",
+   "hairStyle": "swoop",
+   "shirt": "#fff4e0",
+   "jacket": "#ff8a3d",
+   "tie": "#3a3356",
+   "pants": "#3a3356"
+  },
+  "rich2": {
+   "skin": "#f5cfae",
+   "hair": "#5a3b2a",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#2fd6a3",
+   "tie": "#ff4f7b",
+   "pants": "#3a3356",
+   "glasses": true
+  },
+  "fan": {
+   "skin": "#8d5a3b",
+   "hair": "#1d1433",
+   "hairStyle": "curly",
+   "shirt": "#ffd23f",
+   "pants": "#3a3356",
+   "build": "slim"
+  },
+  "fan2": {
+   "skin": "#f5d2b5",
+   "hair": "#ff8a3d",
+   "hairStyle": "long",
+   "shirt": "#ff4f7b",
+   "pants": "#2b2545",
+   "glasses": true
+  },
+  "clerk": {
+   "skin": "#eab894",
+   "hair": "#6b4630",
+   "hairStyle": "spiky",
+   "shirt": "#7fd3ff",
+   "pants": "#2b2545",
+   "beard": true
+  },
+  "director": {
+   "skin": "#f2c4a0",
+   "hair": "#3b2416",
+   "hairStyle": "swoop",
+   "shirt": "#ff8a3d",
+   "pants": "#3a3356",
+   "glasses": true,
+   "build": "round"
+  },
+  "hero": {
+   "skin": "#f3c9a6",
+   "hair": "#2b1d14",
+   "hairStyle": "slick",
+   "shirt": "#ff4f7b",
+   "jacket": "#ffd23f",
+   "pants": "#ff4f7b",
+   "mustache": true
+  },
+  "cap": {
+   "skin": "#f5d2b5",
+   "hair": "#ffd23f",
+   "hairStyle": "swoop",
+   "shirt": "#6b4de6",
+   "pants": "#6b4de6"
+  },
+  "thor": {
+   "skin": "#f1c29c",
+   "hair": "#ffd23f",
+   "hairStyle": "long",
+   "shirt": "#3a3356",
+   "pants": "#3a3356",
+   "beard": true
+  },
+  "mouse": {
+   "skin": "#f3c9a6",
+   "hair": "#9a9a9a",
+   "hairStyle": "swoop",
+   "shirt": "#fff4e0",
+   "jacket": "#7fd3ff",
+   "tie": "#6b4de6",
+   "pants": "#2b2545"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "marvel"
+     ]
+    }
+   ],
+   "say": "In nineteen ninety-eight, one movie studio could have bought almost every Marvel superhero.",
+   "card": {
+    "big": "1998",
+    "sub": "ALMOST EVERY HERO FOR SALE",
+    "at": "nineteen"
+   }
+  },
+  {
+   "part": "hook",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.6,
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "said"
+     ]
+    },
+    {
+     "id": "exec",
+     "x": 1.5,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "said"
+     ]
+    }
+   ],
+   "say": "Iron Man. Thor. Black Panther. The Avengers. The whole team, for twenty-five million dollars. They said no. And the reason they said no is the best part.",
+   "card": {
+    "big": "$25 MILLION",
+    "sub": "FOR ALL OF THEM",
+    "at": "twenty"
+   },
+   "cuts": [
+    [
+     "said",
+     "close:exec"
+    ]
+   ]
+  },
+  {
+   "part": "hook",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.6,
+     "pose": "sad",
+     "then": [
+      "cheer",
+      "biggest"
+     ]
+    },
+    {
+     "id": "hero",
+     "x": 0,
+     "pose": "idle",
+     "then": [
+      "cheer",
+      "biggest"
+     ]
+    },
+    {
+     "id": "exec",
+     "x": 1.6,
+     "pose": "smug",
+     "then": [
+      "nervous",
+      "sentence"
+     ]
+    }
+   ],
+   "say": "This is the story of how Marvel went from bankrupt, to selling its heroes for pocket change, to making the biggest movie on the planet. And of the one sentence that made it all so much funnier."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "COMIC SHOP",
+    "poster": "SUPER SALE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.4,
+     "pose": "cheer"
+    },
+    {
+     "id": "clerk",
+     "x": 1.4,
+     "pose": "talk"
+    }
+   ],
+   "say": "Let's go back a few years. In the early nineties, comic books are a giant business. Collectors buy them by the box, and Marvel is the king of the shelf."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "COMIC SHOP",
+    "poster": "SUPER SALE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.4,
+     "pose": "cheer",
+     "then": [
+      "smug",
+      "plastic",
+      "sad",
+      "spoiler"
+     ]
+    },
+    {
+     "id": "clerk",
+     "x": 1.4,
+     "pose": "laugh"
+    }
+   ],
+   "say": "Some collectors buy two copies of everything. One to read, and one to seal in plastic, because one day it will surely be worth a fortune. Spoiler: for most of them, it won't.",
+   "cuts": [
+    [
+     "spoiler",
+     "close:fan"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "COMIC SHOP",
+    "poster": "SUPER SALE"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "arad",
+     "x": 0,
+     "pose": "cheer",
+     "then": [
+      "smug",
+      "forever"
+     ]
+    }
+   ],
+   "say": "Marvel even buys a stake in a toy company, Toy Biz, and gives it the right to make Marvel toys. Royalty free. Forever. Remember that toy company. It comes back.",
+   "card": {
+    "big": "TOY BIZ",
+    "sub": "FREE TOY RIGHTS. FOREVER.",
+    "at": "royalty",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "COMIC SHOP",
+    "poster": "SUPER SALE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.4,
+     "pose": "idle",
+     "then": [
+      "sad",
+      "shops"
+     ],
+     "move": [
+      [
+       "shops",
+       -3.2
+      ]
+     ]
+    },
+    {
+     "id": "clerk",
+     "x": 1.4,
+     "pose": "nervous"
+    }
+   ],
+   "say": "Then the bubble pops. Collectors stop buying, shops close, and the money simply stops coming in.",
+   "cuts": [
+    [
+     "money",
+     "close:clerk"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "store",
+    "sign": "COMIC SHOP",
+    "poster": "SUPER SALE"
+   },
+   "shot": "close:clerk",
+   "cast": [
+    {
+     "id": "clerk",
+     "x": 0,
+     "pose": "sad"
+    }
+   ],
+   "say": "Sales fall off a cliff. Comic shops go out of business. And Marvel, the biggest name in comics, is suddenly the biggest name in trouble.",
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "nervous",
+     "then": [
+      "sad",
+      "bills"
+     ]
+    }
+   ],
+   "say": "In December nineteen ninety-six, Marvel files for bankruptcy. The company that owns Spider-Man and the X-Men can't pay its bills.",
+   "card": {
+    "big": "BANKRUPT",
+    "sub": "DECEMBER 1996",
+    "at": "bankruptcy",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "rich1",
+     "x": -1.6,
+     "pose": "point"
+    },
+    {
+     "id": "rich2",
+     "x": 1.6,
+     "pose": "point",
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "nervous"
+    }
+   ],
+   "say": "What follows is a two-year fight between billionaires over who gets to own the pieces.",
+   "card": {
+    "big": "2 YEARS",
+    "sub": "OF FIGHTING",
+    "at": "two"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "rich1",
+     "x": -1.6,
+     "pose": "laugh",
+     "then": [
+      "point",
+      "lawyers"
+     ]
+    },
+    {
+     "id": "rich2",
+     "x": 1.6,
+     "pose": "point",
+     "then": [
+      "laugh",
+      "lawyers"
+     ],
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "facepalm"
+    }
+   ],
+   "say": "Investors like Ron Perelman and Carl Icahn battle in court. Lawyers get rich. Comic book heroes, for once, can't save anybody.",
+   "cuts": [
+    [
+     "heroes",
+     "close:boss"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.0,
+     "pose": "talk",
+     "then": [
+      "cheer",
+      "merge"
+     ]
+    },
+    {
+     "id": "arad",
+     "x": 1.0,
+     "pose": "talk",
+     "then": [
+      "cheer",
+      "merge"
+     ]
+    }
+   ],
+   "say": "The winner is a toy company called Toy Biz, run by Ike Perlmutter and Avi Arad. In nineteen ninety-eight, the toy company and Marvel merge.",
+   "card": {
+    "big": "TOY BIZ + MARVEL",
+    "sub": "1998",
+    "at": "merge",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "think",
+     "then": [
+      "pitch",
+      "sells"
+     ]
+    }
+   ],
+   "say": "But the new Marvel is broke. So it does the one thing it can do fast. It sells its heroes to Hollywood, one at a time.",
+   "cuts": [
+    [
+     "sells",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "nervous"
+    }
+   ],
+   "say": "And to be honest, Marvel's luck with movies so far has been, let's say, special.",
+   "card": {
+    "big": "MARVEL MOVIES",
+    "sub": "BEFORE 1998",
+    "at": "luck"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.5,
+     "pose": "pitch"
+    },
+    {
+     "id": "fan",
+     "x": 1.5,
+     "pose": "think"
+    }
+   ],
+   "say": "Exhibit A. Nineteen eighty-six. Howard the Duck. A movie about a talking duck from outer space, with George Lucas as executive producer.",
+   "card": {
+    "big": "HOWARD THE DUCK",
+    "sub": "1986",
+    "at": "howard",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.5,
+     "pose": "idle",
+     "then": [
+      "sad",
+      "critics",
+      "facepalm",
+      "worst"
+     ]
+    },
+    {
+     "id": "fan",
+     "x": 1.5,
+     "pose": "laugh"
+    }
+   ],
+   "say": "Critics hate it. Audiences stay away. And it wins four Golden Raspberry Awards, including Worst Picture.",
+   "card": {
+    "big": "WORST PICTURE",
+    "sub": "4 RAZZIES",
+    "at": "worst",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "cap",
+     "x": 0,
+     "pose": "cheer",
+     "then": [
+      "sad",
+      "straight"
+     ]
+    }
+   ],
+   "say": "Exhibit B. Captain America, nineteen ninety. In the United States, it doesn't even make it to cinemas. It goes straight to video.",
+   "card": {
+    "big": "STRAIGHT TO VIDEO",
+    "sub": "CAPTAIN AMERICA, 1990",
+    "at": "straight"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.4,
+     "pose": "talk",
+     "then": [
+      "smug",
+      "cheap"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 1.4,
+     "pose": "think",
+     "then": [
+      "shock",
+      "run"
+     ]
+    }
+   ],
+   "say": "Exhibit C, the best one. The Fantastic Four, made in the early nineties for about one million dollars. Why so cheap? Because the producers' rights to the characters were about to run out, and making any movie, fast, kept them alive.",
+   "card": {
+    "big": "$1 MILLION",
+    "sub": "THE FANTASTIC FOUR",
+    "at": "one",
+    "color": "mint"
+   },
+   "cuts": [
+    [
+     "cheap",
+     "close:director"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "arad",
+     "x": 0,
+     "pose": "smug",
+     "then": [
+      "cheer",
+      "destroyed"
+     ]
+    }
+   ],
+   "say": "The movie gets a trailer and a premiere date. Then, suddenly, it's pulled. According to Avi Arad, he bought the film for a couple of million dollars in cash and had the prints destroyed. Without ever watching it.",
+   "card": {
+    "big": "NEVER RELEASED",
+    "sub": "ACCORDING TO AVI ARAD",
+    "at": "pulled",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "close:boss",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "facepalm"
+    }
+   ],
+   "say": "Paying millions so that a movie about your own heroes is never seen. That's the state of Marvel in Hollywood."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.4,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "studio"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 1.4,
+     "pose": "talk",
+     "then": [
+      "sad",
+      "crumb"
+     ]
+    }
+   ],
+   "say": "Here is how that works. A studio pays Marvel for the right to make a movie about a character. If the movie is a hit, the studio keeps most of the money. Marvel gets a small slice, sometimes barely a crumb.",
+   "card": {
+    "big": "MOVIE RIGHTS",
+    "sub": "STUDIO GETS THE HIT",
+    "at": "right"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.5,
+     "pose": "talk"
+    },
+    {
+     "id": "director",
+     "x": 1.5,
+     "pose": "smug"
+    }
+   ],
+   "say": "The X-Men go to Fox. And Spider-Man? His story is a soap opera of its own.",
+   "card": {
+    "big": "X-MEN",
+    "sub": "SOLD TO FOX",
+    "at": "x"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "living",
+    "screen": "BOX OFFICE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.2,
+     "pose": "smug"
+    },
+    {
+     "id": "boss",
+     "x": 1.3,
+     "pose": "talk"
+    }
+   ],
+   "say": "Back in nineteen eighty-five, a low-budget studio called Cannon Films bought the Spider-Man movie rights for just two hundred twenty-five thousand dollars.",
+   "card": {
+    "big": "$225,000",
+    "sub": "SPIDER-MAN, 1985",
+    "at": "two",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "living",
+    "screen": "BOX OFFICE"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "director",
+     "x": 0,
+     "pose": "cheer",
+     "then": [
+      "sad",
+      "falls"
+     ]
+    }
+   ],
+   "say": "Then the rights get passed around like a hot potato. At one point James Cameron, the director of Terminator, is set to make the movie. It falls apart."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "living",
+    "screen": "BOX OFFICE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "rich1",
+     "x": -1.5,
+     "pose": "point"
+    },
+    {
+     "id": "rich2",
+     "x": 1.5,
+     "pose": "point",
+     "face": -1
+    }
+   ],
+   "say": "Studios go bankrupt. Lawyers sue each other. For more than ten years, nobody manages to make a Spider-Man movie. Not one.",
+   "card": {
+    "big": "0 MOVIES",
+    "sub": "IN 10+ YEARS",
+    "at": "nobody",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "living",
+    "screen": "BOX OFFICE"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "cheer"
+    }
+   ],
+   "say": "Only in the late nineties does a court send the rights back to Marvel. And now Marvel is ready to sell."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.5,
+     "pose": "cheer"
+    },
+    {
+     "id": "boss",
+     "x": 1.4,
+     "pose": "idle",
+     "then": [
+      "shock",
+      "share"
+     ]
+    }
+   ],
+   "say": "Take Blade, the vampire hunter. His nineteen ninety-eight movie makes about seventy million dollars at the box office. Marvel's share? Twenty-five thousand dollars.",
+   "card": {
+    "big": "$25,000",
+    "sub": "MARVEL'S SHARE OF BLADE",
+    "at": "twenty",
+    "color": "lemon"
+   },
+   "cuts": [
+    [
+     "share",
+     "close:boss"
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "close:boss",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "facepalm"
+    }
+   ],
+   "say": "That's not a movie deal. That's a used car."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -0.4,
+     "pose": "think",
+     "then": [
+      "nervous",
+      "cheap",
+      "shock",
+      "phone"
+     ]
+    }
+   ],
+   "say": "So by the late nineties, Marvel owns a closet full of heroes, almost no money, and a reputation for selling them cheap. Which is exactly when the phone rings."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 1.5,
+     "pose": "smug"
+    },
+    {
+     "id": "boss",
+     "x": -3.5,
+     "pose": "talk",
+     "enter": -1,
+     "move": [
+      [
+       "ike",
+       -1.4
+      ]
+     ]
+    }
+   ],
+   "say": "Then a big studio comes knocking. Sony Pictures wants Spider-Man. Marvel's new boss, Ike Perlmutter, makes a counter-offer."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.2,
+     "pose": "pitch"
+    },
+    {
+     "id": "exec",
+     "x": 1.4,
+     "pose": "think"
+    }
+   ],
+   "say": "Why stop at one hero? For twenty-five million dollars, Sony can have almost the whole Marvel roster.",
+   "card": {
+    "big": "$25 MILLION",
+    "sub": "ALMOST ALL OF MARVEL",
+    "at": "twenty",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.2,
+     "pose": "pitch",
+     "then": [
+      "point",
+      "captain",
+      "cheer",
+      "avengers"
+     ]
+    },
+    {
+     "id": "exec",
+     "x": 1.4,
+     "pose": "think"
+    }
+   ],
+   "say": "Iron Man. Thor. Black Panther. Captain America. The Avengers. All on the table.",
+   "cuts": [
+    [
+     "captain",
+     "close:boss"
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "smug"
+    }
+   ],
+   "say": "According to Wall Street Journal reporter Ben Fritz, a Sony executive, Yair Landau, had a very clear answer.",
+   "card": {
+    "big": "THE ANSWER",
+    "sub": "ACCORDING TO THE WSJ",
+    "at": "answer"
+   }
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 1.2,
+     "pose": "laugh",
+     "then": [
+      "point",
+      "go",
+      "smug",
+      "polite"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "idle",
+     "then": [
+      "sad",
+      "nobody"
+     ]
+    }
+   ],
+   "say": "Nobody cares about any of the other Marvel characters. Go back and do a deal for only Spider-Man. That's the polite version. The real quote has a swear word in it.",
+   "card": {
+    "big": "\"NOBODY CARES\"",
+    "sub": "ABOUT THE OTHER CHARACTERS",
+    "at": "nobody",
+    "color": "berry"
+   },
+   "cuts": [
+    [
+     "nobody",
+     "close:exec"
+    ],
+    [
+     "polite",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:fan",
+   "cast": [
+    {
+     "id": "fan",
+     "x": 0,
+     "pose": "shock"
+    }
+   ],
+   "say": "Let that sink in. The Avengers, turned down in one sentence. Somewhere, a comic book collector just dropped his coffee."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 1.2,
+     "pose": "cheer"
+    },
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "talk"
+    }
+   ],
+   "say": "So Sony takes only Spider-Man. The price? Reports say somewhere between seven and ten million dollars, plus a cut of the movies and a share of the toy money.",
+   "card": {
+    "big": "$7\u201310 MILLION",
+    "sub": "SPIDER-MAN ONLY",
+    "at": "price"
+   }
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:exec",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "waste"
+     ]
+    }
+   ],
+   "say": "Sony walks away happy. It got the one hero everybody knows. And it didn't waste a cent on the rest."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "talk",
+     "then": [
+      "smug",
+      "iron"
+     ]
+    }
+   ],
+   "say": "Think about it from Sony's side. In nineteen ninety-eight, Spider-Man is the famous one. Kids know him, toys sell, cartoons are on TV. Iron Man? Thor? To most people back then, those are just names on a comic rack.",
+   "card": {
+    "big": "\"WHO?\"",
+    "sub": "IRON MAN? THOR?",
+    "at": "iron",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -0.8,
+     "pose": "think",
+     "then": [
+      "cheer",
+      "crazy"
+     ]
+    },
+    {
+     "id": "arad",
+     "x": 0.9,
+     "pose": "nervous"
+    }
+   ],
+   "say": "Now Marvel is stuck with a pile of heroes nobody wanted. So it has a slightly crazy idea.",
+   "card": {
+    "big": "LEVEL 1",
+    "sub": "THE CRAZY IDEA",
+    "at": "crazy",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "pitch"
+    }
+   ],
+   "say": "Instead of selling its heroes to other studios, it will make the movies itself.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.2,
+     "pose": "pitch"
+    },
+    {
+     "id": "director",
+     "x": 1.4,
+     "pose": "laugh"
+    }
+   ],
+   "say": "Hollywood thinks this is a joke. A comic company with a history of bankruptcy wants to run its own movie studio? With heroes that nobody wanted? Sure. Good luck.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -3.5,
+     "pose": "nervous",
+     "enter": -1,
+     "move": [
+      [
+       "problem",
+       -1.3
+      ]
+     ]
+    },
+    {
+     "id": "banker",
+     "x": 1.4,
+     "pose": "smug"
+    }
+   ],
+   "say": "There is just one problem. Movies cost a fortune, and Marvel doesn't have one. So in two thousand five, it goes to the bank.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "cheer"
+    },
+    {
+     "id": "banker",
+     "x": 1.4,
+     "pose": "talk"
+    }
+   ],
+   "say": "The investment bank Merrill Lynch agrees to a deal worth five hundred twenty-five million dollars to make Marvel movies.",
+   "card": {
+    "big": "$525 MILLION",
+    "sub": "MERRILL LYNCH, 2005",
+    "at": "five"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "banker",
+     "x": 1.3,
+     "pose": "think"
+    },
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "pitch"
+    }
+   ],
+   "say": "The money is meant for movies about ten Marvel characters. The bank isn't getting Spider-Man or the X-Men. Those are already gone. It's getting the leftovers.",
+   "card": {
+    "big": "10 HEROES",
+    "sub": "THE LEFTOVERS",
+    "at": "ten",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "banker",
+     "x": 1.2,
+     "pose": "point",
+     "then": [
+      "smug",
+      "captain"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "nervous",
+     "then": [
+      "shock",
+      "captain"
+     ]
+    }
+   ],
+   "say": "But look at the collateral. If the movies flop, Marvel puts the film rights to its own heroes on the line. Characters like Captain America.",
+   "card": {
+    "big": "COLLATERAL",
+    "sub": "THE HEROES THEMSELVES",
+    "at": "collateral",
+    "color": "berry"
+   },
+   "level": 1,
+   "cuts": [
+    [
+     "captain",
+     "close:boss"
+    ]
+   ]
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "close:banker",
+   "cast": [
+    {
+     "id": "banker",
+     "x": 0,
+     "pose": "laugh"
+    }
+   ],
+   "say": "In other words, if this goes wrong, a bank owns Captain America.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "BIG BANK LOAN DEPT."
+   },
+   "shot": "close:boss",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "nervous",
+     "then": [
+      "cheer",
+      "anyway",
+      "nervous",
+      "pressure"
+     ]
+    }
+   ],
+   "say": "Marvel signs anyway. It is betting its own heroes on its own heroes. No pressure.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.6,
+     "pose": "talk"
+    },
+    {
+     "id": "hero",
+     "x": 1.0,
+     "pose": "idle",
+     "then": [
+      "cheer",
+      "starring"
+     ]
+    }
+   ],
+   "say": "Marvel's first movie under the new plan is about a hero that was never exactly at the top of the list. Iron Man. Starring Robert Downey Junior.",
+   "card": {
+    "big": "IRON MAN",
+    "sub": "2008",
+    "at": "iron"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "studio",
+    "sign": "ON SET"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "director",
+     "x": -1.4,
+     "pose": "nervous"
+    },
+    {
+     "id": "hero",
+     "x": 1.2,
+     "pose": "smug",
+     "then": [
+      "cheer",
+      "wrong"
+     ]
+    }
+   ],
+   "say": "A hero most people don't know. A star with a complicated past. And a studio that has never made a movie on its own before. What could possibly go wrong?",
+   "level": 1,
+   "cuts": [
+    [
+     "wrong",
+     "close:hero"
+    ]
+   ]
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "boss",
+     "x": -1.8,
+     "pose": "cheer"
+    },
+    {
+     "id": "arad",
+     "x": 1.8,
+     "pose": "cheer"
+    }
+   ],
+   "say": "Two thousand eight. Iron Man opens. And it makes about five hundred eighty-five million dollars worldwide.",
+   "card": {
+    "big": "$585 MILLION",
+    "sub": "WORLDWIDE",
+    "at": "five",
+    "color": "mint"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:exec",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "idle",
+     "then": [
+      "nervous",
+      "price"
+     ]
+    }
+   ],
+   "say": "Somewhere at Sony, someone remembers the price list from ten years earlier.",
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "throwing"
+     ]
+    }
+   ],
+   "say": "Iron Man. The guy who, ten years earlier, was part of a bulk deal Sony didn't want. Like buying a whole box of comics and throwing out everything except the cover.",
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.4,
+     "pose": "cheer"
+    },
+    {
+     "id": "hero",
+     "x": 0.2,
+     "pose": "cheer"
+    },
+    {
+     "id": "arad",
+     "x": 1.7,
+     "pose": "talk"
+    }
+   ],
+   "say": "And Marvel doesn't stop. Next comes The Incredible Hulk. Then Iron Man Two. Then Thor. Then Captain America. One after another.",
+   "card": {
+    "big": "LEVEL 2",
+    "sub": "ONE HIT AFTER ANOTHER",
+    "at": "stop",
+    "color": "lemon"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "hero",
+     "x": -1.2,
+     "pose": "point"
+    },
+    {
+     "id": "arad",
+     "x": 1.2,
+     "pose": "pitch"
+    }
+   ],
+   "say": "And the movies are connected. A character from one film pops up in the next. Every movie sells a ticket for the one after it.",
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.6,
+     "pose": "cheer",
+     "then": [
+      "shock",
+      "secret"
+     ]
+    },
+    {
+     "id": "fan2",
+     "x": 1.6,
+     "pose": "cheer",
+     "then": [
+      "shock",
+      "secret"
+     ]
+    }
+   ],
+   "say": "Audiences start staying in their seats until the very end of the credits, just to see a secret scene with the next hero. People sitting through five minutes of names on purpose. That's how you know something has changed.",
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.4,
+     "pose": "idle",
+     "then": [
+      "shock",
+      "knocking"
+     ]
+    },
+    {
+     "id": "mouse",
+     "x": 3.5,
+     "pose": "smug",
+     "enter": 1,
+     "move": [
+      [
+       "knocking",
+       1.4
+      ]
+     ]
+    }
+   ],
+   "say": "Then, in two thousand nine, Disney comes knocking.",
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.4,
+     "pose": "cheer"
+    },
+    {
+     "id": "mouse",
+     "x": 1.4,
+     "pose": "pitch"
+    }
+   ],
+   "say": "Disney buys Marvel for about four billion dollars.",
+   "card": {
+    "big": "$4 BILLION",
+    "sub": "DISNEY BUYS MARVEL, 2009",
+    "at": "four",
+    "color": "mint"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:exec",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "shock"
+    }
+   ],
+   "say": "Four billion. That's one hundred sixty times the twenty-five million dollars Sony said no to.",
+   "card": {
+    "big": "160\u00d7",
+    "sub": "THE PRICE SONY TURNED DOWN",
+    "at": "hundred",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "nervous"
+    }
+   ],
+   "say": "Put differently: if Sony had said yes, it would have paid twenty-five million dollars for a box of heroes that, eleven years later, was a big part of a four billion dollar company.",
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "sad"
+    }
+   ],
+   "say": "And remember, these are the characters nobody cared about.",
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "hero",
+     "x": -1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "cap",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "thor",
+     "x": 1.6,
+     "pose": "cheer"
+    }
+   ],
+   "say": "Then the movies get even bigger. In twenty twelve, the Avengers team up on the big screen for the first time.",
+   "card": {
+    "big": "LEVEL 3",
+    "sub": "THE TEAM-UP",
+    "at": "bigger",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "hero",
+     "x": -1.6,
+     "pose": "point"
+    },
+    {
+     "id": "cap",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "thor",
+     "x": 1.6,
+     "pose": "smug"
+    }
+   ],
+   "say": "Iron Man, Thor, Captain America and the Hulk, side by side. The exact group of characters that once sat in a twenty-five million dollar bundle nobody wanted.",
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "fan2",
+     "x": 1.6,
+     "pose": "cheer"
+    }
+   ],
+   "say": "Black Panther. Doctor Strange. Captain Marvel. Heroes most people had never heard of become household names.",
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "living",
+    "screen": "BOX OFFICE"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.3,
+     "pose": "cheer"
+    },
+    {
+     "id": "arad",
+     "x": 1.3,
+     "pose": "cheer"
+    }
+   ],
+   "say": "By twenty eighteen, about ten years in, Marvel Studios' movies have made more than thirteen billion dollars around the world.",
+   "card": {
+    "big": "$13 BILLION+",
+    "sub": "BY 2018",
+    "at": "thirteen",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -2.6,
+     "pose": "cheer",
+     "enter": -1,
+     "move": [
+      [
+       "endgame",
+       -1.2
+      ]
+     ]
+    },
+    {
+     "id": "fan2",
+     "x": 2.6,
+     "pose": "cheer",
+     "enter": 1,
+     "move": [
+      [
+       "endgame",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "say": "And then comes the big one. Avengers: Endgame. April twenty nineteen.",
+   "card": {
+    "big": "ENDGAME",
+    "sub": "APRIL 2019",
+    "at": "endgame"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "street",
+    "sign": "CINEMA",
+    "window": "SOLD OUT",
+    "night": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "fan",
+     "x": -1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "fan2",
+     "x": 1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "clerk",
+     "x": 0,
+     "pose": "talk"
+    }
+   ],
+   "say": "Fans line up for midnight showings. Cinemas run it around the clock. Some people go twice, three times, more.",
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "hero",
+     "x": -1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "cap",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "thor",
+     "x": 1.6,
+     "pose": "cheer"
+    }
+   ],
+   "say": "It makes about two point seven nine billion dollars worldwide. In July twenty nineteen, it passes Avatar and becomes, for a while, the biggest movie of all time.",
+   "card": {
+    "big": "$2.79 BILLION",
+    "sub": "#1 OF ALL TIME (FOR A WHILE)",
+    "at": "two",
+    "color": "lemon"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "stage",
+    "sign": "PREMIERE",
+    "crowd": true
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "hero",
+     "x": -1.6,
+     "pose": "cheer"
+    },
+    {
+     "id": "cap",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "thor",
+     "x": 1.6,
+     "pose": "cheer"
+    }
+   ],
+   "say": "Think about that. A movie built from characters that once sat in a bargain bundle just out-earned every film ever made.",
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:exec",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "idle",
+     "then": [
+      "facepalm",
+      "laughing"
+     ]
+    }
+   ],
+   "say": "Back at Sony, nobody is laughing anymore.",
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "think"
+    }
+   ],
+   "say": "You see, in nineteen ninety-eight Sony thought it was buying a hero. One famous face that sells tickets."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "exec",
+     "x": -1.2,
+     "pose": "think"
+    },
+    {
+     "id": "boss",
+     "x": 1.2,
+     "pose": "smug"
+    }
+   ],
+   "say": "Sony looked at the shelf and saw one bestseller. Marvel looked at the very same shelf and saw a series that would never end."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "smug",
+     "then": [
+      "sad",
+      "best"
+     ]
+    }
+   ],
+   "say": "And to be fair, Sony did fine with Spider-Man. The Spider-Man movies made billions. It was a good deal. It just wasn't the best deal in the room."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "boss",
+     "x": -1.5,
+     "pose": "pitch"
+    },
+    {
+     "id": "hero",
+     "x": 0,
+     "pose": "cheer"
+    },
+    {
+     "id": "cap",
+     "x": 1.5,
+     "pose": "cheer"
+    }
+   ],
+   "say": "But the thing Marvel was offering wasn't a hero. It was a whole universe. Dozens of characters who could meet, team up, and fill movie after movie for decades.",
+   "card": {
+    "big": "A UNIVERSE",
+    "sub": "NOT JUST ONE HERO",
+    "at": "universe",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "boardroom",
+    "sign": "MARVEL"
+   },
+   "shot": "close:boss",
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0,
+     "pose": "smug"
+    }
+   ],
+   "say": "The other characters nobody cared about? They weren't the leftovers. They were the whole plan."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "nervous"
+    }
+   ],
+   "say": "And the package Sony turned down for twenty-five million dollars?"
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "boardroom",
+    "sign": "SONY PICTURES",
+    "wall": "#e2f0ff"
+   },
+   "shot": "close:exec",
+   "cast": [
+    {
+     "id": "exec",
+     "x": 0,
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "hundred"
+     ]
+    }
+   ],
+   "say": "One single movie made from those other characters brought in more than a hundred times that.",
+   "card": {
+    "big": "100\u00d7+",
+    "sub": "FROM ONE MOVIE",
+    "at": "hundred",
+    "color": "berry"
+   },
+   "fx": "shake"
+  }
+ ],
+ "thumb": {
+  "top": "SONY SAID NO TO",
+  "big": "$25 MILLION",
+  "pill": "Almost every Marvel hero",
+  "stamp": "NO THANKS",
+  "tx": 780,
+  "tw": 900,
+  "cast": [
+   {
+    "id": "exec",
+    "pose": "laugh",
+    "face": 1,
+    "x": 190,
+    "h": 560,
+    "dy": 60
+   }
+  ]
+ }
+}

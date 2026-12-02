@@ -3,7 +3,7 @@
 // 2D overlay (brand, cards, 1-2 word captions, transitions). Deterministic: renderFrame(t) only depends on t.
 import * as THREE from 'three';
 
-const W = 1080, H = 1920, FPS = 30;
+let W = 1080, H = 1920, LAND = false; const FPS = 30;
 const INK = '#1d1433';
 const PAL = {                       // channel palette (own colors)
   grape: '#6b4de6', mint: '#2fd6a3', tang: '#ff8a3d', lemon: '#ffd23f', berry: '#ff4f7b',
@@ -227,21 +227,42 @@ class Toon {
     this.seed = [...id].reduce((a, ch) => a + ch.charCodeAt(0), 0);
   }
   draw(pose, t, mouth, facing, extra = {}) {
-    const x = this.x, L = this.look, P = POSES[pose] || POSES.idle, k = this.seed;
+    const x = this.x, L = this.look, k = this.seed;
+    // blend from the previous pose (smooth, springy transitions instead of snapping)
+    const P0 = POSES[pose] || POSES.idle, Pp = POSES[extra.prev] || P0, bk = extra.bk ?? 1;
+    const sp = bk >= 1 ? 1 : backOut(bk);
+    const mix = (a, b) => [a[0] + (b[0] - a[0]) * sp, a[1] + (b[1] - a[1]) * sp];
+    const P = { ...P0, L: mix(Pp.L, P0.L), R: mix(Pp.R, P0.R), tilt: (Pp.tilt || 0) + ((P0.tilt || 0) - (Pp.tilt || 0)) * sp };
+    // talking: switch between a few hand gestures every ~1.1 s
+    if (P0.wave) {
+      const G = [[0, 0, 0, 0], [25, 30, -10, 10], [-8, -10, 35, 40], [40, 50, 30, 45], [10, 70, -5, -30]];
+      const ph = (t + k * .13) / 1.1, i = Math.floor(ph), f = ease((ph - i) * 3);
+      const g0 = G[(i * 7 + k) % G.length], g1 = G[((i + 1) * 7 + k) % G.length];
+      const g = g0.map((v, j) => v + (g1[j] - v) * f);
+      P.L = [P.L[0] + g[0], P.L[1] + g[1]]; P.R = [P.R[0] + g[2], P.R[1] + g[3]];
+    }
+    const walk = extra.walk || 0, walking = extra.walking ? 1 : 0;
+    const hop = bk < 1 ? Math.sin(Math.min(1, bk) * Math.PI) * 34 : 0;           // little hop on every pose change
+    const talkNod = mouth * 14, lean = Math.sin(t * 1.3 + k) * 2.5 + (walking ? 6 : 0);
     x.clearRect(0, 0, TW, 960); x.save();
+    // squash & stretch: stretch on the hop, squash when landing
+    const sq = bk < 1 ? 1 + Math.sin(bk * Math.PI * 2) * .06 : 1 + Math.sin(t * 4.4 + k) * .012;
     if (facing < 0) { x.translate(TW, 0); x.scale(-1, 1); }
-    const bob = Math.sin(t * 2.2 + k) * 6, sh = P.shake ? Math.sin(t * 38) * 5 : 0;
+    const bob = Math.sin(t * 2.2 + k) * 9 + (walking ? -Math.abs(Math.sin(walk)) * 22 : 0), sh = P.shake ? Math.sin(t * 38) * 5 : 0;
     const jump = P.jump ? -Math.abs(Math.sin(t * 7 + k)) * 26 * P.jump : 0;
     const slump = P.slump ? 22 : 0;
-    x.translate(TW / 2 + sh, 900 + jump); x.rotate((P.tilt || 0) * Math.PI / 180);
+    x.translate(TW / 2 + sh, 900 + jump - hop + (walking ? bob * .6 : 0)); x.scale(1 / Math.sqrt(sq), sq); x.rotate(((P.tilt || 0) + lean) * Math.PI / 180);
     x.lineJoin = x.lineCap = 'round';
     const ink = (w) => { x.lineWidth = w; x.strokeStyle = INK; };
     const wide = L.build === 'round' ? 1.25 : L.build === 'slim' ? .88 : 1;
     // legs
     for (const s of [-1, 1]) {
+      const sw = walking ? Math.sin(walk + (s > 0 ? Math.PI : 0)) * .45 : 0, lift = walking ? Math.max(0, Math.sin(walk + (s > 0 ? Math.PI : 0))) * 14 : 0;
+      x.save(); x.translate(s * 46, -175 - lift); x.rotate(sw);
       x.fillStyle = L.pants || PAL.slate; ink(9);
-      rr(x, s * 46 - 30, -175, 60, 150, 24); x.fill(); x.stroke();
-      x.fillStyle = L.shoes || INK; ellipse(x, s * 46 + s * 10, -22, 46, 24); x.fill(); x.stroke();
+      rr(x, -30, 0, 60, 150, 24); x.fill(); x.stroke();
+      x.fillStyle = L.shoes || INK; ellipse(x, s * 10 + 12, 153, 46, 24); x.fill(); x.stroke();
+      x.restore();
     }
     // torso
     const ty = -400 + bob * .3 + slump, tw = 115 * wide;
@@ -252,8 +273,10 @@ class Toon {
     if (L.jacket) { x.fillStyle = L.jacket; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 30, ty - 20); x.lineTo(s * (tw - 30), ty - 20); x.quadraticCurveTo(s * (tw + 8), ty, s * tw, ty + 50); x.lineTo(s * tw * .92, -160); x.lineTo(s * 40, -150); x.lineTo(s * 28, ty + 110); x.closePath(); x.fill(); ink(8); x.stroke(); } }
     // arms
     const arm = (side, [a1, a2]) => {
+      a1 = +a1; a2 = +a2;
       const sx = side * (tw - 14), sy = ty + 10;
-      const w1 = side * ((a1 + Math.sin(t * 6 + k + side) * (P.wave ? 14 : 2)) * Math.PI / 180);
+      if (walking && !P0.wave && P0 === POSES.idle) a1 = 14 + Math.sin(walk + (side > 0 ? 0 : Math.PI)) * 28;
+      const w1 = side * ((a1 + Math.sin(t * 6 + k + side) * (P.wave ? 14 : 4)) * Math.PI / 180);
       const w2 = side * ((a2 + Math.sin(t * 6.5 + k) * (P.wave ? 18 : 2)) * Math.PI / 180);
       const ex = sx + Math.sin(w1) * 120, ey = sy + Math.cos(w1) * 120;
       const hx = ex + Math.sin(w2) * 110, hy = ey + Math.cos(w2) * 110;
@@ -264,9 +287,9 @@ class Toon {
     };
     const arms = () => { arm(-1, P.L); return arm(1, P.R); };
     // head
-    const hy = ty - 190 + bob * .6, hr = 150 * (L.head || 1);
+    const hy = ty - 190 + bob * .6 + talkNod * Math.sin(t * 9), hr = 150 * (L.head || 1);
     const drawHead = () => {
-      x.save(); x.translate(0, hy);
+      x.save(); x.translate(0, hy); x.rotate((Math.sin(t * 1.7 + k * .5) * 3 + mouth * Math.sin(t * 7) * 4) * Math.PI / 180);
       if (L.hair && L.hairStyle === 'long') { x.fillStyle = L.hair; ink(10); rr(x, -hr * 1.02, -hr * .6, hr * 2.04, hr * 1.55, 60); x.fill(); x.stroke(); }
       x.fillStyle = L.skin; ink(11); ellipse(x, -hr * .98, 10, 26, 36); x.fill(); x.stroke(); ellipse(x, hr * .98, 10, 26, 36); x.fill(); x.stroke();
       ellipse(x, 0, 0, hr, hr * 1.08); x.fill(); x.stroke();
@@ -352,7 +375,14 @@ function camFor(bi, t) {
   let [kind, who] = shot.split(':');
   const fx = who ? castX(who) : (b.focus ?? 0);
   const p = ease((t - T0) / Math.max(1, T1 - T0));
-  const P = {
+  const P = LAND ? {
+    // 16:9: whole bodies stay in frame in wide/mid; close = waist up
+    wide: [[fx * .3, 2.1, 9.4], [fx * .3, 1.95, 8.5], [fx * .3, 1.6, 0]],
+    mid: [[fx, 1.9, 6.5], [fx, 1.8, 5.9], [fx, 1.5, 0]],
+    close: [[fx, 2.3, 5.4], [fx, 2.25, 4.8], [fx, 2.0, 0]],
+    low: [[fx, 0.8, 7.0], [fx, 0.9, 6.4], [fx, 1.9, 0]],
+    high: [[fx, 6.5, 9.5], [fx, 6.0, 8.6], [fx, 1.2, 0]],
+  }[kind] : {
     wide: [[fx * .3, 2.3, 9.6], [fx * .3, 2.1, 8.6], [fx * .3, 1.75, 0]],
     mid: [[fx, 2.2, 6.6], [fx, 2.1, 5.9], [fx, 1.9, 0]],
     close: [[fx, 2.3, 5.0], [fx, 2.25, 4.4], [fx, 1.85, 0]],
@@ -371,7 +401,7 @@ function camFor(bi, t) {
 function capText(ctx, text, x, y, size, fill, stroke, scale = 1, rot = 0) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(scale, scale);
   ctx.font = `${size}px Lucky`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  let f = size; while (ctx.measureText(text).width > 920 && f > 40) { f -= 4; ctx.font = `${f}px Lucky`; }
+  let f = size; while (ctx.measureText(text).width > W * .85 && f > 40) { f -= 4; ctx.font = `${f}px Lucky`; }
   ctx.lineJoin = 'round'; ctx.lineWidth = f * .26; ctx.strokeStyle = stroke; ctx.strokeText(text, 0, 8);
   ctx.fillStyle = 'rgba(0,0,0,.0)'; ctx.lineWidth = f * .2; ctx.strokeStyle = stroke; ctx.strokeText(text, 0, 0);
   ctx.fillStyle = fill; ctx.fillText(text, 0, 0); ctx.restore();
@@ -382,7 +412,7 @@ function overlay(t) {
   const g = c.createRadialGradient(W / 2, H * .45, H * .3, W / 2, H * .5, H * .75); g.addColorStop(0, 'rgba(20,10,40,0)'); g.addColorStop(1, 'rgba(20,10,40,.45)');
   c.fillStyle = g; c.fillRect(0, 0, W, H);
   // brand chip (top-left, below the Shorts top bar)
-  c.save(); c.translate(54, 168); c.rotate(-.03);
+  c.save(); c.translate(LAND ? 40 : 54, LAND ? 34 : 168); c.rotate(-.03); if (LAND) c.scale(.8, .8);
   c.font = '40px Lucky'; const bw = c.measureText('WAIT, THAT HAPPENED?').width + 56;
   c.fillStyle = INK; rr(c, 6, 8, bw, 74, 37); c.fill(); c.fillStyle = PAL.lemon; rr(c, 0, 0, bw, 74, 37); c.fill(); c.lineWidth = 6; c.strokeStyle = INK; c.stroke();
   c.fillStyle = INK; c.textBaseline = 'middle'; c.fillText('WAIT, THAT HAPPENED?', 28, 41); c.restore();
@@ -401,7 +431,7 @@ function overlay(t) {
   if (b.card) {
     const ct = wordTime(bi, b.card.at ?? 0, T0) + .05, p = backOut((t - ct) * 3.2);
     if (t >= ct) {
-      c.save(); c.translate(W / 2, 470); c.rotate(b.card.rot ?? -.035); c.scale(p, p);
+      c.save(); c.translate(W / 2, LAND ? 215 : 470); c.rotate(b.card.rot ?? -.035); c.scale(p, p); if (LAND) c.scale(.85, .85);
       c.font = '150px Lucky'; let f = 150; while (c.measureText(b.card.big).width > 860 && f > 60) { f -= 6; c.font = `${f}px Lucky`; }
       const tw = Math.max(c.measureText(b.card.big).width, 360) + 90, th = f + (b.card.sub ? 120 : 60);
       c.fillStyle = INK; rr(c, -tw / 2 + 12, -th / 2 + 14, tw, th, 34); c.fill();
@@ -415,7 +445,7 @@ function overlay(t) {
   // escalation counter
   if (b.level) {
     const p = backOut((t - T0) * 4);
-    c.save(); c.translate(W - 150, 300); c.scale(p, p); c.rotate(.08);
+    c.save(); c.translate(W - (LAND ? 120 : 150), LAND ? 130 : 300); c.scale(p, p); c.rotate(.08); if (LAND) c.scale(.8, .8);
     c.fillStyle = INK; ellipse(c, 6, 8, 82, 82); c.fill(); c.fillStyle = PAL.berry; ellipse(c, 0, 0, 82, 82); c.fill(); c.lineWidth = 7; c.strokeStyle = INK; c.stroke();
     c.fillStyle = '#fff'; c.font = '44px Lucky'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('LVL', 0, -22); c.font = '64px Lucky'; c.fillText(String(b.level), 0, 28);
     c.restore();
@@ -424,7 +454,7 @@ function overlay(t) {
   const cap = caps.find(k => t >= k.t0 && t < k.t1);
   if (cap) {
     const p = backOut((t - cap.t0) * 7);
-    capText(c, cap.text, W / 2, 1400, 122, cap.hl ? PAL.lemon : '#ffffff', INK, .6 + .4 * p, 0);
+    capText(c, cap.text, W / 2, LAND ? H - 150 : 1400, LAND ? 104 : 122, cap.hl ? PAL.lemon : '#ffffff', INK, .6 + .4 * p, 0);
   }
   // transition wipe around each beat start
   for (let i = 1; i < beats.length; i++) {
@@ -436,10 +466,25 @@ function overlay(t) {
     });
   }
 }
-function poseOf(bi, cm, t) {
-  let pose = cm.pose || 'idle';
-  if (cm.then) for (let i = 0; i < cm.then.length; i += 2) if (t >= wordTime(bi, cm.then[i + 1], 1e9)) pose = cm.then[i];
-  return pose;
+function poseOf(bi, cm, t) { return poseInfo(bi, cm, t).pose; }
+function poseInfo(bi, cm, t) {
+  let pose = cm.pose || 'idle', prev = pose, ts = beats[bi].t0;
+  if (cm.then) for (let i = 0; i < cm.then.length; i += 2) { const w = wordTime(bi, cm.then[i + 1], 1e9); if (t >= w) { prev = pose; pose = cm.then[i]; ts = w; } }
+  if (ts === beats[bi].t0) { prev = 'idle'; }   // new beat: pop in from idle
+  return { pose, prev, bk: (t - ts) / .32 };
+}
+// position of a cast member: x, plus optional walks  move: [[word, x], ...]
+function castPos(bi, cm, t) {
+  let x = cm.x, walking = false, dir = 0;
+  if (cm.enter) { const e = clamp((t - beats[bi].t0) / .7); x = cm.x + (1 - easeOut(e)) * cm.enter * 6; if (e < 1) { walking = true; dir = -Math.sign(cm.enter); } }
+  if (cm.move) for (const [w, nx] of cm.move) {
+    const t0 = wordTime(bi, w, 1e9), d = Math.max(.5, Math.abs(nx - x) * .35);
+    if (t < t0) break;
+    const e = clamp((t - t0) / d);
+    if (e < 1) { walking = true; dir = Math.sign(nx - x); x = x + (nx - x) * ease(e); break; }
+    x = nx;
+  }
+  return { x, walking, dir };
 }
 
 // ---------------------------------------------------------------- frame
@@ -451,15 +496,15 @@ function renderFrame(t) {
   for (const ch of Object.values(chars)) { ch.mesh.visible = ch.shadow.visible = false; }
   for (const cm of (b.cast || [])) {
     const ch = chars[cm.id]; if (!ch) continue;
-    const pose = poseOf(bi, cm, t);
+    const pi = poseInfo(bi, cm, t), pose = pi.pose;
     const speaking = cm.speak || (pose === 'talk' || pose === 'pitch');
     const mouth = speaking ? env[fr] : 0;
-    const enter = cm.enter ? easeOut((t - beats[bi].t0) * 3) : 1;
-    const x = cm.x + (cm.enter ? (1 - enter) * cm.enter * 6 : 0);
+    const cp = castPos(bi, cm, t), x = cp.x;
     ch.mesh.position.set(x, 0, cm.z ?? 0.6); ch.shadow.position.set(x, 0.02, (cm.z ?? 0.6) + .05);
     ch.mesh.quaternion.copy(camera.quaternion); ch.mesh.rotation.x = 0; ch.mesh.rotation.z = 0;
     ch.mesh.visible = ch.shadow.visible = true;
-    ch.draw(pose, t, mouth, cm.face ?? (cm.x > 0 ? -1 : 1));
+    const facing = cp.walking && cp.dir ? cp.dir : (cm.face ?? (x > 0 ? -1 : 1));
+    ch.draw(pose, t, mouth, facing, { prev: pi.prev, bk: pi.bk, walking: cp.walking, walk: t * 11 });
   }
   camFor(bi, t);
   for (const cm of (b.cast || [])) { const ch = chars[cm.id]; if (ch) { ch.mesh.lookAt(camera.position.x, ch.mesh.position.y + 1.2, camera.position.z); } }
@@ -472,10 +517,11 @@ async function init() {
   DATA = await (await fetch('data.json')).json();
   ({ beats, captions: caps, env, duration: dur, words } = DATA.timing);
   await document.fonts.load('100px Lucky'); await document.fonts.load('700 50px Fred');
-  out = document.getElementById('out'); octx = out.getContext('2d');
+  if (DATA.story.format === 'landscape') { LAND = true; W = 1920; H = 1080; }
+  out = document.getElementById('out'); out.width = W; out.height = H; octx = out.getContext('2d');
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.setSize(W, H, false); renderer.setPixelRatio(1); renderer.outputColorSpace = THREE.SRGBColorSpace;
-  scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 100);
+  scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(LAND ? 30 : 42, W / H, 0.1, 100);
   scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7bb0, 1.6));
   const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(4, 8, 6); scene.add(sun);
   // sets: one instance per distinct (type, options)

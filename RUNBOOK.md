@@ -10,7 +10,7 @@ Each slot has its own **P. Production run** (slot 1 ~12:25, slot 2 ~16:25: story
 2. **Funny, never cruel.** Mishaps, blunders, rejected ideas, overconfident experts, absurd coincidences, business fails, sports/tech/history/science oddities. **No** deaths, injuries, crime victims, disasters, war, tragedies, children, private persons, or punching down. Public figures and companies only, and only for what they publicly did or said.
 3. **Never mention AI, artificial voices, generators, Claude, "automated" or similar** in titles, descriptions, tags or on-screen text.
 4. **Own look only:** use the channel's own characters, palette and sets in `pipeline/scene/`. Never copy assets, characters, layouts or style of other channels. No real logos: company names may appear as plain text on signs/cards only.
-5. All uploads **public**, English only, two Shorts per day (14:00 and 18:00).
+5. All uploads **public**, English only, two Shorts per day (14:00 and 18:00). **Wednesday and Sunday:** the 14:00 slot is a ~10-minute landscape video (section L) instead of a Short.
 6. Do not repeat a story already in `log/topics.md`.
 
 ## Story format (mandatory arc, 55–80 s, ~160–220 spoken words)
@@ -50,6 +50,26 @@ The scheduled task tells you your slot (1 or 2). Job dir `/home/claude/jobs/<DAT
 5. **Hand-off** (section H). 6. Append `- <DATE>: <one-line story> (<main numbers>)` to `log/topics.md`, commit + push.
    If production fails, report in one short German sentence (what failed) and do not hand off a broken video.
 
+## L. Long video (Wednesday + Sunday, slot 1, online 14:00) – own production run ~08:40
+Decision Timon 2026-12-02: on Wed and Sun the 14:00 Short is replaced by a **~10-minute video, ONE story, landscape 16:9, own thumbnail**. Slot 2 (18:00) stays a normal Short. Same hard rules, same look, same voice, same arc – just deeper.
+1. Job dir `/home/claude/jobs/<DATE>-1`. Pick ONE big true story with enough verified material for ~10 minutes (rise-and-fall / "they laughed and lost" stories with several chapters work best, e.g. rejected deals, failed predictions, business duels). Not in `log/topics.md`. Verify every fact with 2 sources (use the web-fetch agent for pages); where sources disagree, say "about", give the range ("between seven and ten million") or "according to …".
+2. Write `story.json` like the Shorts but with `"format": "landscape"` and a `"thumb"` block. Model: `stories/2026-12-02_sony_marvel_long.json` (and its generator `stories/2026-12-02_sony_marvel_long_build.py`).
+   - ~1650–1750 spoken words, ~70–80 beats → 9:40–10:20 min. Arc: hook (2–3 beats) → setup chapters (backstory, 15–25 beats, with funny asides) → mock (the key rejection/mockery, sourced) → esc1/esc2/esc3 (each 6–10 beats, `level` 1/2/3) → yousee → payoff. Jokes and asides need no source, facts always do.
+   - Landscape shots: `wide`/`mid` show whole bodies, `close:<id>` = waist up. Use x between -2.6 and 2.6. Use motion: `then` pose changes, `enter: ±1` (walk in from the side) and `move: [[word, x], …]` (walk to x at that word) – at least every few beats.
+   - `thumb`: `{"top": "...", "big": "<the shocking number/fact>", "pill": "...", "stamp": "...", "tx": 780, "tw": 900, "cast": [{"id": "<mocker>", "pose": "laugh", "face": 1, "x": 190, "h": 560, "dy": 60}]}` → `WORK=<job> node pipeline/thumb.js` writes `thumb.jpg` (1280×720). Look at it: no text over faces.
+3. Render in 3 parallel parts (≈45 min on 4 cores):
+```sh
+J=/home/claude/jobs/<DATE>-1; cd /home/claude/wait-that-happened
+WORK=$J python3 pipeline/tts.py            # prints the duration – aim for 9:40–10:20
+WORK=$J node pipeline/render.js --preview 5,60,200,400,560   # check frames first
+for i in 0 1 2; do WORK=$J node pipeline/render.js --part $i/3 > $J/render_$i.log 2>&1 & done; wait
+printf "file '%s'\n" $J/video_part0.mp4 $J/video_part1.mp4 $J/video_part2.mp4 > $J/parts.txt
+ffmpeg -y -loglevel error -f concat -safe 0 -i $J/parts.txt -c copy $J/video.mp4
+WORK=$J python3 pipeline/mix.py            # re-encodes long videos to stay < 100 MB
+```
+   Check 6–8 frames of `final.mp4` and that it is < 95 MB.
+4. Hand-off like section H with slot 1, plus `<DATE>_1_<slug>.jpg` (= thumb.jpg). Long-video metadata: title ≤ 70 chars, **no** `#shorts`; description 4–6 sentences + `Sources:` + comment question + 3–5 hashtags (no #shorts); tags 8–12. Add `"long": true` to the JSON. Append to `log/topics.md` with `(long)`. Commit + push, check raw URLs (200).
+
 ## H. Hand-off format
 Copy to `out/pending/`:
 - `<DATE>_<slot>_<slug>.mp4` (= `final.mp4`)
@@ -69,9 +89,10 @@ Commit + push, then verify: `curl -sI https://raw.githubusercontent.com/Xamxis/w
 1. `git pull`. Upload today's pending file(s) of **your slot** (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
 2. For each (Zapier MCP; always `inspect_zapier_actions` first, and use **exactly** the connections below):
    - **YouTube** – connection_id `02a44fbb-3532-8aab-8e96-4388fc841529` ("YouTube #2" = channel "Wait, That happened?", UCCK1aprn_EqnQ6tDG8QdjNA, NEW Gmail). **Always pass this connection_id** – the default YouTube connection is Deep Record. `youtube_upload_video`: title, description, `video` = raw URL of the mp4, `privacy_status` "public", tags, `made_for_kids` "false", `default_language` "en", `default_audio_language` "en", `category_id` "23" (Comedy), `notify_subscribers` "true".
+   - **Long video** (`"long": true`, Wed/Sun): same upload but title/description/tags from the JSON as they are (no #shorts), then set the thumbnail: `youtube_update_video_thumbnail` (same YouTube connection_id) with `video_id` and `thumbnail` = raw URL of the `.jpg`. If the thumbnail fails (e.g. phone verification missing), keep the video online and say so in the report.
    - **Drive archive** – connection_id `023541ec-96a4-8486-a264-17a674fdf589` (xamxis12@…, the OLD Gmail account). `google_drive_upload_file`: `file` = raw URL, `folder` = `1smwZy1LIEDvcnF1clv1NB-Ga3AdFqWts` (folder "Wait That Happened Videos"), `new_name` = `drive_name` (without ".mp4").
    - Never use any other YouTube or Drive connection (e.g. Deep Record's). If the named connection is missing or fails twice, keep the files in pending and report.
-3. Append `- <DATE>: <title> → <youtube url>` to `log/uploads.md`, `git rm` the uploaded files from `out/pending/`, commit + push.
+3. Append `- <DATE> [<slot>]: <title> → <youtube url>` to `log/uploads.md`, `git rm` the uploaded files from `out/pending/`, commit + push.
 4. Send the user a short German message: what went online + YouTube link + Drive folder link https://drive.google.com/drive/folders/1smwZy1LIEDvcnF1clv1NB-Ga3AdFqWts
 
 ## S. Statistics run (daily 14:20 and 18:20)

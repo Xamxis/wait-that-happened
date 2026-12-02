@@ -16,7 +16,8 @@ const srv = http.createServer((q, r) => {
 (async () => {
   await new Promise(ok => srv.listen(0, ok));
   const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+  const LAND = JSON.parse(data).story.format === 'landscape';
+  const page = await browser.newPage({ viewport: LAND ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
   page.on('console', m => { if (m.type() === 'error') console.error('page:', m.text()); });
   page.on('pageerror', e => console.error('pageerror:', e.message));
   await page.goto(`http://127.0.0.1:${srv.address().port}/`);
@@ -31,11 +32,14 @@ const srv = http.createServer((q, r) => {
       const f = path.join(WORK, `prev_${t.toFixed(2)}.jpg`); fs.writeFileSync(f, Buffer.from(b64, 'base64')); console.log(f);
     }
   } else {
-    const n = Math.ceil(dur * FPS), outf = path.join(WORK, 'video.mp4');
+    // optional chunking for parallel renders: --part i/n  (writes video_part<i>.mp4)
+    const pa = process.argv.indexOf('--part'), [pi_, pn] = pa > 0 ? process.argv[pa + 1].split('/').map(Number) : [0, 1];
+    const N = Math.ceil(dur * FPS), per = Math.ceil(N / pn), f0 = pi_ * per, n = Math.min(N, f0 + per);
+    const outf = path.join(WORK, pn > 1 ? `video_part${pi_}.mp4` : 'video.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(FPS), outf], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
-    for (let f = 0; f < n; f++) {
+    for (let f = f0; f < n; f++) {
       const b64 = await page.evaluate(t => { window.renderFrame(t); return window.grab(.93); }, f / FPS);
       if (!ff.stdin.write(Buffer.from(b64.split(',')[1], 'base64'))) await new Promise(ok => ff.stdin.once('drain', ok));
       if (f % 150 === 0) console.log(`frame ${f}/${n}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);

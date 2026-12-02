@@ -55,5 +55,22 @@ window.makeBanner = () => {
   x.fillStyle=INK; x.textAlign='center'; x.textBaseline='middle'; x.fillText(s,0,3); x.restore();
   return c.toDataURL('image/png');
 };
+// YouTube thumbnail 1280x720 for long videos. spec: {top, big, pill, stamp, cast:[{look, pose, face, x, h}]}
+window.makeThumb = (spec) => {
+  const W=1280,H=720; const c=document.getElementById('c'); c.width=W; c.height=H; const x=c.getContext('2d');
+  bg(x,W,H);
+  for (const m of spec.cast||[]) { const t=new Toon('t'+m.x, m.look); t.draw(m.pose, m.t ?? .7, 0, m.face ?? 1);
+    const h=m.h||560, w=h*t.c.width/t.c.height; x.drawImage(t.c, m.x - w/2, H - h + (m.dy||40), w, h); }
+  const TX=spec.tx||W/2, TW_=spec.tw||W*.9;
+  if (spec.top) stroked(x, spec.top, TX, 120, 84, '#fff', -.03);
+  if (spec.big) { let f=190; x.font=`${f}px Lucky`; while(x.measureText(spec.big).width>TW_) { f-=6; x.font=`${f}px Lucky`; } stroked(x, spec.big, TX, 275, f, PAL.lemon, -.03); }
+  if (spec.pill) { x.save(); x.translate(TX,420); x.rotate(-.03); x.font='700 50px Fred'; const w=x.measureText(spec.pill).width+64;
+    x.fillStyle=INK; x.beginPath(); x.roundRect(-w/2+8,-40+8,w,80,40); x.fill(); x.fillStyle=PAL.mint; x.beginPath(); x.roundRect(-w/2,-40,w,80,40); x.fill(); x.lineWidth=6; x.strokeStyle=INK; x.stroke();
+    x.fillStyle=INK; x.textAlign='center'; x.textBaseline='middle'; x.fillText(spec.pill,0,3); x.restore(); }
+  if (spec.stamp) { x.save(); x.translate(spec.sx||TX,spec.sy||585); x.rotate(-.12); x.font='96px Lucky'; const w=x.measureText(spec.stamp).width+60;
+    x.lineWidth=12; x.strokeStyle=PAL.berry; x.fillStyle='rgba(255,255,255,.92)'; x.beginPath(); x.roundRect(-w/2,-62,w,124,18); x.fill(); x.stroke();
+    x.fillStyle=PAL.berry; x.textAlign='center'; x.textBaseline='middle'; x.fillText(spec.stamp,0,6); x.restore(); }
+  return c.toDataURL('image/jpeg', .9);
+};
 window.READY=true;
 </script></body></html>

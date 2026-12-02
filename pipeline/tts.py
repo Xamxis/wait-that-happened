@@ -57,6 +57,8 @@ def snap(a, t, win=0.07):
     return bt / SR
 
 
+if story.get('format') == 'landscape':   # long videos breathe a bit more between sentences/beats
+    GAP_SENT, GAP_BEAT = 0.24, 0.34
 pieces, words, beats = [], [], []
 t = LEAD
 pieces.append(np.zeros(int(LEAD * SR), np.float32))
