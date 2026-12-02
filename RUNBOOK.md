@@ -10,19 +10,37 @@ Each slot has its own **P. Production run** (slot 1 ~12:25, slot 2 ~16:25: story
 2. **Funny, never cruel.** Mishaps, blunders, rejected ideas, overconfident experts, absurd coincidences, business fails, sports/tech/history/science oddities. **No** deaths, injuries, crime victims, disasters, war, tragedies, children, private persons, or punching down. Public figures and companies only, and only for what they publicly did or said.
 3. **Never mention AI, artificial voices, generators, Claude, "automated" or similar** in titles, descriptions, tags or on-screen text.
 4. **Own look only:** use the channel's own characters, palette and sets in `pipeline/scene/`. Never copy assets, characters, layouts or style of other channels. No real logos: company names may appear as plain text on signs/cards only.
-5. All uploads **public**, English only, two Shorts per day (14:00 and 18:00). **Wednesday and Sunday:** the 14:00 slot is a ~10-minute landscape video (section L) instead of a Short.
+5. All uploads **public**, English only, two Shorts per day (14:00 and 18:00). **Wednesday and Sunday:** the 14:00 slot is a ~10-minute landscape video (section L) **plus a teaser Short for it** (also 14:00) instead of the normal Short; 18:00 stays a normal Short.
 6. Do not repeat a story already in `log/topics.md`.
 
-## Story format (mandatory arc, 55–80 s, ~160–220 spoken words)
-| part | what | beat `part` |
+## Story format (arc + LENGTH ROTATION + outro)
+**Length rotation (Timon 2026-12-02: not always > 1 minute, test shorter ones).** Day of month (Vienna) decides:
+| slot | odd day | even day |
 |---|---|---|
-| Hook | 1–2 sentences, the absurd outcome **with the reason held back** ("…and why he laughed is the best part"). First sentence ≤ 12 words, no greeting/intro/channel name. | `hook` |
-| Setup | who, where, **one number** (year, price, count) | `setup` (1–2 beats) |
-| Mock | someone laughs at / dismisses / mocks the idea or person (sourced!) | `mock` |
-| 3× escalation | three beats, each bigger than the last (`level` 1, 2, 3) | `esc1`, `esc2`, `esc3` |
-| "You see," | the explanation; the narration of this beat **starts with "You see,"** | `yousee` |
-| Payoff | the final fact that hits the mocker. **No moral, no lesson, no "follow" line.** End right on the punchline. | `payoff` |
+| slot 1 (14:00) | **short** 20–35 s (~45–80 words) | **medium** 35–50 s (~80–115 words) |
+| slot 2 (18:00) | **medium** 35–50 s | **long** 50–70 s (~115–165 words) |
+| Wed/Sun slot 1 | 10-min video + **teaser Short** 30–45 s (section L) | same |
+Word counts include the outro line. The voice runs ~2.5 words/s. Put `"length": "short|medium|long|teaser"` into the hand-off JSON.
+
+Arc (parts = beat `part`):
+| part | what | short | medium | long |
+|---|---|---|---|---|
+| `hook` | absurd outcome, reason held back, first sentence ≤ 12 words, no greeting | ✓ | ✓ | ✓ |
+| `setup` | who, where, one number | (merge into hook) | 1 beat | 1–2 beats |
+| `mock` | someone laughs at / dismisses it (sourced!) | ✓ | ✓ | ✓ |
+| `esc1..3` | escalations, each bigger (`level` 1–3) | 1–2 | 2–3 | 3 |
+| `yousee` | explanation, narration starts with "You see," | optional | short | ✓ |
+| `payoff` | final fact that hits the mocker, no moral | ✓ | ✓ | ✓ |
+| `outro` | **soft ending (Timon):** one short follow line, e.g. "Follow for another true story tomorrow." / "Follow, tomorrow there's another one." – vary it. Cast reacts (mocker `cry`/`facepalm`/`fall`, others `wave`). The renderer shows the end card automatically, holds it ~2 s and fades the music. Optional `"endcard": "..."` text (default NEW TRUE STORY TOMORROW). | ✓ | ✓ | ✓ |
 Short sentences, energetic tone, every beat adds a new fact. Numbers in narration are written as words; captions show digits via `caps`.
+
+## Acting (Timon 2026-12-02: characters must ACT the story like in good cartoon-story Shorts, not just sway)
+The narrator stays; the characters **play what is narrated** in every beat:
+- **Actions/poses:** `phone` (on the phone), `write` (signs a contract), `count` (counts money), `type` (laptop), `present` (shows the held prop), `wave`, `angry`, `slam` (bangs the table), `fall` (falls over, dizzy stars), `dance`, `cry`, `sleep`, plus `idle talk pitch point laugh smug shock sad cheer think facepalm nervous`. Change poses inside a beat with `then: [pose, word, …]` (at least one change in most beats).
+- **Props** (`cast[].prop`): `phone money contract paper cheque:<TEXT> sign:<TEXT> mic trophy briefcase coffee ball book bag clapper pen tablet laptop guitar popcorn burger`. Keep sign/cheque text ≤ 14 chars.
+- **Movement:** `enter: ±1` (walks in from the side), `move: [[word, x], …]` (walks to x at that word). Use it in at least 2 beats per Short.
+- **Costumes by role, different look in every story:** `outfit` (`labcoat`, `trench` + `coat`, `jersey` + `number` + `stripe`, `apron`, `uniform`, `hoodie`, `dress` + `dress`), `jacket`, `vest`, `tie`, `bowtie`, `scarf`, `necklace`, `earrings`, `hat` (`{type: cap|top|chef|beanie|cowboy|hardhat|crown|beret|party|headset|helmet, color}`), hair `swoop spiky slick curly bald long afro bob bun ponytail mohawk`, `beard`, `mustache`, `glasses`, `lashes`, `freckles`, `build slim|round`, varied skin tones. A banker looks different from a musician, a scientist, a coach or a chef. Never reuse the same cast look from the last stories in `stories/`.
+- Example with all of this: `stories/2026-12-02_sony_marvel_teaser.json`.
 
 ## 0. Setup (every run)
 ```sh
@@ -39,12 +57,12 @@ The scheduled task tells you your slot (1 or 2). Job dir `/home/claude/jobs/<DAT
 1. **Pick a story** (5–10 searches): a true, funny story that fits the arc above and the hard rules. Good sources of ideas: famous rejections, failed predictions, business blunders, record mishaps, sports/tech/science oddities, history surprises. Prefer stories people know the outcome of but not the backstory. Check `log/topics.md` for repeats.
 2. **Verify** every fact with 2 sources (read the pages, not only snippets). Note the outlet names for the description.
 3. **Write** `/home/claude/jobs/<DATE>/story.json` modeled on `pipeline/example_story.json`:
-   - `cast`: 1–4 characters, each `{skin, hair, hairStyle (swoop|spiky|slick|curly|bald|long), shirt, pants, jacket?, tie?, glasses?, beard?, mustache?, build (slim|round)?}`. Use channel palette colors (`#6b4de6` grape, `#2fd6a3` mint, `#ff8a3d` tangerine, `#ffd23f` lemon, `#ff4f7b` berry, `#3a3356` slate) and vary looks between stories. Cartoon caricatures, no attempt at real likeness.
+   - `cast`: 1–5 characters dressed for their role (see **Acting**). Use channel palette colors (`#6b4de6` grape, `#2fd6a3` mint, `#ff8a3d` tangerine, `#ffd23f` lemon, `#ff4f7b` berry, `#3a3356` slate) and vary looks between stories. Cartoon caricatures, no attempt at real likeness.
    - beats: `part`, `set` (`boardroom` | `store` {sign, poster} | `startup` {sign} | `street` {sign, window, night} | `living` {screen}), `shot` (`wide`|`mid`|`close:<id>`|`low`|`high`), optional `cuts` `[[word, shot]]`, `focus` (x), `fx` `shake`, `level` (1–3 on escalations), `cast` `[{id, x (-2..2), pose, then:[pose, word, …], face (1/-1), speak}]`, `card` `{big, sub, at (word), color}` and `say` (narration).
-   - poses: `idle talk pitch point laugh smug shock sad cheer think facepalm nervous`. The mocker gets `laugh`/`smug` in `mock`, and `sad`/`facepalm`/`shock` in the payoff.
+   - poses/props/movement: see **Acting**. The mocker gets `laugh`/`smug` in `mock`, and `sad`/`facepalm`/`shock`/`fall` in the payoff; last beat is the `outro`.
    - `caps`: `[spoken phrase, caption]` pairs so captions show digits (`["fifty million dollars", "$50 MILLION"]`); `highlight`: key words shown in yellow.
    - Signs/cards: plain text only, no logos. Keep `card.big` ≤ ~14 chars, `sub` ≤ ~30.
-4. **Render:** `WORK=/home/claude/jobs/<DATE> sh pipeline/make.sh` (~8–10 min). Prints the duration: it must be **55–80 s**; otherwise add/trim narration and rebuild.
+4. **Render:** `WORK=/home/claude/jobs/<DATE> sh pipeline/make.sh` (~3–10 min). Prints the duration: it must match today's **length class** (see rotation); otherwise add/trim narration and rebuild.
    Quick look before the full render: `WORK=<job> python3 pipeline/tts.py && WORK=<job> node pipeline/render.js --preview 1,10,20,30,40,50` → look at `prev_*.jpg` (Read tool). Check: card/sign text not cut off, characters visible, captions readable.
    After the render, check 4–5 frames of `final.mp4` (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 f.png`).
 5. **Hand-off** (section H). 6. Append `- <DATE>: <one-line story> (<main numbers>)` to `log/topics.md`, commit + push.
@@ -55,6 +73,7 @@ Decision Timon 2026-12-02: on Wed and Sun the 14:00 Short is replaced by a **~10
 1. Job dir `/home/claude/jobs/<DATE>-1`. Pick ONE big true story with enough verified material for ~10 minutes (rise-and-fall / "they laughed and lost" stories with several chapters work best, e.g. rejected deals, failed predictions, business duels). Not in `log/topics.md`. Verify every fact with 2 sources (use the web-fetch agent for pages); where sources disagree, say "about", give the range ("between seven and ten million") or "according to …".
 2. Write `story.json` like the Shorts but with `"format": "landscape"` and a `"thumb"` block. Model: `stories/2026-12-02_sony_marvel_long.json` (and its generator `stories/2026-12-02_sony_marvel_long_build.py`).
    - ~1650–1750 spoken words, ~70–80 beats → 9:40–10:20 min. Arc: hook (2–3 beats) → setup chapters (backstory, 15–25 beats, with funny asides) → mock (the key rejection/mockery, sourced) → esc1/esc2/esc3 (each 6–10 beats, `level` 1/2/3) → yousee → payoff. Jokes and asides need no source, facts always do.
+   - Same **Acting** rules (props, actions, costumes per role, movement) and an `outro` beat at the end ("Follow for more true stories like this.").
    - Landscape shots: `wide`/`mid` show whole bodies, `close:<id>` = waist up. Use x between -2.6 and 2.6. Use motion: `then` pose changes, `enter: ±1` (walk in from the side) and `move: [[word, x], …]` (walk to x at that word) – at least every few beats.
    - `thumb`: `{"top": "...", "big": "<the shocking number/fact>", "pill": "...", "stamp": "...", "tx": 780, "tw": 900, "cast": [{"id": "<mocker>", "pose": "laugh", "face": 1, "x": 190, "h": 560, "dy": 60}]}` → `WORK=<job> node pipeline/thumb.js` writes `thumb.jpg` (1280×720). Look at it: no text over faces.
 3. Render in 3 parallel parts (≈45 min on 4 cores):
@@ -68,7 +87,8 @@ ffmpeg -y -loglevel error -f concat -safe 0 -i $J/parts.txt -c copy $J/video.mp4
 WORK=$J python3 pipeline/mix.py            # re-encodes long videos to stay < 100 MB
 ```
    Check 6–8 frames of `final.mp4` and that it is < 95 MB.
-4. Hand-off like section H with slot 1, plus `<DATE>_1_<slug>.jpg` (= thumb.jpg). Long-video metadata: title ≤ 70 chars, **no** `#shorts`; description 4–6 sentences + `Sources:` + comment question + 3–5 hashtags (no #shorts); tags 8–12. Add `"long": true` to the JSON. Append to `log/topics.md` with `(long)`. Commit + push, check raw URLs (200).
+4. **Teaser Short** (Timon 2026-12-02): after the long video, make a vertical teaser Short (30–45 s, normal Short pipeline, job dir `/home/claude/jobs/<DATE>-t`) that tells the hook, the mockery and the biggest number of the same story, with the same acting rules. Its `outro` beat says the full story is in the new 10-minute video, linked below (e.g. "The whole wild story is in our new ten-minute video. It's linked below.") with `"endcard": "FULL STORY: LINK BELOW"`. Model: `stories/2026-12-02_sony_marvel_teaser.json`. Hand-off as `<DATE>_t_<slug>.mp4/.json` with `"teaser_for": "<DATE>_1_<slug>"`, `"length": "teaser"`; its description contains the placeholder `{LONG_URL}` where the link to the long video goes ("Watch the full 10-minute story here: {LONG_URL}").
+5. Hand-off like section H with slot 1, plus `<DATE>_1_<slug>.jpg` (= thumb.jpg). Long-video metadata: title ≤ 70 chars, **no** `#shorts`; description 4–6 sentences + `Sources:` + comment question + 3–5 hashtags (no #shorts); tags 8–12. Add `"long": true` to the JSON. Append to `log/topics.md` with `(long)`. Commit + push, check raw URLs (200).
 
 ## H. Hand-off format
 Copy to `out/pending/`:
@@ -86,10 +106,11 @@ Commit + push, then verify: `curl -sI https://raw.githubusercontent.com/Xamxis/w
 
 ## U. Upload run (daily, slot 1 ~13:57 → online 14:00, slot 2 ~17:57 → online 18:00)
 0. If `log/uploads.md` already has an entry for today's slot (`<DATE> [<slot>]`), stop silently.
-1. `git pull`. Upload today's pending file(s) of **your slot** (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
+1. `git pull`. Upload today's pending file(s) of **your slot** (slot 1 on Wed/Sun: the long video `<DATE>_1_*` first, then the teaser `<DATE>_t_*`) (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
 2. For each (Zapier MCP; always `inspect_zapier_actions` first, and use **exactly** the connections below):
    - **YouTube** – connection_id `02a44fbb-3532-8aab-8e96-4388fc841529` ("YouTube #2" = channel "Wait, That happened?", UCCK1aprn_EqnQ6tDG8QdjNA, NEW Gmail). **Always pass this connection_id** – the default YouTube connection is Deep Record. `youtube_upload_video`: title, description, `video` = raw URL of the mp4, `privacy_status` "public", tags, `made_for_kids` "false", `default_language` "en", `default_audio_language` "en", `category_id` "23" (Comedy), `notify_subscribers` "true".
    - **Long video** (`"long": true`, Wed/Sun): same upload but title/description/tags from the JSON as they are (no #shorts), then set the thumbnail: `youtube_update_video_thumbnail` (same YouTube connection_id) with `video_id` and `thumbnail` = raw URL of the `.jpg`. If the thumbnail fails (e.g. phone verification missing), keep the video online and say so in the report.
+   - **Teaser** (`<DATE>_t_*`, Wed/Sun, uploaded by the slot-1 run right AFTER the long video): replace `{LONG_URL}` in its description with the long video's `https://www.youtube.com/watch?v=<id>` (from this run's upload or from `log/uploads.md`), then upload it like a Short. Log it as `- <DATE> [teaser]: …`. The "Related video" link under a Short cannot be set via the API; mention in the report that Timon can set it in YouTube Studio.
    - **Drive archive** – connection_id `023541ec-96a4-8486-a264-17a674fdf589` (xamxis12@…, the OLD Gmail account). `google_drive_upload_file`: `file` = raw URL, `folder` = `1smwZy1LIEDvcnF1clv1NB-Ga3AdFqWts` (folder "Wait That Happened Videos"), `new_name` = `drive_name` (without ".mp4").
    - Never use any other YouTube or Drive connection (e.g. Deep Record's). If the named connection is missing or fails twice, keep the files in pending and report.
 3. Append `- <DATE> [<slot>]: <title> → <youtube url>` to `log/uploads.md`, `git rm` the uploaded files from `out/pending/`, commit + push.

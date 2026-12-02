@@ -59,6 +59,8 @@ def snap(a, t, win=0.07):
 
 if story.get('format') == 'landscape':   # long videos breathe a bit more between sentences/beats
     GAP_SENT, GAP_BEAT = 0.24, 0.34
+if any(b.get('part') == 'outro' for b in story['beats']):
+    TAIL = 2.2   # hold the end card while the music fades out
 pieces, words, beats = [], [], []
 t = LEAD
 pieces.append(np.zeros(int(LEAD * SR), np.float32))

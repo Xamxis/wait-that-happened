@@ -1,0 +1,17 @@
+{"slug":"decca_test_short","highlight":["beatles","no","guitar","decca","closer"],
+"caps":[["nineteen sixty-two","1962"],["fifteen songs","15 SONGS"],["seventy-three million","73 MILLION"]],
+"cast":{
+ "rowe":{"skin":"#f2c4a0","hair":"#4a3a2c","hairStyle":"slick","shirt":"#fff4e0","jacket":"#3a3356","bowtie":"#ffd23f","pants":"#2b2545","mustache":true,"build":"round","hat":{"type":"top"}},
+ "sec":{"skin":"#8d5a3b","hair":"#1d1433","hairStyle":"bun","shirt":"#ff4f7b","outfit":"dress","dress":"#6b4de6","pants":"#3a3356","lashes":true,"earrings":"#ffd23f"},
+ "b1":{"skin":"#f3c9a6","hair":"#3b2416","hairStyle":"bob","shirt":"#2fd6a3","pants":"#2b2545","build":"slim","scarf":"#ff8a3d"},
+ "b2":{"skin":"#f1c29c","hair":"#2b1d14","hairStyle":"mohawk","shirt":"#ff8a3d","outfit":"hoodie","pants":"#2b2545","build":"slim"},
+ "host":{"skin":"#eab894","hair":"#9a9a9a","hairStyle":"swoop","shirt":"#fff4e0","jacket":"#ff4f7b","tie":"#3a3356","pants":"#2b2545","glasses":true,"hat":{"type":"headset"}},
+ "fan":{"skin":"#f5d2b5","hair":"#ff8a3d","hairStyle":"ponytail","shirt":"#ffd23f","outfit":"jersey","number":64,"stripe":"#6b4de6","pants":"#3a3356","freckles":true,"hat":{"type":"cap","color":"#2fd6a3"}}
+},
+"beats":[
+ {"part":"hook","set":{"type":"studio","sign":"RECORDING"},"shot":"wide","cast":[{"id":"b1","x":-1.0,"pose":"idle","prop":"guitar","then":["dance","fifteen","shock","no"]},{"id":"b2","x":0.9,"pose":"dance","prop":"mic","then":["shock","no"]}],"card":{"big":"15 SONGS","sub":"AND THEN: NO THANKS","at":"fifteen"},"say":"A record company heard the Beatles play fifteen songs. Then it said no."},
+ {"part":"mock","set":{"type":"boardroom","sign":"RECORD LABEL"},"shot":"wide","cuts":[["guitar","close:rowe"]],"cast":[{"id":"sec","x":-1.4,"pose":"type"},{"id":"rowe","x":2.6,"pose":"idle","enter":1,"move":[["decca",1.1]],"then":["slam","guitar","smug","denied"]}],"card":{"big":"\"GUITAR GROUPS ARE ON THE WAY OUT\"","at":"guitar","color":"mint"},"say":"According to their manager, Decca said guitar groups are on the way out. The executive blamed for it, Dick Rowe, always denied saying it."},
+ {"part":"esc1","set":{"type":"stage","sign":"LIVE ON TV","crowd":true},"shot":"wide","level":1,"cast":[{"id":"host","x":-1.6,"pose":"present","prop":"mic"},{"id":"b1","x":0.3,"pose":"dance","prop":"guitar"},{"id":"fan","x":1.8,"pose":"wave","prop":"sign:I LOVE THEM"}],"card":{"big":"73 MILLION","sub":"WATCHING ON TV, 1964","at":"seventy"},"say":"Two years later, about seventy-three million Americans watch them on TV."},
+ {"part":"payoff","set":{"type":"boardroom","sign":"RECORD LABEL"},"shot":"mid","cast":[{"id":"rowe","x":0,"pose":"phone","then":["fall","beatles"]}],"say":"And Dick Rowe? He went down in history as the man who turned down the Beatles."},
+ {"part":"outro","set":{"type":"boardroom","sign":"RECORD LABEL"},"shot":"wide","cast":[{"id":"sec","x":-1.4,"pose":"wave"},{"id":"rowe","x":1.3,"pose":"cry"}],"say":"Follow for another true story tomorrow."}
+]}

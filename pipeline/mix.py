@@ -36,7 +36,8 @@ for b in range(nbar):
     put(music, (rng.standard_normal(int(.12*SR)) * np.exp(-np.arange(int(.12*SR))/SR*35) * .08).astype(np.float32), t0 + beat * 1)
     put(music, (rng.standard_normal(int(.12*SR)) * np.exp(-np.arange(int(.12*SR))/SR*35) * .08).astype(np.float32), t0 + beat * 3)
 music /= max(1e-6, np.abs(music).max()); music *= .16
-fade = int(1.2 * SR); music[-fade:] *= np.linspace(1, 0, fade)
+OUTRO = any(b.get('part') == 'outro' for b in story['beats'])
+fade = int((2.6 if OUTRO else 1.2) * SR); music[-fade:] *= np.linspace(1, 0, fade) ** 1.5   # soft ending
 # duck under the voice
 envv = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode='same'); duck = 1 - .45 * np.clip(envv / (envv.max() * .25), 0, 1)
 music *= duck.astype(np.float32)
@@ -75,6 +76,8 @@ for bi, b in enumerate(story['beats']):
         for i in range(0, len(th), 2):
             if th[i] == 'laugh': put(sfx, boing(), wordt(bi, th[i + 1]))
     if b.get('part') == 'payoff': put(sfx, wah(), tm['beats'][bi]['t1'] - 2.4)
+    if b.get('part') == 'outro':   # little rising chime under the end card
+        for i, n in enumerate([72, 76, 79, 84]): put(sfx, tone(hz(n), .5, 'pluck', .22), tm['beats'][bi]['t0'] + .15 + i * .09)
 mix = voice + music + sfx
 sf.write(f'{WORK}/mix.wav', mix / max(1, np.abs(mix).max() * 1.05), SR)
 LONG = json.load(open(f'{WORK}/story.json')).get('format') == 'landscape'
