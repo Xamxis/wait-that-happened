@@ -212,13 +212,15 @@ const POSES = {
   nervous:{ L: [20, 140], R: [20, 140], emo: 'nervous', tilt: 0, sweat: 1 },
   pitch:  { L: [60, 70], R: [70, 80], emo: 'talk', tilt: 3, wave: 1 },
 };
+// toon canvas width: wide enough that outstretched arms/hands never get clipped
+const TW = 960;
 class Toon {
   constructor(id, look) {
     this.id = id; this.look = look;
-    this.c = document.createElement('canvas'); this.c.width = 600; this.c.height = 960; this.x = this.c.getContext('2d');
+    this.c = document.createElement('canvas'); this.c.width = TW; this.c.height = 960; this.x = this.c.getContext('2d');
     this.tex = new THREE.CanvasTexture(this.c); this.tex.colorSpace = THREE.SRGBColorSpace;
     const s = look.scale || 1;
-    this.mesh = new THREE.Mesh(new THREE.PlaneGeometry(1.75 * s, 2.8 * s), new THREE.MeshBasicMaterial({ map: this.tex, transparent: true, alphaTest: 0.02 }));
+    this.mesh = new THREE.Mesh(new THREE.PlaneGeometry(1.75 * TW / 600 * s, 2.8 * s), new THREE.MeshBasicMaterial({ map: this.tex, transparent: true, alphaTest: 0.02 }));
     this.mesh.geometry.translate(0, 1.4 * s, 0);
     this.shadow = new THREE.Mesh(new THREE.CircleGeometry(0.55 * s, 24), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: .22 }));
     this.shadow.rotation.x = -Math.PI / 2; this.shadow.scale.y = .45;
@@ -226,12 +228,12 @@ class Toon {
   }
   draw(pose, t, mouth, facing, extra = {}) {
     const x = this.x, L = this.look, P = POSES[pose] || POSES.idle, k = this.seed;
-    x.clearRect(0, 0, 600, 960); x.save();
-    if (facing < 0) { x.translate(600, 0); x.scale(-1, 1); }
+    x.clearRect(0, 0, TW, 960); x.save();
+    if (facing < 0) { x.translate(TW, 0); x.scale(-1, 1); }
     const bob = Math.sin(t * 2.2 + k) * 6, sh = P.shake ? Math.sin(t * 38) * 5 : 0;
     const jump = P.jump ? -Math.abs(Math.sin(t * 7 + k)) * 26 * P.jump : 0;
     const slump = P.slump ? 22 : 0;
-    x.translate(300 + sh, 900 + jump); x.rotate((P.tilt || 0) * Math.PI / 180);
+    x.translate(TW / 2 + sh, 900 + jump); x.rotate((P.tilt || 0) * Math.PI / 180);
     x.lineJoin = x.lineCap = 'round';
     const ink = (w) => { x.lineWidth = w; x.strokeStyle = INK; };
     const wide = L.build === 'round' ? 1.25 : L.build === 'slim' ? .88 : 1;
