@@ -1,0 +1,19 @@
+{"slug":"sony_marvel_teaser","highlight":["marvel","sony","nobody","spider-man","disney","endgame","billion","million"],
+"caps":[["nineteen ninety-eight","1998"],["twenty-five million dollars","$25 MILLION"],["four billion dollars","$4 BILLION"],["two point seven nine billion dollars","$2.79 BILLION"],["ten-minute","10-MINUTE"]],
+"cast":{
+ "boss":{"skin":"#f2c4a0","hair":"#9a9a9a","hairStyle":"bald","shirt":"#fff4e0","jacket":"#6b4de6","tie":"#ffd23f","pants":"#2b2545","glasses":true},
+ "exec":{"skin":"#f3c9a6","hair":"#3b2416","hairStyle":"slick","shirt":"#fff4e0","jacket":"#3a3356","tie":"#ff4f7b","pants":"#2b2545"},
+ "aide":{"skin":"#8d5a3b","hair":"#1d1433","hairStyle":"bun","shirt":"#2fd6a3","outfit":"dress","dress":"#3a3356","pants":"#3a3356","lashes":true,"earrings":"#ffd23f"},
+ "mouse":{"skin":"#f5d2b5","hair":"#ff8a3d","hairStyle":"bob","shirt":"#fff4e0","jacket":"#7fd3ff","pants":"#2b2545","glasses":true,"necklace":"#ffd23f"},
+ "fan":{"skin":"#c98b5e","hair":"#1d1433","hairStyle":"afro","shirt":"#ff4f7b","outfit":"hoodie","pants":"#3a3356"},
+ "fan2":{"skin":"#f1c29c","hair":"#ffd23f","hairStyle":"ponytail","shirt":"#ffd23f","outfit":"jersey","number":19,"stripe":"#6b4de6","pants":"#2b2545","hat":{"type":"cap","color":"#6b4de6"},"freckles":true}
+},
+"beats":[
+ {"part":"hook","set":{"type":"boardroom","sign":"SONY PICTURES","wall":"#e2f0ff"},"shot":"wide","cast":[{"id":"boss","x":-2.8,"pose":"present","prop":"contract","enter":-1,"move":[["sony",-1.1]]},{"id":"exec","x":1.2,"pose":"idle","prop":"coffee","then":["smug","twenty"]}],"card":{"big":"$25 MILLION","sub":"ALMOST EVERY MARVEL HERO","at":"twenty"},"say":"In nineteen ninety-eight, Sony could have bought almost every Marvel hero for twenty-five million dollars."},
+ {"part":"mock","set":{"type":"boardroom","sign":"SONY PICTURES","wall":"#e2f0ff"},"shot":"wide","cuts":[["nobody","close:exec"]],"cast":[{"id":"boss","x":-1.2,"pose":"pitch","prop":"sign:ALL HEROES!","then":["shock","nobody"]},{"id":"exec","x":1.2,"pose":"think","then":["laugh","nobody"]}],"card":{"big":"\"NOBODY CARES\"","sub":"ABOUT THE OTHER CHARACTERS","at":"nobody","color":"berry"},"say":"Iron Man. Thor. The Avengers. A Sony executive's answer, according to the Wall Street Journal: nobody cares about the other characters."},
+ {"part":"esc1","set":{"type":"boardroom","sign":"MARVEL"},"shot":"mid","level":1,"cast":[{"id":"boss","x":-0.9,"pose":"phone","then":["write","own"]},{"id":"aide","x":1.1,"pose":"type"}],"say":"So Sony took only Spider-Man. And Marvel started making its own movies."},
+ {"part":"esc2","set":{"type":"boardroom","sign":"MARVEL"},"shot":"wide","level":2,"cast":[{"id":"mouse","x":2.8,"pose":"present","prop":"bag","enter":1,"move":[["disney",1.2]]},{"id":"boss","x":-1.2,"pose":"idle","then":["count","four"]}],"card":{"big":"$4 BILLION","sub":"DISNEY BUYS MARVEL, 2009","at":"four","color":"mint"},"say":"Eleven years later, Disney bought Marvel for about four billion dollars."},
+ {"part":"esc3","set":{"type":"street","sign":"CINEMA","window":"SOLD OUT","night":true},"shot":"wide","level":3,"cast":[{"id":"fan","x":-1.2,"pose":"dance","prop":"popcorn"},{"id":"fan2","x":1.2,"pose":"cheer"}],"card":{"big":"$2.79 BILLION","sub":"AVENGERS: ENDGAME","at":"two","color":"lemon"},"say":"And Avengers: Endgame alone made about two point seven nine billion dollars."},
+ {"part":"payoff","set":{"type":"boardroom","sign":"SONY PICTURES","wall":"#e2f0ff"},"shot":"mid","cast":[{"id":"exec","x":0,"pose":"nervous","then":["fall","more"]}],"say":"From the characters nobody cared about. That's more than a hundred times the price."},
+ {"part":"outro","set":{"type":"boardroom","sign":"SONY PICTURES","wall":"#e2f0ff"},"shot":"wide","endcard":"FULL STORY: LINK BELOW","cast":[{"id":"boss","x":-1.3,"pose":"wave"},{"id":"exec","x":1.3,"pose":"cry"}],"say":"The whole wild story is in our new ten-minute video. It's linked below."}
+]}
