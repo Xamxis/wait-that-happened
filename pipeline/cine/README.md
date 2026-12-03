@@ -1,0 +1,31 @@
+# Cinematic 3D style ("cine")
+
+2D cartoon characters in detailed, sun-lit 3D worlds: real shadows, depth of field with focus pulls,
+ambient occlusion, bloom, color grade, continuous camera moves, many locations per story, moving vehicles.
+Everything is drawn by code (three.js + canvas), no image assets. Same voice/caption/mix pipeline as before.
+
+Enable it per story with `"style": "cine"` in `story.json` (render.js then serves `pipeline/cine/` instead of `pipeline/scene/`).
+Render time: ~1.2 s per frame on 4 cores → render in 3 parallel parts (`render.js --part i/3`), like long videos.
+
+## Beat format
+```json
+{"part": "mock", "say": "...",
+ "loc": {"type": "boardroom", "sign": "BLOCKBUSTER"},
+ "cam": {"shot": "ots", "on": "boss", "yaw": 62, "dist": 8.6, "focus": "boss", "move": "in"},
+ "cams": [["struggling", {"shot": "close", "on": "boss", "move": "in", "yaw": 20}]],
+ "cast": [{"id": "boss", "at": [-5.4, -3.4], "pose": "cross", "then": ["laugh", "struggling"], "prop": "money"}],
+ "vehicles": [{"id": "car1", "type": "car", "col": "#2f6fd8", "from": [-45, 4], "to": [45, 4], "dur": 7, "cruise": true}],
+ "card": {"big": "$50 MILLION", "sub": "...", "at": "fifty", "until": "laughed", "color": "lemon"}, "level": 1, "fx": "shake"}
+```
+- **loc types** (`locs.js`): `town` (main street; `sign`, `window`, `night`, `closed`, `light` red|amber|green, `golden`), `videostore` (`sign`, `poster`, `poster2`),
+  `startup` (`sign`, `board`), `boardroom` (glass tower top floor, golden hour; `sign`, `screen`), `hq` (glass tower plaza; `sign`), `living` (`screen`, `night`), `skyflight`.
+  Marks per location (`door`, `curb`, `counter`, `desk`, `entrance`, `fountain`, `sofa` …) can be used as `cam.on`.
+- **cast**: `at: [x, z]` (meters; characters stand around z = 0, camera yaw 0 looks from +z), `enter: [x, z]` (walks in from there, `enterAt` word, `run`),
+  `move: [[word, [x, z]], …]`, `pose`, `then: [pose, word, …]`, `emo` (face override), `prop`, `face` ±1, `y` (stand on something), `ride: <vehicle id>` (legs hidden), `legs: false`.
+- **poses**: idle talk point laugh smug shock sad cheer think facepalm nervous pitch phone write count type present wave angry slam fall dance cry sleep
+  shrug clap cross hips thumbs scared bored excited dizzy wink suspicious determined proud confused embarrassed disgust surprised drive sit run.
+- **expressions** (`emo`): smile talk grin laugh smug shock sad think nervous angry cry sleep surprised scared bored suspicious excited dizzy wink proud confused embarrassed disgust determined.
+- **cam.shot**: extreme close mid full wide low high aerial establish ots insert; `on` = cast id(s), a mark, a vehicle id or `[x, z]`; `yaw` (deg around the subject),
+  `move`: in out push orbitL orbitR rise drop truckL truckR crane none (`amt` scales it); optional `dist`, `h`, `lookH`, `fov`, `focus` (focus pull target), `ap` (blur strength).
+  Several subjects are kept in frame automatically. `cams` blends to new framings at words (no hard cuts). Same location in the next beat → the camera glides on;
+  a new location → fast whip-pan transition.

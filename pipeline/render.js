@@ -3,8 +3,11 @@
 // Needs <job>/story.json + <job>/timing.json (pipeline/tts.py). Writes <job>/video.mp4 (silent) or preview PNGs.
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const { chromium } = require('playwright');
-const WORK = process.env.WORK || process.cwd(), SCENE = path.join(__dirname, 'scene'), FPS = 30;
-const data = JSON.stringify({ story: JSON.parse(fs.readFileSync(path.join(WORK, 'story.json'))), timing: JSON.parse(fs.readFileSync(path.join(WORK, 'timing.json'))) });
+const WORK = process.env.WORK || process.cwd(), FPS = 30;
+const STORY = JSON.parse(fs.readFileSync(path.join(WORK, 'story.json')));
+// style "cine" = cinematic 3D renderer (pipeline/cine), otherwise the classic one (pipeline/scene)
+const SCENE = path.join(__dirname, STORY.style === 'cine' ? 'cine' : 'scene');
+const data = JSON.stringify({ story: STORY, timing: JSON.parse(fs.readFileSync(path.join(WORK, 'timing.json'))) });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.json': 'application/json' };
 const srv = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]);
@@ -16,12 +19,12 @@ const srv = http.createServer((q, r) => {
 (async () => {
   await new Promise(ok => srv.listen(0, ok));
   const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const LAND = JSON.parse(data).story.format === 'landscape';
+  const LAND = STORY.format === 'landscape';
   const page = await browser.newPage({ viewport: LAND ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
   page.on('console', m => { if (m.type() === 'error') console.error('page:', m.text()); });
   page.on('pageerror', e => console.error('pageerror:', e.message));
   await page.goto(`http://127.0.0.1:${srv.address().port}/`);
-  await page.waitForFunction(() => window.READY || window.ERR, null, { timeout: 60000 });
+  await page.waitForFunction(() => window.READY || window.ERR, null, { timeout: 180000 });
   const err = await page.evaluate(() => window.ERR); if (err) throw new Error(err);
   const dur = await page.evaluate(() => window.DURATION);
   const pi = process.argv.indexOf('--preview');

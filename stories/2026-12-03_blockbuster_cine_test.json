@@ -1,0 +1,957 @@
+{
+ "style": "cine",
+ "slug": "blockbuster_cine_test",
+ "highlight": [
+  "netflix",
+  "laughed",
+  "laugh",
+  "blockbuster",
+  "late",
+  "fees",
+  "bankruptcy",
+  "one"
+ ],
+ "caps": [
+  [
+   "fifty million dollars",
+   "$50 MILLION"
+  ],
+  [
+   "fifty million",
+   "$50 MILLION"
+  ],
+  [
+   "two thousand four",
+   "2004"
+  ],
+  [
+   "two thousand ten",
+   "2010"
+  ],
+  [
+   "two thousand",
+   "2000"
+  ],
+  [
+   "nine thousand",
+   "9,000"
+  ],
+  [
+   "three hundred million",
+   "300 MILLION"
+  ],
+  [
+   "eight hundred million dollars",
+   "$800 MILLION"
+  ],
+  [
+   "sixteen percent",
+   "16%"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "skin": "#f2c4a0",
+   "hair": "#2e211b",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "pants": "#2b2545",
+   "build": "round"
+  },
+  "reed": {
+   "skin": "#e9b48c",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "shirt": "#2fd6a3",
+   "pants": "#3b4f7a"
+  },
+  "marc": {
+   "skin": "#f5cfae",
+   "hair": "#2b1d14",
+   "hairStyle": "curly",
+   "shirt": "#ff8a3d",
+   "pants": "#3a3356",
+   "glasses": true
+  },
+  "fan1": {
+   "skin": "#c98e64",
+   "hair": "#3a2418",
+   "hairStyle": "ponytail",
+   "shirt": "#ff4f7b",
+   "pants": "#2b3a5a",
+   "lashes": true,
+   "earrings": "#ffd23f"
+  },
+  "fan2": {
+   "skin": "#7a4a2c",
+   "hair": "#1d1433",
+   "hairStyle": "afro",
+   "shirt": "#ffd23f",
+   "outfit": "hoodie",
+   "pants": "#3a3356",
+   "build": "slim"
+  },
+  "clerk": {
+   "skin": "#f0c8a8",
+   "hair": "#d9a040",
+   "hairStyle": "spiky",
+   "shirt": "#3b6fd8",
+   "vest": "#ffd23f",
+   "pants": "#2b2545",
+   "freckles": true
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BLOCKBUSTER"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "boss",
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "laughed",
+     {
+      "shot": "mid",
+      "on": "boss",
+      "move": "orbitR",
+      "yaw": -10
+     }
+    ],
+    [
+     "why",
+     {
+      "shot": "extreme",
+      "on": "boss",
+      "move": "push",
+      "yaw": -25
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -5.4,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "laughed",
+      "wink",
+      "why"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$50 MILLION",
+    "sub": "FOR ALL OF NETFLIX",
+    "at": "fifty",
+    "until": "laughed",
+    "color": "lemon"
+   },
+   "say": "This man could have bought Netflix for fifty million dollars. He laughed instead. And why he laughed is the best part."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "BLOCKBUSTER",
+    "window": [
+     "NEW",
+     "RELEASES"
+    ]
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     0,
+     -1
+    ],
+    "move": "drop",
+    "h": 5,
+    "dist": 14,
+    "lookH": 3,
+    "yaw": -35
+   },
+   "cams": [
+    [
+     "rules",
+     {
+      "shot": "wide",
+      "on": [
+       "fan1",
+       "fan2"
+      ],
+      "move": "in",
+      "yaw": -15,
+      "blend": 1.4
+     }
+    ]
+   ],
+   "vehicles": [
+    {
+     "id": "car1",
+     "type": "car",
+     "col": "#2f6fd8",
+     "from": [
+      -45,
+      7.4
+     ],
+     "to": [
+      45,
+      7.4
+     ],
+     "dur": 7,
+     "cruise": true
+    },
+    {
+     "id": "bus1",
+     "type": "bus",
+     "col": "#ffbf2e",
+     "from": [
+      60,
+      4.2
+     ],
+     "to": [
+      -60,
+      4.2
+     ],
+     "dur": 9,
+     "cruise": true
+    }
+   ],
+   "cast": [
+    {
+     "id": "fan1",
+     "at": [
+      -1.4,
+      -2.6
+     ],
+     "enter": [
+      -7,
+      0.2
+     ],
+     "pose": "idle",
+     "then": [
+      "cheer",
+      "rules"
+     ],
+     "prop": "popcorn"
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.2,
+      -2.8
+     ],
+     "enter": [
+      7,
+      0.4
+     ],
+     "pose": "idle",
+     "then": [
+      "excited",
+      "night"
+     ],
+     "prop": "bag"
+    }
+   ],
+   "card": {
+    "big": "2000",
+    "sub": "MOVIE NIGHT = BLOCKBUSTER",
+    "at": "year",
+    "color": "paper"
+   },
+   "say": "It's the year two thousand. Blockbuster rules movie night in America."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": [
+     "DVDs",
+     "BY MAIL"
+    ],
+    "board": [
+     "NETFLIX",
+     "DVDs BY MAIL"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "reed",
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "envelopes",
+     {
+      "shot": "wide",
+      "on": [
+       "reed",
+       "marc"
+      ],
+      "move": "orbitL",
+      "yaw": 5
+     }
+    ],
+    [
+     "losing",
+     {
+      "shot": "close",
+      "on": "marc",
+      "move": "push",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "reed",
+     "at": [
+      -2.4,
+      -1.3
+     ],
+     "pose": "type"
+    },
+    {
+     "id": "marc",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "enter": [
+      6,
+      0.2
+     ],
+     "enterAt": "mails",
+     "pose": "present",
+     "prop": "envelope",
+     "then": [
+      "nervous",
+      "losing"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NETFLIX",
+    "sub": "TINY + LOSING MONEY",
+    "at": "losing",
+    "color": "berry"
+   },
+   "say": "Netflix is a tiny startup that mails DVDs in envelopes, and it is losing money."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "hq",
+    "sign": "BLOCKBUSTER HQ"
+   },
+   "cam": {
+    "shot": "establish",
+    "on": "entrance",
+    "move": "crane",
+    "dist": 30,
+    "h": 4,
+    "lookH": 16,
+    "fov": 52
+   },
+   "cams": [
+    [
+     "Reed",
+     {
+      "shot": "wide",
+      "on": [
+       "reed",
+       "marc"
+      ],
+      "move": "in",
+      "yaw": -25,
+      "blend": 1.3
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "reed",
+     "at": [
+      -1.0,
+      -5.0
+     ],
+     "enter": [
+      -6,
+      9
+     ],
+     "pose": "idle",
+     "then": [
+      "pitch",
+      "pitch"
+     ],
+     "prop": "briefcase"
+    },
+    {
+     "id": "marc",
+     "at": [
+      0.6,
+      -5.2
+     ],
+     "enter": [
+      -4.5,
+      10
+     ],
+     "pose": "idle",
+     "then": [
+      "thumbs",
+      "deal"
+     ]
+    }
+   ],
+   "say": "So founders Reed Hastings and Marc Randolph pitch a deal."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BLOCKBUSTER"
+   },
+   "cam": {
+    "shot": "ots",
+    "on": "boss",
+    "yaw": 62,
+    "dist": 8.6,
+    "focus": "boss",
+    "move": "in",
+    "amt": 0.5
+   },
+   "cams": [
+    [
+     "struggling",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "in",
+      "yaw": 20
+     }
+    ],
+    [
+     "hysteria",
+     {
+      "shot": "wide",
+      "on": [
+       "boss",
+       "reed",
+       "marc"
+      ],
+      "move": "orbitL",
+      "yaw": 30
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "reed",
+     "at": [
+      0.8,
+      -1.2
+     ],
+     "pose": "pitch",
+     "then": [
+      "shock",
+      "hysteria"
+     ],
+     "prop": "contract"
+    },
+    {
+     "id": "marc",
+     "at": [
+      2.1,
+      -1.6
+     ],
+     "pose": "hips",
+     "then": [
+      "shock",
+      "hysteria"
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      -5.4,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "struggling",
+      "point",
+      "hysteria"
+     ],
+     "speak": false
+    }
+   ],
+   "card": {
+    "big": "\"BUY US FOR $50M\"",
+    "at": "buy",
+    "until": "according",
+    "color": "mint"
+   },
+   "say": "Buy us for fifty million. According to Randolph, Blockbuster's boss, John Antioco, was struggling not to laugh. The dot-com hysteria, he said, is completely overblown."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "town",
+    "sign": "BLOCKBUSTER",
+    "window": [
+     "NEW",
+     "RELEASES"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "boss",
+    "move": "truckR",
+    "yaw": -30
+   },
+   "cams": [
+    [
+     "still",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.2,
+      -1.6
+     ],
+     "enter": [
+      0,
+      -3.4
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "laugh",
+      "still"
+     ]
+    },
+    {
+     "id": "fan1",
+     "at": [
+      -3.5,
+      -0.8
+     ],
+     "pose": "idle",
+     "prop": "popcorn"
+    },
+    {
+     "id": "fan2",
+     "at": [
+      3.6,
+      -0.5
+     ],
+     "pose": "cheer",
+     "prop": "bag"
+    }
+   ],
+   "card": {
+    "big": "9,000 STORES",
+    "sub": "BY 2004",
+    "at": "nine",
+    "color": "lemon"
+   },
+   "say": "Blockbuster keeps growing. By two thousand four, about nine thousand stores. Still laughing."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "fx": "shake",
+   "loc": {
+    "type": "town",
+    "night": true,
+    "sign": "BLOCKBUSTER",
+    "window": "CLOSED",
+    "closed": true,
+    "light": "amber"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "boss",
+    "move": "push",
+    "yaw": 15
+   },
+   "cams": [
+    [
+     "stops",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "in",
+      "yaw": 5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.4,
+      -1.4
+     ],
+     "pose": "shock",
+     "then": [
+      "sad",
+      "files",
+      "cry",
+      "stops"
+     ],
+     "prop": "briefcase"
+    }
+   ],
+   "card": {
+    "big": "BANKRUPT",
+    "sub": "2010",
+    "at": "files",
+    "color": "berry"
+   },
+   "say": "Then, in two thousand ten, Blockbuster files for bankruptcy. The laughing stops."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "living",
+    "screen": [
+     "NOW",
+     "STREAMING"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "reed",
+     "marc"
+    ],
+    "yaw": 32,
+    "move": "in"
+   },
+   "cams": [
+    [
+     "paying",
+     {
+      "shot": "mid",
+      "on": [
+       "reed",
+       "marc"
+      ],
+      "yaw": 20,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "reed",
+     "at": [
+      -0.6,
+      -3.6
+     ],
+     "pose": "cheer",
+     "prop": "popcorn"
+    },
+    {
+     "id": "marc",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "dance"
+    }
+   ],
+   "card": {
+    "big": "300 MILLION",
+    "sub": "PAYING MEMBERS",
+    "at": "three",
+    "color": "mint"
+   },
+   "say": "And Netflix? More than three hundred million paying members."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "videostore",
+    "sign": "BLOCKBUSTER",
+    "poster": [
+     "LATE",
+     "FEES!"
+    ],
+    "poster2": [
+     "NEW",
+     "RELEASES"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk",
+     "fan2"
+    ],
+    "move": "orbitL",
+    "yaw": -20
+   },
+   "cams": [
+    [
+     "eight",
+     {
+      "shot": "close",
+      "on": "clerk",
+      "move": "push",
+      "yaw": -25
+     }
+    ],
+    [
+     "Netflix",
+     {
+      "shot": "wide",
+      "on": [
+       "clerk",
+       "fan2",
+       "marc"
+      ],
+      "move": "in",
+      "yaw": -10,
+      "blend": 1.3
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      3.6,
+      -1.7
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "smug",
+      "sixteen"
+     ],
+     "y": 0.35
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.9,
+      -0.2
+     ],
+     "pose": "angry",
+     "then": [
+      "shock",
+      "eight",
+      "facepalm",
+      "sixteen"
+     ]
+    },
+    {
+     "id": "marc",
+     "at": [
+      -0.6,
+      0.2
+     ],
+     "enter": [
+      -6,
+      1
+     ],
+     "enterAt": "Netflix",
+     "pose": "present",
+     "prop": "envelope",
+     "then": [
+      "wink",
+      "no"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$800 MILLION",
+    "sub": "FROM LATE FEES ALONE",
+    "at": "eight",
+    "until": "Netflix",
+    "color": "lemon"
+   },
+   "say": "You see, in two thousand, Blockbuster made almost eight hundred million dollars from late fees alone. About sixteen percent of its money. Netflix mailed you movies with no late fees at all."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "town",
+    "night": true,
+    "sign": "BLOCKBUSTER",
+    "window": [
+     "THE",
+     "LAST ONE"
+    ],
+    "windowBg": "#fff4c2",
+    "light": "green"
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     0,
+     -1
+    ],
+    "move": "drop",
+    "h": 6,
+    "dist": 14,
+    "lookH": 2.4
+   },
+   "cams": [
+    [
+     "documentary",
+     {
+      "shot": "wide",
+      "on": [
+       "boss",
+       "reed",
+       "marc"
+      ],
+      "move": "in",
+      "yaw": -12,
+      "blend": 1.2
+     }
+    ],
+    [
+     "Netflix",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "push",
+      "yaw": -20
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.2,
+      -1.8
+     ],
+     "pose": "sad",
+     "then": [
+      "shock",
+      "documentary",
+      "facepalm",
+      "Netflix"
+     ]
+    },
+    {
+     "id": "reed",
+     "at": [
+      -2.4,
+      -0.8
+     ],
+     "enter": [
+      -8,
+      0.5
+     ],
+     "enterAt": "documentary",
+     "pose": "laugh",
+     "prop": "popcorn"
+    },
+    {
+     "id": "marc",
+     "at": [
+      2.6,
+      -0.6
+     ],
+     "enter": [
+      8,
+      0.5
+     ],
+     "enterAt": "documentary",
+     "pose": "laugh"
+    }
+   ],
+   "card": {
+    "big": "1 LEFT",
+    "sub": "BEND, OREGON",
+    "at": "exactly",
+    "until": "documentary",
+    "color": "lemon"
+   },
+   "say": "Today, there is exactly one Blockbuster left, in Bend, Oregon. And the documentary about that last store? It ended up on Netflix."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "town",
+    "night": true,
+    "sign": "BLOCKBUSTER",
+    "window": [
+     "THE",
+     "LAST ONE"
+    ],
+    "windowBg": "#fff4c2",
+    "light": "green"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "reed",
+     "marc"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.2,
+      -1.8
+     ],
+     "pose": "facepalm"
+    },
+    {
+     "id": "reed",
+     "at": [
+      -2.4,
+      -0.8
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "marc",
+     "at": [
+      2.6,
+      -0.6
+     ],
+     "pose": "wave"
+    }
+   ],
+   "say": "Follow for another true story tomorrow."
+  }
+ ]
+}
