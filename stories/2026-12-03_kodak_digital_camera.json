@@ -1,0 +1,307 @@
+{
+ "slug": "kodak_digital_camera",
+ "highlight": [
+  "kodak",
+  "digital",
+  "cute",
+  "film",
+  "bankruptcy",
+  "eight",
+  "twenty-three"
+ ],
+ "caps": [
+  [
+   "nineteen seventy-five",
+   "1975"
+  ],
+  [
+   "eight pounds",
+   "8 POUNDS"
+  ],
+  [
+   "twenty-three seconds",
+   "23 SECONDS"
+  ],
+  [
+   "twenty twelve",
+   "2012"
+  ]
+ ],
+ "cast": {
+  "steve": {
+   "skin": "#f5d2b5",
+   "hair": "#3b2416",
+   "hairStyle": "curly",
+   "shirt": "#fff4e0",
+   "outfit": "labcoat",
+   "pants": "#3a3356",
+   "glasses": true,
+   "build": "slim"
+  },
+  "boss": {
+   "skin": "#e8b48f",
+   "hair": "#9a9a9a",
+   "hairStyle": "swoop",
+   "shirt": "#fff4e0",
+   "jacket": "#ff8a3d",
+   "tie": "#ffd23f",
+   "pants": "#2b2545",
+   "build": "round",
+   "mustache": true
+  },
+  "vp": {
+   "skin": "#8d5a3b",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#3a3356",
+   "bowtie": "#ff4f7b",
+   "pants": "#2b2545",
+   "beard": true
+  },
+  "kid": {
+   "skin": "#c98b5e",
+   "hair": "#ff4f7b",
+   "hairStyle": "ponytail",
+   "shirt": "#2fd6a3",
+   "outfit": "hoodie",
+   "pants": "#3a3356",
+   "hat": {
+    "type": "beanie",
+    "color": "#ffd23f"
+   }
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "startup",
+    "sign": "KODAK LAB"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "steve",
+     "x": -2.8,
+     "pose": "present",
+     "prop": "sign:FILMLESS!",
+     "enter": -1,
+     "move": [
+      [
+       "kodak",
+       -0.6
+      ]
+     ],
+     "then": [
+      "cheer",
+      "digital"
+     ]
+    }
+   ],
+   "card": {
+    "big": "1975",
+    "sub": "THE FIRST DIGITAL CAMERA",
+    "at": "digital",
+    "color": "lemon"
+   },
+   "say": "In nineteen seventy-five, Kodak invented the digital camera. Then it hid it."
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "startup",
+    "sign": "KODAK LAB"
+   },
+   "shot": "mid",
+   "level": 1,
+   "cuts": [
+    [
+     "twenty-three",
+     "close:steve"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "steve",
+     "x": 0,
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "count",
+      "twenty-three",
+      "nervous",
+      "shown"
+     ]
+    }
+   ],
+   "card": {
+    "big": "8 POUNDS",
+    "sub": "23 SECONDS PER PHOTO",
+    "at": "eight",
+    "color": "mint"
+   },
+   "say": "Engineer Steve Sasson's camera weighed eight pounds and needed twenty-three seconds per photo. Pictures were shown on a TV."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "KODAK"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "cute",
+     "close:boss"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "steve",
+     "x": -1.3,
+     "pose": "pitch",
+     "prop": "sign:NO FILM!",
+     "then": [
+      "shock",
+      "tell"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 0.6,
+     "pose": "think",
+     "prop": "coffee",
+     "then": [
+      "laugh",
+      "cute"
+     ]
+    },
+    {
+     "id": "vp",
+     "x": 1.8,
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "tell"
+     ]
+    }
+   ],
+   "card": {
+    "big": "\"THAT'S CUTE\"",
+    "sub": "DON'T TELL ANYONE",
+    "at": "cute",
+    "color": "berry"
+   },
+   "say": "According to Sasson, management said: that's cute, but don't tell anyone about it."
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "store",
+    "sign": "FILM",
+    "poster": "BUY FILM"
+   },
+   "shot": "wide",
+   "level": 2,
+   "cast": [
+    {
+     "id": "boss",
+     "x": -0.8,
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "dance",
+      "film"
+     ]
+    },
+    {
+     "id": "vp",
+     "x": 1.2,
+     "pose": "cheer",
+     "prop": "cheque:FILM $$$"
+    }
+   ],
+   "say": "Kodak's business was film. So the film kept rolling."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "street",
+    "sign": "PHOTO SHOP",
+    "window": "CLOSED"
+   },
+   "shot": "wide",
+   "level": 3,
+   "fx": "shake",
+   "cuts": [
+    [
+     "bankruptcy",
+     "close:boss"
+    ],
+    [
+     "everyone",
+     "wide"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "x": 1.2,
+     "pose": "phone",
+     "prop": "phone",
+     "enter": 1,
+     "then": [
+      "laugh",
+      "digital"
+     ]
+    },
+    {
+     "id": "boss",
+     "x": -0.8,
+     "pose": "nervous",
+     "then": [
+      "fall",
+      "bankruptcy"
+     ]
+    }
+   ],
+   "card": {
+    "big": "BANKRUPT",
+    "sub": "JANUARY 2012",
+    "at": "bankruptcy",
+    "color": "berry"
+   },
+   "say": "In January twenty twelve, Kodak filed for bankruptcy. Everyone was taking digital photos."
+  },
+  {
+   "part": "outro",
+   "set": {
+    "type": "street",
+    "sign": "PHOTO SHOP",
+    "window": "CLOSED"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "steve",
+     "x": -1.4,
+     "pose": "wave",
+     "enter": -1
+    },
+    {
+     "id": "boss",
+     "x": 0.2,
+     "pose": "facepalm"
+    },
+    {
+     "id": "kid",
+     "x": 1.5,
+     "pose": "wave",
+     "prop": "phone"
+    }
+   ],
+   "say": "Follow, tomorrow there's another true story."
+  }
+ ]
+}

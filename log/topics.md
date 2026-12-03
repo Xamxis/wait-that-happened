@@ -5,3 +5,4 @@
 - 2026-12-02: (long) Sony turned down almost every Marvel hero for ~$25M in 1998, took only Spider-Man ($7–10M); Marvel bankruptcy 1996, Merrill Lynch $525M 2005, Iron Man $585M, Disney $4B 2009, Endgame $2.79B
 - 2026-12-02: Excite turns down buying Google (1999, $1M then $750K, Page wanted Excite search replaced; Excite.com sold ~$10M 2001, Google IPO $85 2004, Alphabet $4T 2026)
 - 2026-12-02: (teaser) Sony/Marvel teaser for the long video
+- 2026-12-03: Kodak invents the digital camera and hides it (1975, Sasson, 8 lb, 23 s/photo, 0.01 MP, "that's cute – don't tell anyone", bankruptcy Jan 2012)
