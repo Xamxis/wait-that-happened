@@ -83,6 +83,8 @@ sf.write(f'{WORK}/mix.wav', mix / max(1, np.abs(mix).max() * 1.05), SR)
 LONG = json.load(open(f'{WORK}/story.json')).get('format') == 'landscape'
 # long videos are re-encoded so the file stays well below GitHub's 100 MB limit (raw URL hand-off)
 VCODEC = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-maxrate', '1000k', '-bufsize', '2000k', '-pix_fmt', 'yuv420p'] if LONG else ['-c:v', 'copy']
+if not LONG and story.get('style') == 'cine':   # detailed 3D frames: cap the bitrate so a Short stays well under 100 MB
+    VCODEC = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '8000k', '-bufsize', '16000k', '-pix_fmt', 'yuv420p']
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{WORK}/video.mp4', '-i', f'{WORK}/mix.wav',
                 '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', *VCODEC, '-c:a', 'aac', '-b:a', '160k' if LONG else '192k', '-ar', '48000',
                 '-shortest', '-movflags', '+faststart', f'{WORK}/final.mp4'], check=True)

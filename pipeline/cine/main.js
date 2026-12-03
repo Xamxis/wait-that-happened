@@ -86,7 +86,7 @@ function makePost() {
       c += (texture2D(tCol, vUv + dir * 1.385).rgb + texture2D(tCol, vUv - dir * 1.385).rgb) * .316; c += (texture2D(tCol, vUv + dir * 3.23).rgb + texture2D(tCol, vUv - dir * 3.23).rgb) * .07; gl_FragColor = vec4(c, 1.); }` });
   P.finalMat = new THREE.ShaderMaterial({ vertexShader: FS_VERT,
     uniforms: { tCol: { value: null }, tB1: { value: null }, tB2: { value: null }, exposure: { value: 1 }, bloom: { value: .35 }, sat: { value: 1.12 }, contrast: { value: 1.06 },
-      shadowTint: { value: new THREE.Color('#2a4a6a') }, highTint: { value: new THREE.Color('#ffd9a0') }, split: { value: .12 }, vig: { value: .32 }, grain: { value: .035 }, frame: { value: 0 },
+      shadowTint: { value: new THREE.Color('#2a4a6a') }, highTint: { value: new THREE.Color('#ffd9a0') }, split: { value: .12 }, vig: { value: .32 }, grain: { value: .018 }, frame: { value: 0 },
       whip: { value: 0 }, whipDir: { value: 1 }, fade: { value: 0 }, ca: { value: .0016 }, res: { value: new THREE.Vector2(W, H) } },
     fragmentShader: `uniform sampler2D tCol, tB1, tB2; uniform float exposure, bloom, sat, contrast, split, vig, grain, frame, whip, whipDir, fade, ca; uniform vec3 shadowTint, highTint; uniform vec2 res; varying vec2 vUv;
       vec3 aces(vec3 x){ return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), 0., 1.); }
@@ -190,9 +190,14 @@ function subjectPoint(bi, on, t) {
   if (on && L.marks && L.marks[on]) { const m = L.marks[on]; return V(O.x + m[0], O.y + (m[2] || 0), O.z + m[1]); }
   if (on && vehicles[on]) { const p = vehPos(bi, vehicles[on].spec, t); return V(p.x, 0, p.z); }
   const ids = on ? [].concat(on) : (B(bi).cast || []).map(c => c.id);
-  const pts = ids.map(id => (B(bi).cast || []).find(c => c.id === id)).filter(Boolean).map(c => castPos(bi, c, t).p);
+  const cms = ids.map(id => (B(bi).cast || []).find(c => c.id === id)).filter(Boolean);
+  const pts = cms.map(c => cms.length > 1 && !c.ride ? homePos(bi, c) : castPos(bi, c, t).p);   // groups are framed on where people end up
   if (!pts.length) { const c = L.center || [0, 0]; return V(O.x + c[0], O.y, O.z + c[1]); }
   const s = V(0, 0, 0); pts.forEach(p => s.add(p)); return s.divideScalar(pts.length);
+}
+function homePos(bi, cm) {
+  const O = locOf(bi).group.position, at = Array.isArray(cm.at) ? cm.at : [cm.at ?? cm.x ?? 0, cm.z ?? 0], m = cm.move && cm.move.length ? cm.move[cm.move.length - 1][1] : at;
+  return V(O.x + m[0], O.y + (cm.y || 0), O.z + m[1]);
 }
 function camState(bi, spec, t, t0, t1) {
   const L = locOf(bi), S = SHOTS[spec.shot || 'mid'] || SHOTS.mid;
@@ -202,8 +207,8 @@ function camState(bi, spec, t, t0, t1) {
   const subj = subjectPoint(bi, spec.on, t);
   if (spec.dist == null && spec.on && !(Array.isArray(spec.on) && typeof spec.on[0] === 'number')) {   // widen until every named subject fits
     const ids = [].concat(spec.on).filter(id => (B(bi).cast || []).some(c => c.id === id));
-    if (ids.length > 1) { let spread = 0; for (const id of ids) spread = Math.max(spread, castPos(bi, B(bi).cast.find(c => c.id === id), t).p.distanceTo(subj));
-      const aspect = LAND ? 16 / 9 : 9 / 16, halfW = Math.tan(fov * Math.PI / 360) * aspect; dist = Math.max(dist, (spread + .75) / halfW); }
+    if (ids.length > 1) { let spread = 0; for (const id of ids) spread = Math.max(spread, homePos(bi, B(bi).cast.find(c => c.id === id)).distanceTo(subj));
+      const aspect = LAND ? 16 / 9 : 9 / 16, halfW = Math.tan(fov * Math.PI / 360) * aspect; dist = Math.min(spec.maxDist ?? 11, Math.max(dist, (spread + .75) / halfW)); }
   }
   const mv = spec.move || 'in';
   if (mv === 'in') dist *= 1.18 - .3 * k * amt; if (mv === 'out') dist *= .88 + .3 * k * amt;

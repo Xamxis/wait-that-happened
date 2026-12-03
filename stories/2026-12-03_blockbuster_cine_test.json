@@ -427,13 +427,11 @@
     "sign": "BLOCKBUSTER"
    },
    "cam": {
-    "shot": "ots",
+    "shot": "mid",
     "on": "boss",
-    "yaw": 62,
-    "dist": 8.6,
-    "focus": "boss",
+    "yaw": 8,
     "move": "in",
-    "amt": 0.5
+    "focus": "boss"
    },
    "cams": [
     [
@@ -442,7 +440,7 @@
       "shot": "close",
       "on": "boss",
       "move": "in",
-      "yaw": 20
+      "yaw": 5
      }
     ],
     [
@@ -455,7 +453,7 @@
        "marc"
       ],
       "move": "orbitL",
-      "yaw": 30
+      "yaw": -20
      }
     ]
    ],
@@ -463,8 +461,8 @@
     {
      "id": "reed",
      "at": [
-      0.8,
-      -1.2
+      -3.0,
+      -0.9
      ],
      "pose": "pitch",
      "then": [
@@ -476,8 +474,8 @@
     {
      "id": "marc",
      "at": [
-      2.1,
-      -1.6
+      -1.7,
+      -1.0
      ],
      "pose": "hips",
      "then": [
