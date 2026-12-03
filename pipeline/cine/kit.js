@@ -191,7 +191,7 @@ export function tv(p, x, z, o = {}) { const g = new THREE.Group(); box(g, 1.7, .
 export function rug(p, x, z, w, d, col = '#a8443a') { box(p, w, .015, d, M(col, { tex: ['carpet', col, 51], rep: [w, d] }), x, 0, z, { cast: false }); }
 export function shelfUnit(p, x, z, o = {}) {   // shelf with colorful boxes (video cases / books / products)
   const g = new THREE.Group(), w = o.w || 2.2, h = o.h || 2.1, r = rnd(o.seed || 5), wood = M(o.col || '#5a3f8a', { rough: .6 });
-  box(g, w, h, .45, wood, 0, 0, 0); box(g, w - .1, h - .15, .4, M(shade(o.col || '#5a3f8a', -.12), { rough: .7 }), 0, .08, .04);
+  box(g, w, h, .05, M(shade(o.col || '#5a3f8a', -.12), { rough: .7 }), 0, 0, -.2); for (const sx of [-1, 1]) box(g, .05, h, .45, wood, sx * (w / 2 - .025), 0, 0); box(g, w, .06, .45, wood, 0, h - .06, 0); box(g, w, .1, .45, wood, 0, 0, 0);
   const cols = o.items || ['#ff4f7b', '#2fd6a3', '#ffd23f', '#ff8a3d', '#7fd3ff', '#b48cff', '#f5f0e6', '#d94040'];
   const rows = Math.floor((h - .2) / .45);
   for (let j = 0; j < rows; j++) { box(g, w - .1, .03, .42, wood, 0, .1 + j * .45, .03); let px = -w / 2 + .1;

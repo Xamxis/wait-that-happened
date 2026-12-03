@@ -5,6 +5,10 @@
 import * as THREE from 'three';
 import { Toon, PAL, INK, POSES } from './toon.js';
 import { LOCS } from './locs.js';
+import { OBJ } from './objects.js';
+import { LOCS2 } from './locs2.js';
+import { PEOPLE } from './people.js';
+const ALLLOCS = { ...LOCS, ...LOCS2 };
 import { cloudTexture } from './tex.js';
 
 let W = 1080, H = 1920, LAND = false; const FPS = 30;
@@ -392,7 +396,9 @@ async function init() {
   DATA.story.beats.forEach(b => {
     const spec = typeof b.loc === 'string' ? { type: b.loc } : b.loc; const key = JSON.stringify(spec); b.locKey = key;
     if (locs[key]) return;
-    const L = LOCS[spec.type](spec, DATA.story); L.group.position.set(n++ * 1000, 0, 0); scene.add(L.group);
+    if (!ALLLOCS[spec.type]) throw new Error('unknown loc ' + spec.type);
+    const L = ALLLOCS[spec.type](spec, DATA.story); L.group.position.set(n++ * 1000, 0, 0); scene.add(L.group);
+    (spec.props || []).forEach(pr => { const f = OBJ[pr.type]; if (!f) throw new Error('unknown prop ' + pr.type); const at = pr.at || [0, 0]; const g = f(L.group, at[0], at[1], pr); if (g && pr.y != null) g.position.y = pr.y; if (pr.mark && g) L.marks[pr.mark] = [at[0], at[1]]; });
     L.light.dir = V(...(L.light.dirArr || [.5, .8, .35]));
     const sky = makeSky({ ...L.sky, sunDir: L.light.dir }); sky.position.copy(L.group.position); L.group.add(sky); sky.position.set(0, 0, 0);
     // environment map from this location's sky
@@ -403,7 +409,7 @@ async function init() {
     locs[key] = L;
   });
   scene.environmentIntensity = 1;
-  for (const [id, look] of Object.entries(DATA.story.cast)) { const c = new Toon(id, look); chars[id] = c; scene.add(c.mesh); scene.add(c.shadow); scene.add(c.caster); }
+  for (const [id, look0] of Object.entries(DATA.story.cast)) { if (look0.preset && !PEOPLE[look0.preset]) throw new Error('unknown preset ' + look0.preset); const look = look0.preset ? { ...PEOPLE[look0.preset].look, ...look0 } : look0; const c = new Toon(id, look); chars[id] = c; scene.add(c.mesh); scene.add(c.shadow); scene.add(c.caster); }
   // vehicles declared in beats
   const { VEH } = await import('./locs.js');
   DATA.story.beats.forEach(b => (b.vehicles || []).forEach(v => { if (!vehicles[v.id]) { const obj = VEH(v); scene.add(obj); vehicles[v.id] = { obj, spec: v }; } }));

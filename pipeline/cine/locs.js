@@ -212,3 +212,6 @@ export function VEH(v) {
   if (v.type === 'van') K.van(g, 0, 0, v); else if (v.type === 'bus') K.bus(g, 0, 0, v); else if (v.type === 'plane') K.plane3d(g, 0, v.y || 0, 0, v); else K.car(g, 0, 0, v);
   g.userData.wheels = g.children[0]?.userData?.wheels || []; return g;
 }
+
+// shared pieces for locs2.js (more locations)
+export { DAY, GOLDEN, NIGHT, SKY_DAY, SKY_GOLD, SKY_NIGHT, GRADE_DAY, GRADE_GOLD, GRADE_NIGHT, preset, ground, streetBase, backdropHills };

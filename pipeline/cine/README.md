@@ -19,7 +19,16 @@ Render time: ~1.2 s per frame on 4 cores → render in 3 parallel parts (`render
 ```
 - **loc types** (`locs.js`): `town` (main street; `sign`, `window`, `night`, `closed`, `light` red|amber|green, `golden`), `videostore` (`sign`, `poster`, `poster2`),
   `startup` (`sign`, `board`), `boardroom` (glass tower top floor, golden hour; `sign`, `screen`), `hq` (glass tower plaza; `sign`), `living` (`screen`, `night`), `skyflight`.
+- **more loc types** (`locs2.js`, all take `night`/`golden` where it makes sense, most take `sign`):
+  `airport` (gate + jet; `dest`, `planeCol`, `tail`), `stadium` (`score`), `newsroom` (TV studio; `screen`, `screenBg`), `lab` (`board`, `robot`), `factory` (`col`, `text`),
+  `school` (classroom; `board`), `diner`, `park`, `beach`, `harbour` (`shipCol`), `station` (train platform; `trainCol`), `desert`, `snowvillage`, `castle` (`flag`),
+  `museum` (`paintings`), `concert` (night stage; `screen`), `supermarket`, `garage` (garage workshop; `carCol`), `launchpad` (rocket; `rocketCol`), `courtroom`, `lot` (empty plaza).
+- **props in a location**: `"loc": {"type": "park", "props": [{"type": "rocket", "at": [6, -8], "ry": 0.5, "s": 1.5, "mark": "rocket"}]}` – any object from `objects.js`
+  (`OBJECT_NAMES`: food, home, office/tech, sports, vehicles, nature, town, industry, science/history, music/party/money, beach/camping …). `mark` makes it usable as `cam.on`.
   Marks per location (`door`, `curb`, `counter`, `desk`, `entrance`, `fountain`, `sofa` …) can be used as `cam.on`.
+- **ready-made characters** (`people.js`, 100 presets, 2 per role: ceo, investor, banker, lawyer, judge, police, detective, firefighter, doctor, nurse, scientist, inventor, teacher, student, chef, waiter, farmer, builder, mechanic, pilot, flightcrew, astronaut, captain, soccer, basketball, coach, referee, reporter, cameraman, host, rockstar, popstar, dj, artist, gamer, founder, coder, clerk, delivery, mail, king, queen, wizard, cowboy, explorer, guard, tourist, grandpa, grandma, conductor → ids `ceo1`, `ceo2`, …):
+  `"cast": {"boss": {"preset": "ceo1"}}`; extra fields override the preset. Outfits: dress skirt labcoat trench robe jersey apron uniform hoodie overalls stripes spacesuit, `cape`;
+  hats: cap top chef beanie cowboy hardhat crown beret party headset helmet police pilot captain straw grad wizard bubble bow bandana.
 - **cast**: `at: [x, z]` (meters; characters stand around z = 0, camera yaw 0 looks from +z), `enter: [x, z]` (walks in from there, `enterAt` word, `run`),
   `move: [[word, [x, z]], …]`, `pose`, `then: [pose, word, …]`, `emo` (face override), `prop`, `face` ±1, `y` (stand on something), `ride: <vehicle id>` (legs hidden), `legs: false`.
 - **poses**: idle talk point laugh smug shock sad cheer think facepalm nervous pitch phone write count type present wave angry slam fall dance cry sleep
