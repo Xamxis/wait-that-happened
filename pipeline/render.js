@@ -37,8 +37,10 @@ const srv = http.createServer((q, r) => {
   } else {
     // optional chunking for parallel renders: --part i/n  (writes video_part<i>.mp4)
     const pa = process.argv.indexOf('--part'), [pi_, pn] = pa > 0 ? process.argv[pa + 1].split('/').map(Number) : [0, 1];
-    const N = Math.ceil(dur * FPS), per = Math.ceil(N / pn), f0 = pi_ * per, n = Math.min(N, f0 + per);
-    const outf = path.join(WORK, pn > 1 ? `video_part${pi_}.mp4` : 'video.mp4');
+    const N = Math.ceil(dur * FPS), per = Math.ceil(N / pn); let f0 = pi_ * per, n = Math.min(N, f0 + per);
+    // --frames a-b: re-render only frames [a, b) into video_frames.mp4 (to patch one scene without a full render)
+    const fa = process.argv.indexOf('--frames'); if (fa > 0) { [f0, n] = process.argv[fa + 1].split('-').map(Number); n = Math.min(N, n); }
+    const outf = path.join(WORK, process.argv.includes('--frames') ? 'video_frames.mp4' : pn > 1 ? `video_part${pi_}.mp4` : 'video.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(FPS), outf], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
