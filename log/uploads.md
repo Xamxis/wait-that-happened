@@ -4,3 +4,4 @@
 - 2026-12-02 [1]: (long) Sony Could Have Bought Almost Every Marvel Hero for $25 Million → https://www.youtube.com/watch?v=T1MYg1DIblk
 - 2026-12-02 [2]: Google Was for Sale for $750,000. Excite Said No #shorts → https://www.youtube.com/watch?v=S4tkwOHSRSs
 - 2026-12-02 [teaser]: Sony Said No to Almost Every Marvel Hero for $25M #shorts → https://www.youtube.com/watch?v=AUmchPOfbBM
+- 2026-12-03 [1]: Kodak Invented the Digital Camera… Then Hid It #shorts → https://www.youtube.com/watch?v=JoXDEEkMYgw
