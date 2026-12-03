@@ -1,0 +1,394 @@
+{
+ "slug": "brady_draft",
+ "highlight": [
+  "brady",
+  "skinny",
+  "slow",
+  "poor",
+  "seven",
+  "six",
+  "super"
+ ],
+ "caps": [
+  [
+   "one hundred ninety-eight times",
+   "198 TIMES"
+  ],
+  [
+   "two thousand",
+   "2000"
+  ],
+  [
+   "five point two four seconds",
+   "5.24 SECONDS"
+  ],
+  [
+   "Six other quarterbacks",
+   "6 OTHER QUARTERBACKS"
+  ],
+  [
+   "one hundred ninety-nine",
+   "#199"
+  ],
+  [
+   "seven Super Bowls",
+   "7 SUPER BOWLS"
+  ],
+  [
+   "five Super Bowl MVPs",
+   "5 SUPER BOWL MVPs"
+  ]
+ ],
+ "cast": {
+  "tom": {
+   "skin": "#f2c9a8",
+   "hair": "#6b4a2b",
+   "hairStyle": "spiky",
+   "shirt": "#6b4de6",
+   "outfit": "jersey",
+   "number": "12",
+   "stripe": "#ffd23f",
+   "pants": "#3a3356",
+   "build": "slim"
+  },
+  "scout": {
+   "skin": "#a8683f",
+   "hair": "#2b1d14",
+   "hairStyle": "bald",
+   "shirt": "#fff4e0",
+   "vest": "#2fd6a3",
+   "pants": "#2b2545",
+   "glasses": true,
+   "mustache": true,
+   "build": "round",
+   "hat": {
+    "type": "cap",
+    "color": "#ff4f7b"
+   }
+  },
+  "gm": {
+   "skin": "#e8b48f",
+   "hair": "#d9d9d9",
+   "hairStyle": "slick",
+   "shirt": "#fff4e0",
+   "jacket": "#ff8a3d",
+   "tie": "#3a3356",
+   "pants": "#2b2545",
+   "beard": true
+  },
+  "coach": {
+   "skin": "#5e3b25",
+   "hair": "#1d1433",
+   "hairStyle": "afro",
+   "shirt": "#3a3356",
+   "outfit": "hoodie",
+   "pants": "#3a3356",
+   "hat": {
+    "type": "headset",
+    "color": "#ffd23f"
+   }
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "set": {
+    "type": "street",
+    "sign": "DRAFT DAY"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "tom",
+     "x": -2.6,
+     "pose": "nervous",
+     "enter": -1,
+     "move": [
+      [
+       "skipped",
+       -0.4
+      ]
+     ],
+     "then": [
+      "sad",
+      "times"
+     ]
+    }
+   ],
+   "card": {
+    "big": "198 TIMES",
+    "sub": "SKIPPED",
+    "at": "times",
+    "color": "berry"
+   },
+   "say": "NFL teams skipped this skinny quarterback one hundred ninety-eight times."
+  },
+  {
+   "part": "setup",
+   "set": {
+    "type": "street",
+    "sign": "COMBINE"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "slow",
+     "close:tom"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "tom",
+     "x": -2.4,
+     "pose": "cheer",
+     "enter": -1,
+     "move": [
+      [
+       "forty",
+       1.2
+      ]
+     ],
+     "then": [
+      "nervous",
+      "slow"
+     ]
+    },
+    {
+     "id": "scout",
+     "x": 1.9,
+     "pose": "count",
+     "prop": "tablet",
+     "face": -1,
+     "then": [
+      "shock",
+      "Slow",
+      "facepalm",
+      "Very"
+     ]
+    }
+   ],
+   "card": {
+    "big": "5.24 SEC",
+    "sub": "40-YARD DASH",
+    "at": "five",
+    "color": "lemon"
+   },
+   "say": "It's the two thousand draft. Michigan's Tom Brady runs the forty-yard dash in five point two four seconds. Slow. Very slow."
+  },
+  {
+   "part": "mock",
+   "set": {
+    "type": "boardroom",
+    "sign": "SCOUTING"
+   },
+   "shot": "wide",
+   "cuts": [
+    [
+     "Skinny",
+     "close:scout"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "scout",
+     "x": -0.9,
+     "pose": "write",
+     "prop": "paper",
+     "then": [
+      "laugh",
+      "Poor",
+      "smug",
+      "arm"
+     ]
+    },
+    {
+     "id": "gm",
+     "x": 1.2,
+     "pose": "think",
+     "prop": "coffee",
+     "then": [
+      "laugh",
+      "Skinny"
+     ]
+    }
+   ],
+   "card": {
+    "big": "POOR BUILD",
+    "sub": "SKINNY. WEAK ARM.",
+    "at": "Poor",
+    "color": "berry"
+   },
+   "say": "His scouting report? Poor build. Skinny. Lacks a really strong arm."
+  },
+  {
+   "part": "esc1",
+   "set": {
+    "type": "living",
+    "screen": "DRAFT LIVE"
+   },
+   "shot": "mid",
+   "level": 1,
+   "cast": [
+    {
+     "id": "tom",
+     "x": 0,
+     "pose": "phone",
+     "prop": "phone",
+     "then": [
+      "sad",
+      "ahead",
+      "cry",
+      "him"
+     ]
+    }
+   ],
+   "card": {
+    "big": "6 QBs",
+    "sub": "PICKED AHEAD OF HIM",
+    "at": "ahead",
+    "color": "tangerine"
+   },
+   "say": "Six other quarterbacks get picked ahead of him."
+  },
+  {
+   "part": "esc2",
+   "set": {
+    "type": "boardroom",
+    "sign": "NEW ENGLAND"
+   },
+   "shot": "wide",
+   "level": 2,
+   "cuts": [
+    [
+     "ninety-nine",
+     "close:coach"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "coach",
+     "x": 0.9,
+     "pose": "phone",
+     "prop": "phone",
+     "enter": 1,
+     "then": [
+      "point",
+      "takes"
+     ]
+    },
+    {
+     "id": "gm",
+     "x": -1.2,
+     "pose": "think",
+     "prop": "contract",
+     "then": [
+      "write",
+      "ninety-nine"
+     ]
+    }
+   ],
+   "card": {
+    "big": "PICK #199",
+    "sub": "ROUND SIX",
+    "at": "ninety-nine",
+    "color": "mint"
+   },
+   "say": "Finally, in round six, New England takes him. Pick one hundred ninety-nine."
+  },
+  {
+   "part": "yousee",
+   "set": {
+    "type": "street",
+    "sign": "STADIUM"
+   },
+   "shot": "mid",
+   "cast": [
+    {
+     "id": "tom",
+     "x": -0.3,
+     "pose": "think",
+     "then": [
+      "smug",
+      "stubbornness"
+     ]
+    }
+   ],
+   "say": "You see, a stopwatch can time your legs. Not your stubbornness."
+  },
+  {
+   "part": "payoff",
+   "set": {
+    "type": "street",
+    "sign": "CHAMPIONS"
+   },
+   "shot": "wide",
+   "level": 3,
+   "fx": "shake",
+   "cuts": [
+    [
+     "MVPs",
+     "close:scout"
+    ]
+   ],
+   "cast": [
+    {
+     "id": "tom",
+     "x": -1.0,
+     "pose": "cheer",
+     "prop": "trophy",
+     "then": [
+      "dance",
+      "five"
+     ]
+    },
+    {
+     "id": "scout",
+     "x": 1.4,
+     "pose": "shock",
+     "prop": "paper",
+     "enter": 1,
+     "then": [
+      "fall",
+      "MVPs"
+     ]
+    }
+   ],
+   "card": {
+    "big": "7 RINGS",
+    "sub": "5 SUPER BOWL MVPs",
+    "at": "seven",
+    "color": "lemon"
+   },
+   "say": "Brady went on to win seven Super Bowls and five Super Bowl MVPs."
+  },
+  {
+   "part": "outro",
+   "set": {
+    "type": "street",
+    "sign": "CHAMPIONS"
+   },
+   "shot": "wide",
+   "cast": [
+    {
+     "id": "tom",
+     "x": -1.2,
+     "pose": "wave",
+     "prop": "trophy"
+    },
+    {
+     "id": "coach",
+     "x": 0.3,
+     "pose": "wave",
+     "enter": 1
+    },
+    {
+     "id": "scout",
+     "x": 1.6,
+     "pose": "facepalm"
+    }
+   ],
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "say": "Follow, tomorrow there's another true one."
+  }
+ ]
+}
