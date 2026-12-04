@@ -83,7 +83,7 @@ Decision Timon 2026-12-02: on Wed and Sun the 14:00 Short is replaced by a **~10
    - Same **Acting** rules (props, actions, costumes per role, movement) and an `outro` beat at the end ("Follow for more true stories like this.").
    - Landscape shots: `wide`/`mid` show whole bodies, `close:<id>` = waist up. Use x between -2.6 and 2.6. Use motion: `then` pose changes, `enter: ±1` (walk in from the side) and `move: [[word, x], …]` (walk to x at that word) – at least every few beats.
    - `thumb`: `{"top": "...", "big": "<the shocking number/fact>", "pill": "...", "stamp": "...", "tx": 780, "tw": 900, "cast": [{"id": "<mocker>", "pose": "laugh", "face": 1, "x": 190, "h": 560, "dy": 60}]}` → `WORK=<job> node pipeline/thumb.js` writes `thumb.jpg` (1280×720). Look at it: no text over faces.
-3. Render in 3 parallel parts (3D style: **≈3.5 h** for 10 min on 4 cores). Time plan for the 08:37 run: story + TTS + preview done by **~09:45**, start the long render, write the 3 teaser stories while it runs, render teasers 1+2 right after the long video (~15–20 min each), hand-off of long + t1 + t2 by 13:45, then teaser 3:
+3. Render in 3 parallel parts (3D style: **≈3.5 h** for 10 min on 4 cores). Time plan for the 05:37 run (Timon 2026-12-04): story + TTS + preview done by **~06:45**, start the long render, write the 3 teaser stories while it runs, render teasers 1+2 right after the long video (~15–20 min each), hand-off of long + t1 + t2 by 13:45, then teaser 3:
 ```sh
 J=/home/claude/jobs/<DATE>-1; cd /home/claude/wait-that-happened
 WORK=$J python3 pipeline/tts.py            # prints the duration – aim for 9:40–10:20
