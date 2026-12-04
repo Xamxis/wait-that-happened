@@ -1,0 +1,638 @@
+{
+ "style": "cine",
+ "slug": "harry_potter_day_job",
+ "length": "medium",
+ "highlight": [
+  "no",
+  "yes",
+  "day",
+  "job",
+  "never",
+  "money",
+  "tiny",
+  "five",
+  "hundred",
+  "wild",
+  "million",
+  "harry",
+  "potter"
+ ],
+ "caps": [
+  [
+   "nineteen nineties",
+   "1990s"
+  ],
+  [
+   "nineteen ninety-seven",
+   "1997"
+  ],
+  [
+   "five hundred million",
+   "500 MILLION"
+  ],
+  [
+   "five hundred copies",
+   "500 COPIES"
+  ]
+ ],
+ "cast": {
+  "jo": {
+   "skin": "#f3cfb0",
+   "hair": "#a5432a",
+   "hairStyle": "long",
+   "shirt": "#2fd6a3",
+   "jacket": "#6b4de6",
+   "pants": "#3a3356",
+   "lashes": true,
+   "earrings": "#ffd23f",
+   "scarf": "#ffd23f"
+  },
+  "barry": {
+   "skin": "#eab894",
+   "hair": "#c9c4cf",
+   "hairStyle": "curly",
+   "shirt": "#fff4e0",
+   "vest": "#ff8a3d",
+   "bowtie": "#6b4de6",
+   "pants": "#3a3356",
+   "glasses": true,
+   "build": "round"
+  },
+  "pub1": {
+   "preset": "ceo2"
+  },
+  "pub2": {
+   "preset": "banker1",
+   "tie": "#2fd6a3",
+   "hairStyle": "bald",
+   "hair": "#8a8a96",
+   "jacket": "#2f7a4a",
+   "mustache": true
+  },
+  "pub3": {
+   "preset": "lawyer2"
+  },
+  "printer": {
+   "preset": "builder1"
+  },
+  "fan1": {
+   "preset": "tourist1"
+  },
+  "fan2": {
+   "preset": "reporter2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "diner",
+    "sign": "CORNER CAFE"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "jo",
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "one",
+     {
+      "shot": "mid",
+      "on": "jo",
+      "move": "orbitR",
+      "yaw": -12
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jo",
+     "at": [
+      -2.2,
+      -2.4
+     ],
+     "pose": "write",
+     "then": [
+      "sad",
+      "no",
+      "surprised",
+      "one",
+      "wink",
+      "funny"
+     ]
+    }
+   ],
+   "card": {
+    "big": "REJECTED",
+    "sub": "BY A DOZEN PUBLISHERS",
+    "at": "dozen",
+    "until": "one",
+    "color": "berry"
+   },
+   "say": "A dozen publishers said no to this book. And the one who said yes gave some very funny advice."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "CORNER CAFE"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "jo",
+    "move": "truckL",
+    "yaw": -25
+   },
+   "cams": [
+    [
+     "boy",
+     {
+      "shot": "close",
+      "on": "jo",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jo",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "enter": [
+      -6,
+      -1.6
+     ],
+     "pose": "think",
+     "then": [
+      "present",
+      "boy",
+      "proud",
+      "Potter"
+     ],
+     "prop": "book:#6b4de6"
+    }
+   ],
+   "card": {
+    "big": "HARRY POTTER",
+    "sub": "A BOY WIZARD",
+    "at": "boy",
+    "color": "lemon"
+   },
+   "say": "In the nineteen nineties, a British writer named J.K. Rowling writes about a boy wizard: Harry Potter."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PUBLISHING"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pub1",
+     "pub2",
+     "pub3"
+    ],
+    "move": "push",
+    "yaw": -8,
+    "focus": "pub2"
+   },
+   "cast": [
+    {
+     "id": "pub1",
+     "at": [
+      -4.0,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "sign:NO!",
+     "then": [
+      "laugh",
+      "after"
+     ]
+    },
+    {
+     "id": "pub2",
+     "at": [
+      -1.8,
+      -0.4
+     ],
+     "pose": "cross",
+     "then": [
+      "present",
+      "publisher",
+      "smug",
+      "says"
+     ],
+     "prop": "sign:NOPE"
+    },
+    {
+     "id": "pub3",
+     "at": [
+      0.4,
+      -0.6
+     ],
+     "pose": "bored",
+     "then": [
+      "present",
+      "after",
+      "laugh",
+      "no"
+     ],
+     "prop": "sign:NO!"
+    }
+   ],
+   "say": "Publisher after publisher says no."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "BLOOMSBURY",
+    "board": [
+     "NEW BOOK:",
+     "HARRY POTTER"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "barry",
+     "jo"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "editor",
+     {
+      "shot": "close",
+      "on": "barry",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "never",
+     {
+      "shot": "mid",
+      "on": [
+       "barry",
+       "jo"
+      ],
+      "move": "orbitR",
+      "yaw": 5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "barry",
+     "at": [
+      -2.4,
+      -1.3
+     ],
+     "pose": "thumbs",
+     "then": [
+      "point",
+      "get",
+      "laugh",
+      "never"
+     ],
+     "prop": "contract"
+    },
+    {
+     "id": "jo",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "enter": [
+      6,
+      0.2
+     ],
+     "pose": "excited",
+     "then": [
+      "shock",
+      "get",
+      "confused",
+      "children's"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "\"GET A DAY JOB\"",
+    "sub": "HER EDITOR'S ADVICE",
+    "at": "get",
+    "color": "mint"
+   },
+   "say": "Then Bloomsbury says yes. But her editor, Barry Cunningham, tells her: get a day job. You'll never make money from children's books."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "factory",
+    "sign": "PRINTING"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "printer",
+     "jo"
+    ],
+    "move": "truckR",
+    "yaw": -20
+   },
+   "cams": [
+    [
+     "Just",
+     {
+      "shot": "close",
+      "on": "printer",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "printer",
+     "at": [
+      1.2,
+      0.2
+     ],
+     "pose": "present",
+     "prop": "book:#6b4de6",
+     "then": [
+      "shrug",
+      "tiny",
+      "count",
+      "Just"
+     ]
+    },
+    {
+     "id": "jo",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "hips",
+     "then": [
+      "nervous",
+      "tiny"
+     ]
+    }
+   ],
+   "card": {
+    "big": "500 COPIES",
+    "sub": "FIRST HARDBACK PRINTING",
+    "at": "five",
+    "color": "lemon"
+   },
+   "say": "In nineteen ninety-seven, the first hardback printing is tiny. Just five hundred copies."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "fx": "shake",
+   "loc": {
+    "type": "concert",
+    "screen": "HARRY POTTER"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "jo",
+     "fan1",
+     "fan2"
+    ],
+    "move": "push",
+    "yaw": 0
+   },
+   "cams": [
+    [
+     "Seven",
+     {
+      "shot": "mid",
+      "on": [
+       "fan1",
+       "fan2"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jo",
+     "at": [
+      0,
+      -4.6
+     ],
+     "y": 1.4,
+     "pose": "wave",
+     "then": [
+      "cheer",
+      "Seven"
+     ]
+    },
+    {
+     "id": "fan1",
+     "at": [
+      -1.6,
+      1.6
+     ],
+     "pose": "cheer",
+     "prop": "book:#ff4f7b",
+     "then": [
+      "excited",
+      "Seven",
+      "dance",
+      "Eight"
+     ]
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.6,
+      1.8
+     ],
+     "pose": "excited",
+     "prop": "book:#2fd6a3",
+     "then": [
+      "cheer",
+      "Seven",
+      "clap",
+      "Eight"
+     ]
+    }
+   ],
+   "card": {
+    "big": "7 BOOKS",
+    "sub": "+ 8 MOVIES",
+    "at": "Seven",
+    "color": "mint"
+   },
+   "say": "Then readers everywhere go wild. Seven books. Eight movies."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "town",
+    "sign": "BOOKSHOP",
+    "window": [
+     "HARRY",
+     "POTTER"
+    ],
+    "golden": true
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     0,
+     -1
+    ],
+    "move": "drop",
+    "h": 5,
+    "dist": 14,
+    "lookH": 2.6,
+    "yaw": -20
+   },
+   "cams": [
+    [
+     "So",
+     {
+      "shot": "wide",
+      "on": [
+       "barry",
+       "jo"
+      ],
+      "move": "in",
+      "yaw": -10,
+      "blend": 1.2
+     }
+    ],
+    [
+     "maybe",
+     {
+      "shot": "close",
+      "on": "barry",
+      "move": "push",
+      "yaw": -15
+     }
+    ]
+   ],
+   "vehicles": [
+    {
+     "id": "bus1",
+     "type": "bus",
+     "col": "#ffbf2e",
+     "from": [
+      60,
+      4.2
+     ],
+     "to": [
+      -60,
+      4.2
+     ],
+     "dur": 9,
+     "cruise": true
+    }
+   ],
+   "cast": [
+    {
+     "id": "jo",
+     "at": [
+      -1.4,
+      -1.4
+     ],
+     "pose": "cheer",
+     "prop": "book:#6b4de6",
+     "then": [
+      "proud",
+      "So"
+     ]
+    },
+    {
+     "id": "barry",
+     "at": [
+      1.4,
+      -1.2
+     ],
+     "enter": [
+      8,
+      0.5
+     ],
+     "pose": "shock",
+     "then": [
+      "embarrassed",
+      "maybe",
+      "facepalm",
+      "job"
+     ]
+    }
+   ],
+   "card": {
+    "big": "500 MILLION",
+    "sub": "BOOKS SOLD",
+    "at": "five",
+    "until": "So",
+    "color": "lemon"
+   },
+   "say": "Today, more than five hundred million Harry Potter books have been sold. So maybe she didn't need that day job."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "town",
+    "sign": "BOOKSHOP",
+    "window": [
+     "HARRY",
+     "POTTER"
+    ],
+    "golden": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "barry",
+     "jo"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "jo",
+     "at": [
+      -1.4,
+      -1.4
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "barry",
+     "at": [
+      1.4,
+      -1.2
+     ],
+     "pose": "facepalm",
+     "then": [
+      "wave",
+      "tomorrow"
+     ]
+    }
+   ],
+   "say": "Follow, tomorrow there's another true story."
+  }
+ ]
+}
