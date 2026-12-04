@@ -6,3 +6,4 @@
 - 2026-12-02 [teaser]: Sony Said No to Almost Every Marvel Hero for $25M #shorts → https://www.youtube.com/watch?v=AUmchPOfbBM
 - 2026-12-03 [1]: Kodak Invented the Digital Camera… Then Hid It #shorts → https://www.youtube.com/watch?v=JoXDEEkMYgw
 - 2026-12-03 [2]: Tom Brady Was Picked 199th. Scouts Said "Poor Build" #shorts → https://www.youtube.com/watch?v=mMt2BMR-Zgs
+- 2026-12-04 [1]: Harry Potter's Editor Told Rowling: Get a Day Job #shorts → https://www.youtube.com/watch?v=VVuY1UWzSlI
