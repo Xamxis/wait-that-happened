@@ -1,0 +1,910 @@
+{
+ "style": "cine",
+ "slug": "star_wars_empty_box",
+ "length": "long",
+ "highlight": [
+  "empty",
+  "box",
+  "year",
+  "no",
+  "mego",
+  "kenner",
+  "forty",
+  "million",
+  "thousands",
+  "toys",
+  "nothing"
+ ],
+ "caps": [
+  [
+   "nineteen seventy-seven",
+   "1977"
+  ],
+  [
+   "nineteen seventy-eight",
+   "1978"
+  ],
+  [
+   "forty million",
+   "40 MILLION"
+  ],
+  [
+   "R2-D2",
+   "R2-D2"
+  ]
+ ],
+ "cast": {
+  "fan": {
+   "preset": "student1",
+   "shirt": "#ff4f7b",
+   "outfit": "hoodie",
+   "hat": {
+    "type": "beanie",
+    "color": "#ffd23f"
+   },
+   "scarf": "#2fd6a3"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#6b4de6",
+   "tie": "#ffd23f",
+   "hairStyle": "swoop",
+   "hair": "#4a3226"
+  },
+  "designer": {
+   "preset": "inventor1",
+   "glasses": true
+  },
+  "mego": {
+   "preset": "investor1",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "mustache": true,
+   "build": "round"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "vest": "#ff8a3d"
+  },
+  "mail": {
+   "preset": "mail1"
+  },
+  "lucas": {
+   "preset": "artist1",
+   "beard": true,
+   "glasses": true,
+   "hairStyle": "swoop",
+   "hair": "#2b1d14",
+   "shirt": "#2fd6a3"
+  },
+  "studio": {
+   "preset": "banker2",
+   "jacket": "#2b2545"
+  },
+  "collector": {
+   "preset": "grandpa1",
+   "glasses": true
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       1.3,
+       -3.3
+      ]
+     },
+     {
+      "type": "fireplace",
+      "at": [
+       -5.5,
+       -5.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "fan",
+    "move": "in",
+    "yaw": 30
+   },
+   "cams": [
+    [
+     "empty",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "orbitR",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.4,
+      -3.6
+     ],
+     "pose": "excited",
+     "prop": "envelope",
+     "then": [
+      "present",
+      "strange",
+      "cheer",
+      "empty"
+     ]
+    }
+   ],
+   "card": {
+    "big": "AN EMPTY BOX",
+    "sub": "THE HOTTEST GIFT OF 1977",
+    "at": "empty",
+    "color": "berry"
+   },
+   "say": "For Christmas nineteen seventy-seven, kids begged for a strange present. An empty box."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "CINEMA",
+    "window": [
+     "STAR",
+     "WARS"
+    ],
+    "golden": true
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     0,
+     -1
+    ],
+    "move": "drop",
+    "h": 5,
+    "dist": 14,
+    "lookH": 2.6,
+    "yaw": -30
+   },
+   "cams": [
+    [
+     "everybody",
+     {
+      "shot": "wide",
+      "on": [
+       "fan",
+       "collector"
+      ],
+      "move": "in",
+      "yaw": -10,
+      "blend": 1.3
+     }
+    ]
+   ],
+   "vehicles": [
+    {
+     "id": "car1",
+     "type": "car",
+     "col": "#ff8a3d",
+     "from": [
+      -45,
+      7.4
+     ],
+     "to": [
+      45,
+      7.4
+     ],
+     "dur": 7,
+     "cruise": true
+    }
+   ],
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.3,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      0.3
+     ],
+     "pose": "run",
+     "then": [
+      "cheer",
+      "everybody"
+     ],
+     "prop": "popcorn"
+    },
+    {
+     "id": "collector",
+     "at": [
+      1.3,
+      -2.6
+     ],
+     "enter": [
+      7,
+      0.4
+     ],
+     "pose": "idle",
+     "then": [
+      "excited",
+      "toys"
+     ]
+    }
+   ],
+   "card": {
+    "big": "STAR WARS",
+    "sub": "THE BIG HIT OF 1977",
+    "at": "Star",
+    "color": "lemon"
+   },
+   "say": "That summer, Star Wars was the biggest hit at the movies, and everybody wanted the toys."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "KENNER TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "boss",
+    "move": "in",
+    "yaw": 15
+   },
+   "cams": [
+    [
+     "problem",
+     {
+      "shot": "wide",
+      "on": [
+       "boss",
+       "designer"
+      ],
+      "move": "orbitL",
+      "yaw": 5
+     }
+    ],
+    [
+     "year",
+     {
+      "shot": "close",
+      "on": "designer",
+      "move": "push",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.6,
+      -1.0
+     ],
+     "pose": "proud",
+     "then": [
+      "thumbs",
+      "allowed",
+      "nervous",
+      "problem"
+     ]
+    },
+    {
+     "id": "designer",
+     "at": [
+      1.2,
+      -0.8
+     ],
+     "enter": [
+      6,
+      0.3
+     ],
+     "enterAt": "problem",
+     "pose": "count",
+     "face": -1,
+     "then": [
+      "shrug",
+      "year"
+     ]
+    }
+   ],
+   "card": {
+    "big": "1 YEAR",
+    "sub": "TO MAKE ONE TOY FIGURE",
+    "at": "year",
+    "color": "berry"
+   },
+   "say": "The toy company Kenner was allowed to make them. One problem: action figures take about a year to make."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MEGO TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "mego",
+    "move": "in",
+    "yaw": 20
+   },
+   "cams": [
+    [
+     "said",
+     {
+      "shot": "close",
+      "on": "mego",
+      "move": "push",
+      "yaw": -20
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "mego",
+     "at": [
+      -5.4,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "smug",
+      "biggest",
+      "laugh",
+      "said"
+     ],
+     "prop": "sign:NO THANKS"
+    }
+   ],
+   "card": {
+    "big": "NO THANKS",
+    "sub": "MEGO SAID NO TO STAR WARS",
+    "at": "said",
+    "color": "berry"
+   },
+   "say": "And Mego, the biggest action figure company back then, had already said no to Star Wars."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": [
+     "KENNER",
+     "IDEAS"
+    ],
+    "board": [
+     "NO TOYS YET?",
+     "SELL A BOX!"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "designer"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "stickers",
+     {
+      "shot": "close",
+      "on": "designer",
+      "move": "orbitR",
+      "yaw": -10
+     }
+    ],
+    [
+     "exist",
+     {
+      "shot": "mid",
+      "on": "boss",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.8,
+      -1.2
+     ],
+     "pose": "think",
+     "then": [
+      "pitch",
+      "sold",
+      "wink",
+      "exist"
+     ]
+    },
+    {
+     "id": "designer",
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "envelope",
+     "face": -1,
+     "then": [
+      "excited",
+      "stand",
+      "shrug",
+      "exist"
+     ]
+    }
+   ],
+   "card": {
+    "big": "STICKERS + CARD",
+    "sub": "+ A STAND FOR NO TOYS",
+    "at": "stickers",
+    "color": "mint"
+   },
+   "say": "So Kenner sold this: an envelope with stickers, a club card, and a stand for figures that didn't exist yet."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "fx": "shake",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOY STORE",
+    "props": [
+     {
+      "type": "teddyBear",
+      "at": [
+       2.6,
+       -1.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "clerk",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "year",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "Some",
+     {
+      "shot": "mid",
+      "on": "clerk",
+      "move": "orbitL",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.0,
+      -0.8
+     ],
+     "enter": [
+      -6,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "envelope",
+     "then": [
+      "confused",
+      "year"
+     ]
+    },
+    {
+     "id": "clerk",
+     "at": [
+      1.4,
+      -1.0
+     ],
+     "pose": "idle",
+     "face": -1,
+     "then": [
+      "cross",
+      "Some",
+      "smug",
+      "refused"
+     ]
+    }
+   ],
+   "card": {
+    "big": "4 FIGURES",
+    "sub": "...NEXT YEAR",
+    "at": "four",
+    "until": "Some",
+    "color": "lemon"
+   },
+   "say": "Plus a coupon: mail it in, and four figures arrive... next year. Some shops refused to sell it."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "snowvillage",
+    "props": [
+     {
+      "type": "mailbox",
+      "at": [
+       1.6,
+       -1.8
+      ],
+      "mark": "box"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "mail"
+    ],
+    "move": "orbitR",
+    "yaw": -15
+   },
+   "cams": [
+    [
+     "Luke",
+     {
+      "shot": "mid",
+      "on": "mail",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -1.4
+     ],
+     "pose": "excited",
+     "prop": "envelope",
+     "then": [
+      "dance",
+      "anyway",
+      "cheer",
+      "Luke"
+     ]
+    },
+    {
+     "id": "mail",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "enter": [
+      7,
+      0.4
+     ],
+     "enterAt": "Luke",
+     "pose": "present",
+     "prop": "envelope",
+     "face": -1,
+     "then": [
+      "wave",
+      "showed"
+     ]
+    }
+   ],
+   "card": {
+    "big": "FINALLY!",
+    "sub": "LUKE, LEIA, CHEWIE, R2-D2",
+    "at": "Luke",
+    "color": "mint"
+   },
+   "say": "But kids wanted it anyway. Luke, Leia, Chewbacca and R2-D2 finally showed up in nineteen seventy-eight."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MOVIE STUDIO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lucas",
+     "studio"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cams": [
+    [
+     "rights",
+     {
+      "shot": "close",
+      "on": "lucas",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "studio",
+     {
+      "shot": "mid",
+      "on": "studio",
+      "move": "orbitL",
+      "yaw": 20
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lucas",
+     "at": [
+      -5.6,
+      -3.0
+     ],
+     "pose": "pitch",
+     "then": [
+      "write",
+      "less",
+      "wink",
+      "toys"
+     ],
+     "prop": "contract"
+    },
+    {
+     "id": "studio",
+     "at": [
+      -3.2,
+      -3.4
+     ],
+     "pose": "shrug",
+     "face": -1,
+     "then": [
+      "bored",
+      "studio",
+      "laugh",
+      "space"
+     ]
+    }
+   ],
+   "card": {
+    "big": "THE TOY RIGHTS",
+    "sub": "INSTEAD OF MORE MONEY",
+    "at": "rights",
+    "until": "studio",
+    "color": "lemon"
+   },
+   "say": "You see, George Lucas took less money to keep the rights to all the toys. The studio thought it was just another space movie."
+  },
+  {
+   "part": "payoff",
+   "fx": "shake",
+   "loc": {
+    "type": "factory",
+    "text": "KENNER TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -2.0
+      ],
+      "size": 0.9
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.8,
+       -2.2
+      ],
+      "size": 0.9
+     },
+     {
+      "type": "moneyStack",
+      "at": [
+       0.4,
+       -2.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "mego"
+    ],
+    "move": "push",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "empty",
+     {
+      "shot": "mid",
+      "on": "collector",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "thousands",
+     {
+      "shot": "wide",
+      "on": [
+       "collector",
+       "mego"
+      ],
+      "move": "in",
+      "yaw": 0
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -2.0,
+      -1.2
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "million"
+     ]
+    },
+    {
+     "id": "mego",
+     "at": [
+      2.0,
+      -1.0
+     ],
+     "enter": [
+      7,
+      0.4
+     ],
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "facepalm",
+      "thousands"
+     ]
+    },
+    {
+     "id": "collector",
+     "at": [
+      0.1,
+      -1.5
+     ],
+     "enter": [
+      -7,
+      0.4
+     ],
+     "enterAt": "empty",
+     "pose": "present",
+     "prop": "envelope",
+     "then": [
+      "proud",
+      "thousands"
+     ]
+    }
+   ],
+   "card": {
+    "big": "40 MILLION",
+    "sub": "STAR WARS TOYS BY 1978",
+    "at": "forty",
+    "until": "empty",
+    "color": "lemon"
+   },
+   "say": "By the end of nineteen seventy-eight, Kenner sold about forty million Star Wars toys. And that empty box? Collectors now pay thousands for one."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "factory",
+    "text": "KENNER TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -2.0
+      ],
+      "size": 0.9
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.8,
+       -2.2
+      ],
+      "size": 0.9
+     },
+     {
+      "type": "moneyStack",
+      "at": [
+       0.4,
+       -2.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "mego",
+     "collector"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -2.0,
+      -1.2
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "mego",
+     "at": [
+      2.0,
+      -1.0
+     ],
+     "pose": "cry",
+     "then": [
+      "fall",
+      "tomorrow"
+     ]
+    },
+    {
+     "id": "collector",
+     "at": [
+      0.1,
+      -1.5
+     ],
+     "pose": "wave",
+     "prop": "envelope"
+    }
+   ],
+   "say": "Follow, tomorrow there's another true story."
+  }
+ ]
+}
