@@ -1,0 +1,614 @@
+{
+ "style": "cine",
+ "slug": "mr_potato_head_real_potato",
+ "length": "short",
+ "highlight": [
+  "potato",
+  "no",
+  "wasting",
+  "cereal",
+  "prize",
+  "first",
+  "tv",
+  "four",
+  "million",
+  "hasbro"
+ ],
+ "caps": [
+  [
+   "nineteen forty-nine",
+   "1949"
+  ],
+  [
+   "four million dollars",
+   "$4 MILLION"
+  ],
+  [
+   "TV",
+   "TV"
+  ]
+ ],
+ "cast": {
+  "george": {
+   "preset": "inventor2",
+   "shirt": "#2fd6a3",
+   "glasses": true,
+   "mustache": true,
+   "hairStyle": "slick",
+   "hair": "#3b2416"
+  },
+  "toyboss": {
+   "preset": "investor1",
+   "jacket": "#3a3356",
+   "bowtie": "#ff4f7b",
+   "build": "round",
+   "mustache": true
+  },
+  "chef": {
+   "preset": "chef2"
+  },
+  "bro1": {
+   "preset": "banker1",
+   "vest": "#6b4de6",
+   "tie": "#ffd23f",
+   "hairStyle": "swoop",
+   "hair": "#2b1d14"
+  },
+  "bro2": {
+   "preset": "lawyer1",
+   "jacket": "#ff8a3d",
+   "tie": "#3a3356",
+   "glasses": true
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ffd23f",
+   "outfit": "stripes",
+   "hat": {
+    "type": "cap",
+    "color": "#ff4f7b"
+   }
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "potatoes",
+      "at": [
+       0.6,
+       -3.6
+      ],
+      "y": 0.75
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "kid",
+    "move": "in",
+    "yaw": 20
+   },
+   "cams": [
+    [
+     "real",
+     {
+      "shot": "mid",
+      "on": "kid",
+      "move": "orbitR",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "excited",
+     "prop": "potato",
+     "then": [
+      "present",
+      "real",
+      "laugh",
+      "potato"
+     ]
+    }
+   ],
+   "card": {
+    "big": "BRING YOUR OWN",
+    "sub": "REAL POTATO NEEDED",
+    "at": "real",
+    "color": "lemon"
+   },
+   "say": "This famous toy once needed a real potato."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "LERNER'S WORKSHOP",
+    "props": [
+     {
+      "type": "potatoes",
+      "at": [
+       1.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "george",
+    "move": "in",
+    "yaw": -15
+   },
+   "cams": [
+    [
+     "plastic",
+     {
+      "shot": "close",
+      "on": "george",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.4,
+      -1.0
+     ],
+     "pose": "think",
+     "prop": "potato",
+     "then": [
+      "present",
+      "plastic",
+      "proud",
+      "potatoes"
+     ],
+     "move": [
+      [
+       "Lerner",
+       [
+        0.4,
+        -1.2
+       ]
+      ]
+     ]
+    }
+   ],
+   "card": {
+    "big": "1949",
+    "sub": "PLASTIC EYES AND NOSES",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen forty-nine, George Lerner made plastic eyes and noses to stick into potatoes."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOY COMPANY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toyboss",
+     "george"
+    ],
+    "yaw": 25,
+    "move": "in",
+    "focus": "toyboss"
+   },
+   "cams": [
+    [
+     "wasting",
+     {
+      "shot": "close",
+      "on": "toyboss",
+      "move": "push",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toyboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "prop": "sign:NO!",
+     "then": [
+      "laugh",
+      "said",
+      "disgust",
+      "wasting"
+     ]
+    },
+    {
+     "id": "george",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "prop": "potato",
+     "face": -1,
+     "then": [
+      "shock",
+      "said",
+      "sad",
+      "terrible"
+     ]
+    }
+   ],
+   "card": {
+    "big": "NO!",
+    "sub": "\"WASTING FOOD?!\"",
+    "at": "wasting",
+    "color": "berry"
+   },
+   "say": "Toy companies said no. After the war, wasting food felt terrible!"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "supermarket",
+    "sign": "GROCERY",
+    "props": [
+     {
+      "type": "cerealBox",
+      "at": [
+       1.8,
+       -1.4
+      ],
+      "s": 1.6
+     },
+     {
+      "type": "cerealBox",
+      "at": [
+       2.4,
+       -1.5
+      ],
+      "s": 1.6,
+      "col": "#ff4f7b"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "george",
+     "chef"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "prize",
+     {
+      "shot": "close",
+      "on": "chef",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "count",
+      "sold"
+     ],
+     "prop": "money"
+    },
+    {
+     "id": "chef",
+     "at": [
+      1.0,
+      -0.6
+     ],
+     "enter": [
+      6,
+      0.3
+     ],
+     "pose": "present",
+     "prop": "cereal",
+     "face": -1,
+     "then": [
+      "thumbs",
+      "prize"
+     ]
+    }
+   ],
+   "card": {
+    "big": "PRIZE!",
+    "sub": "FACES IN THE BOX",
+    "at": "cereal",
+    "color": "lemon"
+   },
+   "say": "So he sold it as a cereal box prize."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "fx": "shake",
+   "loc": {
+    "type": "newsroom",
+    "screen": "NEW TOY!",
+    "props": [
+     {
+      "type": "potatoHead",
+      "at": [
+       0,
+       -1.2
+      ],
+      "s": 2.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bro1",
+     "bro2"
+    ],
+    "move": "push",
+    "yaw": 0
+   },
+   "cams": [
+    [
+     "first",
+     {
+      "shot": "mid",
+      "on": [
+       "bro1",
+       "bro2"
+      ],
+      "move": "orbitR",
+      "yaw": 12
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "bro1",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "enter": [
+      -3.5200000000000005,
+      0.2
+     ],
+     "pose": "present",
+     "prop": "potato",
+     "then": [
+      "cheer",
+      "first",
+      "dance",
+      "TV"
+     ]
+    },
+    {
+     "id": "bro2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "enter": [
+      3.5200000000000005,
+      0.2
+     ],
+     "pose": "excited",
+     "prop": "mic",
+     "face": -1,
+     "then": [
+      "clap",
+      "first",
+      "cheer",
+      "TV"
+     ]
+    }
+   ],
+   "card": {
+    "big": "FIRST ON TV",
+    "sub": "HASSENFELD BROTHERS",
+    "at": "first",
+    "color": "mint"
+   },
+   "say": "Then the Hassenfeld Brothers bought it and made it the first toy advertised on TV."
+  },
+  {
+   "part": "payoff",
+   "level": 3,
+   "loc": {
+    "type": "factory",
+    "text": "HASBRO",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       -2.2,
+       -1.0
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "potatoHead",
+      "at": [
+       2.4,
+       -1.4
+      ],
+      "s": 1.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bro1",
+     "bro2",
+     "toyboss"
+    ],
+    "move": "in",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "Hasbro",
+     {
+      "shot": "close",
+      "on": "toyboss",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "bro1",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "Hasbro"
+     ]
+    },
+    {
+     "id": "bro2",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "dance",
+     "then": [
+      "proud",
+      "Hasbro"
+     ]
+    },
+    {
+     "id": "toyboss",
+     "at": [
+      2.0,
+      0.3
+     ],
+     "enter": [
+      8,
+      0.6
+     ],
+     "enterAt": "months",
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "fall",
+      "Hasbro"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$4 MILLION",
+    "sub": "IN JUST A FEW MONTHS",
+    "at": "four",
+    "until": "Hasbro",
+    "color": "lemon"
+   },
+   "say": "More than four million dollars in just a few months. Today they're called Hasbro."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "factory",
+    "text": "HASBRO",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       -2.2,
+       -1.0
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "potatoHead",
+      "at": [
+       2.4,
+       -1.4
+      ],
+      "s": 1.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bro1",
+     "bro2",
+     "toyboss"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "bro1",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "bro2",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "wave",
+     "prop": "potato"
+    },
+    {
+     "id": "toyboss",
+     "at": [
+      2.0,
+      0.3
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": "Follow for another true story tomorrow."
+  }
+ ]
+}

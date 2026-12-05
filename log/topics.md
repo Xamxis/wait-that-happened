@@ -9,3 +9,4 @@
 - 2026-12-03: Tom Brady picked 199th in the 2000 NFL Draft (6 QBs ahead, 5.24 s 40-yard dash, "poor build, skinny", 7 Super Bowls, 5 SB MVPs)
 - 2026-12-04: Harry Potter rejected by a dozen publishers; editor Barry Cunningham told Rowling to get a day job (1997 first hardback run 500 copies, 500M+ books sold)
 - 2026-12-04: Star Wars toys missed Christmas 1977, so Kenner sold an empty 'Early Bird' box with a mail-in coupon for 4 figures; Mego had turned down the license (Lucas kept toy rights for less pay; ~40M toys sold by end of 1978)
+- 2026-12-05: Mr. Potato Head needed a real potato; toy companies said no (wasting food after the war), sold as cereal prize, Hassenfeld Bros (Hasbro) made it the first toy advertised on TV (1949, 1952, $4M in a few months)
