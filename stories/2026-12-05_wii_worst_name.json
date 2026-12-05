@@ -1,0 +1,628 @@
+{
+ "style": "cine",
+ "slug": "wii_worst_name",
+ "length": "medium",
+ "highlight": [
+  "laughed",
+  "wii",
+  "worst",
+  "ever",
+  "tennis",
+  "passed",
+  "hundred",
+  "million",
+  "everyone"
+ ],
+ "caps": [
+  [
+   "two thousand six",
+   "2006"
+  ],
+  [
+   "one hundred and one million",
+   "101 MILLION"
+  ],
+  [
+   "three sixty",
+   "360"
+  ],
+  [
+   "PlayStation three",
+   "PlayStation 3"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "preset": "host1",
+   "jacket": "#ff4f7b",
+   "shirt": "#fff4e0",
+   "hairStyle": "slick",
+   "hair": "#1d1a24",
+   "glasses": true
+  },
+  "editor": {
+   "preset": "gamer1",
+   "outfit": "hoodie",
+   "shirt": "#6b4de6",
+   "hat": {
+    "type": "headset",
+    "color": "#3a3356"
+   },
+   "hairStyle": "spiky",
+   "hair": "#e0a050",
+   "build": "round"
+  },
+  "critic": {
+   "preset": "reporter2",
+   "jacket": "#2fd6a3",
+   "glasses": true,
+   "hairStyle": "bob",
+   "hair": "#5a2e1a"
+  },
+  "grandpa": {
+   "preset": "grandpa1",
+   "vest": "#ffd23f"
+  },
+  "grandma": {
+   "preset": "grandma1",
+   "shirt": "#ff8a3d"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "Wii ?!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "boss",
+    "move": "in",
+    "yaw": 0
+   },
+   "cams": [
+    [
+     "laughed",
+     {
+      "shot": "wide",
+      "on": [
+       "boss",
+       "editor",
+       "critic"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0,
+      -4.6
+     ],
+     "y": 1.4,
+     "pose": "present",
+     "prop": "remote",
+     "then": [
+      "proud",
+      "console",
+      "shock",
+      "laughed"
+     ]
+    },
+    {
+     "id": "editor",
+     "at": [
+      -1.6,
+      1.6
+     ],
+     "pose": "think",
+     "face": -1,
+     "then": [
+      "laugh",
+      "laughed"
+     ]
+    },
+    {
+     "id": "critic",
+     "at": [
+      1.6,
+      1.8
+     ],
+     "pose": "suspicious",
+     "face": -1,
+     "then": [
+      "laugh",
+      "laughed"
+     ]
+    }
+   ],
+   "card": {
+    "big": "Wii ?!",
+    "sub": "LAUGHED AT FOR ITS NAME",
+    "at": "laughed",
+    "color": "berry"
+   },
+   "say": "In two thousand six, a game console got laughed at for its name."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "CODE NAME:",
+     "REVOLUTION"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "boss",
+    "move": "in",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "Wii",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "think",
+     "prop": "sign:REVOLUTION",
+     "then": [
+      "present",
+      "Wii",
+      "wink",
+      "everyone"
+     ],
+     "move": [
+      [
+       "real",
+       [
+        0.4,
+        -1.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "card": {
+    "big": "Wii",
+    "sub": "SAY IT: \"WE\"",
+    "at": "Wii",
+    "color": "mint"
+   },
+   "say": "Nintendo's secret machine was called Revolution. Then came the real name: Wii. Like \"we\", because it's for everyone."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "GAME NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor",
+     "critic"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "editor"
+   },
+   "cams": [
+    [
+     "train",
+     {
+      "shot": "close",
+      "on": "critic",
+      "move": "push",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      -2.4,
+      -1.3
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "laugh",
+      "worst",
+      "slam",
+      "ever"
+     ]
+    },
+    {
+     "id": "critic",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "smug",
+     "prop": "tablet",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "enterAt": "Another",
+     "then": [
+      "laugh",
+      "train"
+     ]
+    }
+   ],
+   "card": {
+    "big": "WORST NAME",
+    "sub": "\"...EVER!\"",
+    "at": "worst",
+    "until": "Another",
+    "color": "berry"
+   },
+   "say": "Gamers laughed. One game editor wrote: worst console name ever! Another website called it a branding train wreck."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "living",
+    "screen": [
+     "TENNIS",
+     "15 : 0"
+    ],
+    "night": false
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "grandpa",
+     "grandma"
+    ],
+    "move": "orbitL",
+    "yaw": 175,
+    "dist": 4.6,
+    "h": 1.9
+   },
+   "cams": [
+    [
+     "tennis",
+     {
+      "shot": "mid",
+      "on": "grandma",
+      "move": "in",
+      "yaw": 190,
+      "dist": 3.4
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "grandpa",
+     "at": [
+      0.95,
+      0.3
+     ],
+     "pose": "confused",
+     "prop": "remote",
+     "face": 1,
+     "then": [
+      "excited",
+      "swing",
+      "dance",
+      "tennis"
+     ]
+    },
+    {
+     "id": "grandma",
+     "at": [
+      -0.95,
+      0.3
+     ],
+     "pose": "think",
+     "prop": "remote:#ff4f7b",
+     "face": -1,
+     "then": [
+      "cheer",
+      "swing",
+      "excited",
+      "tennis"
+     ]
+    }
+   ],
+   "card": {
+    "big": "SWING IT!",
+    "sub": "LIKE A REAL TENNIS RACKET",
+    "at": "swing",
+    "color": "lemon"
+   },
+   "say": "But then people tried it. You swing the controller like a real tennis racket!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "fx": "shake",
+   "loc": {
+    "type": "stadium",
+    "score": [
+     "Wii 10.57M",
+     "XBOX 10.51M"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "editor"
+    ],
+    "move": "push",
+    "yaw": 0
+   },
+   "cams": [
+    [
+     "head",
+     {
+      "shot": "mid",
+      "on": "editor",
+      "move": "orbitR",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.4,
+      0.4
+     ],
+     "pose": "run",
+     "enter": [
+      -5,
+      0.4
+     ],
+     "then": [
+      "cheer",
+      "passed"
+     ],
+     "prop": "remote"
+    },
+    {
+     "id": "editor",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "bored",
+     "face": -1,
+     "then": [
+      "shock",
+      "passed",
+      "scared",
+      "head"
+     ]
+    }
+   ],
+   "card": {
+    "big": "PASSED XBOX",
+    "sub": "IN UNDER A YEAR",
+    "at": "passed",
+    "color": "mint"
+   },
+   "say": "In under a year, it passed the Xbox three sixty, which had a whole year head start."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "newsroom",
+    "screen": [
+     "Wii",
+     "= WE"
+    ],
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "boss",
+    "move": "in",
+    "yaw": -18
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "anyone",
+      "proud",
+      "language"
+     ]
+    }
+   ],
+   "say": "You see, Nintendo wanted a name anyone could say, in any language."
+  },
+  {
+   "part": "payoff",
+   "level": 3,
+   "loc": {
+    "type": "factory",
+    "text": "Wii",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       -2.2,
+       -1.0
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       2.4,
+       -1.4
+      ],
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "grandpa",
+     "editor"
+    ],
+    "move": "in",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "PlayStation",
+     {
+      "shot": "close",
+      "on": "editor",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "million"
+     ]
+    },
+    {
+     "id": "grandpa",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "dance",
+     "prop": "remote"
+    },
+    {
+     "id": "editor",
+     "at": [
+      2.0,
+      0.3
+     ],
+     "enter": [
+      8,
+      0.6
+     ],
+     "enterAt": "sold",
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "fall",
+      "PlayStation"
+     ]
+    }
+   ],
+   "card": {
+    "big": "101 MILLION",
+    "sub": "WIIS SOLD",
+    "at": "one",
+    "until": "More",
+    "color": "lemon"
+   },
+   "say": "In the end, Nintendo sold over one hundred and one million Wiis. More than the Xbox three sixty or the PlayStation three."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "factory",
+    "text": "Wii",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       -2.2,
+       -1.0
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       2.4,
+       -1.4
+      ],
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "grandpa",
+     "editor"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "grandpa",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "wave",
+     "prop": "remote"
+    },
+    {
+     "id": "editor",
+     "at": [
+      2.0,
+      0.3
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": "Follow, tomorrow there's another true story."
+  }
+ ]
+}
