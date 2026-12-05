@@ -9,3 +9,4 @@
 - 2026-12-04 [1]: Harry Potter's Editor Told Rowling: Get a Day Job #shorts → https://www.youtube.com/watch?v=VVuY1UWzSlI
 - 2026-12-04 [2]: Star Wars Fans Bought an EMPTY Box for Christmas?! #shorts → https://www.youtube.com/watch?v=unJcEIGt25I
 - 2026-12-05 [1]: Mr. Potato Head Once Needed a REAL Potato?! #shorts → https://www.youtube.com/watch?v=bLo45WzfkXo
+- 2026-12-05 [2]: Wii Was Called the "Worst Console Name Ever"?! #shorts → https://www.youtube.com/watch?v=urT2o84hGSU
