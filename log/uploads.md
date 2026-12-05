@@ -8,3 +8,4 @@
 - 2026-12-03 [2]: Tom Brady Was Picked 199th. Scouts Said "Poor Build" #shorts → https://www.youtube.com/watch?v=mMt2BMR-Zgs
 - 2026-12-04 [1]: Harry Potter's Editor Told Rowling: Get a Day Job #shorts → https://www.youtube.com/watch?v=VVuY1UWzSlI
 - 2026-12-04 [2]: Star Wars Fans Bought an EMPTY Box for Christmas?! #shorts → https://www.youtube.com/watch?v=unJcEIGt25I
+- 2026-12-05 [1]: Mr. Potato Head Once Needed a REAL Potato?! #shorts → https://www.youtube.com/watch?v=bLo45WzfkXo
