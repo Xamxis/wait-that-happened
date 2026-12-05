@@ -297,8 +297,17 @@ function overlay(t) {
     c.fillStyle = '#fff'; c.font = '44px Lucky'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('LVL', 0, -22); c.font = '64px Lucky'; c.fillText(String(b.level), 0, 28);
     c.restore();
   }
+  const silentOut = b.part === 'outro' && !(b.say || '').trim();   // Shorts: end card pops at once, ~1 s
+  // follow hint as text over the last ~2.2 s of the punchline beat (instead of a spoken follow line)
+  const nb = B(bi + 1);
+  if (!LAND && nb && nb.part === 'outro' && !(nb.say || '').trim() && t > beats[bi].t1 - 2.2) {
+    const q = backOut((t - (beats[bi].t1 - 2.2)) * 3), txt = DATA.story.follow || 'FOLLOW FOR MORE TRUE STORIES';
+    c.save(); c.translate(W / 2, 1250); c.scale(q, q); c.font = '46px Lucky'; const w = c.measureText(txt).width + 64;
+    c.fillStyle = PAL.mint; rr(c, -w / 2, -40, w, 80, 40); c.fill(); c.lineWidth = 6; c.strokeStyle = INK; c.stroke();
+    c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, 0, 4); c.restore();
+  }
   if (b.part === 'outro') {
-    const p = backOut((t - T0 - .35) * 2.2), cy = LAND ? H * .26 : H * .24;
+    const p = backOut((t - T0 - (silentOut ? 0 : .35)) * (silentOut ? 4 : 2.2)), cy = LAND ? H * .26 : H * .24;
     if (p > 0) {
       c.save(); c.translate(W / 2, cy); c.scale(p, p); c.rotate(-.04);
       const bw = LAND ? 520 : 470, bh = LAND ? 230 : 210;
@@ -306,7 +315,7 @@ function overlay(t) {
       c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = 30; c.shadowOffsetY = 12; bub(0, 0, PAL.lemon); c.shadowColor = 'transparent'; c.lineWidth = 10; c.strokeStyle = INK; c.beginPath(); c.ellipse(0, 0, bw / 2, bh / 2, 0, 0, Math.PI * 2); c.stroke();
       capText(c, 'WAIT, THAT', 0, -34, LAND ? 78 : 70, '#fff', INK); capText(c, 'HAPPENED?', 0, 46, LAND ? 92 : 84, PAL.berry, INK);
       c.restore();
-      const q = backOut((t - T0 - .8) * 2.5);
+      const q = backOut((t - T0 - (silentOut ? .15 : .8)) * (silentOut ? 4 : 2.5));
       if (q > 0) { c.save(); c.translate(W / 2, cy + (LAND ? 215 : 225)); c.scale(q, q); c.rotate(-.03);
         const txt = b.endcard || 'NEW TRUE STORY TOMORROW'; c.font = `${LAND ? 54 : 50}px Lucky`; const w = c.measureText(txt).width + 70;
         c.fillStyle = PAL.mint; rr(c, -w / 2, -44, w, 88, 44); c.fill(); c.lineWidth = 7; c.strokeStyle = INK; c.stroke();
@@ -370,7 +379,8 @@ function renderFrame(t) {
   const g = { ...(L.grade || {}), ...(b.grade || {}) };
   post.dofMat.uniforms.focus.value = cs.focus; post.dofMat.uniforms.aperture.value = cs.ap * (g.dof ?? 1); post.dofMat.uniforms.maxBlur.value = LAND ? 16 : 14;
   g.frame = fr; g.whip = whip; g.whipDir = whipDir;
-  const fadeIn = clamp(1 - t / .25), fadeOut = clamp((t - (dur - .5)) / .5); g.fade = Math.max(fadeIn, fadeOut);
+  const fadeIn = LAND ? clamp(1 - t / .25) : 0,   // Shorts: no black first frame (2026-12-05)
+        fadeOut = clamp((t - (dur - .5)) / .5); g.fade = Math.max(fadeIn, fadeOut);
   renderPost(g);
   octx.drawImage(renderer.domElement, 0, 0, W, H);
   overlay(t);

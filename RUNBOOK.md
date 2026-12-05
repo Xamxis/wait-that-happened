@@ -23,19 +23,31 @@ Each slot has its own **P. Production run** (slot 1 ~12:25, slot 2 ~16:25: story
 | slot 2 (18:00) | **medium** 35–50 s | **long** 50–70 s (~115–165 words) |
 | Wed/Sun slot 1 | 10-min video + **teasers 1+2** 30–45 s (section L) | same |
 | Thu/Mon slot 1 | normal Short (rotation above) + **teaser 3** from yesterday's long run | same |
-Word counts include the outro line. The voice runs ~2.5 words/s. Put `"length": "short|medium|long|teaser"` into the hand-off JSON.
+Word counts are spoken words (the Shorts outro is silent, see below). The voice runs ~2.5–2.9 words/s.
+Keep the rotation running unchanged until **2026-12-19**, then compare average % viewed and views per length class (Timon 2026-12-05: Claude decides; ~2 weeks of data first). Put `"length": "short|medium|long|teaser"` into the hand-off JSON.
 
 Arc (parts = beat `part`):
 | part | what | short | medium | long |
 |---|---|---|---|---|
-| `hook` | absurd outcome, reason held back, first sentence ≤ 12 words, no greeting | ✓ | ✓ | ✓ |
+| `hook` | **see "Retention rules" below**: ≤ 10 words (~3 s), the most absurd image/number first, reason held back, no greeting, no filler | ✓ | ✓ | ✓ |
 | `setup` | who, where, one number | (merge into hook) | 1 beat | 1–2 beats |
 | `mock` | someone laughs at / dismisses it (sourced!) | ✓ | ✓ | ✓ |
 | `esc1..3` | escalations, each bigger (`level` 1–3) | 1–2 | 2–3 | 3 |
 | `yousee` | explanation, narration starts with "You see," | optional | short | ✓ |
 | `payoff` | final fact that hits the mocker, no moral | ✓ | ✓ | ✓ |
-| `outro` | **soft ending (Timon):** one short follow line, e.g. "Follow for another true story tomorrow." / "Follow, tomorrow there's another one." – vary it. Cast reacts (mocker `cry`/`facepalm`/`fall`, others `wave`). The renderer shows the end card automatically, holds it ~2 s and fades the music. Optional `"endcard": "..."` text (default NEW TRUE STORY TOMORROW). | ✓ | ✓ | ✓ |
+| `outro` | **Shorts: SILENT outro** (2026-12-05, retention data): `"say": ""` – no spoken follow line. Cast reacts (mocker `cry`/`facepalm`/`fall`, others `wave`). The renderer shows a "FOLLOW FOR MORE TRUE STORIES" pill over the last ~2 s of the payoff (optional story field `"follow": "..."`, ≤ 30 chars), then the end card pops at once and holds ~1 s while the music fades – a soft ending, no hard cut. Optional `"endcard": "..."` (default NEW TRUE STORY TOMORROW). Long videos keep a spoken outro line. | ✓ | ✓ | ✓ |
 Short sentences, energetic tone, every beat adds a new fact. Numbers in narration are written as words; captions show digits via `caps`.
+
+### Retention rules (analysis 2026-12-05, approved by Timon)
+Our data: every Short stopped at ~1,200–1,600 views (= YouTube's first test audience). In the first 10 % we kept only 39–52 % as many viewers as comparable Shorts (~45 % swiped away), from the middle on we were ABOVE average. The stories work, the start does not. Teaser endings "linked below" lost ~30 % of viewers in the last 10 %. Goal: > 75 % still watching after 3 s, average % viewed > 70 %.
+1. **Hook = first 3 seconds.** First sentence ≤ 10 words, starts with the absurd outcome or the biggest number ("This famous toy once needed a real potato."). **Never** filler like "And the reason why is the best part", never date/place first, no greeting.
+2. **Frame 0 must already show it:** the hook beat has a `card` with `"at": 0` (big = the shocking fact/number, ≤ 14 chars), the main character is already acting (pose/emo/prop that shows the hook, e.g. holding the potato, laughing at the phone), camera already moving. No empty or calm opening shot.
+3. **Second beat keeps the tension:** start with action or the conflict, not with "In 1962, London…". Put the date into the middle of the sentence or onto a card.
+4. **Something changes every ~3 s:** a `cams` re-framing, a pose change (`then`), a card or a walk-in – never more than 3 s with the same picture. Each beat ≤ ~6 s of narration.
+5. **Re-hook in the middle** (medium/long): one short line that opens a new question, e.g. "But it gets worse." / "And then it got weird." / "Here's the crazy part:".
+6. **End on the punchline, loop-friendly:** the payoff is the last spoken sentence and calls back to the hook's words or picture (so a replay feels natural). No moral, no "thanks for watching", no spoken follow/like/subscribe request.
+7. **Kid-proof:** a 10-year-old must understand the hook without any context (rule 7).
+
 
 ## Acting (Timon 2026-12-02: characters must ACT the story like in good cartoon-story Shorts, not just sway)
 **3D style:** the full beat format (locations, `at: [x, z]` positions, `enter`/`move` paths, `cam` shots with moves and focus, `cams` re-framings, `vehicles`, 24 `emo` expressions, extra poses like `shrug clap cross hips thumbs scared excited wink proud confused surprised run`) is in `pipeline/cine/README.md`. Model story: `stories/2026-12-03_blockbuster_cine_test.json` (approved by Timon). Use **several different locations per Short** (3–6), a camera move in every beat, vehicles/extras where they fit. The older 2D-style fields below (`set`, `shot`, `x`, `cuts`) do not apply to the 3D style.
@@ -94,7 +106,7 @@ ffmpeg -y -loglevel error -f concat -safe 0 -i $J/parts.txt -c copy $J/video.mp4
 WORK=$J python3 pipeline/mix.py            # re-encodes long videos to stay < 100 MB
 ```
    Check 6–8 frames of `final.mp4` and that it is < 95 MB.
-4. **Three teaser Shorts** (Timon 2026-12-03; if your scheduled task's prompt still says ONE teaser or `<DATE>_t_`, it is outdated – follow this step). After the long video, make 3 vertical teaser Shorts (30–45 s each, normal Short pipeline in the 3D style, job dirs `/home/claude/jobs/<DATE>-t1`, `-t2`, `-t3`). Each tells the same story from a **different angle** so they don't feel like repeats: t1 = hook + the mockery/rejection, t2 = the biggest number or the craziest twist, t3 = a funny side detail or "where are they now". Same acting rules. Each `outro` beat says the full story is in the new 10-minute video, linked below (e.g. "The whole wild story is in our new ten-minute video. It's linked below.") with `"endcard": "FULL STORY: LINK BELOW"`. Model: `stories/2026-12-02_sony_marvel_teaser.json`. Each JSON gets `"teaser_for": "<DATE>_1_<slug>"`, `"length": "teaser"`, and a description with the placeholder `{LONG_URL}` ("Watch the full 10-minute story here: {LONG_URL}"). Titles must differ from each other. Hand-off names:
+4. **Three teaser Shorts** (Timon 2026-12-03; if your scheduled task's prompt still says ONE teaser or `<DATE>_t_`, it is outdated – follow this step). After the long video, make 3 vertical teaser Shorts (30–45 s each, normal Short pipeline in the 3D style, job dirs `/home/claude/jobs/<DATE>-t1`, `-t2`, `-t3`). Each tells the same story from a **different angle** so they don't feel like repeats: t1 = hook + the mockery/rejection, t2 = the biggest number or the craziest twist, t3 = a funny side detail or "where are they now". Same acting rules. Each teaser must be a **complete mini-story that ends on a punchline** (retention data 2026-12-05: the spoken "it's linked below" ending lost ~30 % of viewers). The `outro` beat is **silent** (`"say": ""`) with `"endcard": "FULL STORY: LINK BELOW"` and `"follow": "FULL 10-MIN STORY: LINK BELOW"`; the link itself is in the description. Model: `stories/2026-12-02_sony_marvel_teaser.json`. Each JSON gets `"teaser_for": "<DATE>_1_<slug>"`, `"length": "teaser"`, and a description with the placeholder `{LONG_URL}` ("Watch the full 10-minute story here: {LONG_URL}"). Titles must differ from each other. Hand-off names:
    - `<DATE>_t1_<slug>.mp4/.json` and `<DATE>_t2_<slug>.mp4/.json` → online today 14:00 with the long video. Priority if time runs short: long video, t1, t2.
    - `<NEXTDATE>_t3_<slug>.mp4/.json` (NEXTDATE = tomorrow, Thu/Mon) → online tomorrow 14:00 with the normal slot-1 Short. It may be pushed after 14:00 today.
 5. Hand-off like section H with slot 1, plus `<DATE>_1_<slug>.jpg` (= thumb.jpg). Long-video metadata: title ≤ 70 chars, **no** `#shorts`; description 4–6 sentences + `Sources:` + comment question + 3–5 hashtags (no #shorts); tags 8–12. Add `"long": true` to the JSON. Append to `log/topics.md` with `(long)`. Commit + push, check raw URLs (200).

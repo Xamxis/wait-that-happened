@@ -59,14 +59,17 @@ def snap(a, t, win=0.07):
 
 if story.get('format') == 'landscape':   # long videos breathe a bit more between sentences/beats
     GAP_SENT, GAP_BEAT = 0.24, 0.34
-if any(b.get('part') == 'outro' for b in story['beats']):
-    TAIL = 2.2   # hold the end card while the music fades out
+OUTRO = [b for b in story['beats'] if b.get('part') == 'outro']
+if OUTRO:
+    # spoken outro (long videos): hold the end card while the music fades out.
+    # silent outro (Shorts, 2026-12-05): no spoken follow line, end card only ~1 s -> ends on the punchline, loops better
+    TAIL = 2.2 if OUTRO[-1].get('say', '').strip() else 1.1
 pieces, words, beats = [], [], []
 t = LEAD
 pieces.append(np.zeros(int(LEAD * SR), np.float32))
 for bi, beat in enumerate(story['beats']):
     b0 = t
-    sents = [s for s in re.split(r'(?<=[.!?])\s+', beat['say'].strip()) if s]
+    sents = [s for s in re.split(r'(?<=[.!?])\s+', beat.get('say', '').strip()) if s]
     for si, s in enumerate(sents):
         ws = s.split()
         a = trim(synth(' '.join(spoken(w) for w in ws), speed))

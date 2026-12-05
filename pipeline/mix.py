@@ -36,8 +36,10 @@ for b in range(nbar):
     put(music, (rng.standard_normal(int(.12*SR)) * np.exp(-np.arange(int(.12*SR))/SR*35) * .08).astype(np.float32), t0 + beat * 1)
     put(music, (rng.standard_normal(int(.12*SR)) * np.exp(-np.arange(int(.12*SR))/SR*35) * .08).astype(np.float32), t0 + beat * 3)
 music /= max(1e-6, np.abs(music).max()); music *= .16
-OUTRO = any(b.get('part') == 'outro' for b in story['beats'])
-fade = int((2.6 if OUTRO else 1.2) * SR); music[-fade:] *= np.linspace(1, 0, fade) ** 1.5   # soft ending
+OUTROS = [b for b in story['beats'] if b.get('part') == 'outro']
+OUTRO = bool(OUTROS)
+SILENT_OUT = OUTRO and not OUTROS[-1].get('say', '').strip()   # Shorts: end card ~1 s, no spoken follow line
+fade = int((1.5 if SILENT_OUT else 2.6 if OUTRO else 1.2) * SR); music[-fade:] *= np.linspace(1, 0, fade) ** 1.5   # soft ending
 # duck under the voice
 envv = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode='same'); duck = 1 - .45 * np.clip(envv / (envv.max() * .25), 0, 1)
 music *= duck.astype(np.float32)
