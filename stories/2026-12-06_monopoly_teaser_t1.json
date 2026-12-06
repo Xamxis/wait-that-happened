@@ -1,0 +1,650 @@
+{
+ "style": "cine",
+ "slug": "monopoly_2026-12-06-t1",
+ "length": "teaser",
+ "teaser_for": "2026-12-06_1_monopoly_52_errors",
+ "follow": "FULL 10-MIN STORY: LINK BELOW",
+ "cast": {
+  "lizzie": {
+   "preset": "inventor1",
+   "outfit": "dress",
+   "dress": "#2fd6a3",
+   "hairStyle": "bun",
+   "hair": "#5a2e1a",
+   "lashes": true,
+   "glasses": true,
+   "earrings": "#ffd23f",
+   "build": "slim"
+  },
+  "darrow": {
+   "preset": "clerk1",
+   "shirt": "#fff4e0",
+   "vest": "#ff8a3d",
+   "tie": "#3a3356",
+   "hairStyle": "slick",
+   "hair": "#2b1d14",
+   "mustache": true
+  },
+  "parker": {
+   "preset": "ceo1",
+   "jacket": "#6b4de6",
+   "bowtie": "#ffd23f",
+   "build": "round",
+   "hairStyle": "bald",
+   "mustache": true,
+   "glasses": true
+  },
+  "tester": {
+   "preset": "clerk2",
+   "shirt": "#ffd23f",
+   "vest": "#3a3356",
+   "glasses": true
+  },
+  "bradley": {
+   "preset": "investor2",
+   "jacket": "#2b3a5a",
+   "bowtie": "#ff4f7b"
+  },
+  "landlord": {
+   "preset": "investor1",
+   "jacket": "#3a3356",
+   "build": "round"
+  },
+  "tenant": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "friend1": {
+   "preset": "tourist1",
+   "shirt": "#ffd23f"
+  },
+  "friend2": {
+   "preset": "grandma1",
+   "shirt": "#6b4de6"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "shirt": "#2fd6a3",
+   "vest": "#ff4f7b",
+   "hairStyle": "curly",
+   "hair": "#e0a050",
+   "mustache": false,
+   "freckles": true
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff8a3d",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "freckles": true
+  },
+  "reporter": {
+   "preset": "reporter1",
+   "jacket": "#ff4f7b"
+  },
+  "anspach": {
+   "preset": "teacher2",
+   "jacket": "#ff8a3d",
+   "beard": true,
+   "glasses": true,
+   "hairStyle": "curly",
+   "hair": "#3a2418"
+  },
+  "judge": {
+   "preset": "judge1"
+  },
+  "lawyer": {
+   "preset": "lawyer1",
+   "jacket": "#6b4de6"
+  },
+  "clerkp": {
+   "preset": "clerk2",
+   "shirt": "#2fd6a3"
+  },
+  "worker": {
+   "preset": "builder1"
+  },
+  "tourist": {
+   "preset": "tourist2",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PARKER BROTHERS",
+    "screen": "GAME TEST"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "parker",
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "smug",
+      "mistakes"
+     ],
+     "prop": "sign:52 ERRORS"
+    }
+   ],
+   "say": "A toy company said Monopoly had fifty-two big mistakes.",
+   "cams": [
+    [
+     "big",
+     {
+      "shot": "mid",
+      "on": "parker",
+      "move": "orbitR",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "52 MISTAKES",
+    "sub": "SAID THE EXPERTS",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "boardGame",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "y": 0.77
+     },
+     {
+      "type": "gameBoxStack",
+      "at": [
+       1.6,
+       -3.4
+      ],
+      "n": 5
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "darrow",
+    "move": "in",
+    "yaw": -25
+   },
+   "cast": [
+    {
+     "id": "darrow",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "write",
+     "then": [
+      "present",
+      "hand"
+     ],
+     "prop": "gamebox"
+    }
+   ],
+   "say": "Charles Darrow had lost his job. So he made the game by hand, at home.",
+   "cams": [
+    [
+     "hand",
+     {
+      "shot": "close",
+      "on": "darrow",
+      "move": "push",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "HANDMADE",
+    "sub": "AT HIS KITCHEN TABLE",
+    "at": "hand",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PARKER BROTHERS",
+    "screen": "GAME TEST"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "parker",
+     "tester"
+    ],
+    "move": "in",
+    "yaw": 25,
+    "focus": "parker"
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "bored",
+     "then": [
+      "cross",
+      "no",
+      "laugh",
+      "complicated"
+     ]
+    },
+    {
+     "id": "tester",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "sleep",
+     "then": [
+      "laugh",
+      "complicated"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "In nineteen thirty-four, Parker Brothers tried it and said no. Too long. Too complicated.",
+   "cams": [
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": "parker",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "complicated",
+     {
+      "shot": "close",
+      "on": "tester",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO!",
+    "sub": "\"TOO LONG TO PLAY\"",
+    "at": "no",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PARKER BROTHERS",
+    "screen": "GAME TEST"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "parker",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "point",
+     "then": [
+      "laugh",
+      "errors"
+     ],
+     "prop": "sign:52 ERRORS"
+    }
+   ],
+   "say": "The famous story says they counted fifty-two fundamental errors.",
+   "card": {
+    "big": "52 ERRORS",
+    "sub": "FUNDAMENTAL ONES!",
+    "at": "fifty",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "factory",
+    "col": "#e03a3a",
+    "text": "GAME FACTORY",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       2.6,
+       -0.8
+      ],
+      "n": 9
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "darrow",
+     "worker"
+    ],
+    "move": "crane",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "darrow",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "determined",
+     "then": [
+      "cheer",
+      "five",
+      "count",
+      "stores"
+     ],
+     "prop": "gamebox"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.2,
+      0.2
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "gamebox"
+    }
+   ],
+   "say": "So Charles printed five thousand copies himself. And Philadelphia stores kept ordering more.",
+   "cams": [
+    [
+     "five",
+     {
+      "shot": "close",
+      "on": "darrow",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "5,000 COPIES",
+    "sub": "NO COMPANY NEEDED",
+    "at": "five",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PARKER BROTHERS",
+    "screen": "GAME TEST"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "parker",
+    "move": "orbitL",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "phone",
+     "then": [
+      "nervous",
+      "called",
+      "embarrassed",
+      "bought"
+     ],
+     "prop": "phone"
+    }
+   ],
+   "say": "But here's the crazy part. A few months later, Parker Brothers called back. And bought it.",
+   "cams": [
+    [
+     "bought",
+     {
+      "shot": "close",
+      "on": "parker",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "SOLD!",
+    "sub": "TO THE SAME COMPANY",
+    "at": "bought",
+    "color": "mint"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.4,
+       -1.2
+      ],
+      "n": 9
+     },
+     {
+      "type": "gameBoxStack",
+      "at": [
+       2.4,
+       -1.2
+      ],
+      "n": 9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "parker",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "count",
+     "then": [
+      "facepalm",
+      "mistakes"
+     ],
+     "prop": "money"
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "excited",
+     "then": [
+      "dance",
+      "box"
+     ],
+     "prop": "gamebox",
+     "face": -1
+    }
+   ],
+   "say": "Hundreds of millions of copies later, all fifty-two big mistakes are still in the box.",
+   "cams": [
+    [
+     "mistakes",
+     {
+      "shot": "close",
+      "on": "parker",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "STILL 52",
+    "sub": "AND STILL A HIT",
+    "at": "fifty",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.4,
+       -1.2
+      ],
+      "n": 9
+     },
+     {
+      "type": "gameBoxStack",
+      "at": [
+       2.4,
+       -1.2
+      ],
+      "n": 9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "parker",
+     "kid"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "parker",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "facepalm"
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "gamebox",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "FULL STORY: LINK BELOW"
+  }
+ ],
+ "highlight": [
+  "fifty-two",
+  "mistakes",
+  "no",
+  "errors",
+  "five",
+  "thousand",
+  "bought",
+  "still"
+ ],
+ "caps": [
+  [
+   "fifty-two",
+   "52"
+  ],
+  [
+   "nineteen thirty-four",
+   "1934"
+  ],
+  [
+   "nineteen-oh-four",
+   "1904"
+  ],
+  [
+   "five hundred dollars",
+   "$500"
+  ],
+  [
+   "five thousand",
+   "5,000"
+  ],
+  [
+   "nineteen seventy-three",
+   "1973"
+  ],
+  [
+   "ten years",
+   "10 YEARS"
+  ]
+ ]
+}

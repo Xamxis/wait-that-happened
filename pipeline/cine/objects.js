@@ -36,6 +36,17 @@ export const OBJ = {
     sph(g, .04, plastic('#ff8a3d'), 0, .23, .17); box(g, .12, .03, .03, plastic('#ff4f7b'), 0, .14, .15, { r: .012 });
     for (const s of [-1, 1]) torus(g, .045, .015, plastic('#2fd6a3'), s * .2, .16, 0, { arc: Math.PI, ry: Math.PI / 2 }); if (o.hat !== false) { cyl(g, .13, .015, M('#222'), 0, .42, 0); cyl(g, .08, .12, M('#222'), 0, .43, 0); } return put(p, g, x, z, o); },
   potatoes(p, x, z, o = {}) { const g = G(), r = rnd(o.seed || 5); for (let i = 0; i < 9; i++) { const q = sph(g, .07, M('#c8955a', { rough: .85 }), (r() - .5) * .35, .06 + (i > 5 ? .07 : 0), (r() - .5) * .25); q.scale.set(1.25, .85, .9); } return put(p, g, x, z, o); },
+  // board game on a table top (2026-12-06, Monopoly story): square board, colored property strips, houses, hotel, dice, play money
+  boardGame(p, x, z, o = {}) { const g = G(), S = o.size || .9, cols = ['#8b4a2b', '#7fd0f0', '#d94fa0', '#ff8a3d', '#e03a3a', '#ffd23f', '#2fa050', '#2a4fd0'];
+    box(g, S, .025, S, M('#e8f0dc', { rough: .7 }), 0, 0, 0); box(g, S * .62, .004, S * .62, M('#cfe3c4', { rough: .8 }), 0, .025, 0, { cast: false });
+    for (let side = 0; side < 4; side++) for (let i = 0; i < 4; i++) { const c = cols[(side * 2 + (i >> 1)) % 8], t = -S * .3 + i * S * .2, e = S * .42;
+      const [bx, bz] = [[t, e], [e, -t], [-t, -e], [-e, t]][side]; box(g, side % 2 ? .04 : .1, .006, side % 2 ? .1 : .04, M(c), bx, .025, bz + (side % 2 ? 0 : (side ? .035 : -.035)), { cast: false }); }
+    for (const [hx, hz, c] of [[-.3, .4, '#2fa050'], [-.22, .4, '#2fa050'], [.4, .1, '#e03a3a'], [.4, -.2, '#2fa050']]) { box(g, .045, .04, .045, plastic(c), hx * S / .9, .03, hz * S / .9); cone(g, .036, .03, plastic(c), hx * S / .9, .07, hz * S / .9, { seg: 4 }); }
+    for (const [dx, dz] of [[.05, .05], [.14, -.02]]) box(g, .06, .06, .06, M('#ffffff', { rough: .3 }), dx, .03, dz, { r: .01, ry: dx * 7 });
+    for (let i = 0; i < 3; i++) box(g, .16, .01, .08, M(['#f4e9b0', '#c8e6f8', '#f8c8d8'][i]), -S * .62 - .05, .005 + i * .01, -.1 + i * .02, { cast: false });
+    return put(p, g, x, z, o); },
+  gameBoxStack(p, x, z, o = {}) { const g = G(), n = o.n || 6; for (let i = 0; i < n; i++) { const b = box(g, .55, .07, .3, M(i % 2 ? '#e03a3a' : '#f4f0e0', { rough: .6 }), (i % 3 - 1) * .015, i * .072, 0, { r: .005 }); }
+    if (o.text) label(g, o.text, .5, .06, 0, (n - 1) * .072 + .035, .152, { color: '#ffffff', font: 'Lucky' }); return put(p, g, x, z, o); },
   cerealBox(p, x, z, o = {}) { const g = G(); box(g, .3, .42, .1, M(o.col || '#ffd23f', { rough: .6 }), 0, 0, 0, { r: .01 }); box(g, .2, .12, .005, M('#ffffff'), 0, .18, .052, { cast: false }); sph(g, .03, M('#e0a050'), -.03, .24, .055, { cast: false }); sph(g, .03, M('#e0a050'), .04, .22, .055, { cast: false }); return put(p, g, x, z, o); },
   // ---------------------------------------------------------------- home
   fridge(p, x, z, o = {}) { const g = G(), c = M(o.col || '#e8ecef', { rough: .3, metal: .2 }); box(g, .8, 1.9, .7, c, 0, 0, 0, { r: .05 }); box(g, .78, .02, .02, M('#9aa'), 0, 1.2, .36, { cast: false }); for (const y of [.8, 1.45]) box(g, .03, .3, .04, metal(), .3, y, .37); return put(p, g, x, z, o); },

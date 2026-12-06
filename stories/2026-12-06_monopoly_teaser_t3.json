@@ -1,0 +1,548 @@
+{
+ "style": "cine",
+ "slug": "monopoly_2026-12-06-t3",
+ "length": "teaser",
+ "teaser_for": "2026-12-06_1_monopoly_52_errors",
+ "follow": "FULL 10-MIN STORY: LINK BELOW",
+ "cast": {
+  "lizzie": {
+   "preset": "inventor1",
+   "outfit": "dress",
+   "dress": "#2fd6a3",
+   "hairStyle": "bun",
+   "hair": "#5a2e1a",
+   "lashes": true,
+   "glasses": true,
+   "earrings": "#ffd23f",
+   "build": "slim"
+  },
+  "darrow": {
+   "preset": "clerk1",
+   "shirt": "#fff4e0",
+   "vest": "#ff8a3d",
+   "tie": "#3a3356",
+   "hairStyle": "slick",
+   "hair": "#2b1d14",
+   "mustache": true
+  },
+  "parker": {
+   "preset": "ceo1",
+   "jacket": "#6b4de6",
+   "bowtie": "#ffd23f",
+   "build": "round",
+   "hairStyle": "bald",
+   "mustache": true,
+   "glasses": true
+  },
+  "tester": {
+   "preset": "clerk2",
+   "shirt": "#ffd23f",
+   "vest": "#3a3356",
+   "glasses": true
+  },
+  "bradley": {
+   "preset": "investor2",
+   "jacket": "#2b3a5a",
+   "bowtie": "#ff4f7b"
+  },
+  "landlord": {
+   "preset": "investor1",
+   "jacket": "#3a3356",
+   "build": "round"
+  },
+  "tenant": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "friend1": {
+   "preset": "tourist1",
+   "shirt": "#ffd23f"
+  },
+  "friend2": {
+   "preset": "grandma1",
+   "shirt": "#6b4de6"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "shirt": "#2fd6a3",
+   "vest": "#ff4f7b",
+   "hairStyle": "curly",
+   "hair": "#e0a050",
+   "mustache": false,
+   "freckles": true
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff8a3d",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "freckles": true
+  },
+  "reporter": {
+   "preset": "reporter1",
+   "jacket": "#ff4f7b"
+  },
+  "anspach": {
+   "preset": "teacher2",
+   "jacket": "#ff8a3d",
+   "beard": true,
+   "glasses": true,
+   "hairStyle": "curly",
+   "hair": "#3a2418"
+  },
+  "judge": {
+   "preset": "judge1"
+  },
+  "lawyer": {
+   "preset": "lawyer1",
+   "jacket": "#6b4de6"
+  },
+  "clerkp": {
+   "preset": "clerk2",
+   "shirt": "#2fd6a3"
+  },
+  "worker": {
+   "preset": "builder1"
+  },
+  "tourist": {
+   "preset": "tourist2",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "courtroom",
+    "sign": "COURT"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "anspach",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "anspach",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "determined",
+     "then": [
+      "slam",
+      "court"
+     ],
+     "face": 1
+    },
+    {
+     "id": "lawyer",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "angry",
+     "face": -1,
+     "prop": "briefcase"
+    }
+   ],
+   "say": "A professor battled Monopoly in court for about ten years.",
+   "cams": [
+    [
+     "court",
+     {
+      "shot": "mid",
+      "on": [
+       "anspach",
+       "lawyer"
+      ],
+      "move": "orbitR",
+      "yaw": 10,
+      "focus": "anspach"
+     }
+    ]
+   ],
+   "card": {
+    "big": "~10 YEARS",
+    "sub": "IN COURT. OVER A BOARD GAME.",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "ANTI-MONOPOLY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "anspach",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "anspach",
+     "at": [
+      -1.2,
+      -1.0
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "Anti",
+      "cheer",
+      "breaking"
+     ],
+     "prop": "gamebox:#ffd23f"
+    }
+   ],
+   "say": "In nineteen seventy-three, Ralph Anspach made a game called Anti-Monopoly. You win by breaking monopolies up.",
+   "cams": [
+    [
+     "Anti",
+     {
+      "shot": "close",
+      "on": "anspach",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "ANTI-MONOPOLY",
+    "sub": "1973",
+    "at": "Anti",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "courtroom",
+    "sign": "COURT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lawyer",
+     "anspach"
+    ],
+    "move": "in",
+    "yaw": -10,
+    "focus": "lawyer"
+   },
+   "cast": [
+    {
+     "id": "lawyer",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "our"
+     ],
+     "prop": "briefcase",
+     "face": -1
+    },
+    {
+     "id": "anspach",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "shock",
+     "face": 1
+    }
+   ],
+   "say": "The company that owned Monopoly sued him. Monopoly is our name, and our game!",
+   "cams": [
+    [
+     "our",
+     {
+      "shot": "close",
+      "on": "lawyer",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SUED!",
+    "sub": "\"OUR GAME!\"",
+    "at": "sued",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "school",
+    "board": "ANTI-MONOPOLY"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "anspach",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "anspach",
+     "at": [
+      -1.2,
+      -1.0
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "letters",
+      "shock",
+      "found"
+     ],
+     "prop": "paper"
+    }
+   ],
+   "say": "So Ralph dug through old letters and old boards. And he found a patent from nineteen-oh-four.",
+   "cams": [
+    [
+     "found",
+     {
+      "shot": "mid",
+      "on": "anspach",
+      "move": "orbitR",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "FOUND IT!",
+    "sub": "A 1904 PATENT",
+    "at": "found",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "boardGame",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "y": 0.77
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "lizzie",
+    "move": "in",
+    "yaw": -25
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "Landlord"
+     ],
+     "prop": "gamebox:#2fd6a3"
+    }
+   ],
+   "say": "By a woman named Lizzie Magie. Her Landlord's Game had the same idea, thirty years earlier.",
+   "cams": [
+    [
+     "Landlord",
+     {
+      "shot": "close",
+      "on": "lizzie",
+      "move": "push",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "LIZZIE MAGIE",
+    "sub": "30 YEARS EARLIER",
+    "at": "Lizzie",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "courtroom",
+    "sign": "COURT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anspach",
+     "lawyer"
+    ],
+    "move": "orbitR",
+    "yaw": 10,
+    "focus": "anspach"
+   },
+   "cast": [
+    {
+     "id": "anspach",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "won",
+      "wink",
+      "shorter"
+     ]
+    },
+    {
+     "id": "lawyer",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "won",
+      "sleep",
+      "shorter"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Ralph won. The court said Monopoly was not one man's invention. And ten years in court? Still shorter than one game of Monopoly.",
+   "cams": [
+    [
+     "won",
+     {
+      "shot": "close",
+      "on": "anspach",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "shorter",
+     {
+      "shot": "close",
+      "on": "lawyer",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "RALPH WINS",
+    "sub": "NOT ONE MAN'S INVENTION",
+    "at": "won",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "courtroom",
+    "sign": "COURT"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "anspach",
+     "lawyer"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "anspach",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "lawyer",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "FULL STORY: LINK BELOW"
+  }
+ ],
+ "highlight": [
+  "court",
+  "ten",
+  "Anti-Monopoly",
+  "sued",
+  "patent",
+  "Lizzie",
+  "won",
+  "shorter"
+ ],
+ "caps": [
+  [
+   "fifty-two",
+   "52"
+  ],
+  [
+   "nineteen thirty-four",
+   "1934"
+  ],
+  [
+   "nineteen-oh-four",
+   "1904"
+  ],
+  [
+   "five hundred dollars",
+   "$500"
+  ],
+  [
+   "five thousand",
+   "5,000"
+  ],
+  [
+   "nineteen seventy-three",
+   "1973"
+  ],
+  [
+   "ten years",
+   "10 YEARS"
+  ]
+ ]
+}

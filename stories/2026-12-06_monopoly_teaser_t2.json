@@ -1,0 +1,677 @@
+{
+ "style": "cine",
+ "slug": "monopoly_2026-12-06-t2",
+ "length": "teaser",
+ "teaser_for": "2026-12-06_1_monopoly_52_errors",
+ "follow": "FULL 10-MIN STORY: LINK BELOW",
+ "cast": {
+  "lizzie": {
+   "preset": "inventor1",
+   "outfit": "dress",
+   "dress": "#2fd6a3",
+   "hairStyle": "bun",
+   "hair": "#5a2e1a",
+   "lashes": true,
+   "glasses": true,
+   "earrings": "#ffd23f",
+   "build": "slim"
+  },
+  "darrow": {
+   "preset": "clerk1",
+   "shirt": "#fff4e0",
+   "vest": "#ff8a3d",
+   "tie": "#3a3356",
+   "hairStyle": "slick",
+   "hair": "#2b1d14",
+   "mustache": true
+  },
+  "parker": {
+   "preset": "ceo1",
+   "jacket": "#6b4de6",
+   "bowtie": "#ffd23f",
+   "build": "round",
+   "hairStyle": "bald",
+   "mustache": true,
+   "glasses": true
+  },
+  "tester": {
+   "preset": "clerk2",
+   "shirt": "#ffd23f",
+   "vest": "#3a3356",
+   "glasses": true
+  },
+  "bradley": {
+   "preset": "investor2",
+   "jacket": "#2b3a5a",
+   "bowtie": "#ff4f7b"
+  },
+  "landlord": {
+   "preset": "investor1",
+   "jacket": "#3a3356",
+   "build": "round"
+  },
+  "tenant": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "friend1": {
+   "preset": "tourist1",
+   "shirt": "#ffd23f"
+  },
+  "friend2": {
+   "preset": "grandma1",
+   "shirt": "#6b4de6"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "shirt": "#2fd6a3",
+   "vest": "#ff4f7b",
+   "hairStyle": "curly",
+   "hair": "#e0a050",
+   "mustache": false,
+   "freckles": true
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff8a3d",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "freckles": true
+  },
+  "reporter": {
+   "preset": "reporter1",
+   "jacket": "#ff4f7b"
+  },
+  "anspach": {
+   "preset": "teacher2",
+   "jacket": "#ff8a3d",
+   "beard": true,
+   "glasses": true,
+   "hairStyle": "curly",
+   "hair": "#3a2418"
+  },
+  "judge": {
+   "preset": "judge1"
+  },
+  "lawyer": {
+   "preset": "lawyer1",
+   "jacket": "#6b4de6"
+  },
+  "clerkp": {
+   "preset": "clerk2",
+   "shirt": "#2fd6a3"
+  },
+  "worker": {
+   "preset": "builder1"
+  },
+  "tourist": {
+   "preset": "tourist2",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "boardGame",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "y": 0.77
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "lizzie",
+    "move": "in",
+    "yaw": -25
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "present",
+     "then": [
+      "shock",
+      "five"
+     ],
+     "prop": "cheque:$500"
+    }
+   ],
+   "say": "The real inventor of Monopoly got just five hundred dollars.",
+   "cams": [
+    [
+     "five",
+     {
+      "shot": "mid",
+      "on": "lizzie",
+      "move": "orbitL",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "$500",
+    "sub": "FOR INVENTING MONOPOLY",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "courtroom",
+    "sign": "PATENT OFFICE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "lizzie",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "patented",
+      "count",
+      "rent"
+     ],
+     "prop": "paper"
+    }
+   ],
+   "say": "Her name was Lizzie Magie. In nineteen-oh-four, she patented The Landlord's Game. Buy land. Collect rent.",
+   "cams": [
+    [
+     "patented",
+     {
+      "shot": "close",
+      "on": "lizzie",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "PATENT 1904",
+    "sub": "THE LANDLORD'S GAME",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "RENT = MONEY\nFOR USING A HOUSE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lizzie",
+     "landlord"
+    ],
+    "move": "in",
+    "yaw": 0,
+    "focus": "lizzie"
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -1.2,
+      -1.0
+     ],
+     "pose": "angry",
+     "then": [
+      "point",
+      "greedy"
+     ]
+    },
+    {
+     "id": "landlord",
+     "at": [
+      1.2,
+      -1.0
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "greedy"
+     ],
+     "prop": "money",
+     "face": -1
+    }
+   ],
+   "say": "She made it to show how unfair greedy landlords were.",
+   "cams": [
+    [
+     "greedy",
+     {
+      "shot": "close",
+      "on": "landlord",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "boardGame",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "y": 0.77
+     },
+     {
+      "type": "gameBoxStack",
+      "at": [
+       1.6,
+       -3.4
+      ],
+      "n": 5
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "darrow",
+    "move": "in",
+    "yaw": -25
+   },
+   "cast": [
+    {
+     "id": "darrow",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "Monopoly",
+      "wink",
+      "own"
+     ],
+     "prop": "gamebox"
+    }
+   ],
+   "say": "Thirty years later, Charles Darrow learned a homemade copy from friends, called it Monopoly, and sold it as his own idea.",
+   "cams": [
+    [
+     "Monopoly",
+     {
+      "shot": "close",
+      "on": "darrow",
+      "move": "push",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "MONOPOLY",
+    "sub": "\"MY IDEA!\"",
+    "at": "Monopoly",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "tractor",
+      "at": [
+       5.5,
+       -3.5
+      ],
+      "ry": -0.5
+     },
+     {
+      "type": "moneyBag",
+      "at": [
+       1.6,
+       0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "darrow",
+    "move": "crane",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "darrow",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "count",
+      "millionaire"
+     ],
+     "prop": "money"
+    }
+   ],
+   "say": "Parker Brothers bought it, and Charles became a millionaire.",
+   "cams": [
+    [
+     "millionaire",
+     {
+      "shot": "close",
+      "on": "darrow",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "MILLIONAIRE",
+    "sub": "FROM ONE GAME",
+    "at": "millionaire",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "living",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "boardGame",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "y": 0.77
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lizzie",
+     "lawyer"
+    ],
+    "move": "in",
+    "yaw": -25,
+    "focus": "lizzie"
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "confused",
+     "then": [
+      "sad",
+      "price",
+      "facepalm",
+      "dollars"
+     ],
+     "prop": "cheque:$500"
+    },
+    {
+     "id": "lawyer",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "bought"
+     ],
+     "prop": "contract",
+     "face": -1
+    }
+   ],
+   "say": "Then they bought Lizzie's patent too. Her price? Five hundred dollars.",
+   "cams": [
+    [
+     "price",
+     {
+      "shot": "close",
+      "on": "lizzie",
+      "move": "push",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "$500",
+    "sub": "FOR THE ORIGINAL",
+    "at": "Five",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "museum",
+    "props": [
+     {
+      "type": "boardGame",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.9,
+      "s": 1.2
+     },
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lizzie",
+     "tourist"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "facepalm",
+     "then": [
+      "shrug",
+      "greedy",
+      "laugh",
+      "dollars"
+     ]
+    },
+    {
+     "id": "tourist",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "clap",
+      "dollars"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "So her game about why greed is bad became the world's favorite game about being greedy. For five hundred dollars.",
+   "cams": [
+    [
+     "greedy",
+     {
+      "shot": "close",
+      "on": "lizzie",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "GREED WINS",
+    "sub": "OOPS",
+    "at": "favorite",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "museum",
+    "props": [
+     {
+      "type": "boardGame",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.9,
+      "s": 1.2
+     },
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lizzie",
+     "tourist"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "lizzie",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "tourist",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "wave",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "FULL STORY: LINK BELOW"
+  }
+ ],
+ "highlight": [
+  "five",
+  "hundred",
+  "Lizzie",
+  "patented",
+  "greedy",
+  "Monopoly",
+  "millionaire"
+ ],
+ "caps": [
+  [
+   "fifty-two",
+   "52"
+  ],
+  [
+   "nineteen thirty-four",
+   "1934"
+  ],
+  [
+   "nineteen-oh-four",
+   "1904"
+  ],
+  [
+   "five hundred dollars",
+   "$500"
+  ],
+  [
+   "five thousand",
+   "5,000"
+  ],
+  [
+   "nineteen seventy-three",
+   "1973"
+  ],
+  [
+   "ten years",
+   "10 YEARS"
+  ]
+ ]
+}

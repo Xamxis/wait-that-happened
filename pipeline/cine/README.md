@@ -38,3 +38,12 @@ Render time: ~1.2 s per frame on 4 cores → render in 3 parallel parts (`render
   `move`: in out push orbitL orbitR rise drop truckL truckR crane none (`amt` scales it); optional `dist`, `h`, `lookH`, `fov`, `focus` (focus pull target), `ap` (blur strength).
   Several subjects are kept in frame automatically. `cams` blends to new framings at words (no hard cuts). Same location in the next beat → the camera glides on;
   a new location → fast whip-pan transition.
+
+## Tips from runs
+- 2026-12-06 (first cine LONG video, Monopoly): 86 beats / 1739 words → 10:11; 3 parts on 4 cores ran at ~2.2 s/frame per part (~3.7 h).
+- `living`: the TV stands at [0, 1.2] facing the sofa. With cast at [-0.6, -2.8] / [0.7, -3.7] use only `mid`/`close` shots with yaw ≈ -25…-35;
+  `wide`/`insert`/`establish` (or cast near z = 0) put the camera behind the TV or the wall → black frames. Vertical Shorts may instead shoot from yaw ~175 (see the Wii story).
+- `school`: desks/chairs stand between camera and cast at z ≈ -1 in wide shots – prefer `mid`.
+- Preview one frame per beat (`t0 + 0.7·(t1 - t0)` from timing.json) and put them on contact sheets; frames right at a beat start are whip-pan blur (normal).
+- New 2026-12-06: objects `boardGame` (`size`), `gameBoxStack` (`n`, `text`); held prop `gamebox[:color]`. `thumb.js` now resolves `preset` looks (before, preset characters came out with wrong colors).
+- The end card text comes from the OUTRO BEAT's `endcard` field (not a story-level field).
