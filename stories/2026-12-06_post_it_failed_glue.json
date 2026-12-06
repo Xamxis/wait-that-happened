@@ -1,0 +1,921 @@
+{
+ "style": "cine",
+ "slug": "post_it_failed_glue",
+ "length": "long",
+ "highlight": [
+  "failed",
+  "glue",
+  "super-strong",
+  "weak",
+  "useful",
+  "nobody",
+  "falling",
+  "stayed",
+  "clean",
+  "hardly",
+  "ninety",
+  "yellow",
+  "fifty",
+  "billion"
+ ],
+ "caps": [
+  [
+   "nineteen sixty-eight",
+   "1968"
+  ],
+  [
+   "nineteen seventy-seven",
+   "1977"
+  ],
+  [
+   "four cities",
+   "4 cities"
+  ],
+  [
+   "Ninety percent",
+   "90%"
+  ],
+  [
+   "fifty billion",
+   "50 BILLION"
+  ]
+ ],
+ "cast": {
+  "spencer": {
+   "preset": "scientist1",
+   "shirt": "#2fd6a3",
+   "glasses": true,
+   "hairStyle": "curly",
+   "hair": "#6b4630",
+   "mustache": true
+  },
+  "art": {
+   "preset": "teacher2",
+   "vest": "#6b4de6",
+   "tie": "#ffd23f",
+   "glasses": true,
+   "hairStyle": "swoop",
+   "hair": "#3b2416"
+  },
+  "boss": {
+   "preset": "ceo2",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "build": "round",
+   "hairStyle": "slick",
+   "hair": "#b9b9c8",
+   "mustache": true
+  },
+  "shopper": {
+   "preset": "tourist2",
+   "shirt": "#ff8a3d"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "shirt": "#ff4f7b",
+   "hairStyle": "bun",
+   "hair": "#2b1d14"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "GLUE TEST",
+     "SUPER STRONG?"
+    ],
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       1.7,
+       -2.4
+      ],
+      "ry": -0.3
+     },
+     {
+      "type": "notePads",
+      "at": [
+       0.9,
+       -1.9
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "spencer",
+    "move": "in",
+    "yaw": 15
+   },
+   "cams": [
+    [
+     "started",
+     {
+      "shot": "mid",
+      "on": "spencer",
+      "move": "orbitR",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "notes",
+     "then": [
+      "shock",
+      "failed",
+      "facepalm",
+      "glue"
+     ]
+    }
+   ],
+   "card": {
+    "big": "FAILED GLUE",
+    "sub": "THE STICKY NOTE'S SECRET",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "The world's favorite sticky note started as a failed glue."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "airport",
+    "dest": "TEST FLIGHT",
+    "planeCol": "#ffffff",
+    "tail": "#6b4de6"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "spencer",
+    "move": "in",
+    "yaw": 20
+   },
+   "cams": [
+    [
+     "super-strong",
+     {
+      "shot": "wide",
+      "on": "spencer",
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -1.0,
+      -5.0
+     ],
+     "pose": "determined",
+     "then": [
+      "proud",
+      "super-strong",
+      "point",
+      "airplanes"
+     ],
+     "prop": "pen",
+     "enter": [
+      -5,
+      -4.2
+     ]
+    }
+   ],
+   "card": {
+    "big": "1968",
+    "sub": "MISSION: SUPER-STRONG GLUE",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen sixty-eight, scientist Spencer Silver tried to make a super-strong glue for building airplanes."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "GLUE TEST",
+     "TOO WEAK!"
+    ],
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       1.7,
+       -2.4
+      ],
+      "ry": -0.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "spencer",
+    "move": "push",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "peeled",
+     {
+      "shot": "close",
+      "on": "spencer",
+      "move": "in",
+      "yaw": 20
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "shock",
+      "peeled",
+      "facepalm",
+      "Total"
+     ]
+    }
+   ],
+   "card": {
+    "big": "OOPS!",
+    "sub": "PAPER PEELS RIGHT OFF",
+    "at": "weak",
+    "color": "berry"
+   },
+   "say": "But his glue was so weak, paper just peeled right off. Total fail!"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "3M"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "spencer"
+    ],
+    "yaw": 25,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "useful",
+     {
+      "shot": "close",
+      "on": "boss",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "five",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "spencer"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "weak",
+      "smug",
+      "glue",
+      "laugh",
+      "five"
+     ],
+     "prop": "coffee"
+    },
+    {
+     "id": "spencer",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "prop": "notes",
+     "face": -1,
+     "then": [
+      "sad",
+      "useful",
+      "cry",
+      "nobody"
+     ]
+    }
+   ],
+   "card": {
+    "big": "USELESS!",
+    "sub": "5 YEARS: NOBODY WANTS IT",
+    "at": "five",
+    "color": "berry"
+   },
+   "say": "His bosses thought it was too weak to be useful. A glue that doesn't glue? For five years, nobody wanted it."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "concert",
+    "screen": [
+     "SUNDAY",
+     "CHOIR"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "art",
+    "move": "push",
+    "yaw": 0
+   },
+   "cams": [
+    [
+     "bookmarks",
+     {
+      "shot": "close",
+      "on": "art",
+      "move": "in",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "art",
+     "at": [
+      0,
+      -4.6
+     ],
+     "y": 1.4,
+     "pose": "talk",
+     "prop": "hymnal",
+     "then": [
+      "shock",
+      "falling",
+      "angry",
+      "song"
+     ]
+    }
+   ],
+   "card": {
+    "big": "ARGH!",
+    "sub": "BOOKMARKS KEEP FALLING OUT",
+    "at": "falling",
+    "color": "tang"
+   },
+   "say": "But then came choir practice. Coworker Art Fry's paper bookmarks kept falling out of his song book."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "lab",
+    "board": [
+     "GLUE TEST",
+     "TOO WEAK!"
+    ],
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       1.7,
+       -2.4
+      ],
+      "ry": -0.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "spencer",
+     "art"
+    ],
+    "move": "in",
+    "yaw": -5
+   },
+   "cams": [
+    [
+     "stayed",
+     {
+      "shot": "close",
+      "on": "art",
+      "move": "push",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "sad",
+     "prop": "notes",
+     "then": [
+      "surprised",
+      "weak",
+      "cheer",
+      "clean"
+     ]
+    },
+    {
+     "id": "art",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "enter": [
+      5,
+      0.2
+     ],
+     "pose": "think",
+     "face": -1,
+     "prop": "hymnal",
+     "then": [
+      "excited",
+      "stayed",
+      "dance",
+      "clean"
+     ]
+    }
+   ],
+   "card": {
+    "big": "IT STICKS!",
+    "sub": "...AND PEELS OFF CLEAN",
+    "at": "stayed",
+    "color": "mint"
+   },
+   "say": "Art thought: what if a bookmark had Spencer's weak glue? He tried it. It stayed put, and peeled off clean!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "supermarket",
+    "sign": "PRESS 'N PEEL",
+    "props": [
+     {
+      "type": "notePads",
+      "at": [
+       1.9,
+       -1.4
+      ],
+      "s": 2.2,
+      "n": 6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "shopper"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "Hardly",
+     {
+      "shot": "close",
+      "on": "shopper",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      1.0,
+      -0.6
+     ],
+     "enter": [
+      6,
+      0.3
+     ],
+     "pose": "suspicious",
+     "face": -1,
+     "then": [
+      "bored",
+      "Hardly",
+      "shrug",
+      "bought"
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "notes",
+     "then": [
+      "nervous",
+      "Hardly",
+      "laugh",
+      "bought"
+     ]
+    }
+   ],
+   "card": {
+    "big": "FLOP!",
+    "sub": "1977: TEST IN 4 CITIES",
+    "at": "Hardly",
+    "color": "berry"
+   },
+   "say": "In nineteen seventy-seven, it went on sale in four cities as Press 'n Peel. Hardly anyone bought it."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "fx": "shake",
+   "loc": {
+    "type": "town",
+    "sign": "BOISE OFFICES",
+    "window": [
+     "FREE",
+     "SAMPLES!"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "art",
+     "clerk"
+    ],
+    "move": "truckR",
+    "yaw": -30
+   },
+   "cams": [
+    [
+     "Ninety",
+     {
+      "shot": "close",
+      "on": "clerk",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "art",
+     "at": [
+      -1.6,
+      -1.6
+     ],
+     "enter": [
+      -6,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "notes",
+     "then": [
+      "proud",
+      "Ninety"
+     ]
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.4,
+      -1.8
+     ],
+     "pose": "confused",
+     "face": -1,
+     "then": [
+      "excited",
+      "Ninety",
+      "cheer",
+      "buy"
+     ],
+     "prop": "notes:#ffe14a"
+    }
+   ],
+   "card": {
+    "big": "90%",
+    "sub": "\"WE'D BUY THEM!\"",
+    "at": "Ninety",
+    "color": "lemon"
+   },
+   "say": "So they handed out free pads to offices in Boise, Idaho. Ninety percent said they'd buy them!"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "SCRAP PAPER",
+     "= YELLOW"
+    ],
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       1.7,
+       -2.4
+      ],
+      "ry": -0.3
+     },
+     {
+      "type": "notePads",
+      "at": [
+       0.9,
+       -1.9
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "spencer",
+     "art"
+    ],
+    "move": "orbitR",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "yellow",
+     {
+      "shot": "close",
+      "on": "spencer",
+      "move": "in",
+      "yaw": 15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "talk",
+     "prop": "notes",
+     "then": [
+      "shrug",
+      "yellow",
+      "laugh",
+      "scrap"
+     ]
+    },
+    {
+     "id": "art",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "pose": "thumbs",
+     "face": -1,
+     "then": [
+      "confused",
+      "yellow",
+      "laugh",
+      "scrap"
+     ]
+    }
+   ],
+   "card": {
+    "big": "WHY YELLOW?",
+    "sub": "ONLY SCRAP PAPER LEFT",
+    "at": "yellow",
+    "color": "lemon"
+   },
+   "say": "You see, people just had to try it. And the famous yellow? The lab next door only had yellow scrap paper."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "factory",
+    "text": "POST-IT",
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       -2.8,
+       -1.8
+      ],
+      "ry": 0.25,
+      "s": 1.3
+     },
+     {
+      "type": "stickyBoard",
+      "at": [
+       3.0,
+       -1.9
+      ],
+      "ry": -0.25,
+      "s": 1.3,
+      "seed": 4
+     },
+     {
+      "type": "notePads",
+      "at": [
+       -1.2,
+       -1.4
+      ],
+      "s": 2,
+      "n": 6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "spencer",
+     "art",
+     "boss"
+    ],
+    "move": "in",
+    "yaw": -10
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "wide",
+      "on": [
+       "spencer",
+       "art",
+       "boss"
+      ],
+      "move": "push",
+      "yaw": 5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "cheer",
+     "prop": "notes",
+     "then": [
+      "proud",
+      "Not"
+     ]
+    },
+    {
+     "id": "art",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "dance",
+     "then": [
+      "clap",
+      "Not"
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.3,
+      0.3
+     ],
+     "enter": [
+      8,
+      0.6
+     ],
+     "enterAt": "billion",
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "fall",
+      "Not"
+     ]
+    }
+   ],
+   "card": {
+    "big": "50 BILLION",
+    "sub": "STICKY NOTES EVERY YEAR",
+    "at": "fifty",
+    "until": "Not",
+    "color": "lemon"
+   },
+   "say": "Today, about fifty billion Post-it Notes are made every year. Not bad for a failed glue."
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "factory",
+    "text": "POST-IT",
+    "props": [
+     {
+      "type": "stickyBoard",
+      "at": [
+       -2.8,
+       -1.8
+      ],
+      "ry": 0.25,
+      "s": 1.3
+     },
+     {
+      "type": "stickyBoard",
+      "at": [
+       3.0,
+       -1.9
+      ],
+      "ry": -0.25,
+      "s": 1.3,
+      "seed": 4
+     },
+     {
+      "type": "notePads",
+      "at": [
+       -1.2,
+       -1.4
+      ],
+      "s": 2,
+      "n": 6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "spencer",
+     "art",
+     "boss"
+    ],
+    "move": "out",
+    "yaw": -5
+   },
+   "cast": [
+    {
+     "id": "spencer",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "notes"
+    },
+    {
+     "id": "art",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.3,
+      0.3
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
