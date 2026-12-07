@@ -15,3 +15,4 @@
 - 2026-12-06: (teaser) Monopoly t1 (52 errors), t2 (Lizzie Magie $500), t3 (Anspach court case, online 07.12.)
 - 2026-12-06: Post-it Notes began as a failed glue (Spencer Silver 1968 tried super-strong glue for planes; bosses: too weak to be useful, 5 years nobody wanted it; Art Fry's choir bookmarks; 1977 'Press 'n Peel' flop in 4 cities; Boise samples 90% would buy; yellow = scrap paper from lab next door; ~50 billion made per year)
 - 2026-12-07: Twister called too naughty: Sears kept it out of its 1966 Christmas catalog, Milton Bradley almost gave up; Johnny Carson + Eva Gabor played it live on the Tonight Show (3 May 1966), lines at toy stores next morning, 3M+ sold by 1967
+- 2026-12-07: Dr. Seuss wrote Green Eggs and Ham on a $50 bet with publisher Bennett Cerf (only 50 different words; Cat in the Hat had 236; 1960; 'anywhere' only multi-syllable word; 8M+ copies; according to Seuss Cerf never paid)

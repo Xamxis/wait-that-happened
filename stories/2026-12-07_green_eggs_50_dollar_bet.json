@@ -1,0 +1,694 @@
+{
+ "style": "cine",
+ "slug": "green_eggs_50_dollar_bet",
+ "length": "medium",
+ "highlight": [
+  "fifty",
+  "bet",
+  "dinosaur",
+  "spaghetti",
+  "crazy",
+  "anywhere",
+  "green",
+  "eggs",
+  "ham",
+  "eight",
+  "million",
+  "never",
+  "paid"
+ ],
+ "caps": [
+  [
+   "fifty-dollar",
+   "$50"
+  ],
+  [
+   "fifty dollars",
+   "$50"
+  ],
+  [
+   "fifty different",
+   "50 different"
+  ],
+  [
+   "Fifty words",
+   "50 WORDS"
+  ],
+  [
+   "two hundred thirty-six",
+   "236"
+  ],
+  [
+   "nineteen sixty",
+   "1960"
+  ],
+  [
+   "eight million",
+   "8 MILLION"
+  ]
+ ],
+ "cast": {
+  "seuss": {
+   "preset": "artist1",
+   "jacket": "#2fd6a3",
+   "bowtie": "#ff4f7b",
+   "hairStyle": "swoop",
+   "hair": "#e8e4dc",
+   "mustache": true,
+   "beard": false,
+   "build": "slim"
+  },
+  "cerf": {
+   "preset": "ceo2",
+   "jacket": "#3a3356",
+   "tie": "#ffd23f",
+   "glasses": true,
+   "hairStyle": "slick",
+   "hair": "#2a2a33",
+   "build": "round"
+  },
+  "fan1": {
+   "preset": "grandma2",
+   "shirt": "#ff8a3d"
+  },
+  "fan2": {
+   "preset": "tourist2",
+   "shirt": "#6b4de6"
+  },
+  "cook": {
+   "preset": "chef2",
+   "shirt": "#ffffff"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "RANDOM HOUSE",
+    "screen": [
+     "$50 BET",
+     ""
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cerf",
+     "seuss"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "cerf"
+   },
+   "cams": [
+    [
+     "fifty-dollar",
+     {
+      "shot": "close",
+      "on": "cerf",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "cerf",
+     "at": [
+      -0.7,
+      -0.4
+     ],
+     "pose": "smug",
+     "prop": "money",
+     "then": [
+      "laugh",
+      "because",
+      "count",
+      "bet"
+     ]
+    },
+    {
+     "id": "seuss",
+     "at": [
+      0.9,
+      -0.3
+     ],
+     "pose": "shock",
+     "prop": "book:#ff4f7b",
+     "face": -1,
+     "then": [
+      "confused",
+      "because"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$50 BET",
+    "sub": "A FAMOUS BOOK STARTED HERE",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "A famous kids' book exists because of a fifty-dollar bet."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": [
+     "THE CAT IN THE HAT",
+     "236 WORDS"
+    ],
+    "screenBg": "#ff4f7b",
+    "sign": "BOOK NEWS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "seuss",
+     "screen"
+    ],
+    "move": "push",
+    "yaw": 0,
+    "focus": "seuss"
+   },
+   "cams": [
+    [
+     "using",
+     {
+      "shot": "mid",
+      "on": "seuss",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "enter": [
+      -5,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "book:#d8302a",
+     "then": [
+      "proud",
+      "using",
+      "point",
+      "different"
+     ]
+    }
+   ],
+   "card": {
+    "big": "236 WORDS",
+    "sub": "THE CAT IN THE HAT, 1957",
+    "at": "two",
+    "color": "mint"
+   },
+   "say": "Dr. Seuss had just written The Cat in the Hat, using two hundred thirty-six different words."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "RANDOM HOUSE",
+    "screen": [
+     "ONLY 50?",
+     "HA HA"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cerf",
+     "seuss"
+    ],
+    "move": "orbitL",
+    "yaw": -10,
+    "focus": "cerf"
+   },
+   "cams": [
+    [
+     "fifty",
+     {
+      "shot": "close",
+      "on": "cerf",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "only",
+     {
+      "shot": "close",
+      "on": "seuss",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "cerf",
+     "at": [
+      -0.7,
+      -0.4
+     ],
+     "pose": "point",
+     "prop": "money",
+     "then": [
+      "laugh",
+      "fifty",
+      "smug",
+      "only"
+     ]
+    },
+    {
+     "id": "seuss",
+     "at": [
+      0.9,
+      -0.3
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "talk",
+     "face": -1,
+     "then": [
+      "shock",
+      "fifty",
+      "nervous",
+      "only"
+     ]
+    }
+   ],
+   "card": {
+    "big": "ONLY 50 WORDS",
+    "sub": "BET: YOU CAN'T DO IT",
+    "at": "only",
+    "color": "berry"
+   },
+   "say": "Then his publisher, Bennett Cerf, bet him fifty dollars he couldn't write a book with only fifty different words."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "museum",
+    "sign": "BIG WORDS",
+    "paintings": [
+     "",
+     "SPAGHETTI",
+     ""
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "seuss",
+     "dino"
+    ],
+    "move": "truckR",
+    "yaw": 35,
+    "focus": "seuss"
+   },
+   "cams": [
+    [
+     "spaghetti",
+     {
+      "shot": "mid",
+      "on": "seuss",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "point",
+     "then": [
+      "shock",
+      "dinosaur",
+      "facepalm",
+      "spaghetti"
+     ]
+    }
+   ],
+   "card": {
+    "big": "TOO LONG!",
+    "sub": "NO DINOSAUR, NO SPAGHETTI",
+    "at": "dinosaur",
+    "color": "lemon"
+   },
+   "say": "Fifty words! That means no 'dinosaur.' No 'spaghetti.'"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "park",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "seuss",
+    "move": "truckL",
+    "yaw": 20
+   },
+   "cams": [
+    [
+     "crazy",
+     {
+      "shot": "close",
+      "on": "seuss",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      0.2,
+      0
+     ],
+     "enter": [
+      -5,
+      0.4
+     ],
+     "pose": "determined",
+     "prop": "pen",
+     "then": [
+      "write",
+      "took",
+      "excited",
+      "crazy"
+     ]
+    }
+   ],
+   "card": {
+    "big": "BET TAKEN!",
+    "sub": "",
+    "at": "took",
+    "until": "crazy",
+    "color": "mint"
+   },
+   "say": "But Seuss took the bet. And here's the crazy part:"
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "fx": "shake",
+   "loc": {
+    "type": "school",
+    "board": [
+     "SAM  HAM",
+     "BOX  FOX"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "board",
+    "move": "in",
+    "yaw": 0,
+    "h": 2.2,
+    "focus": "seuss"
+   },
+   "cams": [
+    [
+     "fox",
+     {
+      "shot": "mid",
+      "on": "seuss",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Anywhere",
+     {
+      "shot": "close",
+      "on": "seuss",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "point",
+     "then": [
+      "talk",
+      "Sam",
+      "excited",
+      "only",
+      "cheer",
+      "Anywhere"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ANYWHERE",
+    "sub": "THE ONLY LONG WORD",
+    "at": "Anywhere",
+    "color": "lemon"
+   },
+   "say": "Every word but one is super short, like 'Sam,' 'ham,' 'box,' and 'fox.' The only long word? 'Anywhere.'"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "town",
+    "sign": "BOOK SHOP",
+    "window": [
+     "GREEN EGGS",
+     "AND HAM"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan1",
+     "seuss",
+     "fan2"
+    ],
+    "move": "push",
+    "yaw": -20
+   },
+   "cams": [
+    [
+     "called",
+     {
+      "shot": "mid",
+      "on": "seuss",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fan1",
+     "at": [
+      -1.6,
+      -1.6
+     ],
+     "enter": [
+      -7,
+      -1.2
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "book:#2fd6a3",
+     "then": [
+      "cheer",
+      "called"
+     ]
+    },
+    {
+     "id": "seuss",
+     "at": [
+      0,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "greeneggs",
+     "then": [
+      "proud",
+      "called"
+     ]
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.6,
+      -1.6
+     ],
+     "enter": [
+      7,
+      -1.2
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "book:#2fd6a3",
+     "face": -1,
+     "then": [
+      "clap",
+      "called"
+     ]
+    }
+   ],
+   "card": {
+    "big": "1960",
+    "sub": "GREEN EGGS AND HAM",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "You see, the book came out in nineteen sixty. It was called Green Eggs and Ham."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "diner",
+    "sign": "SAM'S DINER"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "seuss",
+     "cerf"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cams": [
+    [
+     "according",
+     {
+      "shot": "close",
+      "on": "cerf",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "cheer",
+     "prop": "greeneggs",
+     "then": [
+      "proud",
+      "according"
+     ]
+    },
+    {
+     "id": "cerf",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "enter": [
+      6,
+      -2
+     ],
+     "pose": "shock",
+     "prop": "money",
+     "face": -1,
+     "then": [
+      "nervous",
+      "according",
+      "embarrassed",
+      "paid"
+     ]
+    },
+    {
+     "id": "cook",
+     "at": [
+      2.2,
+      -2.8
+     ],
+     "pose": "laugh",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "8 MILLION+",
+    "sub": "COPIES SOLD",
+    "at": "eight",
+    "until": "according",
+    "color": "lemon"
+   },
+   "say": "It sold more than eight million copies. And according to Seuss, Cerf never paid the fifty dollars."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "diner",
+    "sign": "SAM'S DINER"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "seuss",
+     "cerf"
+    ],
+    "move": "out",
+    "yaw": 5
+   },
+   "cast": [
+    {
+     "id": "seuss",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "wave",
+     "prop": "greeneggs"
+    },
+    {
+     "id": "cerf",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "facepalm",
+     "face": -1
+    },
+    {
+     "id": "cook",
+     "at": [
+      2.2,
+      -2.8
+     ],
+     "pose": "wave",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
