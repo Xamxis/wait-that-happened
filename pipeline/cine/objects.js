@@ -45,6 +45,15 @@ export const OBJ = {
     for (const [dx, dz] of [[.05, .05], [.14, -.02]]) box(g, .06, .06, .06, M('#ffffff', { rough: .3 }), dx, .03, dz, { r: .01, ry: dx * 7 });
     for (let i = 0; i < 3; i++) box(g, .16, .01, .08, M(['#f4e9b0', '#c8e6f8', '#f8c8d8'][i]), -S * .62 - .05, .005 + i * .01, -.1 + i * .02, { cast: false });
     return put(p, g, x, z, o); },
+  // floor game mat with 4 rows of colored dots + spinner board (2026-12-07, Twister story)
+  dotMat(p, x, z, o = {}) { const g = G(), cols = ['#e03a3a', '#2a6fd8', '#ffd23f', '#2fa050'], W = o.w || 1.7, L = o.l || 2.5;
+    box(g, W, .01, L, M('#fbfbf6', { rough: .8 }), 0, 0, 0, { cast: false });
+    for (let r = 0; r < 4; r++) for (let i = 0; i < 6; i++) cyl(g, W * .1, .004, M(cols[r], { rough: .6 }), (r - 1.5) * W * .235, .01, (i - 2.5) * L * .155, { seg: 24, cast: false });
+    return put(p, g, x, z, o); },
+  spinnerBoard(p, x, z, o = {}) { const g = G(), cols = ['#e03a3a', '#2a6fd8', '#ffd23f', '#2fa050'], S = o.size || .32;
+    box(g, S, .015, S, M('#fbfbf6', { rough: .6 }), 0, 0, 0, { r: .01 });
+    for (let q = 0; q < 4; q++) for (let k = 0; k < 4; k++) cyl(g, S * .05, .003, M(cols[k]), Math.cos(q * 1.571 + .2 + k * .3) * S * .33, .016, Math.sin(q * 1.571 + .2 + k * .3) * S * .33, { seg: 12, cast: false });
+    box(g, S * .7, .006, .015, M('#222'), 0, .02, 0, { ry: o.spin || .7, cast: false }); cyl(g, .012, .01, M('#222'), 0, .02, 0); return put(p, g, x, z, o); },
   gameBoxStack(p, x, z, o = {}) { const g = G(), n = o.n || 6; for (let i = 0; i < n; i++) { const b = box(g, .55, .07, .3, M(i % 2 ? '#e03a3a' : '#f4f0e0', { rough: .6 }), (i % 3 - 1) * .015, i * .072, 0, { r: .005 }); }
     if (o.text) label(g, o.text, .5, .06, 0, (n - 1) * .072 + .035, .152, { color: '#ffffff', font: 'Lucky' }); return put(p, g, x, z, o); },
   cerealBox(p, x, z, o = {}) { const g = G(); box(g, .3, .42, .1, M(o.col || '#ffd23f', { rough: .6 }), 0, 0, 0, { r: .01 }); box(g, .2, .12, .005, M('#ffffff'), 0, .18, .052, { cast: false }); sph(g, .03, M('#e0a050'), -.03, .24, .055, { cast: false }); sph(g, .03, M('#e0a050'), .04, .22, .055, { cast: false }); return put(p, g, x, z, o); },

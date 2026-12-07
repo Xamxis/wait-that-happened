@@ -48,3 +48,4 @@ Render time: ~1.2 s per frame on 4 cores → render in 3 parallel parts (`render
 - New 2026-12-06: objects `boardGame` (`size`), `gameBoxStack` (`n`, `text`); held prop `gamebox[:color]`. `thumb.js` now resolves `preset` looks (before, preset characters came out with wrong colors).
 - The end card text comes from the OUTRO BEAT's `endcard` field (not a story-level field).
 - New 2026-12-06 (Post-it story): objects `stickyBoard` (whiteboard covered with sticky notes; `n`, `cols`, `seed`) and `notePads` (desk stack of pads; `n`, `cols`); held props `notes[:color]` (sticky note pad, top sheet flutters) and `hymnal[:color]` (song book with a yellow note sticking out).
+- New 2026-12-07 (Twister story): objects `dotMat` (floor mat with 4 rows of colored dots; `w`, `l`) and `spinnerBoard` (`size`, `spin`); held prop `spinner` (spinner card, arrow turns).
