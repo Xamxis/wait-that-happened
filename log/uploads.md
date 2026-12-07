@@ -11,3 +11,5 @@
 - 2026-12-05 [1]: Mr. Potato Head Once Needed a REAL Potato?! #shorts → https://www.youtube.com/watch?v=bLo45WzfkXo
 - 2026-12-05 [2]: Wii Was Called the "Worst Console Name Ever"?! #shorts → https://www.youtube.com/watch?v=urT2o84hGSU
 - 2026-12-06 [1]: (long) They Said Monopoly Had 52 Errors. Then It Made Millions → https://www.youtube.com/watch?v=v-l2GSvFPPg
+- 2026-12-07 [1]: A Store Said Twister Was Too Naughty to Sell #shorts → https://www.youtube.com/watch?v=daRHzkU9WrQ
+- 2026-12-07 [t3]: He Fought Monopoly in Court for 10 Years #shorts → https://www.youtube.com/watch?v=68CtrH0AQQs
