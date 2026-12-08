@@ -26,6 +26,10 @@ on:
         description: "Nicht auf die Produktion warten"
         type: boolean
         default: false
+      date:
+        description: "Datum YYYY-MM-DD (leer = heute in Wien; nur für Tests)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -54,4 +58,5 @@ jobs:
           args="--slot ${{ inputs.slot || 'auto' }}"
           if [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
           if [ "${{ inputs.no_wait }}" = "true" ]; then args="$args --no-wait"; fi
+          if [ -n "${{ inputs.date }}" ]; then args="$args --date ${{ inputs.date }}"; fi
           python3 tools/upload.py $args
