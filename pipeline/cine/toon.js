@@ -257,6 +257,21 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
   else if (name === 'notes') { x.rotate(-.1); const c = arg || PAL.lemon; for (let i = 3; i >= 0; i--) { x.fillStyle = i ? shade2(c, -.12 * i) : c; rr(x, -62 + i * 3, -120 + i * 5, 124, 120, 4); x.fill(); x.stroke(); } x.fillStyle = 'rgba(0,0,0,.12)'; x.fillRect(-60, -118, 120, 22); x.strokeStyle = '#8a7a2a'; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-42, -80 + i * 22); x.lineTo(40 - i * 18, -80 + i * 22); x.stroke(); } const fl = Math.sin(t * 3) * .12; x.save(); x.translate(62, -120); x.rotate(.35 + fl); x.fillStyle = c; x.beginPath(); x.moveTo(0, 0); x.lineTo(-38, 0); x.lineTo(0, 38); x.closePath(); x.fill(); x.stroke(); x.restore(); }
   else if (name === 'hymnal') { x.rotate(-.12); x.fillStyle = PAL.lemon; rr(x, -20, -128, 36, 60, 3); x.fill(); x.stroke(); x.fillStyle = arg || '#7a1f2a'; rr(x, -62, -90, 124, 160, 8); x.fill(); x.stroke(); x.strokeStyle = '#e8c870'; x.lineWidth = 6; rr(x, -50, -78, 100, 136, 6); x.stroke(); x.fillStyle = '#e8c870'; x.fillRect(-4, -55, 8, 50); x.fillRect(-18, -42, 36, 8); x.fillStyle = '#fff'; x.fillRect(-56, 62, 112, 8); }
   else if (name === 'greeneggs') { x.rotate(-.06); x.fillStyle = '#f4f4f8'; ellipse(x, 0, -40, 105, 40); x.fill(); x.stroke(); x.fillStyle = '#dcdce6'; ellipse(x, 0, -42, 78, 28); x.fill(); x.fillStyle = '#e88a8a'; x.save(); x.translate(38, -48); x.rotate(.2); ellipse(x, 0, 0, 36, 20); x.fill(); x.stroke(); x.strokeStyle = '#f6c6c6'; x.lineWidth = 5; ellipse(x, 0, 0, 22, 11); x.stroke(); x.fillStyle = '#f6f0e0'; ellipse(x, 0, 0, 6, 4); x.fill(); x.restore(); x.lineWidth = 7; x.strokeStyle = INK; for (const [ex, ey] of [[-42, -50], [-8, -34]]) { x.fillStyle = '#7ad66a'; x.beginPath(); x.ellipse(ex, ey, 30, 16, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#2f9a3a'; ellipse(x, ex + 2, ey - 3, 11, 9); x.fill(); x.stroke(); } if (Math.sin(t * 2) > 0) { x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-30 + i * 20, -78); x.quadraticCurveTo(-40 + i * 20, -98, -30 + i * 20, -118); x.stroke(); } } }
+  else if (name === 'soaker' || name === 'soakerfire') {   // 2026-12-08: big pump water blaster with a soda-bottle tank on top; soakerfire = shooting a water jet forward
+    x.rotate(-.12); const c = arg || PAL.lemon;
+    x.fillStyle = c; rr(x, -70, -40, 190, 46, 18); x.fill(); x.stroke();                     // barrel body
+    x.fillStyle = PAL.tang; rr(x, 112, -32, 34, 30, 6); x.fill(); x.stroke();                  // nozzle
+    x.fillStyle = PAL.grape; rr(x, -40, 0, 36, 70, 10); x.fill(); x.stroke();                  // grip
+    x.fillStyle = PAL.mint; rr(x, 40, 2, 60, 24, 10); x.fill(); x.stroke();                     // pump handle
+    x.fillStyle = 'rgba(127,211,255,.85)'; rr(x, -50, -118, 120, 74, 26); x.fill(); x.stroke(); // bottle tank
+    x.fillStyle = '#4fb8ec'; x.fillRect(-46, -84, 112, 36); x.fillStyle = PAL.berry; rr(x, 66, -96, 22, 30, 6); x.fill(); x.stroke(); // water + cap
+    x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 6; x.beginPath(); x.moveTo(-34, -104); x.lineTo(30, -104); x.stroke();
+    if (name === 'soakerfire') {
+      const w = Math.sin(t * 18) * 6; x.strokeStyle = '#4fb8ec'; x.lineWidth = 26; x.lineCap = 'round'; x.beginPath(); x.moveTo(150, -17); x.quadraticCurveTo(240, -30 + w, 330, -8 - w); x.stroke();
+      x.strokeStyle = '#bfeaff'; x.lineWidth = 10; x.beginPath(); x.moveTo(152, -20); x.quadraticCurveTo(240, -33 + w, 326, -12 - w); x.stroke();
+      x.fillStyle = '#7fd3ff'; x.strokeStyle = INK; x.lineWidth = 4; for (let i = 0; i < 6; i++) { const ph = (t * 3 + i / 6) % 1; ellipse(x, 300 + ph * 60 + (i % 2) * 10, -30 + (i % 3) * 18 + ph * 20, 10 - ph * 5, 10 - ph * 5); x.fill(); x.stroke(); }
+    }
+  }
   else if (name === 'burger') { x.fillStyle = '#e0a050'; x.beginPath(); x.ellipse(0, -40, 60, 34, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillStyle = '#6b3a1f'; rr(x, -62, -42, 124, 22, 8); x.fill(); x.stroke(); x.fillStyle = '#e0a050'; rr(x, -58, -20, 116, 22, 8); x.fill(); x.stroke(); }
   x.restore();
 }

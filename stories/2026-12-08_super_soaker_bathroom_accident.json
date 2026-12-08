@@ -1,0 +1,870 @@
+{
+ "style": "cine",
+ "slug": "super_soaker_bathroom_accident",
+ "length": "long",
+ "highlight": [
+  "NASA",
+  "accident",
+  "Jupiter",
+  "whoosh",
+  "water",
+  "gun",
+  "risky",
+  "seven",
+  "Larami",
+  "Super",
+  "Soaker",
+  "million",
+  "billion",
+  "bathroom"
+ ],
+ "caps": [
+  [
+   "two hundred thousand dollars",
+   "$200,000"
+  ],
+  [
+   "first thousand",
+   "first 1,000"
+  ],
+  [
+   "seven long years",
+   "7 long years"
+  ],
+  [
+   "two million",
+   "2 MILLION"
+  ],
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "two hundred fifty million",
+   "250 MILLION"
+  ],
+  [
+   "a billion dollars",
+   "$1 BILLION"
+  ]
+ ],
+ "cast": {
+  "lonnie": {
+   "preset": "scientist1",
+   "skin": "#7a4a2c",
+   "hair": "#1d1433",
+   "hairStyle": "bald",
+   "mustache": true,
+   "beard": false,
+   "glasses": true,
+   "build": "slim"
+  },
+  "exec1": {
+   "preset": "ceo1",
+   "jacket": "#ff4f7b",
+   "tie": "#ffd23f",
+   "beard": false,
+   "hairStyle": "swoop",
+   "hair": "#c8352b",
+   "build": "round",
+   "skin": "#f2c4a0"
+  },
+  "exec2": {
+   "preset": "ceo2",
+   "jacket": "#2fd6a3",
+   "tie": "#3a3356",
+   "hairStyle": "bob",
+   "hair": "#e0b050",
+   "glasses": true
+  },
+  "fan1": {
+   "preset": "tourist1",
+   "shirt": "#ff8a3d"
+  },
+  "fan2": {
+   "preset": "tourist2",
+   "shirt": "#6b4de6"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "bathroom",
+    "spray": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lonnie"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "water",
+     {
+      "shot": "wide",
+      "on": [
+       "lonnie",
+       "puddle"
+      ],
+      "move": "truckR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "surprised",
+     "prop": "soakerfire",
+     "then": [
+      "excited",
+      "water",
+      "laugh",
+      "accident"
+     ]
+    }
+   ],
+   "card": {
+    "big": "OOPS!",
+    "sub": "A NASA SCIENTIST'S ACCIDENT",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "A NASA scientist invented a famous water gun by accident."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "sign": "SPACE LAB",
+    "board": [
+     "GALILEO",
+     "TO JUPITER"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lonnie",
+     "board"
+    ],
+    "move": "push",
+    "yaw": 10,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "Jupiter",
+     {
+      "shot": "mid",
+      "on": "lonnie",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      -2.2,
+      -4.6
+     ],
+     "enter": [
+      4,
+      -3
+     ],
+     "pose": "point",
+     "outfit": "labcoat",
+     "prop": "tablet",
+     "then": [
+      "proud",
+      "Jupiter"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "JUPITER",
+    "sub": "HIS DAY JOB AT NASA",
+    "at": "Jupiter",
+    "color": "mint"
+   },
+   "say": "Lonnie Johnson worked for NASA, on a spaceship flying all the way to Jupiter."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "bathroom",
+    "spray": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lonnie",
+     "sink"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "whoosh",
+     {
+      "shot": "wide",
+      "on": [
+       "lonnie",
+       "tub"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      -0.4,
+      -3.1
+     ],
+     "pose": "think",
+     "prop": "pen",
+     "face": -1,
+     "then": [
+      "type",
+      "hooked",
+      "scared",
+      "whoosh",
+      "shock",
+      "across"
+     ]
+    }
+   ],
+   "fx": "shake",
+   "card": {
+    "big": "WHOOSH!",
+    "sub": "",
+    "at": "whoosh",
+    "color": "berry"
+   },
+   "say": "At home, he was testing a cooling machine that used water. He hooked a nozzle to his bathroom sink, and whoosh! Water shot across the room."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "HOME WORKSHOP"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "lonnie",
+    "move": "in",
+    "yaw": -20,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "awesome",
+     {
+      "shot": "close",
+      "on": "lonnie",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      0,
+      -1
+     ],
+     "pose": "think",
+     "then": [
+      "excited",
+      "awesome",
+      "present",
+      "gun"
+     ],
+     "prop": "soaker"
+    }
+   ],
+   "card": {
+    "big": "WATER GUN!",
+    "sub": "",
+    "at": "awesome",
+    "color": "mint"
+   },
+   "say": "His first thought? That would make an awesome water gun!"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOY COMPANY",
+    "screen": [
+     "TOO",
+     "RISKY!"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "exec2",
+     "lonnie"
+    ],
+    "move": "orbitR",
+    "yaw": 0,
+    "focus": "exec1"
+   },
+   "cams": [
+    [
+     "rocket",
+     {
+      "shot": "close",
+      "on": "exec1",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "Too",
+     {
+      "shot": "mid",
+      "on": [
+       "exec1",
+       "exec2"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -1.2,
+      -0.4
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "rocket",
+      "cross",
+      "Too"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      0.2,
+      -0.6
+     ],
+     "pose": "suspicious",
+     "then": [
+      "laugh",
+      "business",
+      "shrug",
+      "Too"
+     ]
+    },
+    {
+     "id": "lonnie",
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "pitch",
+     "prop": "soaker",
+     "face": -1,
+     "then": [
+      "nervous",
+      "Too"
+     ]
+    }
+   ],
+   "card": {
+    "big": "TOO RISKY!",
+    "sub": "NO BUSINESS EXPERIENCE",
+    "at": "Too",
+    "color": "berry"
+   },
+   "say": "But toy companies weren't sold. A rocket scientist with no business experience? Too risky."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "town",
+    "sign": "BANK",
+    "closed": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lonnie",
+     "door"
+    ],
+    "move": "truckL",
+    "yaw": 15,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "mid",
+      "on": "lonnie",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      0.5,
+      1.5
+     ],
+     "enter": [
+      -5,
+      1.8
+     ],
+     "pose": "count",
+     "prop": "paper",
+     "then": [
+      "shock",
+      "two",
+      "sad",
+      "didn't"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$200,000",
+    "sub": "FOR THE FIRST 1,000 GUNS",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "Just making the first thousand guns would cost two hundred thousand dollars. He didn't have it."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "airport",
+    "dest": "TOY FAIR"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "lonnie",
+    "move": "truckR",
+    "yaw": 25,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "seven",
+     {
+      "shot": "close",
+      "on": "lonnie",
+      "move": "push",
+      "yaw": -5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      0,
+      -1
+     ],
+     "enter": [
+      -5,
+      -1
+     ],
+     "pose": "determined",
+     "prop": "briefcase",
+     "then": [
+      "nervous",
+      "trying",
+      "facepalm",
+      "seven"
+     ]
+    }
+   ],
+   "card": {
+    "big": "7 YEARS",
+    "sub": "OF TRYING",
+    "at": "seven",
+    "color": "mint"
+   },
+   "say": "But it gets worse. He kept trying, for seven long years."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "boardroom",
+    "sign": "LARAMI",
+    "screen": [
+     "TOY",
+     "MEETING"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lonnie",
+     "exec2"
+    ],
+    "move": "in",
+    "yaw": -10,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "pulled",
+     {
+      "shot": "close",
+      "on": "lonnie",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      -1.3,
+      -0.3
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "pitch",
+     "prop": "briefcase",
+     "then": [
+      "wink",
+      "pulled"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "pose": "bored",
+     "face": -1,
+     "then": [
+      "suspicious",
+      "pulled"
+     ]
+    }
+   ],
+   "card": {
+    "big": "LARAMI",
+    "sub": "A TOY COMPANY",
+    "at": "Larami",
+    "color": "mint"
+   },
+   "say": "Finally, at a toy company called Larami, he pulled the gun out of his suitcase,"
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "fx": "shake",
+   "loc": {
+    "type": "boardroom",
+    "sign": "LARAMI",
+    "screen": [
+     "TOY",
+     "MEETING"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lonnie",
+     "exec2"
+    ],
+    "move": "out",
+    "yaw": 15,
+    "focus": "lonnie"
+   },
+   "cast": [
+    {
+     "id": "lonnie",
+     "at": [
+      -1.3,
+      -0.3
+     ],
+     "pose": "point",
+     "prop": "soakerfire",
+     "then": [
+      "excited",
+      "meeting"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "pose": "scared",
+     "face": -1,
+     "then": [
+      "surprised",
+      "meeting"
+     ]
+    }
+   ],
+   "card": {
+    "big": "SPLASH!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "and blasted water right across the meeting room."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "beach"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan1",
+     "lonnie",
+     "fan2"
+    ],
+    "move": "push",
+    "yaw": -15,
+    "focus": "lonnie"
+   },
+   "cams": [
+    [
+     "Super",
+     {
+      "shot": "mid",
+      "on": "lonnie",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Today",
+     {
+      "shot": "wide",
+      "on": [
+       "fan1",
+       "lonnie",
+       "fan2"
+      ],
+      "move": "orbitL",
+      "yaw": 0
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fan1",
+     "at": [
+      -1.8,
+      -0.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "soakerfire:#ff4f7b"
+    },
+    {
+     "id": "lonnie",
+     "at": [
+      0,
+      -0.8
+     ],
+     "pose": "proud",
+     "prop": "soakerfire",
+     "then": [
+      "cheer",
+      "Super",
+      "laugh",
+      "Today"
+     ]
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.8,
+      -0.4
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true,
+     "pose": "laugh",
+     "prop": "soakerfire:#2fd6a3",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 MILLION+",
+    "sub": "SOLD IN 1991",
+    "at": "two",
+    "until": "Today",
+    "color": "lemon"
+   },
+   "say": "You see, Larami said yes. As the Super Soaker, it sold over two million in nineteen ninety-one alone. Today: over two hundred fifty million."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOY COMPANY",
+    "screen": [
+     "$1 BILLION+",
+     "MISSED"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "lonnie"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "exec1"
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "lonnie",
+       "exec1"
+      ],
+      "move": "push",
+      "yaw": -10,
+      "focus": "lonnie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "missed",
+      "cry",
+      "Not"
+     ]
+    },
+    {
+     "id": "lonnie",
+     "at": [
+      1.2,
+      -0.3
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "wink",
+     "prop": "soakerfire",
+     "face": -1,
+     "then": [
+      "proud",
+      "Not"
+     ]
+    }
+   ],
+   "card": {
+    "big": "$1 BILLION+",
+    "sub": "IN SALES",
+    "at": "billion",
+    "until": "Not",
+    "color": "lemon"
+   },
+   "say": "The companies that said 'too risky'? They missed out on more than a billion dollars. Not bad for a bathroom accident."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOY COMPANY",
+    "screen": [
+     "$1 BILLION+",
+     "MISSED"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "lonnie"
+    ],
+    "move": "out",
+    "yaw": 5
+   },
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "cry"
+    },
+    {
+     "id": "lonnie",
+     "at": [
+      1.2,
+      -0.3
+     ],
+     "pose": "wave",
+     "prop": "soaker",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

@@ -329,4 +329,32 @@ function courtroom(o) {
   return { group: g, light, sky: SKY_DAY, grade: { ...GRADE_IN, highTint: '#ffd8a0', split: .16 }, marks: { judge: [0, -5], witness: [5, -3.2], tables: [0, .4], gallery: [-7.4, 0] }, center: [0, -2] };
 }
 
-export const LOCS2 = { lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom };
+// ---------------------------------------------------------------- 21 home bathroom (2026-12-08, Super Soaker story): sink + mirror, bathtub, towels; `spray: true` = water jet from the sink across the room
+function bathroom(o) {
+  const g = new THREE.Group(), light = INDOOR({ sky: '#eaf6ff', ground: '#8a9aa6' });
+  room(g, { w: 12, back: 4.6, h: 3.4, floor: ['tiles', '#e8eef2', '#b8c4cc', 6, 6], wall: ['tiles', o.wallCol || '#bfe3f0', '#8fb8c8', 9, 8], floorTile: 1.4, lamp: '#f4fbff', lampI: 9, panels: false, front: 8 });
+  const white = M('#ffffff', { rough: .15 }), chrome = M('#d8dde4', { metal: .9, rough: .18 });
+  // vanity + basin + faucet + mirror
+  box(g, 1.5, .82, .6, M(o.vanity || '#6b4de6', { rough: .5 }), -1.6, 0, -4.15, { r: .04 }); box(g, 1.6, .08, .66, white, -1.6, .82, -4.12, { r: .03 });
+  box(g, .7, .06, .42, M('#cfe4ee', { rough: .1, metal: .2 }), -1.6, .86, -4.08, { cast: false });
+  cyl(g, .035, .28, chrome, -1.6, .9, -4.32); box(g, .05, .05, .26, chrome, -1.6, 1.16, -4.2);
+  cyl(g, .05, .1, M('#ff8a3d', { metal: .4, rough: .3 }), -1.6, 1.06, -4.07, { rx: Math.PI / 2 }).position.set(-1.6, 1.16, -4.06);   // the nozzle
+  box(g, 1.3, 1.0, .04, M('#e8f4fa', { rough: .03, metal: .95, env: 1.4 }), -1.6, 1.45, -4.42, { cast: false }); box(g, 1.38, 1.08, .03, M('#f4f0e8'), -1.6, 1.41, -4.45, { cast: false });
+  // bathtub, towels, plant, shelf with bottles
+  OBJ.bathtub(g, 2.6, -3.9, {});
+  box(g, .9, .04, .04, chrome, .4, 1.5, -4.42); for (const [tx, c] of [[.15, '#ff4f7b'], [.6, '#ffd23f']]) box(g, .36, .7, .06, M(c, { rough: .95 }), tx, .85, -4.38, { r: .02 });
+  box(g, 1.2, .04, .25, white, 4.2, 1.5, -4.35); for (let i = 0; i < 4; i++) cyl(g, .06, .16 + (i % 2) * .06, M(['#2fd6a3', '#ff8a3d', '#6b4de6', '#ff4f7b'][i], { rough: .3 }), 3.8 + i * .25, 1.54, -4.35);
+  OBJ.rubberDuck(g, 2.0, -3.7, { y: .56 }); OBJ.washer(g, -4.4, -4.0, {});
+  box(g, .6, .02, .9, M('#2fd6a3', { rough: .95 }), -1.6, -.08, -3.2, { cast: false });   // bath mat
+  if (o.spray) {   // jet from the nozzle across the room toward +x, falling onto the floor; splash puddle
+    const water = M('#7fd3ff', { rough: .05, metal: .1, transparent: true, opacity: .75, emissive: '#9fe0ff', ei: .35 });
+    const x0 = -1.6, y0 = 1.16, z0 = -3.95, x1 = 3.8, z1 = -1.2, N = 46;
+    for (let i = 0; i < N; i++) { const u = i / (N - 1), x = x0 + (x1 - x0) * u, z = z0 + (z1 - z0) * u, y = y0 + .55 * Math.sin(u * Math.PI * .8) - 1.1 * u * u; sph(g, .07 + .03 * Math.sin(i * 1.7), water, x, Math.max(.02, y), z, { cast: false }); }
+    const r = rnd(9); for (let i = 0; i < 26; i++) sph(g, .03 + r() * .03, water, x1 - .6 + r() * 1.4, r() * .5, z1 - .4 + r() * .8, { cast: false });
+    const pd = mesh0(g, new THREE.CircleGeometry(1.1, 28), M('#9fd8f0', { rough: .02, metal: .3, transparent: true, opacity: .55 }), x1, -.08, z1); pd.rotation.x = -Math.PI / 2;
+  }
+  return { group: g, light, sky: { ...SKY_DAY, clouds: 0 }, grade: { ...GRADE_IN, highTint: '#e8f6ff', split: .1, shadowTint: '#3a6a8a' }, marks: { sink: [-1.6, -3.6], tub: [2.6, -3.4], mirror: [-1.6, -4.2], puddle: [3.8, -1.2] }, center: [0, -2.5] };
+}
+function mesh0(g, geo, mat, x, y, z) { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.receiveShadow = true; g.add(m); return m; }
+
+export const LOCS2 = { lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom, bathroom };
