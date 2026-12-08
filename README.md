@@ -13,3 +13,5 @@ sh pipeline/setup.sh
 WORK=/path/to/job sh pipeline/make.sh
 ```
 Uploaded videos are handed off via `out/pending/` (raw URLs).
+
+Uploads and the statistics sheet run as GitHub Actions without Claude (`.github/workflows/upload.yml`, `stats.yml`, `tools/`), via the Zapier MCP server in the secret `ZAPIER_MCP_URL`. Runbook index: `RUNBOOK.md`.

@@ -1,0 +1,56 @@
+name: Upload (Zapier)
+
+# Start 13:57 (slot 1 → online 14:00) and 17:57 (slot 2 → online 18:00) Vienna time, every day.
+# GitHub cron is UTC: each time has a summer (UTC+2) and a winter (UTC+1) line;
+# tools/upload.py skips the line that does not match today's Vienna time.
+on:
+  # SCHEDULE-START (activated after the dry run)
+  # schedule:
+  #   - cron: "57 11 * * *"   # 13:57 Vienna in summer
+  #   - cron: "57 12 * * *"   # 13:57 Vienna in winter
+  #   - cron: "57 15 * * *"   # 17:57 Vienna in summer
+  #   - cron: "57 16 * * *"   # 17:57 Vienna in winter
+  # SCHEDULE-END
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Slot (auto = nach Wiener Uhrzeit, 1 = 14:00, 2 = 18:00)"
+        type: choice
+        options: [auto, "1", "2"]
+        default: auto
+      dry_run:
+        description: "Probelauf: nur Werkzeuge, Kanal-Check und geplante Schritte, kein Upload"
+        type: boolean
+        default: true
+      no_wait:
+        description: "Nicht auf die Produktion warten"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wth-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "mcp==1.30.0"
+      - name: Upload
+        env:
+          ZAPIER_MCP_URL: ${{ secrets.ZAPIER_MCP_URL }}
+          SCHEDULE: ${{ github.event.schedule }}
+          TZ: Europe/Vienna
+        run: |
+          args="--slot ${{ inputs.slot || 'auto' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
+          if [ "${{ inputs.no_wait }}" = "true" ]; then args="$args --no-wait"; fi
+          python3 tools/upload.py $args
