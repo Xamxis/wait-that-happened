@@ -16,3 +16,4 @@
 - 2026-12-07 [2]: Dr. Seuss Wrote Green Eggs and Ham to Win a $50 Bet #shorts → https://www.youtube.com/watch?v=WWFLXjjyX3g
 - 2026-12-06 [2]: Post-it Notes Started as a FAILED Glue?! #shorts → https://www.youtube.com/watch?v=lyUAsPVc1Vw (nachgeholt 08.12.)
 - 2026-12-08 [1]: Super Mario Is Named After an ANGRY Landlord?! #shorts → https://www.youtube.com/watch?v=lneWqhsiKeY
+- 2026-12-08 [2]: NASA Scientist Invented the Super Soaker by Accident #shorts → https://www.youtube.com/watch?v=YSC-07BBdt4
