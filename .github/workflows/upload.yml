@@ -4,13 +4,11 @@ name: Upload (Zapier)
 # GitHub cron is UTC: each time has a summer (UTC+2) and a winter (UTC+1) line;
 # tools/upload.py skips the line that does not match today's Vienna time.
 on:
-  # SCHEDULE-START (activated after the dry run)
-  # schedule:
-  #   - cron: "57 11 * * *"   # 13:57 Vienna in summer
-  #   - cron: "57 12 * * *"   # 13:57 Vienna in winter
-  #   - cron: "57 15 * * *"   # 17:57 Vienna in summer
-  #   - cron: "57 16 * * *"   # 17:57 Vienna in winter
-  # SCHEDULE-END
+  schedule:
+    - cron: "57 11 * * *"   # 13:57 Vienna in summer
+    - cron: "57 12 * * *"   # 13:57 Vienna in winter
+    - cron: "57 15 * * *"   # 17:57 Vienna in summer
+    - cron: "57 16 * * *"   # 17:57 Vienna in winter
   workflow_dispatch:
     inputs:
       slot:
