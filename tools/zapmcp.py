@@ -51,12 +51,28 @@ class ZapierError(Exception):
     pass
 
 
+# Newer Zapier MCP servers only offer the generic tools execute_zapier_read_action / execute_zapier_write_action.
+# Then the per-action names below are "virtual" tools: (execute tool, selected_api, action key, connection slot).
+_R, _W = "execute_zapier_read_action", "execute_zapier_write_action"
+VIRTUAL = {
+    "youtube_upload_video": (_W, "YouTubeV4CLIAPI", "upload_video", "youtube"),
+    "youtube_update_video_thumbnail": (_W, "YouTubeV4CLIAPI", "upload_video_thumbnail", "youtube"),
+    "youtube_make_api_get_request": (_R, "YouTubeV4CLIAPI", "_zap_raw_request", "youtube"),
+    "google_drive_upload_file": (_W, "GoogleDriveCLIAPI", "file", "drive"),
+    "google_drive_make_api_get_request": (_R, "GoogleDriveCLIAPI", "_zap_raw_request", "drive"),
+    "google_drive_make_api_mutating_request": (_W, "GoogleDriveCLIAPI", "_zap_raw_request", "drive"),
+}
+
+
 class Zapier:
     """async with Zapier() as z: tools = z.tools; data = await z.call(name, args)"""
 
-    def __init__(self, call_timeout_min=25):
+    def __init__(self, call_timeout_min=25, connections=None):
+        """connections: {"youtube": <connection_id>, "drive": <connection_id>} – used for the generic tools."""
         self.call_timeout = dt.timedelta(minutes=call_timeout_min)
         self.tools = {}
+        self.virtual = {}
+        self.connections = connections or {}
 
     async def __aenter__(self):
         self._stack = AsyncExitStack()
@@ -75,6 +91,8 @@ class Zapier:
                 cursor = getattr(res, "nextCursor", None)
                 if not cursor:
                     break
+            if _R in self.tools and _W in self.tools:
+                self.virtual = {n: v for n, v in VIRTUAL.items() if n not in self.tools}
         except BaseException as e:  # noqa: BLE001 – scrub the secret from every error
             try:
                 await self._stack.aclose()
@@ -92,17 +110,30 @@ class Zapier:
 
     def find(self, pattern, required=True):
         """Return the tool name matching a regex (first match, sorted), e.g. r'youtube.*upload.*video'."""
-        hits = sorted(n for n in self.tools if re.search(pattern, n, re.I))
+        names = set(self.tools) | set(self.virtual)
+        hits = sorted(n for n in names if re.search(pattern, n, re.I))
         if not hits and required:
-            raise ZapierError(f"Kein Werkzeug passt zu /{pattern}/. Angeboten werden: {', '.join(sorted(self.tools))}")
+            raise ZapierError(f"Kein Werkzeug passt zu /{pattern}/. Angeboten werden: {', '.join(sorted(names))}")
         return hits[0] if hits else None
 
     def params(self, name):
+        if name in self.virtual:
+            return {}
         schema = self.tools[name].inputSchema or {}
         return schema.get("properties", {})
 
     def fit_args(self, name, args):
         """Keep only parameters the tool offers and coerce booleans / lists to the schema's types."""
+        if name in self.virtual:   # generic tool: wrap into execute_zapier_*_action arguments
+            tool, api, action, slot = self.virtual[name]
+            params = {k: ("true" if v else "false") if isinstance(v, bool) else v
+                      for k, v in args.items() if v is not None and k != "output_hint"}
+            if action == "_zap_raw_request":
+                params.setdefault("fail_on_errors", "false")
+            out = {"selected_api": api, "action": action, "tool_name": name, "params": params}
+            if self.connections.get(slot):
+                out["connection_id"] = self.connections[slot]
+            return out
         props = self.params(name)
         out = {}
         for k, v in args.items():
@@ -120,17 +151,24 @@ class Zapier:
 
     async def call(self, name, args):
         """Call a tool; returns parsed JSON (or text). Raises ZapierError on tool errors."""
+        real = self.virtual[name][0] if name in self.virtual else name
         try:
-            res = await self.session.call_tool(name, self.fit_args(name, args), read_timeout_seconds=self.call_timeout)
+            res = await self.session.call_tool(real, self.fit_args(name, args), read_timeout_seconds=self.call_timeout)
         except BaseException as e:  # noqa: BLE001
             raise ZapierError(f"{name}: " + scrub(repr(e))) from None
-        text = "\n".join(getattr(c, "text", "") for c in res.content if getattr(c, "text", None))
+        texts = [c.text for c in res.content if getattr(c, "text", None)]
+        text = "\n".join(texts)
         if res.isError:
             raise ZapierError(f"{name}: " + scrub(text)[:1500])
-        try:
-            return json.loads(text)
-        except ValueError:
-            return text
+        for t in texts:   # first block that is JSON (generic tools add an "Action run ID" block)
+            try:
+                data = json.loads(t)
+            except ValueError:
+                continue
+            if isinstance(data, dict) and data.get("error") and "results" not in data:
+                raise ZapierError(f"{name}: " + scrub(json.dumps(data, ensure_ascii=False))[:1500])
+            return data
+        return text
 
     async def api(self, name, url, method=None, querystring=None, body=None):
         """Zapier 'Make API Request' actions: returns the HTTP body of a 2xx answer, else raises."""

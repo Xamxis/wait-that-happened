@@ -25,6 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from zapmcp import Zapier, ZapierError, scrub  # noqa: E402
 
 VIE = ZoneInfo("Europe/Vienna")
+# Zapier connections (only used when the server offers the generic execute_zapier_* tools)
+CONNECTIONS = {"youtube": "02a44fbb-3532-8aab-8e96-4388fc841529",   # YouTube "Wait, That happened?"
+               "drive": "023541ec-96a4-8486-a264-17a674fdf589"}     # Google Drive xamxis12
 SHEET = "10oIofX4ZTTWvlzOXd5a4mTpYBmkvr26PY_2DBSw6rvU"
 SHEETS = f"https://sheets.googleapis.com/v4/spreadsheets/{SHEET}"
 YT = "https://www.googleapis.com/youtube/v3/"
@@ -103,7 +106,7 @@ async def main():
     today_d = now.astimezone(VIE).date()
     today = today_d.isoformat()
 
-    async with Zapier() as z:
+    async with Zapier(connections=CONNECTIONS) as z:
         yt_get = z.find(r"youtube.*api_get")
         drv_get = z.find(r"google_drive.*api_get")
         drv_mut = z.find(r"google_drive.*mutating")

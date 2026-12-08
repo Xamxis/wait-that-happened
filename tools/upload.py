@@ -26,6 +26,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from zapmcp import Zapier, ZapierError, scrub  # noqa: E402
 
 VIE = ZoneInfo("Europe/Vienna")
+# Zapier connections (only used when the server offers the generic execute_zapier_* tools)
+CONNECTIONS = {"youtube": "02a44fbb-3532-8aab-8e96-4388fc841529",   # YouTube "Wait, That happened?"
+               "drive": "023541ec-96a4-8486-a264-17a674fdf589"}     # Google Drive xamxis12
 ROOT = Path(__file__).resolve().parent.parent
 PENDING = ROOT / "out" / "pending"
 LOG = ROOT / "log" / "uploads.md"
@@ -315,7 +318,7 @@ async def main():
     date = args.date or dt.datetime.now(VIE).date().isoformat()
     say(f"Wait, That Happened? Upload – {date}, Slot {slot} ({'14:00' if slot == '1' else '18:00'} Wien)" + (" – DRY RUN" if dry else ""))
 
-    async with Zapier() as z:
+    async with Zapier(connections=CONNECTIONS) as z:
         say(f"tools/list: {len(z.tools)} Werkzeuge")
         for n in sorted(z.tools):
             say(f"  - {n}({', '.join(sorted(z.params(n)))})")
