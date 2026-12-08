@@ -10,4 +10,4 @@ All times Europe/Vienna. Every Claude run reads **`RUNBOOK_core.md`** (hard rule
 | U. Upload (daily 13:57 → 14:00 and 17:57 → 18:00) | `runbook/U_upload.md` | GitHub Action `upload.yml` (`tools/upload.py`, no Claude) |
 | S. Statistics sheet "Wait That Happened Statistiken" (every 2nd day 0:00) | `runbook/S_stats.md` | GitHub Action `stats.yml` (`tools/stats.py`, no Claude) |
 
-GitHub Actions need the repository secret `ZAPIER_MCP_URL` (Zapier MCP server "GitHub WTH": YouTube actions on the channel "Wait, That happened?", Drive actions on xamxis12). Never write that address into files, logs or commits.
+GitHub Actions need the repository secret `ZAPIER_MCP_TOKEN` (connection token of the Zapier MCP server "GitHub WTH": YouTube actions on the channel "Wait, That happened?", Drive actions on xamxis12). Never write that token into files, logs or commits.

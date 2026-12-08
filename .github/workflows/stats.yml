@@ -34,6 +34,7 @@ jobs:
       - run: pip install -q "mcp==1.30.0"
       - name: Statistik
         env:
+          ZAPIER_MCP_TOKEN: ${{ secrets.ZAPIER_MCP_TOKEN }}
           ZAPIER_MCP_URL: ${{ secrets.ZAPIER_MCP_URL }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |

@@ -1,7 +1,9 @@
 """Small helper for talking to the Zapier MCP server from GitHub Actions.
 
-The server address comes from the environment variable ZAPIER_MCP_URL (GitHub secret).
-It is a password: this module never prints it, and every error text is scrubbed of it.
+Credentials come from GitHub secrets (both are passwords: never printed, scrubbed from every error):
+  ZAPIER_MCP_TOKEN – the server's connection token (Zapier server → Settings → API token);
+                     sent as "Authorization: Bearer …" to https://mcp.zapier.com/api/v1/connect (preferred)
+  ZAPIER_MCP_URL   – alternatively a full server URL (old style, or …/connect?token=…)
 """
 import asyncio
 import datetime as dt
@@ -21,19 +23,27 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 UNFILTERED = "everything, unfiltered: the complete raw result exactly as returned"
 
 
-def secret_url():
+CONNECT_URL = "https://mcp.zapier.com/api/v1/connect"
+
+
+def secret_conn():
+    """→ (url, headers) for the Zapier MCP server."""
+    token = os.environ.get("ZAPIER_MCP_TOKEN", "").strip()
     url = os.environ.get("ZAPIER_MCP_URL", "").strip()
-    if not url:
-        sys.exit("FEHLER: GitHub-Secret ZAPIER_MCP_URL fehlt (Repo → Settings → Secrets and variables → Actions).")
-    return url
+    if token:
+        return url or CONNECT_URL, {"Authorization": f"Bearer {token}"}
+    if url:
+        return url, {}
+    sys.exit("FEHLER: GitHub-Secret ZAPIER_MCP_TOKEN fehlt (Repo → Settings → Secrets and variables → Actions).")
 
 
 def scrub(text):
     """Remove the secret address (and anything that looks like a Zapier MCP URL) from text."""
     text = str(text)
-    url = os.environ.get("ZAPIER_MCP_URL", "").strip()
-    if url:
-        text = text.replace(url, "***")
+    for name in ("ZAPIER_MCP_URL", "ZAPIER_MCP_TOKEN"):
+        val = os.environ.get(name, "").strip()
+        if val:
+            text = text.replace(val, "***")
     return re.sub(r"https?://[^\s\"']*zapier\.com[^\s\"']*", "https://***zapier***", text)
 
 
@@ -51,8 +61,9 @@ class Zapier:
     async def __aenter__(self):
         self._stack = AsyncExitStack()
         try:
+            url, headers = secret_conn()
             read, write, _ = await self._stack.enter_async_context(
-                streamablehttp_client(secret_url(), timeout=60, sse_read_timeout=self.call_timeout.total_seconds()))
+                streamablehttp_client(url, headers=headers, timeout=60, sse_read_timeout=self.call_timeout.total_seconds()))
             self.session = await self._stack.enter_async_context(
                 ClientSession(read, write, read_timeout_seconds=self.call_timeout))
             await self.session.initialize()
