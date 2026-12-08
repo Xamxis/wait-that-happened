@@ -14,3 +14,4 @@
 - 2026-12-07 [1]: A Store Said Twister Was Too Naughty to Sell #shorts → https://www.youtube.com/watch?v=daRHzkU9WrQ
 - 2026-12-07 [t3]: He Fought Monopoly in Court for 10 Years #shorts → https://www.youtube.com/watch?v=68CtrH0AQQs
 - 2026-12-07 [2]: Dr. Seuss Wrote Green Eggs and Ham to Win a $50 Bet #shorts → https://www.youtube.com/watch?v=WWFLXjjyX3g
+- 2026-12-06 [2]: Post-it Notes Started as a FAILED Glue?! #shorts → https://www.youtube.com/watch?v=lyUAsPVc1Vw (nachgeholt 08.12.)
