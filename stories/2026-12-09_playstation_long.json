@@ -1,0 +1,6245 @@
+{
+ "style": "cine",
+ "format": "landscape",
+ "slug": "nintendo_dumped_sony",
+ "long": true,
+ "highlight": [
+  "Nintendo",
+  "Sony",
+  "PlayStation",
+  "dumped",
+  "Philips",
+  "secretly",
+  "furious",
+  "CD",
+  "CDs",
+  "Ken",
+  "three",
+  "Ninety",
+  "Nine",
+  "million",
+  "Zelda",
+  "cartridges",
+  "seventy-five",
+  "record"
+ ],
+ "caps": [
+  [
+   "one hundred million",
+   "100 million"
+  ],
+  [
+   "nineteen-eighties",
+   "1980s"
+  ],
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "nineteen ninety-two",
+   "1992"
+  ],
+  [
+   "nineteen ninety-three",
+   "1993"
+  ],
+  [
+   "nineteen ninety-four",
+   "1994"
+  ],
+  [
+   "nineteen ninety-five",
+   "1995"
+  ],
+  [
+   "nineteen ninety-six",
+   "1996"
+  ],
+  [
+   "nineteen ninety",
+   "1990"
+  ],
+  [
+   "three hundred ninety-nine dollars",
+   "$399"
+  ],
+  [
+   "two hundred ninety-nine dollars",
+   "$299"
+  ],
+  [
+   "one hundred dollars",
+   "$100"
+  ],
+  [
+   "a thousand dollars",
+   "$1,000"
+  ],
+  [
+   "seventy-five dollars",
+   "$75"
+  ],
+  [
+   "three hundred sixty thousand dollars",
+   "$360,000"
+  ],
+  [
+   "one hundred and two million",
+   "102 million"
+  ],
+  [
+   "two million",
+   "2 million"
+  ],
+  [
+   "twenty fifteen",
+   "2015"
+  ],
+  [
+   "twenty twenty",
+   "2020"
+  ],
+  [
+   "sixty-four",
+   "64"
+  ],
+  [
+   "thirty years",
+   "30 years"
+  ],
+  [
+   "Two ninety-nine",
+   "299"
+  ],
+  [
+   "Final Fantasy Seven",
+   "Final Fantasy VII"
+  ]
+ ],
+ "cast": {
+  "ken": {
+   "preset": "scientist1",
+   "skin": "#f0c8a8",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "shirt": "#7fd3ff",
+   "glasses": true
+  },
+  "ohga": {
+   "preset": "ceo1",
+   "skin": "#f2c4a0",
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#2b3a5a",
+   "tie": "#ffd23f",
+   "glasses": true
+  },
+  "yama": {
+   "preset": "ceo1",
+   "skin": "#f0c8a8",
+   "hair": "#c8c8c8",
+   "hairStyle": "slick",
+   "beard": false,
+   "shirt": "#ffffff",
+   "jacket": "#c8352b",
+   "tie": "#1d1d24",
+   "glasses": true,
+   "build": "slim"
+  },
+  "lincoln": {
+   "preset": "lawyer1",
+   "skin": "#f2c4a0",
+   "hair": "#6b4630",
+   "hairStyle": "slick",
+   "beard": false,
+   "mustache": true,
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "build": "round"
+  },
+  "philips": {
+   "preset": "banker1",
+   "skin": "#f5d0b0",
+   "hair": "#d9a040",
+   "hairStyle": "spiky",
+   "vest": "#2f6fd8",
+   "tie": "#ff8a3d"
+  },
+  "exec1": {
+   "preset": "banker2",
+   "skin": "#f0c8a8",
+   "hair": "#2e211b",
+   "hairStyle": "bald",
+   "lashes": false,
+   "freckles": false,
+   "vest": "#5a6270",
+   "glasses": true,
+   "build": "round"
+  },
+  "exec2": {
+   "preset": "lawyer1",
+   "skin": "#e9b48c",
+   "hair": "#2e211b",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#5a6270",
+   "tie": "#2f6fd8"
+  },
+  "race": {
+   "preset": "host1",
+   "jacket": "#1d1d24",
+   "tie": "#2f6fd8",
+   "hair": "#6b4630",
+   "hairStyle": "slick"
+  },
+  "kalinske": {
+   "preset": "founder1",
+   "shirt": "#ffffff",
+   "jacket": "#2f6fd8",
+   "tie": "#ffd23f",
+   "glasses": false,
+   "freckles": false,
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "build": "slim"
+  },
+  "reporter": {
+   "preset": "reporter2",
+   "jacket": "#ff4f7b"
+  },
+  "gamer": {
+   "preset": "gamer1",
+   "shirt": "#6b4de6"
+  },
+  "gamer2": {
+   "preset": "gamer2",
+   "shirt": "#ffd23f"
+  },
+  "fan": {
+   "preset": "student1",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "shirt": "#ff8a3d"
+  },
+  "elf": {
+   "preset": "explorer1",
+   "hat": {
+    "type": "wizard",
+    "color": "#2fa050"
+   },
+   "shirt": "#2fa050",
+   "vest": "#8a6a40",
+   "hair": "#e8c050",
+   "hairStyle": "spiky"
+  },
+  "king": {
+   "preset": "king1"
+  },
+  "finder": {
+   "preset": "grandpa2",
+   "shirt": "#c8352b",
+   "vest": "#3b4f7a"
+  },
+  "auctioneer": {
+   "preset": "host2",
+   "jacket": "#1d1d24"
+  },
+  "worker": {
+   "preset": "builder1",
+   "shirt": "#2f6fd8"
+  }
+ },
+ "thumb": {
+  "top": "NINTENDO DUMPED SONY",
+  "big": "ON STAGE",
+  "pill": "SO SONY MADE THE PLAYSTATION",
+  "stamp": "TRUE STORY",
+  "tx": 780,
+  "tw": 900,
+  "cast": [
+   {
+    "id": "ken",
+    "pose": "shock",
+    "prop": "console",
+    "face": 1,
+    "x": 190,
+    "h": 560,
+    "dy": 60
+   }
+  ]
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lincoln",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "point",
+     "then": [
+      "laugh",
+      "dumped"
+     ],
+     "prop": "sign:PHILIPS!"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "cry",
+      "whole"
+     ],
+     "prop": "console",
+     "face": -1
+    }
+   ],
+   "say": "Nintendo once dumped Sony in front of the whole world.",
+   "cams": [
+    [
+     "dumped",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DUMPED!",
+    "sub": "LIVE, IN FRONT OF EVERYONE",
+    "at": 0,
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "PLAY STATION\nSONY + NINTENDO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "lincoln"
+    ],
+    "move": "orbitR",
+    "yaw": -10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -0.8,
+      0.2
+     ],
+     "pose": "present",
+     "then": [
+      "cheer",
+      "Nintendo",
+      "shock",
+      "actually"
+     ],
+     "prop": "console"
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "wave",
+     "then": [
+      "smug",
+      "actually",
+      "point",
+      "somebody"
+     ],
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "enterAt": "next"
+    }
+   ],
+   "say": "Sony had just shown off a brand new game machine. Built together with Nintendo. The very next morning, Nintendo walked on stage and said: actually, we're working with somebody else.",
+   "cams": [
+    [
+     "next",
+     {
+      "shot": "mid",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "somebody",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "THE NEXT MORNING",
+    "sub": "A SURPRISE ANNOUNCEMENT",
+    "at": "next",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "ohga"
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "furious",
+      "determined",
+      "build",
+      "proud",
+      "PlayStation"
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "excited",
+      "build",
+      "present",
+      "PlayStation"
+     ],
+     "prop": "gamepad",
+     "face": -1
+    }
+   ],
+   "say": "Sony was embarrassed. And furious. So furious, they decided to build their own console. You might know it. It's called the PlayStation.",
+   "cams": [
+    [
+     "furious",
+     {
+      "shot": "close",
+      "on": "ohga",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "PlayStation",
+     {
+      "shot": "mid",
+      "on": [
+       "ohga",
+       "ken"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAYSTATION",
+    "sub": "BORN FROM A BREAKUP",
+    "at": "PlayStation",
+    "color": "mint"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.6,
+       -1.2
+      ],
+      "n": 9,
+      "text": "PLAY"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gamer",
+     "gamer2"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "gamer",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "million",
+      "excited",
+      "forever"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "gamer2",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "million"
+     ],
+     "prop": "disc",
+     "face": -1
+    }
+   ],
+   "say": "And it became the first game console to sell over one hundred million. This is the true story of the breakup that changed video games forever.",
+   "cams": [
+    [
+     "million",
+     {
+      "shot": "mid",
+      "on": [
+       "gamer",
+       "gamer2"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "true",
+     {
+      "shot": "wide",
+      "on": [
+       "gamer",
+       "gamer2"
+      ],
+      "move": "orbitR",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "100 MILLION+",
+    "sub": "CONSOLES SOLD",
+    "at": "hundred",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "ELECTRONICS",
+    "window": "TV  RADIO  CD"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "wave",
+     "then": [
+      "proud",
+      "engineer"
+     ],
+     "prop": "laptop",
+     "enter": [
+      -6,
+      -1.2
+     ]
+    }
+   ],
+   "say": "Let's go back to Japan, in the nineteen-eighties. Meet Ken Kutaragi. He works at Sony as an engineer.",
+   "cams": [
+    [
+     "Ken",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "in",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "KEN KUTARAGI",
+    "sub": "SONY ENGINEER",
+    "at": "Ken",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "ELECTRONICS",
+    "window": "TV  RADIO  CD"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "orbitL",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "pitch",
+     "then": [
+      "point",
+      "TVs",
+      "count",
+      "Radios",
+      "present",
+      "Cameras"
+     ],
+     "prop": "tablet"
+    }
+   ],
+   "say": "An engineer is someone who designs machines. And Sony makes lots of machines. TVs. Radios. Music players. Cameras.",
+   "cams": [
+    [
+     "TVs",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Cameras",
+     {
+      "shot": "wide",
+      "on": "ken",
+      "move": "out",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "Nintendo",
+      "shrug",
+      "Everybody"
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      -0.8
+     ],
+     "pose": "excited",
+     "then": [
+      "dance",
+      "Everybody"
+     ],
+     "prop": "gamepad",
+     "face": -1,
+     "enter": [
+      6,
+      -0.8
+     ],
+     "enterAt": "Nintendo"
+    }
+   ],
+   "say": "But the coolest machine in Japan right now isn't made by Sony. It's a Nintendo game console. Everybody is playing it.",
+   "cams": [
+    [
+     "Nintendo",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "Everybody",
+     {
+      "shot": "wide",
+      "on": [
+       "ken",
+       "fan"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "talk",
+     "then": [
+      "excited",
+      "great",
+      "disgust",
+      "Beep",
+      "facepalm",
+      "microwave"
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      -0.8
+     ],
+     "pose": "type",
+     "then": [
+      "laugh",
+      "microwave"
+     ],
+     "prop": "gamepad",
+     "face": -1
+    }
+   ],
+   "say": "Ken hears a Nintendo game at home and thinks: wow, the games are great. But the sound? Beep. Boop. Bleep. It sounds like a sick microwave.",
+   "cams": [
+    [
+     "Beep",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "microwave",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "BEEP BOOP",
+    "sub": "GAME MUSIC BACK THEN",
+    "at": "Beep",
+    "color": "slate"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "ken",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "think",
+     "then": [
+      "excited",
+      "chip",
+      "cheer",
+      "amazing"
+     ]
+    }
+   ],
+   "say": "And Sony is famous for great sound. So Ken thinks: what if a Sony chip made Nintendo games sound amazing?",
+   "cams": [
+    [
+     "amazing",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitR",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "A SONY CHIP?",
+    "at": "chip",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "truckL",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "tiny",
+      "dance",
+      "music"
+     ],
+     "prop": "disc"
+    }
+   ],
+   "say": "A chip is a tiny piece of electronics, smaller than a cookie, that does one job inside a machine. This chip would have the best job of all: playing the music.",
+   "cams": [
+    [
+     "tiny",
+     {
+      "shot": "extreme",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "music",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "CHIP",
+    "sub": "TINY, DOES ONE JOB",
+    "at": "chip",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "in",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "type",
+     "then": [
+      "wink",
+      "secretly"
+     ],
+     "prop": "laptop"
+    }
+   ],
+   "say": "When Nintendo asks Sony for a sound chip for its next console, Ken says yes. But here's the thing. He does it secretly.",
+   "cams": [
+    [
+     "secretly",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOP SECRET",
+    "sub": "A CHIP FOR NINTENDO",
+    "at": "secretly",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "exec2"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "toys",
+      "smug",
+      "doesn"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "bored",
+     "then": [
+      "laugh",
+      "toys"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "His bosses at Sony have no interest in video games. To them, games are toys. And Sony doesn't do toys.",
+   "cams": [
+    [
+     "toys",
+     {
+      "shot": "close",
+      "on": "exec1",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"JUST TOYS\"",
+    "at": "toys",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "close",
+    "on": "ken",
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "type",
+     "then": [
+      "nervous",
+      "different",
+      "wink",
+      "wrong"
+     ],
+     "prop": "laptop"
+    }
+   ],
+   "say": "So Ken works on it anyway. Building a chip for a different company. Inside Sony. What could possibly go wrong?",
+   "cams": [
+    [
+     "wrong",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "in",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "exec2",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "exec1"
+   },
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "furious"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "angry",
+     "then": [
+      "point",
+      "furious"
+     ],
+     "face": -1
+    },
+    {
+     "id": "ken",
+     "at": [
+      -2.4,
+      -1.8
+     ],
+     "pose": "scared",
+     "face": -1,
+     "enter": [
+      2,
+      0
+     ]
+    }
+   ],
+   "say": "Well. His bosses find out. And they are furious.",
+   "cams": [
+    [
+     "furious",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "FURIOUS",
+    "sub": "THE BOSSES FOUND OUT",
+    "at": "furious",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "ohga"
+    ],
+    "move": "orbitR",
+    "yaw": 10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -2.4,
+      -1.8
+     ],
+     "pose": "nervous",
+     "then": [
+      "scared",
+      "lost",
+      "surprised",
+      "protects"
+     ],
+     "face": -1
+    },
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "hips",
+     "then": [
+      "clap",
+      "protects",
+      "proud",
+      "Ohga"
+     ],
+     "enter": [
+      -8,
+      -3.4
+     ],
+     "enterAt": "protects"
+    }
+   ],
+   "say": "Ken could have lost his job right there. But one man protects him. Sony's big boss, Norio Ohga.",
+   "cams": [
+    [
+     "protects",
+     {
+      "shot": "close",
+      "on": "ohga",
+      "move": "in",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "NORIO OHGA",
+    "sub": "SONY'S BIG BOSS",
+    "at": "Norio",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ohga"
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "present",
+     "then": [
+      "dance",
+      "music",
+      "proud",
+      "CD",
+      "clap",
+      "likes"
+     ],
+     "prop": "disc"
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "likes"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Mister Ohga loves music. He's even the man credited with bringing the CD into the world. So a chip that makes better music? He likes that.",
+   "cams": [
+    [
+     "CD",
+     {
+      "shot": "close",
+      "on": "ohga",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "likes",
+     {
+      "shot": "mid",
+      "on": [
+       "ohga",
+       "ken"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "ken"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "fantastic"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "proud",
+     "then": [
+      "wink",
+      "quality"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "So Ken's chip goes into the Super Nintendo, which comes out in Japan in nineteen ninety. And the music sounds fantastic. Close to CD quality.",
+   "cams": [
+    [
+     "fantastic",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "quality",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "SUPER NINTENDO",
+    "sub": "MUSIC BY A SONY CHIP",
+    "at": "Super",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "ken"
+    ],
+    "move": "orbitL",
+    "yaw": -10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "type",
+     "then": [
+      "dance",
+      "bouncy",
+      "laugh",
+      "Secretly"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "wink",
+     "then": [
+      "proud",
+      "Secretly"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Every bouncy song you hear in a Super Nintendo game? It's played by the chip Ken built. Secretly. Inside Sony.",
+   "cams": [
+    [
+     "Secretly",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "CARTRIDGE vs CD"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "board",
+    "move": "in",
+    "yaw": 0,
+    "h": 2.2
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "point",
+     "then": [
+      "think",
+      "cartridges",
+      "present",
+      "CDs"
+     ],
+     "prop": "disc"
+    }
+   ],
+   "say": "Now Ken has an even bigger idea. The future of games, he thinks, isn't cartridges. It's CDs.",
+   "cams": [
+    [
+     "CDs",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "CARTRIDGE vs CD",
+    "at": "cartridges",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "CARTRIDGE vs CD"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "orbitR",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "shiny",
+      "count",
+      "More",
+      "cheer",
+      "movie"
+     ],
+     "prop": "disc"
+    }
+   ],
+   "say": "A cartridge is that plastic block you push into the console. A CD is a shiny disc. And a CD can hold way more stuff. More levels. Real music. Even movie scenes.",
+   "cams": [
+    [
+     "shiny",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "in",
+      "yaw": 0
+     }
+    ],
+    [
+     "movie",
+     {
+      "shot": "wide",
+      "on": "board",
+      "move": "out",
+      "yaw": 0,
+      "h": 2.2
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "CARTRIDGE vs CD"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "philips"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "proud",
+     "then": [
+      "point",
+      "Philips",
+      "wink",
+      "matter"
+     ],
+     "prop": "disc"
+    },
+    {
+     "id": "philips",
+     "at": [
+      2.2,
+      -3.6
+     ],
+     "pose": "wave",
+     "then": [
+      "smug",
+      "matter"
+     ],
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "enterAt": "Dutch"
+    }
+   ],
+   "say": "And Sony knows CDs very well. Sony and a Dutch company called Philips worked on the CD together. Remember that name. Philips. It's going to matter.",
+   "cams": [
+    [
+     "Philips",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "matter",
+     {
+      "shot": "mid",
+      "on": [
+       "ken",
+       "philips"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PHILIPS",
+    "sub": "REMEMBER THIS NAME",
+    "at": "Philips",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "NINTENDO",
+    "screen": "SONY DEAL\nSMALL PRINT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "yama",
+     "ohga"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "write",
+     "then": [
+      "clap",
+      "plugs"
+     ],
+     "prop": "contract"
+    },
+    {
+     "id": "ohga",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "write",
+     "then": [
+      "cheer",
+      "deal"
+     ],
+     "prop": "pen",
+     "face": -1
+    }
+   ],
+   "say": "So in the late nineteen-eighties, Nintendo and Sony make a deal. Sony will build a CD player that plugs into the Super Nintendo.",
+   "cams": [
+    [
+     "deal",
+     {
+      "shot": "close",
+      "on": "ohga",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "plugs",
+     {
+      "shot": "mid",
+      "on": [
+       "yama",
+       "ohga"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "THE DEAL",
+    "sub": "SONY + NINTENDO",
+    "at": "deal",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "name",
+      "cheer",
+      "Two"
+     ],
+     "prop": "console"
+    }
+   ],
+   "say": "And Sony also plans its own machine. A Super Nintendo with a CD drive built right in. Its name? Play Station. Two words.",
+   "cams": [
+    [
+     "name",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Two",
+     {
+      "shot": "wide",
+      "on": "ken",
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAY STATION",
+    "sub": "TWO WORDS",
+    "at": "Play",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "dream",
+      "wink",
+      "wrong"
+     ],
+     "prop": "console"
+    }
+   ],
+   "say": "Ken is thrilled. Nintendo's games plus Sony's discs. The dream team. What could go wrong?",
+   "cams": [
+    [
+     "dream",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "NINTENDO",
+    "screen": "SONY DEAL\nSMALL PRINT"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "yama",
+    "move": "push",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "small"
+     ],
+     "prop": "contract"
+    }
+   ],
+   "say": "Well. Let's read the small print.",
+   "card": {
+    "big": "THE SMALL PRINT",
+    "at": "small",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "NINTENDO",
+    "screen": "SONY DEAL\nSMALL PRINT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "yama",
+     "lincoln"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "yama"
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shock",
+     "then": [
+      "angry",
+      "pay"
+     ],
+     "prop": "contract"
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "count",
+     "then": [
+      "nervous",
+      "pay"
+     ],
+     "prop": "money",
+     "face": -1
+    }
+   ],
+   "say": "In the deal, Sony gets a lot of control over the CD games. Every company that makes a game on Sony's disc format would have to pay Sony.",
+   "cams": [
+    [
+     "control",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "pay",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "PAY SONY",
+    "sub": "FOR EVERY CD GAME",
+    "at": "pay",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "yama",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "cross",
+     "then": [
+      "suspicious",
+      "reads",
+      "angry",
+      "bit"
+     ],
+     "prop": "contract",
+     "enter": [
+      -6,
+      0
+     ]
+    }
+   ],
+   "say": "Nintendo's boss is a man named Hiroshi Yamauchi. And when he reads the deal, he does not like it. Not one bit.",
+   "cams": [
+    [
+     "Yamauchi",
+     {
+      "shot": "mid",
+      "on": "yama",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "bit",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "HIROSHI YAMAUCHI",
+    "sub": "NINTENDO'S BOSS",
+    "at": "Hiroshi",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "yama",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "think",
+     "then": [
+      "angry",
+      "money",
+      "suspicious",
+      "Wait",
+      "point",
+      "using"
+     ]
+    }
+   ],
+   "say": "He thinks: Sony gets money from our games? Sony builds its own machine? Wait a minute. Is Sony using us to get into video games?",
+   "cams": [
+    [
+     "Wait",
+     {
+      "shot": "extreme",
+      "on": "yama",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "using",
+     {
+      "shot": "mid",
+      "on": "yama",
+      "move": "orbitL",
+      "yaw": 15
+     }
+    ]
+   ],
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "airport",
+    "dest": "NETHERLANDS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "lincoln",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      -1.4,
+      0.6
+     ],
+     "pose": "wink",
+     "then": [
+      "run",
+      "plane",
+      "point",
+      "Philips"
+     ],
+     "prop": "briefcase",
+     "move": [
+      [
+       "plane",
+       [
+        1.0,
+        0.4
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "So Nintendo makes a secret plan. They send two of their top people on a plane to the Netherlands. To visit Philips.",
+   "cams": [
+    [
+     "plane",
+     {
+      "shot": "mid",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Philips",
+     {
+      "shot": "wide",
+      "on": "lincoln",
+      "move": "orbitL",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "SECRET TRIP",
+    "sub": "TO THE NETHERLANDS",
+    "at": "secret",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "philips",
+     "lincoln"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "wave",
+      "same"
+     ],
+     "prop": "disc"
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "then": [
+      "wink",
+      "Sony"
+     ],
+     "prop": "contract",
+     "face": -1
+    }
+   ],
+   "say": "Yes. Philips. The same company that worked on the CD with Sony.",
+   "cams": [
+    [
+     "same",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PHILIPS?!",
+    "sub": "SONY'S OLD CD PARTNER",
+    "at": "Philips",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "ken",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "dance",
+     "prop": "console",
+     "face": -1
+    },
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh"
+    }
+   ],
+   "say": "And Sony? Sony has no idea."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "PLAY STATION\nSONY + NINTENDO"
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "reporter",
+     "fan"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "gigantic"
+     ],
+     "prop": "mic"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "gadgets"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "June, nineteen ninety-one. The Consumer Electronics Show. A gigantic fair where companies show off their newest gadgets.",
+   "cams": [
+    [
+     "Consumer",
+     {
+      "shot": "wide",
+      "on": [
+       "reporter",
+       "fan"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "gadgets",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "JUNE 1991",
+    "sub": "ELECTRONICS SHOW, USA",
+    "at": "June",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "PLAY STATION\nSONY + NINTENDO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "present",
+     "then": [
+      "cheer",
+      "Here",
+      "proud",
+      "Nintendo"
+     ],
+     "prop": "console",
+     "enter": [
+      -6,
+      0.2
+     ]
+    }
+   ],
+   "say": "Sony steps on stage, proud as can be. Here it is, everybody. The Play Station. Made together with Nintendo.",
+   "cams": [
+    [
+     "Here",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ],
+    [
+     "Nintendo",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAY STATION",
+    "sub": "SONY x NINTENDO",
+    "at": "Play",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "PLAY STATION\nSONY + NINTENDO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "reporter",
+     "fan"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "wave",
+     "then": [
+      "proud",
+      "smiling"
+     ],
+     "prop": "console"
+    },
+    {
+     "id": "reporter",
+     "at": [
+      -2.2,
+      0.8
+     ],
+     "pose": "talk",
+     "then": [
+      "clap",
+      "Fans"
+     ],
+     "prop": "mic",
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      2.2,
+      0.8
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "Fans"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Cameras flash. Fans get excited. Ken is probably smiling from ear to ear.",
+   "cams": [
+    [
+     "Fans",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "smiling",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "fx": "flash"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "lincoln",
+    "move": "in",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "smug",
+     "then": [
+      "pitch",
+      "announcement"
+     ],
+     "prop": "mic",
+     "enter": [
+      6,
+      0.2
+     ]
+    }
+   ],
+   "say": "The next morning, Nintendo has an announcement of its own.",
+   "cams": [
+    [
+     "announcement",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "THE NEXT MORNING",
+    "at": "next",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lincoln",
+     "philips"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "lincoln"
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Philips",
+      "wave",
+      "Not"
+     ],
+     "prop": "mic"
+    },
+    {
+     "id": "philips",
+     "at": [
+      2.0,
+      0.4
+     ],
+     "pose": "wave",
+     "then": [
+      "dance",
+      "Not"
+     ],
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "enterAt": "Philips"
+    }
+   ],
+   "say": "A Nintendo boss named Howard Lincoln steps up and tells everyone: Nintendo is going to work with Philips. Not Sony.",
+   "cams": [
+    [
+     "Philips",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Not",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOT SONY",
+    "sub": "NINTENDO PICKS PHILIPS",
+    "at": "Not",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "lincoln",
+     "philips"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -2.0,
+      0.6
+     ],
+     "pose": "shock",
+     "then": [
+      "cry",
+      "next"
+     ],
+     "prop": "console",
+     "face": 1
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "laugh",
+     "then": [
+      "wave",
+      "holding"
+     ],
+     "face": 1
+    },
+    {
+     "id": "philips",
+     "at": [
+      2.0,
+      0.4
+     ],
+     "pose": "dance",
+     "then": [
+      "wink",
+      "holding"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Now imagine being Sony in that moment. One day you're showing off your new machine. The next day, your partner is holding hands with somebody else.",
+   "cams": [
+    [
+     "next",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "holding",
+     {
+      "shot": "mid",
+      "on": [
+       "lincoln",
+       "philips"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "lincoln"
+    ],
+    "move": "orbitR",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -2.0,
+      0.6
+     ],
+     "pose": "facepalm",
+     "then": [
+      "cry",
+      "stage"
+     ],
+     "face": 1
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "smug",
+     "then": [
+      "point",
+      "microphone"
+     ],
+     "prop": "mic",
+     "face": 1
+    }
+   ],
+   "say": "It's like telling your whole school about your new best friend, and the next day that best friend announces a new best friend. On the school stage. With a microphone.",
+   "cams": [
+    [
+     "stage",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": 0
+     }
+    ],
+    [
+     "microphone",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OUCH",
+    "sub": "DUMPED ON STAGE",
+    "at": "stage",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "newsroom",
+    "screen": "PLAYSTATION\n100 MILLION",
+    "sign": "GAME NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "reporter",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "talk",
+      "public"
+     ],
+     "prop": "mic",
+     "face": -1
+    },
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "cry",
+      "whole"
+     ]
+    }
+   ],
+   "say": "Sony looks silly. In public. In front of the whole industry.",
+   "cams": [
+    [
+     "public",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "GAMES?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "exec1",
+     "exec2"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "exec1",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "mess",
+      "shrug",
+      "forget"
+     ]
+    },
+    {
+     "id": "exec2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "bored",
+     "then": [
+      "clap",
+      "forget"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Back at Sony, some of the bosses say: you see? Games are a mess. Let's just forget the whole thing.",
+   "cams": [
+    [
+     "mess",
+     {
+      "shot": "close",
+      "on": "exec1",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"FORGET IT\"",
+    "at": "forget",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ohga"
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "Really",
+      "determined",
+      "plan"
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "determined",
+     "then": [
+      "point",
+      "plan"
+     ],
+     "prop": "console",
+     "face": -1,
+     "enter": [
+      0,
+      0
+     ],
+     "enterAt": "Ken"
+    }
+   ],
+   "say": "But Mister Ohga is angry. Really angry. And Ken has a plan.",
+   "cams": [
+    [
+     "Really",
+     {
+      "shot": "close",
+      "on": "ohga",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "plan",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "in",
+      "yaw": -15
+     }
+    ]
+   ],
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "ken",
+    "move": "orbitL",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "then": [
+      "point",
+      "need",
+      "determined",
+      "own"
+     ],
+     "prop": "console",
+     "face": -1
+    },
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "own"
+     ]
+    }
+   ],
+   "say": "Ken says: why do we even need Nintendo? Let's build our own console. From scratch.",
+   "cams": [
+    [
+     "own",
+     {
+      "shot": "mid",
+      "on": [
+       "ken",
+       "ohga"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OUR OWN CONSOLE",
+    "at": "own",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "hq",
+    "sign": "SONY"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "talk",
+     "then": [
+      "phone",
+      "fix",
+      "angry",
+      "walks"
+     ],
+     "prop": "phone"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "nervous",
+     "then": [
+      "wave",
+      "walks"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Funny enough, Sony and Nintendo keep talking for a while and even try to fix the deal. But in May nineteen ninety-two, Sony walks away for good.",
+   "cams": [
+    [
+     "fix",
+     {
+      "shot": "mid",
+      "on": "ohga",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "walks",
+     {
+      "shot": "wide",
+      "on": [
+       "ohga",
+       "ken"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "MAY 1992",
+    "sub": "SONY WALKS AWAY",
+    "at": "May",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "ohga",
+     "exec1"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "CDs",
+      "excited",
+      "3D"
+     ],
+     "prop": "disc",
+     "face": -1
+    },
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "surprised",
+      "3D"
+     ]
+    },
+    {
+     "id": "exec1",
+     "at": [
+      -2.4,
+      -1.8
+     ],
+     "pose": "bored",
+     "then": [
+      "surprised",
+      "3D"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "A month later, there's a big meeting. Ken shows the Sony bosses his idea: a brand new machine that plays CDs and shows games in 3D.",
+   "cams": [
+    [
+     "CDs",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "3D",
+     {
+      "shot": "mid",
+      "on": [
+       "ohga",
+       "exec1"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "truckR",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "run",
+     "then": [
+      "excited",
+      "real",
+      "cheer",
+      "deal"
+     ],
+     "move": [
+      [
+       "run",
+       [
+        1.2,
+        -0.8
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "3D means the game world isn't flat anymore. You can run around inside it, like a real place. In the early nineties, that's a big deal.",
+   "cams": [
+    [
+     "real",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "3D",
+    "sub": "RUN AROUND INSIDE THE GAME",
+    "at": "3D",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "clap",
+     "then": [
+      "proud",
+      "team"
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "team",
+      "determined",
+      "work"
+     ],
+     "prop": "console",
+     "face": -1
+    }
+   ],
+   "say": "And Mister Ohga says yes. Ken gets his team. Some people at Sony still think it's a crazy gamble. They get to work anyway.",
+   "cams": [
+    [
+     "team",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "work",
+     {
+      "shot": "mid",
+      "on": [
+       "ohga",
+       "ken"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "YES!",
+    "sub": "SAYS MISTER OHGA",
+    "at": "yes",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "factory",
+    "col": "#5a6270",
+    "text": "PLAYSTATION",
+    "props": [
+     {
+      "type": "gameConsole",
+      "at": [
+       2.4,
+       -0.6
+      ],
+      "s": 2.2
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "worker"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "wink",
+      "space",
+      "proud",
+      "PlayStation"
+     ],
+     "prop": "console:#c9c9d2"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.4,
+      0.0
+     ],
+     "pose": "clap",
+     "face": -1
+    }
+   ],
+   "say": "And the name? Sony keeps it. Just without the space. PlayStation.",
+   "cams": [
+    [
+     "PlayStation",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAYSTATION",
+    "sub": "ONE WORD NOW",
+    "at": "PlayStation",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "philips",
+     "lincoln"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "shrug",
+      "going",
+      "nervous",
+      "crazy"
+     ]
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "smug",
+     "then": [
+      "confused",
+      "crazy"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Meanwhile, Nintendo and Philips are a team now. So, how's that going? Here's the crazy part.",
+   "cams": [
+    [
+     "going",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOW IS IT GOING?",
+    "at": "how",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "philips",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shrug",
+     "then": [
+      "facepalm",
+      "Never"
+     ]
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "sad",
+      "Never"
+     ],
+     "prop": "contract",
+     "face": -1
+    }
+   ],
+   "say": "The CD add-on for the Super Nintendo? It never comes out. Not with Sony. Not with Philips. Never.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "philips",
+       "lincoln"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "Never",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEVER RELEASED",
+    "sub": "THE SUPER NINTENDO CD",
+    "at": "never",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "philips",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "CD-i",
+      "nervous",
+      "thousand"
+     ],
+     "prop": "console:#2b2b33"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "shock",
+     "then": [
+      "dizzy",
+      "Ouch"
+     ],
+     "prop": "money",
+     "face": -1
+    }
+   ],
+   "say": "Philips does have its own CD machine, called the CD-i. When it comes out, it costs around a thousand dollars. Ouch.",
+   "cams": [
+    [
+     "CD-i",
+     {
+      "shot": "mid",
+      "on": "philips",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "thousand",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "~$1,000",
+    "sub": "PHILIPS CD-i",
+    "at": "thousand",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "philips",
+     "lincoln"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "philips"
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "excited",
+     "then": [
+      "count",
+      "characters",
+      "cheer",
+      "Mario"
+     ],
+     "prop": "paper"
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "Mario"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "But here's the twist. Because of the deal, Philips is allowed to use some of Nintendo's famous characters in its own games. Link. Princess Zelda. Even Mario.",
+   "cams": [
+    [
+     "characters",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Mario",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "LINK. ZELDA. MARIO.",
+    "sub": "ON A PHILIPS MACHINE",
+    "at": "Link",
+    "color": "lemon"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "castle",
+    "flag": "#2fa050"
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "elf",
+     "king"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "elf",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "wave",
+     "then": [
+      "proud",
+      "Zelda",
+      "confused",
+      "not"
+     ]
+    },
+    {
+     "id": "king",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "talk",
+     "then": [
+      "shrug",
+      "not"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "So in nineteen ninety-three, two Zelda games come out on the Philips machine. And they're not made by Nintendo.",
+   "cams": [
+    [
+     "Zelda",
+     {
+      "shot": "wide",
+      "on": [
+       "elf",
+       "king"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "not",
+     {
+      "shot": "mid",
+      "on": "elf",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "1993",
+    "sub": "ZELDA ON THE CD-i",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "castle",
+    "flag": "#2fa050"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elf",
+     "king"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "elf",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "dizzy",
+     "then": [
+      "confused",
+      "strange",
+      "fall",
+      "controls"
+     ]
+    },
+    {
+     "id": "king",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "dance",
+     "then": [
+      "laugh",
+      "strange"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And they are... special. The cartoon scenes look wobbly and weird. The characters say strange things. And the controls are really hard to use.",
+   "cams": [
+    [
+     "wobbly",
+     {
+      "shot": "close",
+      "on": "king",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "controls",
+     {
+      "shot": "mid",
+      "on": "elf",
+      "move": "drop",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "castle",
+    "flag": "#2fa050",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gamer",
+     "elf"
+    ],
+    "move": "orbitL",
+    "yaw": 10,
+    "focus": "gamer"
+   },
+   "cast": [
+    {
+     "id": "gamer",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "hated",
+      "facepalm",
+      "online"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "elf",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "cry",
+     "then": [
+      "sad",
+      "online"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Many gamers today call them some of the most hated Zelda games ever. People still make fun of them online, more than thirty years later.",
+   "cams": [
+    [
+     "hated",
+     {
+      "shot": "close",
+      "on": "elf",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "online",
+     {
+      "shot": "close",
+      "on": "gamer",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "MOST HATED",
+    "sub": "ZELDA GAMES EVER",
+    "at": "hated",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "philips",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "flop",
+      "facepalm",
+      "given"
+     ],
+     "prop": "console:#2b2b33"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "bored",
+     "then": [
+      "sleep",
+      "given"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And the Philips machine itself? A flop. Not many people buy it. By nineteen ninety-six, Philips has pretty much given up on it.",
+   "cams": [
+    [
+     "flop",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "FLOP",
+    "sub": "PHILIPS CD-i",
+    "at": "flop",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "factory",
+    "col": "#5a6270",
+    "text": "PLAYSTATION",
+    "props": [
+     {
+      "type": "gameConsole",
+      "at": [
+       2.4,
+       -0.6
+      ],
+      "s": 2.2
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "worker"
+    ],
+    "move": "truckL",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "write",
+     "then": [
+      "determined",
+      "special"
+     ],
+     "prop": "tablet"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.4,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "clap",
+      "special"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "But at Sony, Ken's team is building something special.",
+   "cams": [
+    [
+     "special",
+     {
+      "shot": "mid",
+      "on": [
+       "ken",
+       "worker"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "run",
+     "then": [
+      "cheer",
+      "sale"
+     ],
+     "prop": "money",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "Japan"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "December third, nineteen ninety-four. The PlayStation goes on sale in Japan.",
+   "cams": [
+    [
+     "sale",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DEC 3, 1994",
+    "sub": "PLAYSTATION LAUNCHES",
+    "at": "December",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "gamer2",
+     "ken"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "excited",
+     "then": [
+      "count",
+      "two",
+      "dance",
+      "half"
+     ],
+     "prop": "disc"
+    },
+    {
+     "id": "gamer2",
+     "at": [
+      0.2,
+      -1.0
+     ],
+     "pose": "cheer",
+     "then": [
+      "clap",
+      "two"
+     ],
+     "prop": "gamepad",
+     "enter": [
+      -6,
+      -1.0
+     ],
+     "enterAt": "million"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.6,
+      -0.2
+     ],
+     "pose": "proud",
+     "then": [
+      "cheer",
+      "half"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "It's grey, it plays CDs, and it shows games in 3D. About two million people in Japan buy one in roughly half a year.",
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "mid",
+      "on": [
+       "fan",
+       "gamer2"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "half",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "2 MILLION",
+    "sub": "IN ABOUT 6 MONTHS",
+    "at": "two",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "E3  1995"
+   },
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "reporter",
+     "fan"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "E3"
+     ],
+     "prop": "mic"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "huge"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Then Sony takes it to America. And this is where it gets really fun. May nineteen ninety-five. The very first E3, a huge video game show in Los Angeles.",
+   "cams": [
+    [
+     "May",
+     {
+      "shot": "wide",
+      "on": [
+       "reporter",
+       "fan"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ],
+    [
+     "huge",
+     {
+      "shot": "mid",
+      "on": "reporter",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "E3 1995",
+    "sub": "LOS ANGELES",
+    "at": "E3",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "SATURN\n$399"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "kalinske",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "kalinske",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "wave",
+     "then": [
+      "present",
+      "Saturn"
+     ],
+     "prop": "console:#2b2b33",
+     "enter": [
+      6,
+      0.2
+     ]
+    }
+   ],
+   "say": "Sony's big rival here is Sega, the company behind Sonic the Hedgehog. Sega's boss in America, Tom Kalinske, goes on stage with their new console, the Sega Saturn.",
+   "cams": [
+    [
+     "Kalinske",
+     {
+      "shot": "mid",
+      "on": "kalinske",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "Saturn",
+     {
+      "shot": "close",
+      "on": "kalinske",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "SEGA SATURN",
+    "at": "Saturn",
+    "color": "slate"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "SATURN\n$399"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "kalinske",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "kalinske",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "proud",
+     "then": [
+      "point",
+      "surprise",
+      "smug",
+      "Today"
+     ],
+     "prop": "sign:$399"
+    }
+   ],
+   "say": "The price? Three hundred ninety-nine dollars. And surprise: it's already in some stores. Today.",
+   "cams": [
+    [
+     "surprise",
+     {
+      "shot": "mid",
+      "on": "kalinske",
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "$399",
+    "sub": "IN STORES TODAY",
+    "at": "Three",
+    "color": "berry"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "race",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 0,
+    "focus": "race"
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "idle",
+     "then": [
+      "wave",
+      "Race",
+      "talk",
+      "microphone"
+     ],
+     "prop": "mic",
+     "enter": [
+      -6,
+      0.2
+     ],
+     "enterAt": "Sony"
+    },
+    {
+     "id": "fan",
+     "at": [
+      2.0,
+      0.8
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "Sony"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "The crowd is impressed. Then it's Sony's turn. A Sony manager named Steve Race walks up to the microphone.",
+   "cams": [
+    [
+     "Race",
+     {
+      "shot": "mid",
+      "on": "race",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "microphone",
+     {
+      "shot": "close",
+      "on": "race",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "STEVE RACE",
+    "sub": "SONY",
+    "at": "Steve",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "race",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Two",
+      "smug",
+      "Nine"
+     ],
+     "prop": "mic"
+    }
+   ],
+   "say": "He says just three words. Two. Ninety. Nine.",
+   "cams": [
+    [
+     "Two",
+     {
+      "shot": "extreme",
+      "on": "race",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "$299",
+    "sub": "THE WHOLE SPEECH",
+    "at": "Two",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "race",
+    "move": "truckL",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "wave",
+     "then": [
+      "run",
+      "walks"
+     ],
+     "move": [
+      [
+       "walks",
+       [
+        -6.0,
+        0.2
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "And then he walks off the stage.",
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "reporter",
+     "kalinske"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      0.0,
+      0.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "wild"
+     ]
+    },
+    {
+     "id": "reporter",
+     "at": [
+      -2.0,
+      0.8
+     ],
+     "pose": "clap",
+     "then": [
+      "cheer",
+      "wild"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kalinske",
+     "at": [
+      2.2,
+      0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "wild"
+     ],
+     "prop": "sign:$399",
+     "face": -1
+    }
+   ],
+   "say": "Two ninety-nine. That's one hundred dollars cheaper than the Saturn. And the crowd goes wild.",
+   "cams": [
+    [
+     "cheaper",
+     {
+      "shot": "close",
+      "on": "kalinske",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "wild",
+     {
+      "shot": "wide",
+      "on": [
+       "fan",
+       "reporter"
+      ],
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "$100 CHEAPER",
+    "at": "cheaper",
+    "color": "mint"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "race",
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "wink",
+     "then": [
+      "proud",
+      "famous"
+     ],
+     "prop": "mic",
+     "enter": [
+      -6,
+      0.2
+     ]
+    }
+   ],
+   "say": "It might be the shortest speech in video game history. And one of the most famous.",
+   "cams": [
+    [
+     "famous",
+     {
+      "shot": "close",
+      "on": "race",
+      "move": "in",
+      "yaw": 0
+     }
+    ]
+   ],
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gamer",
+     "race"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "gamer",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "run",
+     "then": [
+      "cheer",
+      "America"
+     ],
+     "prop": "money",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "race",
+     "at": [
+      1.2,
+      -0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "ninety-nine"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "On September ninth, nineteen ninety-five, the PlayStation comes out in America, for two hundred ninety-nine dollars.",
+   "cams": [
+    [
+     "America",
+     {
+      "shot": "mid",
+      "on": [
+       "gamer",
+       "race"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SEPT 9, 1995",
+    "sub": "PLAYSTATION IN THE USA",
+    "at": "September",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "school",
+    "board": "CARTRIDGE vs CD"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "board",
+    "move": "in",
+    "yaw": 0,
+    "h": 2.2
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "point",
+     "then": [
+      "count",
+      "week",
+      "facepalm",
+      "months"
+     ],
+     "prop": "disc"
+    }
+   ],
+   "say": "And because CDs are cheap and quick to make, lots of companies want to make games for it. A CD game can be made in about a week. A cartridge takes months.",
+   "cams": [
+    [
+     "week",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "months",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "1 WEEK vs MONTHS",
+    "sub": "CD vs CARTRIDGE",
+    "at": "week",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "yama",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "sixty-four",
+      "nervous",
+      "cartridges"
+     ],
+     "prop": "gamepad:#e03a3a"
+    }
+   ],
+   "say": "And Nintendo? Its next console, the Nintendo sixty-four, comes out in nineteen ninety-six. And it still uses cartridges.",
+   "cams": [
+    [
+     "sixty-four",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "cartridges",
+     {
+      "shot": "wide",
+      "on": "yama",
+      "move": "orbitR",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "STILL CARTRIDGES",
+    "sub": "NINTENDO 64, 1996",
+    "at": "cartridges",
+    "color": "slate"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "yama",
+     "gamer"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "yama"
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "sad",
+     "then": [
+      "facepalm",
+      "PlayStation"
+     ]
+    },
+    {
+     "id": "gamer",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "Final"
+     ],
+     "prop": "disc",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ],
+     "enterAt": "PlayStation"
+    }
+   ],
+   "say": "Cartridges cost more and hold less. So some big games end up on PlayStation instead. Like the famous Final Fantasy Seven.",
+   "cams": [
+    [
+     "PlayStation",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Final",
+     {
+      "shot": "close",
+      "on": "gamer",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "PLAYSTATION\n100 MILLION",
+    "sign": "GAME NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "reporter",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "talk",
+     "then": [
+      "shock",
+      "big",
+      "cheer",
+      "hundred"
+     ],
+     "prop": "mic",
+     "face": -1
+    },
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "proud",
+     "then": [
+      "cheer",
+      "hundred"
+     ],
+     "prop": "console:#c9c9d2"
+    }
+   ],
+   "say": "And then comes the big number. The PlayStation becomes the first game console ever to sell over one hundred million.",
+   "cams": [
+    [
+     "big",
+     {
+      "shot": "close",
+      "on": "reporter",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "hundred",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "100 MILLION+",
+    "sub": "THE FIRST CONSOLE EVER",
+    "at": "hundred",
+    "color": "lemon"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.6,
+       -1.2
+      ],
+      "n": 9,
+      "text": "PLAY"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gamer",
+     "gamer2",
+     "fan"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "gamer",
+     "at": [
+      -1.6,
+      0.0
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "Germany"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "gamer2",
+     "at": [
+      0.0,
+      0.1
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "Germany"
+     ],
+     "prop": "disc"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "millions"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "In the end, about one hundred and two million. That's more than one for every person in Germany. With millions left over.",
+   "cams": [
+    [
+     "Germany",
+     {
+      "shot": "mid",
+      "on": [
+       "gamer",
+       "gamer2",
+       "fan"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "millions",
+     {
+      "shot": "wide",
+      "on": [
+       "gamer",
+       "gamer2",
+       "fan"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "102 MILLION",
+    "sub": "PLAYSTATIONS SOLD",
+    "at": "hundred",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "museum",
+    "sign": "AUCTION",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.9,
+      "s": 1.6
+     },
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "think",
+     "then": [
+      "present",
+      "space",
+      "shrug",
+      "vanished"
+     ],
+     "prop": "console"
+    }
+   ],
+   "say": "And remember the old Play Station with the space? The one Sony showed off before the breakup? Only a small number of test machines were ever made. And they vanished.",
+   "cams": [
+    [
+     "space",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ],
+    [
+     "vanished",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "VANISHED",
+    "sub": "THE TEST MACHINES",
+    "at": "vanished",
+    "color": "slate"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.2,
+       -1.0
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.6
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       2.4,
+       -1.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "finder",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "finder",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "count",
+     "then": [
+      "shrug",
+      "seventy-five",
+      "confused",
+      "idea"
+     ],
+     "prop": "money",
+     "enter": [
+      6,
+      -0.4
+     ]
+    }
+   ],
+   "say": "Years later, a man in America buys a pile of old stuff at an auction from a company that went bust. He pays seventy-five dollars. He has no idea what's inside.",
+   "cams": [
+    [
+     "seventy-five",
+     {
+      "shot": "mid",
+      "on": "finder",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "idea",
+     {
+      "shot": "close",
+      "on": "finder",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "$75",
+    "sub": "A BOX OF OLD STUFF",
+    "at": "seventy-five",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.2,
+       -1.0
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.6
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       2.4,
+       -1.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "finder",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "finder",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "think",
+     "then": [
+      "shock",
+      "there",
+      "present",
+      "Play"
+     ],
+     "prop": "console"
+    }
+   ],
+   "say": "In twenty fifteen, his family looks through the boxes in the attic. And there it is. One of the lost Nintendo Play Stations.",
+   "cams": [
+    [
+     "there",
+     {
+      "shot": "extreme",
+      "on": "finder",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Play",
+     {
+      "shot": "mid",
+      "on": "finder",
+      "move": "orbitL",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "FOUND IT!",
+    "sub": "IN THE ATTIC",
+    "at": "there",
+    "color": "mint"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "museum",
+    "sign": "AUCTION",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.9,
+      "s": 1.6
+     },
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "auctioneer",
+     "finder"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "auctioneer",
+     "at": [
+      2.2,
+      0.4
+     ],
+     "pose": "slam",
+     "then": [
+      "point",
+      "sold",
+      "cheer",
+      "record"
+     ],
+     "prop": "sign:SOLD!",
+     "face": -1
+    },
+    {
+     "id": "finder",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "shock",
+     "then": [
+      "dizzy",
+      "sixty",
+      "dance",
+      "record"
+     ]
+    }
+   ],
+   "say": "In twenty twenty, it's sold at an auction. For three hundred sixty thousand dollars. A record for a piece of video game history.",
+   "cams": [
+    [
+     "sold",
+     {
+      "shot": "close",
+      "on": "auctioneer",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "sixty",
+     {
+      "shot": "close",
+      "on": "finder",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "$360,000",
+    "sub": "FOR A $75 BOX",
+    "at": "three",
+    "color": "lemon"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "NINTENDO",
+    "screen": "SONY DEAL\nSMALL PRINT"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "yama",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "scared",
+     "then": [
+      "nervous",
+      "powerful"
+     ],
+     "prop": "contract"
+    }
+   ],
+   "say": "You see, Nintendo dumped Sony because it was scared. Scared that Sony would become too powerful in video games.",
+   "cams": [
+    [
+     "powerful",
+     {
+      "shot": "mid",
+      "on": "yama",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ken",
+     "ohga"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "present",
+      "add-on",
+      "idle",
+      "side"
+     ],
+     "prop": "disc",
+     "face": -1
+    },
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "shrug",
+      "side"
+     ]
+    }
+   ],
+   "say": "Sony had only wanted to build a CD player for the Super Nintendo. Just an add-on. A little side project.",
+   "cams": [
+    [
+     "add-on",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "determined",
+     "then": [
+      "proud",
+      "whole",
+      "smug",
+      "rival"
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "determined",
+     "then": [
+      "cheer",
+      "whole",
+      "present",
+      "rival"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "But by dumping Sony in front of everyone, Nintendo pushed Sony to build a whole console of its own. And it turned Sony into its biggest rival.",
+   "cams": [
+    [
+     "whole",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "rival",
+     {
+      "shot": "mid",
+      "on": [
+       "ohga",
+       "ken"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "BIGGEST RIVAL",
+    "sub": "MADE BY NINTENDO",
+    "at": "rival",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "park",
+    "golden": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "wave",
+      "almost",
+      "wink",
+      "Father"
+     ],
+     "prop": "console:#c9c9d2"
+    }
+   ],
+   "say": "And Ken Kutaragi, the engineer who almost lost his job for secretly making a chip? Today, people call him the Father of the PlayStation.",
+   "cams": [
+    [
+     "almost",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ],
+    [
+     "Father",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "FATHER OF THE PLAYSTATION",
+    "at": "Father",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "yama",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "clap",
+      "Mario"
+     ],
+     "prop": "gamepad:#e03a3a"
+    }
+   ],
+   "say": "And Nintendo? Nintendo is still doing great. Mario is still everywhere.",
+   "cams": [
+    [
+     "Mario",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "hq",
+    "sign": "NINTENDO"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "yama",
+     "gamer"
+    ],
+    "move": "orbitL",
+    "yaw": 10,
+    "focus": "gamer"
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "facepalm",
+      "surprise"
+     ]
+    },
+    {
+     "id": "gamer",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "type",
+     "then": [
+      "laugh",
+      "surprise"
+     ],
+     "prop": "gamepad",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "But every time someone picks up a PlayStation controller, it's because of one surprise announcement, the morning after Sony's big day.",
+   "cams": [
+    [
+     "surprise",
+     {
+      "shot": "close",
+      "on": "yama",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ONE SURPRISE",
+    "sub": "CHANGED EVERYTHING",
+    "at": "surprise",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lincoln",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "answered"
+     ],
+     "prop": "sign:PHILIPS!"
+    },
+    {
+     "id": "ken",
+     "at": [
+      2.0,
+      0.4
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "answered",
+      "wink",
+      "bought"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ]
+    }
+   ],
+   "say": "Nintendo dumped Sony in front of the whole world. And Sony answered with a machine the whole world bought.",
+   "cams": [
+    [
+     "answered",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "bought",
+     {
+      "shot": "wide",
+      "on": [
+       "lincoln",
+       "ken"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "GAME OVER",
+    "sub": "FOR THE BREAKUP",
+    "at": "bought",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.6,
+       -1.2
+      ],
+      "n": 9,
+      "text": "PLAY"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "race",
+     "yama"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.6,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "console:#c9c9d2"
+    },
+    {
+     "id": "race",
+     "at": [
+      0.0,
+      0.1
+     ],
+     "pose": "wave",
+     "prop": "mic"
+    },
+    {
+     "id": "yama",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": "Follow for more true stories like this.",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "style": "cine",
+ "slug": "playstation_2026-12-09-t2",
+ "length": "teaser",
+ "teaser_for": "2026-12-09_1_nintendo_dumped_sony",
+ "follow": "FULL 10-MIN STORY: LINK BELOW",
+ "cast": {
+  "ken": {
+   "preset": "scientist1",
+   "skin": "#f0c8a8",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "shirt": "#7fd3ff",
+   "glasses": true
+  },
+  "ohga": {
+   "preset": "ceo1",
+   "skin": "#f2c4a0",
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#2b3a5a",
+   "tie": "#ffd23f",
+   "glasses": true
+  },
+  "yama": {
+   "preset": "ceo1",
+   "skin": "#f0c8a8",
+   "hair": "#c8c8c8",
+   "hairStyle": "slick",
+   "beard": false,
+   "shirt": "#ffffff",
+   "jacket": "#c8352b",
+   "tie": "#1d1d24",
+   "glasses": true,
+   "build": "slim"
+  },
+  "lincoln": {
+   "preset": "lawyer1",
+   "skin": "#f2c4a0",
+   "hair": "#6b4630",
+   "hairStyle": "slick",
+   "beard": false,
+   "mustache": true,
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "build": "round"
+  },
+  "philips": {
+   "preset": "banker1",
+   "skin": "#f5d0b0",
+   "hair": "#d9a040",
+   "hairStyle": "spiky",
+   "vest": "#2f6fd8",
+   "tie": "#ff8a3d"
+  },
+  "exec1": {
+   "preset": "banker2",
+   "skin": "#f0c8a8",
+   "hair": "#2e211b",
+   "hairStyle": "bald",
+   "lashes": false,
+   "freckles": false,
+   "vest": "#5a6270",
+   "glasses": true,
+   "build": "round"
+  },
+  "exec2": {
+   "preset": "lawyer1",
+   "skin": "#e9b48c",
+   "hair": "#2e211b",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#5a6270",
+   "tie": "#2f6fd8"
+  },
+  "race": {
+   "preset": "host1",
+   "jacket": "#1d1d24",
+   "tie": "#2f6fd8",
+   "hair": "#6b4630",
+   "hairStyle": "slick"
+  },
+  "kalinske": {
+   "preset": "founder1",
+   "shirt": "#ffffff",
+   "jacket": "#2f6fd8",
+   "tie": "#ffd23f",
+   "glasses": false,
+   "freckles": false,
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "build": "slim"
+  },
+  "reporter": {
+   "preset": "reporter2",
+   "jacket": "#ff4f7b"
+  },
+  "gamer": {
+   "preset": "gamer1",
+   "shirt": "#6b4de6"
+  },
+  "gamer2": {
+   "preset": "gamer2",
+   "shirt": "#ffd23f"
+  },
+  "fan": {
+   "preset": "student1",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "shirt": "#ff8a3d"
+  },
+  "elf": {
+   "preset": "explorer1",
+   "hat": {
+    "type": "wizard",
+    "color": "#2fa050"
+   },
+   "shirt": "#2fa050",
+   "vest": "#8a6a40",
+   "hair": "#e8c050",
+   "hairStyle": "spiky"
+  },
+  "king": {
+   "preset": "king1"
+  },
+  "finder": {
+   "preset": "grandpa2",
+   "shirt": "#c8352b",
+   "vest": "#3b4f7a"
+  },
+  "auctioneer": {
+   "preset": "host2",
+   "jacket": "#1d1d24"
+  },
+  "worker": {
+   "preset": "builder1",
+   "shirt": "#2f6fd8"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "race",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "talk",
+     "then": [
+      "smug",
+      "three"
+     ],
+     "prop": "mic"
+    }
+   ],
+   "say": "Sony's most famous speech had just three words.",
+   "cams": [
+    [
+     "three",
+     {
+      "shot": "mid",
+      "on": "race",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "3 WORDS",
+    "sub": "THE WHOLE SPEECH",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "concert",
+    "screen": "E3  1995"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "reporter",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "E3"
+     ],
+     "prop": "mic"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "giant"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "May nineteen ninety-five. The very first E3, a giant video game show in Los Angeles.",
+   "cams": [
+    [
+     "giant",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "E3 1995",
+    "sub": "LOS ANGELES",
+    "at": "E3",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "SATURN\n$399"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "kalinske",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "kalinske",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "Saturn",
+      "point",
+      "stores"
+     ],
+     "prop": "sign:$399"
+    }
+   ],
+   "say": "Sega goes first. Their new Sega Saturn costs three hundred ninety-nine dollars, and it's already in some stores.",
+   "cams": [
+    [
+     "three",
+     {
+      "shot": "close",
+      "on": "kalinske",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "$399",
+    "sub": "SEGA SATURN",
+    "at": "three",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "race",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "idle",
+     "then": [
+      "talk",
+      "Two",
+      "smug",
+      "Nine"
+     ],
+     "prop": "mic",
+     "enter": [
+      -6,
+      0.2
+     ]
+    }
+   ],
+   "say": "Then Sony's Steve Race walks up to the microphone. He says: Two. Ninety. Nine.",
+   "cams": [
+    [
+     "Two",
+     {
+      "shot": "close",
+      "on": "race",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "$299",
+    "at": "Two",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "kalinske"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.8,
+      0.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "wild"
+     ]
+    },
+    {
+     "id": "kalinske",
+     "at": [
+      1.2,
+      0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "cheaper"
+     ],
+     "prop": "sign:$399",
+     "face": -1
+    }
+   ],
+   "say": "And walks off. That's one hundred dollars cheaper. The crowd goes wild.",
+   "cams": [
+    [
+     "cheaper",
+     {
+      "shot": "close",
+      "on": "kalinske",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "wild",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "$100 CHEAPER",
+    "at": "hundred",
+    "color": "mint"
+   },
+   "level": 2,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "supermarket",
+    "sign": "GAME SHOP",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -0.2,
+       -1.8
+      ],
+      "n": 8,
+      "text": "GAMES"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gamer",
+     "race"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "gamer",
+     "at": [
+      -1.0,
+      -0.2
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "hundred"
+     ],
+     "prop": "gamepad"
+    },
+    {
+     "id": "race",
+     "at": [
+      1.0,
+      -0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "hundred"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "The PlayStation became the first console ever to sell over one hundred million.",
+   "cams": [
+    [
+     "hundred",
+     {
+      "shot": "mid",
+      "on": [
+       "gamer",
+       "race"
+      ],
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "100 MILLION+",
+    "at": "hundred",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "race",
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "wink",
+     "then": [
+      "wave",
+      "Three",
+      "smug",
+      "Nine"
+     ],
+     "prop": "mic"
+    }
+   ],
+   "say": "Probably the shortest speech in video game history. Three words. Two. Ninety. Nine.",
+   "cams": [
+    [
+     "Three",
+     {
+      "shot": "close",
+      "on": "race",
+      "move": "in",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "299",
+    "sub": "THE END",
+    "at": "Two",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "concert",
+    "screen": "$299"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "race",
+     "kalinske"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "race",
+     "at": [
+      -0.8,
+      0.2
+     ],
+     "pose": "wave",
+     "prop": "mic"
+    },
+    {
+     "id": "kalinske",
+     "at": [
+      1.2,
+      0.4
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "FULL STORY: LINK BELOW"
+  }
+ ],
+ "highlight": [
+  "three",
+  "Sega",
+  "Two",
+  "Ninety",
+  "Nine",
+  "cheaper",
+  "wild",
+  "hundred"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "nineteen ninety-four",
+   "1994"
+  ],
+  [
+   "nineteen ninety-five",
+   "1995"
+  ],
+  [
+   "one hundred million",
+   "100 million"
+  ],
+  [
+   "three hundred ninety-nine dollars",
+   "$399"
+  ],
+  [
+   "one hundred dollars",
+   "$100"
+  ],
+  [
+   "seventy-five dollars",
+   "$75"
+  ],
+  [
+   "three hundred sixty thousand dollars",
+   "$360,000"
+  ],
+  [
+   "twenty fifteen",
+   "2015"
+  ],
+  [
+   "twenty twenty",
+   "2020"
+  ],
+  [
+   "Two ninety-nine",
+   "299"
+  ]
+ ]
+}

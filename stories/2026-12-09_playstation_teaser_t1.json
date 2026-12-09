@@ -1,0 +1,737 @@
+{
+ "style": "cine",
+ "slug": "playstation_2026-12-09-t1",
+ "length": "teaser",
+ "teaser_for": "2026-12-09_1_nintendo_dumped_sony",
+ "follow": "FULL 10-MIN STORY: LINK BELOW",
+ "cast": {
+  "ken": {
+   "preset": "scientist1",
+   "skin": "#f0c8a8",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "shirt": "#7fd3ff",
+   "glasses": true
+  },
+  "ohga": {
+   "preset": "ceo1",
+   "skin": "#f2c4a0",
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#2b3a5a",
+   "tie": "#ffd23f",
+   "glasses": true
+  },
+  "yama": {
+   "preset": "ceo1",
+   "skin": "#f0c8a8",
+   "hair": "#c8c8c8",
+   "hairStyle": "slick",
+   "beard": false,
+   "shirt": "#ffffff",
+   "jacket": "#c8352b",
+   "tie": "#1d1d24",
+   "glasses": true,
+   "build": "slim"
+  },
+  "lincoln": {
+   "preset": "lawyer1",
+   "skin": "#f2c4a0",
+   "hair": "#6b4630",
+   "hairStyle": "slick",
+   "beard": false,
+   "mustache": true,
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "build": "round"
+  },
+  "philips": {
+   "preset": "banker1",
+   "skin": "#f5d0b0",
+   "hair": "#d9a040",
+   "hairStyle": "spiky",
+   "vest": "#2f6fd8",
+   "tie": "#ff8a3d"
+  },
+  "exec1": {
+   "preset": "banker2",
+   "skin": "#f0c8a8",
+   "hair": "#2e211b",
+   "hairStyle": "bald",
+   "lashes": false,
+   "freckles": false,
+   "vest": "#5a6270",
+   "glasses": true,
+   "build": "round"
+  },
+  "exec2": {
+   "preset": "lawyer1",
+   "skin": "#e9b48c",
+   "hair": "#2e211b",
+   "hairStyle": "swoop",
+   "beard": false,
+   "jacket": "#5a6270",
+   "tie": "#2f6fd8"
+  },
+  "race": {
+   "preset": "host1",
+   "jacket": "#1d1d24",
+   "tie": "#2f6fd8",
+   "hair": "#6b4630",
+   "hairStyle": "slick"
+  },
+  "kalinske": {
+   "preset": "founder1",
+   "shirt": "#ffffff",
+   "jacket": "#2f6fd8",
+   "tie": "#ffd23f",
+   "glasses": false,
+   "freckles": false,
+   "hair": "#c8c8c8",
+   "hairStyle": "swoop",
+   "build": "slim"
+  },
+  "reporter": {
+   "preset": "reporter2",
+   "jacket": "#ff4f7b"
+  },
+  "gamer": {
+   "preset": "gamer1",
+   "shirt": "#6b4de6"
+  },
+  "gamer2": {
+   "preset": "gamer2",
+   "shirt": "#ffd23f"
+  },
+  "fan": {
+   "preset": "student1",
+   "hairStyle": "spiky",
+   "hair": "#3b2416",
+   "shirt": "#ff8a3d"
+  },
+  "elf": {
+   "preset": "explorer1",
+   "hat": {
+    "type": "wizard",
+    "color": "#2fa050"
+   },
+   "shirt": "#2fa050",
+   "vest": "#8a6a40",
+   "hair": "#e8c050",
+   "hairStyle": "spiky"
+  },
+  "king": {
+   "preset": "king1"
+  },
+  "finder": {
+   "preset": "grandpa2",
+   "shirt": "#c8352b",
+   "vest": "#3b4f7a"
+  },
+  "auctioneer": {
+   "preset": "host2",
+   "jacket": "#1d1d24"
+  },
+  "worker": {
+   "preset": "builder1",
+   "shirt": "#2f6fd8"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lincoln",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ken"
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "point",
+     "then": [
+      "laugh",
+      "dumped"
+     ],
+     "prop": "sign:PHILIPS!"
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.2,
+      0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "cry",
+      "stage"
+     ],
+     "prop": "console",
+     "face": -1
+    }
+   ],
+   "say": "Nintendo once dumped Sony live on stage.",
+   "cams": [
+    [
+     "dumped",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DUMPED!",
+    "sub": "LIVE ON STAGE",
+    "at": 0,
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SOUND CHIP\n= MUSIC!",
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.4,
+       -1.8
+      ]
+     },
+     {
+      "type": "gameConsole",
+      "at": [
+       -2.2,
+       -1.2
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "ken",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "CD",
+      "cheer",
+      "Play"
+     ],
+     "prop": "console"
+    }
+   ],
+   "say": "The two companies had a deal: Sony would build a CD machine for the Super Nintendo. Its name? Play Station.",
+   "cams": [
+    [
+     "Play",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAY STATION",
+    "sub": "SONY + NINTENDO",
+    "at": "Play",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "PLAY STATION\nSONY + NINTENDO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "ken",
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "pose": "present",
+     "then": [
+      "cheer",
+      "showed"
+     ],
+     "prop": "console",
+     "enter": [
+      -6,
+      0.2
+     ]
+    }
+   ],
+   "say": "In June nineteen ninety-one, Sony proudly showed it off at a giant electronics show.",
+   "cams": [
+    [
+     "showed",
+     {
+      "shot": "mid",
+      "on": "ken",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "JUNE 1991",
+    "at": "June",
+    "color": "lemon"
+   },
+   "fx": "flash"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NINTENDO\n+ PHILIPS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "lincoln",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "lincoln"
+   },
+   "cast": [
+    {
+     "id": "lincoln",
+     "at": [
+      -0.6,
+      0.2
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Philips",
+      "wave",
+      "Not"
+     ],
+     "prop": "mic",
+     "enter": [
+      6,
+      0.2
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "idle",
+     "then": [
+      "shock",
+      "Not"
+     ],
+     "prop": "console",
+     "face": -1
+    }
+   ],
+   "say": "The very next morning, Nintendo stepped up and said: we're working with Philips. Not Sony.",
+   "cams": [
+    [
+     "Philips",
+     {
+      "shot": "close",
+      "on": "lincoln",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Not",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOT SONY",
+    "sub": "THE NEXT MORNING",
+    "at": "Not",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "SONY",
+    "screen": "OUR OWN\nCONSOLE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ohga",
+     "ken"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "ohga"
+   },
+   "cast": [
+    {
+     "id": "ohga",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "furious",
+      "determined",
+      "own"
+     ]
+    },
+    {
+     "id": "ken",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "determined",
+     "then": [
+      "point",
+      "own"
+     ],
+     "prop": "console:#c9c9d2",
+     "face": -1
+    }
+   ],
+   "say": "Sony's boss was furious. So Sony decided to build its own console. From scratch.",
+   "cams": [
+    [
+     "own",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OUR OWN CONSOLE",
+    "at": "own",
+    "color": "mint"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PHILIPS",
+    "screen": "CD-i"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "philips",
+     "lincoln"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "philips",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shrug",
+     "then": [
+      "facepalm",
+      "never"
+     ]
+    },
+    {
+     "id": "lincoln",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "embarrassed",
+     "face": -1,
+     "prop": "contract"
+    }
+   ],
+   "say": "And the Nintendo CD machine with Philips? It never came out at all.",
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "close",
+      "on": "philips",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEVER RELEASED",
+    "at": "never",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.6,
+       -1.2
+      ],
+      "n": 9,
+      "text": "PLAY"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "gamer"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "PlayStation",
+      "cheer",
+      "hundred"
+     ],
+     "prop": "console:#c9c9d2"
+    },
+    {
+     "id": "gamer",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "hundred"
+     ],
+     "prop": "gamepad",
+     "face": -1
+    }
+   ],
+   "say": "Sony's revenge was called the PlayStation. The first console ever to sell over one hundred million.",
+   "cams": [
+    [
+     "PlayStation",
+     {
+      "shot": "close",
+      "on": "ken",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "hundred",
+     {
+      "shot": "mid",
+      "on": [
+       "ken",
+       "gamer"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "100 MILLION+",
+    "sub": "SONY'S REVENGE",
+    "at": "hundred",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -2.6,
+       -1.2
+      ],
+      "n": 9,
+      "text": "PLAY"
+     },
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ken",
+     "gamer"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "ken",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "console:#c9c9d2"
+    },
+    {
+     "id": "gamer",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "gamepad",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "FULL STORY: LINK BELOW"
+  }
+ ],
+ "highlight": [
+  "dumped",
+  "Nintendo",
+  "Sony",
+  "Philips",
+  "Not",
+  "furious",
+  "never",
+  "PlayStation",
+  "hundred"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "nineteen ninety-four",
+   "1994"
+  ],
+  [
+   "nineteen ninety-five",
+   "1995"
+  ],
+  [
+   "one hundred million",
+   "100 million"
+  ],
+  [
+   "three hundred ninety-nine dollars",
+   "$399"
+  ],
+  [
+   "one hundred dollars",
+   "$100"
+  ],
+  [
+   "seventy-five dollars",
+   "$75"
+  ],
+  [
+   "three hundred sixty thousand dollars",
+   "$360,000"
+  ],
+  [
+   "twenty fifteen",
+   "2015"
+  ],
+  [
+   "twenty twenty",
+   "2020"
+  ],
+  [
+   "Two ninety-nine",
+   "299"
+  ]
+ ]
+}
