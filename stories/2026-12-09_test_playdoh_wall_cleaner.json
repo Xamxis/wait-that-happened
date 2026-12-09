@@ -1,0 +1,811 @@
+{
+ "style": "cine",
+ "slug": "playdoh_wall_cleaner",
+ "length": "medium",
+ "highlight": [
+  "Play-Doh",
+  "walls",
+  "coal",
+  "soot",
+  "putty",
+  "gas",
+  "art",
+  "Rainbow",
+  "TV",
+  "billion",
+  "cleaner"
+ ],
+ "caps": [
+  [
+   "two billion",
+   "2 BILLION"
+  ],
+  [
+   "nineteen thirties",
+   "1930s"
+  ]
+ ],
+ "cast": {
+  "joe": {
+   "preset": "ceo1",
+   "jacket": "#ff8a3d",
+   "tie": "#6b4de6",
+   "shirt": "#fff4e0",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "beard": false,
+   "mustache": true
+  },
+  "noah": {
+   "preset": "inventor1",
+   "hair": "#c8c8c8",
+   "hairStyle": "bald",
+   "glasses": true
+  },
+  "kay": {
+   "preset": "teacher2"
+  },
+  "clerk": {
+   "preset": "clerk1",
+   "shirt": "#2fd6a3",
+   "vest": "#ff4f7b"
+  },
+  "host": {
+   "preset": "host2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "wallshop",
+    "sign": "WALL CLEANER"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "joe"
+    ],
+    "yaw": 25,
+    "move": "in",
+    "focus": "joe",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "clean",
+     {
+      "shot": "wide",
+      "on": [
+       "joe",
+       "wall"
+      ],
+      "yaw": 5,
+      "move": "push"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "joe",
+     "at": [
+      1.0,
+      -3.4
+     ],
+     "pose": "present",
+     "prop": "dough",
+     "then": [
+      "excited",
+      "clean",
+      "point",
+      "walls"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WALL CLEANER?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Play-Doh was invented to clean dirty walls."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "snowvillage",
+    "golden": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "noah"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "noah"
+   },
+   "cams": [
+    [
+     "soot",
+     {
+      "shot": "mid",
+      "on": [
+       "noah"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "noah"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "noah",
+     "at": [
+      0.3,
+      0.8
+     ],
+     "enter": [
+      -6,
+      1.5
+     ],
+     "pose": "run",
+     "then": [
+      "count",
+      "coal",
+      "shock",
+      "black",
+      "disgust",
+      "soot"
+     ],
+     "prop": "paper",
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1930s",
+    "sub": "COAL = BLACK SOOT",
+    "at": "coal",
+    "color": "mint"
+   },
+   "say": "Back in the nineteen thirties, homes burned coal, and coal made walls black with soot."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "KUTOL SOAP CO.",
+    "props": [
+     {
+      "type": "pallet",
+      "at": [
+       4,
+       -6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "noah",
+     "joe"
+    ],
+    "yaw": 10,
+    "move": "orbitR",
+    "focus": "noah"
+   },
+   "cams": [
+    [
+     "wipe",
+     {
+      "shot": "close",
+      "on": [
+       "noah"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "noah"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "noah",
+     "at": [
+      -0.8,
+      -3.0
+     ],
+     "pose": "present",
+     "prop": "putty",
+     "then": [
+      "proud",
+      "wipe"
+     ],
+     "face": 1
+    },
+    {
+     "id": "joe",
+     "at": [
+      1.0,
+      -3.0
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "pose": "talk",
+     "prop": "putty",
+     "then": [
+      "thumbs",
+      "wipe"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WALL PUTTY",
+    "sub": "WIPES OFF SOOT",
+    "at": "squishy",
+    "color": "#ff8a3d"
+   },
+   "say": "So a soap company sold a squishy putty to wipe it off."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "wallshop",
+    "sign": "WALL CLEANER"
+   },
+   "cam": {
+    "shot": "ots",
+    "on": [
+     "clerk",
+     "joe"
+    ],
+    "yaw": -35,
+    "move": "in",
+    "focus": "joe"
+   },
+   "cams": [
+    [
+     "soot",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "clerk"
+     }
+    ],
+    [
+     "Nobody",
+     {
+      "shot": "mid",
+      "on": [
+       "joe",
+       "clerk"
+      ],
+      "yaw": 5,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "joe",
+     "at": [
+      0.2,
+      -3.3
+     ],
+     "pose": "pitch",
+     "prop": "putty",
+     "then": [
+      "nervous",
+      "soot",
+      "cry",
+      "Nobody"
+     ],
+     "face": 1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      2.2,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "shrug",
+     "then": [
+      "laugh",
+      "soot",
+      "point",
+      "Nobody"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO MORE SOOT",
+    "sub": "HOMES SWITCH TO GAS HEAT",
+    "at": "gas",
+    "color": "berry"
+   },
+   "level": 1,
+   "say": "But then homes switched to gas heat. No more soot! Nobody needed the putty anymore."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "school",
+    "board": [
+     "ART WITH",
+     "WALL PUTTY?!"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kay",
+     "board"
+    ],
+    "yaw": 0,
+    "h": 2.7,
+    "move": "push",
+    "focus": "kay",
+    "lookH": 1.2
+   },
+   "cams": [
+    [
+     "read",
+     {
+      "shot": "mid",
+      "on": [
+       "kay"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "kay",
+      "h": 2.7,
+      "lookH": 1.2
+     }
+    ],
+    [
+     "art",
+     {
+      "shot": "mid",
+      "on": [
+       "kay",
+       "joe"
+      ],
+      "yaw": -5,
+      "move": "orbitR",
+      "h": 2.7,
+      "lookH": 1.2
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kay",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "think",
+     "prop": "paper",
+     "then": [
+      "surprised",
+      "read",
+      "point",
+      "art"
+     ],
+     "face": 1
+    },
+    {
+     "id": "joe",
+     "at": [
+      1.9,
+      -4.2
+     ],
+     "enter": [
+      8,
+      -2
+     ],
+     "enterAt": "kids",
+     "pose": "present",
+     "prop": "putty",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ART?!",
+    "sub": "MADE WITH WALL CLEANER",
+    "at": "art",
+    "color": "mint"
+   },
+   "say": "And then it got weird. Kay, a nursery school teacher, read that kids could make art with it."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "school",
+    "board": [
+     "ART WITH",
+     "WALL PUTTY?!"
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "kay",
+     "joe"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "kay",
+    "h": 2.7,
+    "lookH": 1.2
+   },
+   "cams": [
+    [
+     "toy",
+     {
+      "shot": "mid",
+      "on": [
+       "kay"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "kay",
+      "h": 2.7,
+      "lookH": 1.2
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kay",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "present",
+     "prop": "dough:#2fd6a3",
+     "then": [
+      "dance",
+      "squishing",
+      "cheer",
+      "toy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "joe",
+     "at": [
+      1.9,
+      -4.2
+     ],
+     "pose": "surprised",
+     "prop": "putty",
+     "then": [
+      "excited",
+      "toy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "KIDS LOVED IT",
+    "sub": "",
+    "at": "loved",
+    "color": "lemon"
+   },
+   "say": "Her class loved squishing it! Now it just needed a toy name."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "factory",
+    "text": "KUTOL SOAP CO.",
+    "props": [
+     {
+      "type": "pallet",
+      "at": [
+       4,
+       -6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "noah",
+     "joe"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "noah"
+   },
+   "cams": [
+    [
+     "Kay",
+     {
+      "shot": "mid",
+      "on": [
+       "noah",
+       "kay"
+      ],
+      "yaw": -10,
+      "move": "orbitL",
+      "focus": "kay"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "noah",
+     "at": [
+      -1.2,
+      -3.0
+     ],
+     "pose": "pitch",
+     "prop": "sign:RAINBOW?",
+     "then": [
+      "proud",
+      "Compound",
+      "confused",
+      "Kay"
+     ],
+     "face": 1
+    },
+    {
+     "id": "joe",
+     "at": [
+      0.2,
+      -3.2
+     ],
+     "pose": "thumbs",
+     "then": [
+      "shrug",
+      "Kay"
+     ],
+     "face": -1
+    },
+    {
+     "id": "kay",
+     "at": [
+      1.6,
+      -2.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "Kay",
+     "run": true,
+     "pose": "point",
+     "prop": "sign:PLAY-DOH",
+     "then": [
+      "proud",
+      "Play-Doh"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "RAINBOW?!",
+    "sub": "MODELING COMPOUND",
+    "at": "Rainbow",
+    "until": "Kay",
+    "color": "#ff8a3d"
+   },
+   "say": "The owners wanted to call it Rainbow Modeling Compound. Kay said: call it Play-Doh!"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "newsroom",
+    "screen": "KIDS TV",
+    "screenBg": "#6b4de6"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "host"
+    ],
+    "yaw": -20,
+    "move": "push",
+    "focus": "host"
+   },
+   "cams": [
+    [
+     "show",
+     {
+      "shot": "mid",
+      "on": [
+       "host"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "host"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      0.3,
+      -2.5
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "wave",
+     "prop": "dough:#ffd23f",
+     "then": [
+      "present",
+      "star",
+      "laugh",
+      "week"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ON TV!",
+    "sub": "EVERY WEEK",
+    "at": "week",
+    "color": "mint"
+   },
+   "say": "You see, a famous kids' TV star showed it on his show every week."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "joe",
+     "kay"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "joe"
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "wide",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "joe",
+     "at": [
+      -0.8,
+      -3.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "smug",
+      "Not"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kay",
+     "at": [
+      0.6,
+      -3.2
+     ],
+     "pose": "cheer",
+     "prop": "dough",
+     "face": -1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      2.4,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "shock",
+     "prop": "putty",
+     "then": [
+      "fall",
+      "cleaner"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 BILLION+",
+    "sub": "CANS SOLD",
+    "at": "two",
+    "until": "Not",
+    "color": "lemon"
+   },
+   "say": "Today, more than two billion cans have been sold. Not bad for wall cleaner."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "joe",
+     "kay",
+     "clerk"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "joe",
+     "at": [
+      -0.8,
+      -3.0
+     ],
+     "pose": "wave",
+     "prop": "dough",
+     "face": 1
+    },
+    {
+     "id": "kay",
+     "at": [
+      0.6,
+      -3.2
+     ],
+     "pose": "wave",
+     "prop": "dough:#2fd6a3",
+     "face": -1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      2.4,
+      -2.0
+     ],
+     "pose": "facepalm",
+     "prop": "putty",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
