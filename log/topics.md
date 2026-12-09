@@ -29,3 +29,13 @@
 - 2026-12-13: (long, RESERVED Vorrat Lang-A) Enzo Ferrari told tractor maker Ferruccio Lamborghini he could drive a tractor but never handle a Ferrari -> Lamborghini cars (1963), Miura, Countach poster car
 - 2026-12-16: (long, RESERVED Vorrat Lang-A) Adidas vs Puma: Dassler brothers' shoe company split (1948), town Herzogenaurach divided by the river ("town of bent necks"), rival shoes at World Cups, peace soccer match 2009
 - 2026-12-20: (long, RESERVED Vorrat Lang-A) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
+- RESERVIERT 2026-12-11 (Vorrat Shorts-1): Play-Doh was invented as wall cleaner (approved test story 09.12.)
+- RESERVIERT 2026-12-12 (Vorrat Shorts-1): Velcro inspired by burrs on a dog after a hike (George de Mestral)
+- RESERVIERT 2026-12-14 (Vorrat Shorts-1): Microwave oven invented after a candy bar melted in Percy Spencer's pocket
+- RESERVIERT 2026-12-15 (Vorrat Shorts-1): Rubik's Cube inventor needed about a month to solve his own cube
+- RESERVIERT 2026-12-17 (Vorrat Shorts-1): Toy Story almost cancelled by Disney ("Black Friday" 1993)
+- RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
+- RESERVIERT 2026-12-19 (Vorrat Shorts-1): Elvis told to go back to driving a truck (Grand Ole Opry 1954)
+- RESERVIERT 2026-12-21 (Vorrat Shorts-1): Chocolate chip cookie recipe traded for free chocolate (Ruth Wakefield / Nestle)
+- RESERVIERT 2026-12-22 (Vorrat Shorts-1): Angry Birds was Rovio's 52nd game after 51 flops
+- RESERVIERT 2026-12-24 (Vorrat Shorts-1): New Coke 1985 – Coca-Cola changed its recipe, fans revolted, back after 79 days
