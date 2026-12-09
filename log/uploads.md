@@ -18,3 +18,4 @@
 - 2026-12-08 [1]: Super Mario Is Named After an ANGRY Landlord?! #shorts → https://www.youtube.com/watch?v=lneWqhsiKeY
 - 2026-12-08 [2]: NASA Scientist Invented the Super Soaker by Accident #shorts → https://www.youtube.com/watch?v=YSC-07BBdt4
 - 2026-12-06 [t1]: Monopoly Was Rejected for 52 "Mistakes"?! #shorts → https://www.youtube.com/watch?v=U2cdVudh7Hc (nachgeholt 09.12.)
+- 2026-12-09 [1]: (long) Nintendo Dumped Sony on Stage, So Sony Made the PlayStation → https://www.youtube.com/watch?v=WeGyPkble00
