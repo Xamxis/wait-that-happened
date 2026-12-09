@@ -1,8 +1,8 @@
 > Read together with `RUNBOOK_core.md` (hard rules, story format, acting, setup). Index of all sections: `RUNBOOK.md`.
 
-## P. Production run (daily, slot 1 ~12:25, slot 2 ~16:25)
-**Wednesday and Sunday (Europe/Vienna): slot 1 is a ~10-minute LONG video (section L) made by its own early run.** A slot-1 Short production run on Wed/Sun does nothing and stops silently. Slot 2 stays a normal Short every day.
-The scheduled task tells you your slot (1 or 2). Job dir `/home/claude/jobs/<DATE>-<slot>/`. **Slot 2:** `git pull` first and read today's line in `log/topics.md`: pick a clearly different story (different company/person/field) than slot 1.
+## P. Production run (Mon, Tue, Thu, Fri, Sat ~12:25 → online 14:00; one Short per day since 2026-12-10)
+**Wednesday and Sunday (Europe/Vienna): slot 1 is a ~10-minute LONG video (section L) made by its own early run.** A Short production run on Wed/Sun does nothing and stops silently. There is no slot 2 any more (Timon 2026-12-09).
+Slot is always 1. Job dir `/home/claude/jobs/<DATE>-1/`, hand-off `<DATE>_1_<slug>.*`. Length: **medium** 35–50 s (see core). Effort and motion: follow the **"More effort, more motion"** minimums in the Acting section of `RUNBOOK_core.md`.
 1. **Pick a story** (5–10 searches): a true, funny story that fits the arc above and the hard rules. Good sources of ideas: famous rejections, failed predictions, business blunders, record mishaps, sports/tech/science oddities, history surprises. Prefer stories people know the outcome of but not the backstory. Check `log/topics.md` for repeats.
 2. **Verify** every fact with 2 sources (read the pages, not only snippets). Note the outlet names for the description.
 3. **Write** `/home/claude/jobs/<DATE>/story.json` with `"style": "cine"`, modeled on `stories/2026-12-03_blockbuster_cine_test.json` and `pipeline/cine/README.md` (beats use `loc`, `cam`, `cams`, `cast[].at`, `vehicles`). The old 2D fields in the next line are only for reference:

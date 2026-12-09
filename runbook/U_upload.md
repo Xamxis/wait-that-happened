@@ -1,8 +1,8 @@
 > Read together with `RUNBOOK_core.md` (hard rules, story format, acting, setup). Index of all sections: `RUNBOOK.md`.
 
-**Done by the Claude scheduled tasks "Upload 14 Uhr" (13:57) and "Upload Short 2" (17:57)** (Timon 2026-12-09: back to Claude; the GitHub Action `.github/workflows/upload.yml` exists but its schedule is switched off because GitHub started the runs late or not at all).
+**Done by the Claude scheduled task "Upload 14 Uhr" (13:57); since 2026-12-10 there is only this one upload slot per day (the 18:00 upload "Upload Short 2" is switched off)** (Timon 2026-12-09: back to Claude; the GitHub Action `.github/workflows/upload.yml` exists but its schedule is switched off because GitHub started the runs late or not at all).
 
-## U. Upload run (daily, slot 1 ~13:57 → online 14:00, slot 2 ~17:57 → online 18:00)
+## U. Upload run (daily ~13:57 → online 14:00; one slot per day since 2026-12-10)
 **3 teasers per long video (Timon 2026-12-03):** if your scheduled task's prompt mentions only one teaser (`<DATE>_t_*`), it is outdated: the slot-1 run uploads `<DATE>_t1_*` + `<DATE>_t2_*` on Wed/Sun and `<DATE>_t3_*` on Thu/Mon (see step 1). An old-style `<DATE>_t_*` file is still uploaded like t1.
 0. If `log/uploads.md` already has an entry for today's slot (`<DATE> [<slot>]`), stop silently.
 1. `git pull`. Upload today's pending file(s) of **your slot** (slot 1 on Wed/Sun: the long video `<DATE>_1_*` first, then teasers `<DATE>_t1_*` and `<DATE>_t2_*`; slot 1 on Thu/Mon: the normal `<DATE>_1_*` Short first, then teaser `<DATE>_t3_*`) (`<DATE>_<slot>_*`; the slot-2 run also uploads a leftover slot-1 file of today if one is still pending) that are not yet in `log/uploads.md`. If none: the production may still be working – `git pull` every 5 minutes for up to 45 minutes; if still nothing, report in one short German sentence that this slot's Short is missing, then stop.
