@@ -285,6 +285,38 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
   else if (name === 'notes') { x.rotate(-.1); const c = arg || PAL.lemon; for (let i = 3; i >= 0; i--) { x.fillStyle = i ? shade2(c, -.12 * i) : c; rr(x, -62 + i * 3, -120 + i * 5, 124, 120, 4); x.fill(); x.stroke(); } x.fillStyle = 'rgba(0,0,0,.12)'; x.fillRect(-60, -118, 120, 22); x.strokeStyle = '#8a7a2a'; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-42, -80 + i * 22); x.lineTo(40 - i * 18, -80 + i * 22); x.stroke(); } const fl = Math.sin(t * 3) * .12; x.save(); x.translate(62, -120); x.rotate(.35 + fl); x.fillStyle = c; x.beginPath(); x.moveTo(0, 0); x.lineTo(-38, 0); x.lineTo(0, 38); x.closePath(); x.fill(); x.stroke(); x.restore(); }
   else if (name === 'hymnal') { x.rotate(-.12); x.fillStyle = PAL.lemon; rr(x, -20, -128, 36, 60, 3); x.fill(); x.stroke(); x.fillStyle = arg || '#7a1f2a'; rr(x, -62, -90, 124, 160, 8); x.fill(); x.stroke(); x.strokeStyle = '#e8c870'; x.lineWidth = 6; rr(x, -50, -78, 100, 136, 6); x.stroke(); x.fillStyle = '#e8c870'; x.fillRect(-4, -55, 8, 50); x.fillRect(-18, -42, 36, 8); x.fillStyle = '#fff'; x.fillRect(-56, 62, 112, 8); }
   else if (name === 'greeneggs') { x.rotate(-.06); x.fillStyle = '#f4f4f8'; ellipse(x, 0, -40, 105, 40); x.fill(); x.stroke(); x.fillStyle = '#dcdce6'; ellipse(x, 0, -42, 78, 28); x.fill(); x.fillStyle = '#e88a8a'; x.save(); x.translate(38, -48); x.rotate(.2); ellipse(x, 0, 0, 36, 20); x.fill(); x.stroke(); x.strokeStyle = '#f6c6c6'; x.lineWidth = 5; ellipse(x, 0, 0, 22, 11); x.stroke(); x.fillStyle = '#f6f0e0'; ellipse(x, 0, 0, 6, 4); x.fill(); x.restore(); x.lineWidth = 7; x.strokeStyle = INK; for (const [ex, ey] of [[-42, -50], [-8, -34]]) { x.fillStyle = '#7ad66a'; x.beginPath(); x.ellipse(ex, ey, 30, 16, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#2f9a3a'; ellipse(x, ex + 2, ey - 3, 11, 9); x.fill(); x.stroke(); } if (Math.sin(t * 2) > 0) { x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-30 + i * 20, -78); x.quadraticCurveTo(-40 + i * 20, -98, -30 + i * 20, -118); x.stroke(); } } }
+  else if (name === 'furby') {   // 2026-12-10: fluffy owl-like talking toy: big blinking eyes, beak that talks, tall ears, fur tufts
+    const c = arg || '#7a5cc8', bob = Math.sin(t * 6) * 3; x.rotate(-.05); x.translate(0, bob);
+    x.fillStyle = c; x.beginPath(); x.ellipse(0, -70, 62, 72, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { x.save(); x.translate(s * 34, -132); x.rotate(s * (.35 + Math.sin(t * 3 + s) * .12)); x.fillStyle = c; x.beginPath(); x.ellipse(0, -30, 14, 38, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#ffb6d0'; x.beginPath(); x.ellipse(0, -28, 6, 24, 0, 0, Math.PI * 2); x.fill(); x.restore(); }
+    x.strokeStyle = shade2(c, -.3); x.lineWidth = 4; for (let i = 0; i < 9; i++) { const a = -2.6 + i * .3; x.beginPath(); x.moveTo(Math.cos(a) * 55, -70 + Math.sin(a) * 66); x.lineTo(Math.cos(a) * 68, -70 + Math.sin(a) * 78); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 6;
+    x.fillStyle = '#f6e6c8'; x.beginPath(); x.ellipse(0, -40, 40, 36, 0, 0, Math.PI * 2); x.fill();
+    const blink = (t % 3) < .15 ? .15 : 1;
+    for (const s of [-1, 1]) { x.fillStyle = '#fff'; x.beginPath(); x.ellipse(s * 24, -86, 22, 25 * blink, 0, 0, Math.PI * 2); x.fill(); x.stroke(); if (blink > .5) { x.fillStyle = '#2a7ad8'; ellipse(x, s * 24 + 3, -84, 12, 13); x.fill(); x.fillStyle = INK; ellipse(x, s * 24 + 3, -84, 6, 7); x.fill(); x.fillStyle = '#fff'; ellipse(x, s * 24 - 1, -89, 3, 3); x.fill(); } }
+    const m = Math.abs(Math.sin(t * 9)) * 8; x.fillStyle = PAL.tang; x.beginPath(); x.moveTo(-12, -60); x.lineTo(12, -60); x.lineTo(0, -48); x.closePath(); x.fill(); x.stroke(); x.beginPath(); x.moveTo(-9, -46 + m * .2); x.lineTo(9, -46 + m * .2); x.lineTo(0, -40 + m); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = PAL.tang; for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * 22, 0, 18, 9, 0, 0, Math.PI * 2); x.fill(); x.stroke(); }
+  }
+  else if (name === 'comic') {   // 2026-12-10: 1960s comic book, title band, spider web + cartoon spider on the cover (spider legs wiggle)
+    x.rotate(-.12); const c = arg || '#ffd23f'; x.fillStyle = c; rr(x, -72, -190, 144, 200, 6); x.fill(); x.stroke();
+    x.fillStyle = '#e03a3a'; rr(x, -72, -190, 144, 44, 6); x.fill(); x.stroke();
+    x.strokeStyle = 'rgba(30,30,40,.7)'; x.lineWidth = 3; const cx = 0, cy = -90;
+    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.cos(a) * 70, cy + Math.sin(a) * 52); x.stroke(); }
+    for (const r of [18, 34, 50]) { x.beginPath(); for (let i = 0; i <= 8; i++) { const a = i * Math.PI / 4; const px = cx + Math.cos(a) * r * 1.35, py = cy + Math.sin(a) * r; i ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 5; const wg = Math.sin(t * 8) * .25;
+    for (const s of [-1, 1]) for (let k = 0; k < 4; k++) { const a = (-.7 + k * .45) + (k % 2 ? wg : -wg); x.beginPath(); x.moveTo(cx, cy); x.quadraticCurveTo(cx + s * 26, cy - 18 + k * 12, cx + s * (40 + Math.cos(a) * 6), cy + Math.sin(a) * 34); x.stroke(); }
+    x.fillStyle = INK; ellipse(x, cx, cy, 16, 14); x.fill(); x.fillStyle = '#fff'; for (const s of [-1, 1]) { ellipse(x, cx + s * 6, cy - 3, 4, 5); x.fill(); }
+    x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = '#fff'; x.font = '26px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('AMAZING', 0, -167);
+  }
+  else if (name === 'rudolph') {   // 2026-12-10: Christmas storybook, reindeer face on the cover, glowing red nose (pulses)
+    x.rotate(-.1); x.fillStyle = arg || '#2a7a4a'; rr(x, -78, -175, 156, 190, 10); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.fillRect(-72, 6, 148, 8);
+    x.strokeStyle = '#7a4a2a'; x.lineWidth = 9; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 22, -128); x.lineTo(s * 40, -160); x.lineTo(s * 58, -158); x.moveTo(s * 38, -150); x.lineTo(s * 30, -170); x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 6; x.fillStyle = '#a8703f'; x.beginPath(); x.ellipse(0, -95, 40, 46, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { x.fillStyle = '#a8703f'; x.beginPath(); x.ellipse(s * 46, -118, 16, 8, s * .5, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#fff'; ellipse(x, s * 15, -108, 10, 11); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, s * 15 + 2, -106, 5, 5); x.fill(); }
+    x.fillStyle = '#d9b08a'; ellipse(x, 0, -72, 24, 18); x.fill(); x.stroke();
+    const g = .6 + .4 * Math.abs(Math.sin(t * 3)); x.fillStyle = `rgba(255,60,60,${.35 * g})`; ellipse(x, 0, -80, 30 * g + 10, 30 * g + 10); x.fill();
+    x.fillStyle = '#ff2a2a'; ellipse(x, 0, -80, 15, 13); x.fill(); x.stroke(); x.fillStyle = '#fff'; ellipse(x, -5, -85, 4, 3); x.fill();
+    x.fillStyle = PAL.lemon; x.font = '24px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('RUDOLPH', 0, -20);
+  }
   else if (name === 'bubblewrap') {   // 2026-12-09: sheet of bubble wrap held up, bubbles pop one by one (little star)
     x.rotate(-.08 + Math.sin(t * 2) * .04); const c = arg || '#cfe9ff';
     x.fillStyle = c; x.globalAlpha = .8; rr(x, -95, -175, 190, 165, 14); x.fill(); x.globalAlpha = 1; x.stroke();

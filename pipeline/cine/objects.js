@@ -111,6 +111,20 @@ export const OBJ = {
   robot(p, x, z, o = {}) { const g = G(), c = M(o.col || '#c9ccd2', { metal: .8, rough: .3 }); box(g, .5, .6, .35, c, 0, .5, 0, { r: .06 }); box(g, .36, .3, .3, c, 0, 1.15, 0, { r: .06 }); for (const s of [-1, 1]) { sph(g, .05, glow('#3cdcff', 3), s * .08, 1.32, .15); box(g, .1, .5, .1, c, s * .32, .5, 0, { r: .04 }); box(g, .12, .5, .12, c, s * .13, 0, 0, { r: .04 }); }
     cyl(g, .01, .15, c, 0, 1.45, 0); sph(g, .03, glow('#ff4f7b', 3), 0, 1.62, 0); return put(p, g, x, z, o); },
   satelliteDish(p, x, z, o = {}) { const g = G(); cyl(g, .06, 1.2, M('#d0d0d0', { metal: .5 }), 0, 0, 0); const d = mesh(g, new THREE.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, .9), M('#f2f2f2', { rough: .4, side: THREE.DoubleSide }), 0, 1.5, 0); d.scale.set(1, .45, 1); d.rotation.x = -1.0; return put(p, g, x, z, o); },
+  // 2026-12-10 (Eiffel story): iron lattice tower; o.h = height in m (default 30), o.done 0..1 = built so far (construction), o.col
+  eiffel(p, x, z, o = {}) { const g = G(), H = o.h || 30, done = o.done ?? 1, c = M(o.col || '#7a5a44', { metal: .55, rough: .45 }), B = H * .21;
+    const w = y => B * Math.pow(1 - y / H, 2.4) + H * .012;
+    const beam = (a, b, t) => { const d = new THREE.Vector3().subVectors(b, a), L = d.length(), m = mesh(g, new THREE.BoxGeometry(t, L, t), c, (a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); };
+    const N = 22, top = H * done;
+    for (let i = 0; i < N; i++) { const y0 = H * i / N, y1 = H * (i + 1) / N; if (y0 >= top) break;
+      const wa = w(y0), wb = w(y1), t = H * .012 * (1.4 - i / N);
+      for (const [sx, sz] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) beam(new THREE.Vector3(sx * wa, y0, sz * wa), new THREE.Vector3(sx * wb, y1, sz * wb), t * 1.6);
+      for (const [ax, az, bx, bz] of [[1, 1, -1, 1], [1, -1, -1, -1], [1, 1, 1, -1], [-1, 1, -1, -1]]) { beam(new THREE.Vector3(ax * wb, y1, az * wb), new THREE.Vector3(bx * wb, y1, bz * wb), t * .7);
+        if (i > 3) beam(new THREE.Vector3(ax * wa, y0, az * wa), new THREE.Vector3(bx * wb, y1, bz * wb), t * .5); } }
+    for (const f of [.19, .38]) if (top > H * f) { const y = H * f, ww = w(y) * 1.25; box(g, ww * 2, H * .025, ww * 2, c, 0, y, 0); }
+    if (top > H * .05) for (const r of [0, Math.PI / 2, Math.PI, Math.PI * 1.5]) { const a = mesh(g, new THREE.TorusGeometry(B * .55, H * .01, 6, 20, Math.PI), c, Math.sin(r) * B * .72, H * .02, Math.cos(r) * B * .72); a.rotation.y = r + Math.PI / 2; }
+    if (done >= 1) { cyl(g, H * .012, H * .08, c, 0, H, 0); sph(g, H * .006, glow('#ffd23f', 3), 0, H * 1.08, 0); }
+    return put(p, g, x, z, o); },
   radioTower(p, x, z, o = {}) { const g = G(), c = M('#d8302a', { metal: .4 }), w = M('#f2f2f2', { metal: .4 }); for (let i = 0; i < 10; i++) { const s = 1 - i * .08; for (const a of [0, 2.1, 4.2]) box(g, .06, 2, .06, i % 2 ? w : c, Math.cos(a) * s * .6, i * 2, Math.sin(a) * s * .6); }
     sph(g, .15, glow('#ff3030', 4), 0, 20.2, 0); return put(p, g, x, z, o); },
   laptop3d(p, x, z, o = {}) { const g = G(); box(g, .36, .02, .25, metal('#c9ccd2'), 0, 0, 0); box(g, .36, .24, .015, metal('#c9ccd2'), 0, .01, -.12, { rx: -.25 }); plane(g, .32, .2, glow('#9fd4ff', .7), 0, .14, -.1, { rx: -.25 }); return put(p, g, x, z, o); },
