@@ -3,7 +3,7 @@
 // Needs <job>/story.json + <job>/timing.json (pipeline/tts.py). Writes <job>/video.mp4 (silent) or preview PNGs.
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const { chromium } = require('playwright');
-const WORK = process.env.WORK || process.cwd(), FPS = 30;
+const WORK = process.env.WORK || process.cwd(), FPS = +(process.env.FPS || 30);
 const STORY = JSON.parse(fs.readFileSync(path.join(WORK, 'story.json')));
 // style "cine" = cinematic 3D renderer (pipeline/cine), otherwise the classic one (pipeline/scene)
 const SCENE = path.join(__dirname, STORY.style === 'cine' ? 'cine' : 'scene');
@@ -40,7 +40,7 @@ const srv = http.createServer((q, r) => {
     const N = Math.ceil(dur * FPS), per = Math.ceil(N / pn); let f0 = pi_ * per, n = Math.min(N, f0 + per);
     // --frames a-b: re-render only frames [a, b) into video_frames.mp4 (to patch one scene without a full render)
     const fa = process.argv.indexOf('--frames'); if (fa > 0) { [f0, n] = process.argv[fa + 1].split('-').map(Number); n = Math.min(N, n); }
-    const outf = path.join(WORK, process.argv.includes('--frames') ? 'video_frames.mp4' : pn > 1 ? `video_part${pi_}.mp4` : 'video.mp4');
+    const outf = path.join(WORK, process.argv.includes('--frames') ? (process.env.OUT || 'video_frames.mp4') : pn > 1 ? `video_part${pi_}.mp4` : 'video.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(FPS), outf], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
