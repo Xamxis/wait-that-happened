@@ -31,7 +31,7 @@
 - 2026-12-20: (long, RESERVED Vorrat Lang-A) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
 - 2026-12-11: (Vorrat) Play-Doh was invented as wall cleaner (1930s coal soot, Kutol, gas heat killed sales, teacher Kay Zufall: kids art + name Play-Doh instead of Rainbow Modeling Compound, kids TV every week, 2 billion+ cans)
 - RESERVIERT 2026-12-12 (Vorrat Shorts-1): Velcro inspired by burrs on a dog after a hike (George de Mestral)
-- RESERVIERT 2026-12-14 (Vorrat Shorts-1): Microwave oven invented after a candy bar melted in Percy Spencer's pocket
+- 2026-12-14: (Vorrat) Microwave invented after a candy bar melted in Percy Spencer's pocket (story as told; 1940s radar, popcorn, Radarange ~6 ft, 750 lb, $5,000; 1967 countertop; 9 of 10 US homes; $2 patent bonus)
 - RESERVIERT 2026-12-15 (Vorrat Shorts-1): Slinky – a spring fell off a shelf (Richard James 1943), 400 sold in 90 minutes at Gimbels 1945
 - RESERVIERT 2026-12-17 (Vorrat Shorts-1): Toy Story almost cancelled by Disney ("Black Friday" 1993)
 - RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
