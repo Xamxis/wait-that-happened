@@ -1,6 +1,6 @@
 > Read together with `RUNBOOK_core.md` (hard rules, story format, acting, setup). Index of all sections: `RUNBOOK.md`.
 
-**Done automatically by the GitHub Action `.github/workflows/upload.yml` (`tools/upload.py`, Zapier MCP server "GitHub WTH") – no Claude run needed.** It starts at 13:57 and 17:57 Vienna time, checks that the YouTube connection is channel UCCK1aprn_EqnQ6tDG8QdjNA, waits up to 45 minutes (check every 10 minutes) and never uploads twice. This section describes what it does. **If you are a scheduled Claude upload run (fallback):** do step 0 first (stop silently if `log/uploads.md` already has today's entry for your slot), otherwise follow the steps below exactly as before, with the connection_ids below.
+**Done by the Claude scheduled tasks "Upload 14 Uhr" (13:57) and "Upload Short 2" (17:57)** (Timon 2026-12-09: back to Claude; the GitHub Action `.github/workflows/upload.yml` exists but its schedule is switched off because GitHub started the runs late or not at all).
 
 ## U. Upload run (daily, slot 1 ~13:57 → online 14:00, slot 2 ~17:57 → online 18:00)
 **3 teasers per long video (Timon 2026-12-03):** if your scheduled task's prompt mentions only one teaser (`<DATE>_t_*`), it is outdated: the slot-1 run uploads `<DATE>_t1_*` + `<DATE>_t2_*` on Wed/Sun and `<DATE>_t3_*` on Thu/Mon (see step 1). An old-style `<DATE>_t_*` file is still uploaded like t1.

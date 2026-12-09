@@ -5,7 +5,7 @@ All times are Europe/Vienna. Every run is a fresh session: follow this file step
 **Two Shorts per day** (decision Timon 2026-12-01): slot 1 goes online at **14:00**, slot 2 at **18:00**.
 Each slot has its own **P. Production run** (slot 1 ~12:25, slot 2 ~16:25: story → video → hand-off) and its own **U. Upload run** (slot 1 ~13:57, slot 2 ~17:57: YouTube + Drive archive). **S. Statistics run** updates the Drive sheet at 14:20 and 18:20.
 
-The task steps are in one file per section under `runbook/` (index: `RUNBOOK.md`). Uploads (section U) and the statistics sheet (section S) are done by GitHub Actions now, without Claude.
+The task steps are in one file per section under `runbook/` (index: `RUNBOOK.md`). Uploads (section U) and the statistics sheet (section S) are done by Claude scheduled tasks (GitHub Actions exist but are switched off).
 
 ## Hard rules (never break)
 1. **True stories only.** Every number, date, name and quote must be confirmed by **at least two independent, reputable sources** (WebSearch/WebFetch, read the pages). If sources disagree, say "about"/"~" or drop the detail. If a key part of the story is disputed (e.g. someone denies a quote), say whose account it is ("according to …").
