@@ -357,4 +357,17 @@ function bathroom(o) {
 }
 function mesh0(g, geo, mat, x, y, z) { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.receiveShadow = true; g.add(m); return m; }
 
-export const LOCS2 = { lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom, bathroom };
+
+// ---------------------------------------------------------------- wallpaper store (2026-12-09, Bubble Wrap story): back wall with sample panels, center one = bubble wallpaper
+function wallshop(o) {
+  const g = new THREE.Group(), light = INDOOR({ sky: '#fff6ea', ground: '#9a8a7a' });
+  room(g, { w: 16, back: 5, h: 4, floor: ['wood', '#b08050', 21, 6], wall: ['plaster', '#f4ece0'], lampI: 11 });
+  const pats = [['#ffd6e0', '#ff4f7b'], ['#d8f4e8', '#2fd6a3'], null, ['#fff2c0', '#ff8a3d'], ['#e4dcff', '#6b4de6']];
+  pats.forEach((pc, i) => { const px = (i - 2) * 3; if (!pc) { OBJ.bubbleWall(g, px, -4.8, { w: 2.6, h: 3.0, text: o.sign || 'NEW!', frameCol: '#ffd23f' }); return; }
+    box(g, 2.4, 3.0, .04, M(pc[0], { rough: .8 }), px, 0, -4.82, { cast: false }); for (let k = 0; k < 6; k++) box(g, .14, 3.0, .01, M(pc[1], { rough: .8 }), px - 1.0 + k * .4, 0, -4.79, { cast: false }); });
+  for (let i = 0; i < 6; i++) OBJ.wallRoll(g, -6.8 + (i % 3) * .26, -3.6 + Math.floor(i / 3) * .3, { col: ['#ff4f7b', '#2fd6a3', '#ff8a3d', '#6b4de6', '#ffd23f', '#3b6fd8'][i] });
+  K.counter(g, 5.6, -1.6, { w: 2.4, col: '#6b4de6', register: true });
+  if (o.roll !== false) OBJ.bubbleRoll(g, -2.2, -2.6, { r: .3, len: 1.0, sheet: 1.0 });
+  return { group: g, light, sky: { ...SKY_DAY, clouds: 0 }, grade: { ...GRADE_IN }, marks: { wall: [0, -4.6], counter: [5.6, -1], roll: [-2.2, -2] }, center: [0, -1.5] };
+}
+export const LOCS2 = { lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom, bathroom, wallshop };

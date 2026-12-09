@@ -14,6 +14,19 @@ const plastic = (c) => M(c, { rough: .45 });
 const wood = (c = '#a8743f', seed = 7) => M('#fff', { tex: ['wood', c, seed, 4] });
 const glow = (c, ei = 2) => M(c, { emissive: c, ei });
 
+
+// bubble wrap (2026-12-09, Bubble Wrap story): shared canvas texture of shiny air bubbles
+const _btex = new Map();
+export function bubbleTex(col = '#cfe9ff', rep = [1, 1]) {
+  const key = col + rep.join(); if (_btex.has(key)) return _btex.get(key);
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  x.fillStyle = col; x.fillRect(0, 0, 256, 256);
+  for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { const cx = i * 32 + (j % 2) * 16 + 16, cy = j * 32 + 16;
+    const gr = x.createRadialGradient(cx - 4, cy - 5, 1, cx, cy, 13); gr.addColorStop(0, 'rgba(255,255,255,.98)'); gr.addColorStop(.35, 'rgba(235,248,255,.75)'); gr.addColorStop(1, 'rgba(70,130,190,.75)');
+    x.fillStyle = gr; x.beginPath(); x.arc(cx, cy, 12.5, 0, Math.PI * 2); x.fill(); x.strokeStyle = 'rgba(30,70,120,.85)'; x.lineWidth = 2.2; x.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace; _btex.set(key, t); return t;
+}
+const bubbleMat = (col, rep, o = {}) => new THREE.MeshStandardMaterial({ map: bubbleTex(col, rep), roughness: .15, metalness: .05, transparent: true, opacity: o.opacity ?? .92, emissive: '#ffffff', emissiveMap: bubbleTex(col, rep), emissiveIntensity: o.glow ?? .06, side: THREE.DoubleSide });
 export const OBJ = {
   // ---------------------------------------------------------------- food
   pizza(p, x, z, o = {}) { const g = G(); cyl(g, .32, .03, M('#e8b060', { rough: .8 }), 0, 0, 0, { seg: 28 }); cyl(g, .29, .012, M('#d8452f', { rough: .6 }), 0, .03, 0, { seg: 28 });
@@ -257,5 +270,39 @@ export const OBJ = {
   rubberDuck(p, x, z, o = {}) { const g = G(), y = M(o.col || '#ffd23f', { rough: .35 }); const b = sph(g, .12, y, 0, .1, 0); b.scale.set(1.3, .9, 1); sph(g, .08, y, .08, .24, 0); cone(g, .03, .06, M('#ff8a3d'), .17, .22, 0).rotation.z = -Math.PI / 2; for (const s of [-1, 1]) sph(g, .012, M('#1d1433'), .13, .27, s * .04, { cast: false }); return put(p, g, x, z, o); },
   teddyBear(p, x, z, o = {}) { const g = G(), f = M(o.col || '#b07a48', { rough: .9 }); sph(g, .18, f, 0, .2, 0); sph(g, .13, f, 0, .45, 0); for (const s of [-1, 1]) { sph(g, .05, f, s * .1, .56, 0); sph(g, .07, f, s * .17, .26, .05); sph(g, .07, f, s * .1, .06, .1); } sph(g, .05, M('#e8c8a0', { rough: .9 }), 0, .43, .11); sph(g, .015, M('#1d1433'), 0, .45, .16, { cast: false }); for (const s of [-1, 1]) sph(g, .015, M('#1d1433'), s * .05, .5, .11, { cast: false }); return put(p, g, x, z, o); },
   kite(p, x, z, o = {}) { const g = G(); const k = new THREE.Group(); k.position.y = o.h || 6; g.add(k); const sh = new THREE.Shape([new THREE.Vector2(0, .6), new THREE.Vector2(.4, 0), new THREE.Vector2(0, -.8), new THREE.Vector2(-.4, 0)]); mesh(k, new THREE.ShapeGeometry(sh), M(o.col || '#ff4f7b', { side: THREE.DoubleSide, rough: .6 }), 0, 0, 0); for (let i = 0; i < 5; i++) box(k, .12, .06, .02, M(['#ffd23f', '#2fd6a3', '#3b6fd8'][i % 3]), Math.sin(i) * .1, -.95 - i * .25, 0, { rz: .5 }); const pts = [new THREE.Vector3(0, -.8 + (o.h || 6), 0), new THREE.Vector3(.8, (o.h || 6) * .5, .3), new THREE.Vector3(1.4, .9, .5)]; g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(new THREE.CatmullRomCurve3(pts).getPoints(20)), new THREE.LineBasicMaterial({ color: '#f4f0e6' }))); return put(p, g, x, z, o); },
+
+  // ---------------------------------------------------------------- bubble wrap story (2026-12-09)
+  // bubbleWall: a wall panel covered in bubble wrap (o.w, o.h, o.col, o.frame); stands on the floor, faces +z
+  bubbleWall(p, x, z, o = {}) { const g = G(), w = o.w || 3, h = o.h || 2.6; mesh(g, new THREE.PlaneGeometry(w, h), bubbleMat(o.col || '#8fc8f0', [w * 2.2, h * 2.2]), 0, h / 2 + (o.lift || 0), .03, { cast: false });
+    box(g, w, h, .04, M(o.back || '#e8f0f6', { rough: .6 }), 0, o.lift || 0, -.01, { cast: false });
+    if (o.frame !== false) { const f = M(o.frameCol || '#ffffff', { rough: .4 }); box(g, w + .1, .08, .08, f, 0, (o.lift || 0) - .04, 0); box(g, w + .1, .08, .08, f, 0, (o.lift || 0) + h, 0); for (const s of [-1, 1]) box(g, .08, h + .1, .08, f, s * (w / 2 + .01), (o.lift || 0) - .04, 0); }
+    if (o.text) label(g, o.text, Math.min(w * .9, 2.6), .5, 0, (o.lift || 0) + h + .4, .05, { bg: o.textBg || '#ff4f7b', color: '#ffffff', font: 'Lucky', lit: .5 });
+    return put(p, g, x, z, o); },
+  // bubbleRoll: big roll of bubble wrap lying on the floor, a sheet unrolled toward +z (o.r, o.len, o.sheet)
+  bubbleRoll(p, x, z, o = {}) { const g = G(), r = o.r || .35, len = o.len || 1.2; const c = mesh(g, new THREE.CylinderGeometry(r, r, len, 28, 1), bubbleMat(o.col || '#cfe9ff', [len * 3, 4], { opacity: .95 }), 0, r, 0, { rz: Math.PI / 2 });
+    cyl(g, r * .3, len + .02, M('#c8a06a', { rough: .8 }), 0, 0, 0, { rz: Math.PI / 2 }).position.set(0, r, 0);
+    const sl = o.sheet ?? 1.4; if (sl) { mesh(g, new THREE.PlaneGeometry(len, sl), bubbleMat(o.col || '#cfe9ff', [len * 3, sl * 3]), 0, .02, sl / 2 + r * .6, { rx: -Math.PI / 2, cast: false }); }
+    return put(p, g, x, z, o); },
+  // greenhouse: glass house with plant rows (o.w, o.d, o.h, o.wrap = bubble-wrap panels instead of glass)
+  greenhouse(p, x, z, o = {}) { const g = G(), w = o.w || 6, d = o.d || 4, h = o.h || 2.4, fr = M('#f4f6f8', { metal: .3, rough: .4 });
+    const pane = o.wrap ? bubbleMat('#d8f0ff', [2.5, 2.5], { opacity: .8, glow: .12 }) : M('#dff2ff', { rough: .05, metal: .2, transparent: true, opacity: .25 });
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) box(g, .07, h, .07, fr, sx * w / 2, 0, sz * d / 2);
+    for (let i = -2; i <= 2; i++) { box(g, .05, h, .05, fr, i * w / 5, 0, -d / 2); box(g, .05, h, .05, fr, i * w / 5, 0, d / 2); }
+    const roofA = Math.atan2(.9, d / 2), rl = Math.hypot(.9, d / 2);
+    for (const sz of [-1, 1]) { mesh(g, new THREE.PlaneGeometry(w, rl), pane, 0, h + .45, sz * d / 4, { rx: -Math.PI / 2 + sz * (Math.PI / 2 - roofA) * -1, cast: false }).rotation.x = sz > 0 ? -roofA : Math.PI + roofA; }
+    box(g, w + .1, .07, .07, fr, 0, h + .9, 0);
+    mesh(g, new THREE.PlaneGeometry(w, h), pane, 0, h / 2, -d / 2, { cast: false }); mesh(g, new THREE.PlaneGeometry(w, h), pane, 0, h / 2, d / 2, { cast: false });
+    for (const sx of [-1, 1]) { mesh(g, new THREE.PlaneGeometry(d, h), pane, sx * w / 2, h / 2, 0, { ry: Math.PI / 2, cast: false }); const gab = new THREE.Shape([new THREE.Vector2(-d / 2, 0), new THREE.Vector2(d / 2, 0), new THREE.Vector2(0, .9)]); mesh(g, new THREE.ShapeGeometry(gab), pane, sx * w / 2, h, 0, { ry: Math.PI / 2, cast: false }); }
+    const r = rnd(31); for (const rz of [-d / 4, d / 4]) { box(g, w - .6, .35, .7, M('#6a4a32', { rough: 1 }), 0, 0, rz); for (let i = 0; i < (w - .8) * 4; i++) { const px = -w / 2 + .5 + i / 4, c = ['#ff4f7b', '#ffd23f', '#ff8a3d', '#e03a3a'][Math.floor(r() * 4)]; cyl(g, .015, .35, M('#3e8a30'), px, .35, rz, { cast: false }); sph(g, .13, M('#4e9a3a', { rough: .8, flat: true }), px, .72, rz, { seg: 8 }); if (r() > .5) sph(g, .06, M(c, { rough: .6 }), px + .05, .8, rz + .08, { cast: false, seg: 8 }); } }
+    return put(p, g, x, z, o); },
+  // mainframe: big 1950s/60s room computer – cabinets, tape drives with spinning-look reels, console with lamps (o.col, o.wrap = wrapped in bubble wrap)
+  mainframe(p, x, z, o = {}) { const g = G(), body = M(o.col || '#c9d2dc', { rough: .45, metal: .15 }), dark = M('#3a4a5a', { rough: .5 }), r = rnd(12);
+    for (let i = 0; i < 3; i++) { const cx = -1.6 + i * 1.1; box(g, 1.0, 1.8, .8, body, cx, 0, 0, { r: .03 }); box(g, .9, .35, .02, dark, cx, 1.3, .41, { cast: false }); for (let k = 0; k < 6; k++) sph(g, .025, glow(['#ff4f4f', '#ffd23f', '#3cff8a', '#ffffff'][Math.floor(r() * 4)], 2.5), cx - .3 + k * .12, 1.47, .42, { cast: false }); }
+    for (let i = 0; i < 2; i++) { const cx = 1.9 + i * 1.0; box(g, .9, 1.9, .8, body, cx, 0, 0, { r: .03 }); box(g, .78, .9, .02, M('#1d2632', { rough: .1, metal: .4 }), cx, .85, .41, { cast: false }); for (const ry of [1.08, 1.55]) { mesh(g, new THREE.CylinderGeometry(.17, .17, .04, 24), M('#2b2b30', { rough: .4 }), cx, ry, .44, { rx: Math.PI / 2 }); mesh(g, new THREE.CylinderGeometry(.06, .06, .05, 12), M('#c9ccd2', { metal: .8 }), cx, ry, .45, { rx: Math.PI / 2 }); } }
+    box(g, 1.4, .8, .7, body, -.3, 0, 1.3, { r: .03 }); box(g, 1.3, .05, .5, dark, -.3, .8, 1.25, { rx: -.25 }); for (let k = 0; k < 10; k++) sph(g, .025, glow(['#ff4f4f', '#ffd23f', '#3cff8a'][k % 3], 2.5), -.85 + k * .12, .87, 1.25, { cast: false });
+    if (o.wrap) { const s = new THREE.Mesh(new THREE.BoxGeometry(5.6, 2.2, 1.2), bubbleMat('#a8d8f8', [10, 4], { opacity: .8, glow: .06 })); s.position.set(.2, 1.1, 0); g.add(s); }
+    return put(p, g, x, z, o); },
+  // wallpaper roll standing on end (o.col, o.pat stripes|dots)
+  wallRoll(p, x, z, o = {}) { const g = G(); cyl(g, .1, .7, M(o.col || '#ff8a3d', { rough: .7 }), 0, 0, 0); cyl(g, .03, .72, M('#c8a06a'), 0, 0, 0); return put(p, g, x, z, o); },
 };
 export const OBJECT_NAMES = Object.keys(OBJ);

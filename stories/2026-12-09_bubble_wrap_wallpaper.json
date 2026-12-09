@@ -1,0 +1,670 @@
+{
+ "style": "cine",
+ "slug": "bubble_wrap_wallpaper",
+ "length": "medium",
+ "highlight": [
+  "Bubble",
+  "Wrap",
+  "walls",
+  "shower",
+  "curtains",
+  "bubbles",
+  "wallpaper",
+  "padded",
+  "greenhouses",
+  "flopped",
+  "IBM",
+  "computer",
+  "pillows",
+  "billion",
+  "pops"
+ ],
+ "caps": [
+  [
+   "nineteen fifty-seven",
+   "1957"
+  ],
+  [
+   "three billion dollars",
+   "$3 BILLION"
+  ],
+  [
+   "two thousand",
+   "2000"
+  ]
+ ],
+ "cast": {
+  "al": {
+   "preset": "inventor2",
+   "shirt": "#2fd6a3",
+   "hair": "#2e211b",
+   "pants": "#3a3356",
+   "skin": "#f0c8a8"
+  },
+  "marc": {
+   "preset": "scientist1",
+   "shirt": "#ffd23f",
+   "bowtie": "#ff4f7b",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "skin": "#e9b48c",
+   "mustache": true
+  },
+  "shopper": {
+   "preset": "grandpa1",
+   "shirt": "#ff4f7b",
+   "vest": "#6b4de6",
+   "skin": "#d8a07a",
+   "hair": "#c8c8c8",
+   "hairStyle": "bald"
+  },
+  "ibm": {
+   "preset": "ceo2",
+   "jacket": "#2f6fd8",
+   "tie": "#ffd23f",
+   "hair": "#3a2418",
+   "hairStyle": "bun"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "wallshop",
+    "sign": "NEW!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "al"
+    ],
+    "yaw": 25,
+    "move": "in",
+    "focus": "al",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "cover",
+     {
+      "shot": "wide",
+      "on": [
+       "al",
+       "wall"
+      ],
+      "yaw": 5,
+      "move": "push"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      1.2,
+      -3.4
+     ],
+     "pose": "present",
+     "prop": "bubblewrap",
+     "then": [
+      "excited",
+      "cover",
+      "point",
+      "walls"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WALLPAPER?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Bubble Wrap was invented to cover your walls."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "WORKSHOP"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "al",
+     "marc"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "al"
+   },
+   "cams": [
+    [
+     "Trapped",
+     {
+      "shot": "mid",
+      "on": [
+       "marc"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "marc"
+     }
+    ],
+    [
+     "That",
+     {
+      "shot": "mid",
+      "on": [
+       "al",
+       "marc"
+      ],
+      "yaw": 5,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      -2.9,
+      -3.9
+     ],
+     "pose": "think",
+     "then": [
+      "type",
+      "stuck",
+      "excited",
+      "bubbles"
+     ],
+     "face": 1
+    },
+    {
+     "id": "marc",
+     "at": [
+      -1.3,
+      -3.7
+     ],
+     "enter": [
+      2,
+      -1
+     ],
+     "pose": "talk",
+     "prop": "bubblewrap",
+     "then": [
+      "present",
+      "Trapped",
+      "cheer",
+      "bubbles"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1957",
+    "sub": "TWO SHOWER CURTAINS",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "Two inventors stuck two shower curtains together with heat. Trapped inside? Tiny air bubbles! That was in nineteen fifty-seven."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "wallshop",
+    "sign": "NEW!"
+   },
+   "cam": {
+    "shot": "ots",
+    "on": [
+     "shopper",
+     "al"
+    ],
+    "yaw": -35,
+    "move": "in",
+    "focus": "al"
+   },
+   "cams": [
+    [
+     "shoppers",
+     {
+      "shot": "mid",
+      "on": [
+       "shopper"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "shopper"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      0.2,
+      -3.3
+     ],
+     "pose": "pitch",
+     "prop": "bubblewrap",
+     "then": [
+      "nervous",
+      "shoppers"
+     ],
+     "face": 1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      2.2,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "suspicious",
+     "then": [
+      "laugh",
+      "no",
+      "point",
+      "padded"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO THANKS!",
+    "sub": "WHO WANTS A PADDED ROOM?",
+    "at": "no",
+    "color": "berry"
+   },
+   "say": "Their big idea: bumpy wallpaper! But shoppers said no thanks. Who wants to live in a padded room?"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "greenhouse",
+      "at": [
+       0,
+       -10
+      ],
+      "wrap": true,
+      "mark": "greenhouse"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "al",
+     "marc",
+     "greenhouse"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "al"
+   },
+   "cams": [
+    [
+     "flopped",
+     {
+      "shot": "mid",
+      "on": [
+       "al",
+       "marc"
+      ],
+      "yaw": -10,
+      "move": "in"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      -1.2,
+      -4.2
+     ],
+     "pose": "proud",
+     "prop": "bubblewrap",
+     "then": [
+      "sad",
+      "flopped"
+     ],
+     "face": 1
+    },
+    {
+     "id": "marc",
+     "at": [
+      1.0,
+      -4.0
+     ],
+     "pose": "thumbs",
+     "then": [
+      "facepalm",
+      "flopped"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FLOP #2",
+    "sub": "GREENHOUSE WRAP",
+    "at": "flopped",
+    "color": "#ff8a3d"
+   },
+   "say": "So they wrapped greenhouses, to keep plants warm. That flopped too."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "lab",
+    "sign": "COMPUTER LAB",
+    "props": [
+     {
+      "type": "mainframe",
+      "at": [
+       0,
+       -5.2
+      ],
+      "mark": "computer"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ibm",
+     "computer"
+    ],
+    "yaw": 5,
+    "move": "push",
+    "focus": "ibm"
+   },
+   "cams": [
+    [
+     "IBM",
+     {
+      "shot": "mid",
+      "on": [
+       "ibm"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "ibm"
+     }
+    ],
+    [
+     "breaking",
+     {
+      "shot": "mid",
+      "on": [
+       "ibm",
+       "al"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ibm",
+     "at": [
+      0.4,
+      -2.9
+     ],
+     "pose": "present",
+     "then": [
+      "nervous",
+      "ship",
+      "scared",
+      "breaking"
+     ],
+     "face": 1
+    },
+    {
+     "id": "al",
+     "at": [
+      -1.6,
+      -2.7
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "enterAt": "breaking",
+     "run": true,
+     "pose": "excited",
+     "prop": "bubblewrap",
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "FRAGILE!",
+    "sub": "A BRAND-NEW COMPUTER",
+    "at": "breaking",
+    "color": "berry"
+   },
+   "say": "Here's the crazy part. The giant computer company IBM had to ship its brand-new computer, without breaking it."
+  },
+  {
+   "part": "yousee",
+   "level": 3,
+   "loc": {
+    "type": "lab",
+    "sign": "COMPUTER LAB",
+    "props": [
+     {
+      "type": "mainframe",
+      "at": [
+       0,
+       -5.2
+      ],
+      "wrap": true,
+      "mark": "computer"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ibm",
+     "al",
+     "computer"
+    ],
+    "yaw": -5,
+    "move": "orbitR"
+   },
+   "cams": [
+    [
+     "worked",
+     {
+      "shot": "mid",
+      "on": [
+       "ibm",
+       "al"
+      ],
+      "yaw": 10,
+      "move": "in"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ibm",
+     "at": [
+      0.6,
+      -2.8
+     ],
+     "pose": "surprised",
+     "then": [
+      "cheer",
+      "worked"
+     ],
+     "face": -1
+    },
+    {
+     "id": "al",
+     "at": [
+      -1.4,
+      -2.7
+     ],
+     "pose": "present",
+     "prop": "bubblewrap",
+     "then": [
+      "proud",
+      "worked"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "IT WORKED!",
+    "sub": "",
+    "at": "worked",
+    "color": "mint"
+   },
+   "say": "You see, those silly bubbles were perfect pillows. And it worked!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "wallshop",
+    "sign": "NEW!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "al",
+     "marc"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "al"
+   },
+   "cams": [
+    [
+     "wallpaper",
+     {
+      "shot": "mid",
+      "on": [
+       "shopper"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "shopper"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      -0.8,
+      -3.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "smug",
+      "wallpaper"
+     ],
+     "face": 1
+    },
+    {
+     "id": "marc",
+     "at": [
+      0.6,
+      -3.2
+     ],
+     "pose": "cheer",
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      2.4,
+      -2.0
+     ],
+     "pose": "excited",
+     "prop": "bubblewrap",
+     "then": [
+      "embarrassed",
+      "nobody",
+      "excited",
+      "pops"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$3 BILLION",
+    "sub": "IN SALES, EVERY YEAR",
+    "at": "three",
+    "until": "wallpaper",
+    "color": "lemon"
+   },
+   "say": "By two thousand, their company sold three billion dollars a year. And the wallpaper nobody wanted? Now everybody pops it."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "wallshop",
+    "sign": "NEW!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "al",
+     "marc",
+     "shopper"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "al",
+     "at": [
+      -0.8,
+      -3.0
+     ],
+     "pose": "wave",
+     "prop": "bubblewrap",
+     "face": 1
+    },
+    {
+     "id": "marc",
+     "at": [
+      0.6,
+      -3.2
+     ],
+     "pose": "wave",
+     "face": -1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      2.4,
+      -2.0
+     ],
+     "pose": "facepalm",
+     "prop": "bubblewrap",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
