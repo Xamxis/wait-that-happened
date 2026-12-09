@@ -290,7 +290,7 @@ function overlay(t) {
       c.restore();
     }
   }
-  if (b.level) {
+  if (b.level && b.levelBadge) {   // LVL badge off (Timon 2026-12-09: "das muss weg")
     const p = backOut((t - T0) * 4);
     c.save(); c.translate(W - (LAND ? 120 : 150), LAND ? 130 : 300); c.scale(p, p); c.rotate(.08); if (LAND) c.scale(.8, .8);
     c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 20; c.fillStyle = PAL.berry; c.beginPath(); c.ellipse(0, 0, 82, 82, 0, 0, 7); c.fill(); c.shadowColor = 'transparent'; c.lineWidth = 7; c.strokeStyle = INK; c.stroke();

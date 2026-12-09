@@ -114,19 +114,47 @@
   {
    "part": "setup",
    "loc": {
-    "type": "snowvillage",
-    "golden": true
+    "type": "living",
+    "night": true,
+    "wall": "#77726b",
+    "props": [
+     {
+      "type": "fireplace",
+      "at": [
+       -5.2,
+       -5.6
+      ],
+      "s": 1.5,
+      "mark": "fire"
+     }
+    ],
+    "tv": false
    },
    "cam": {
-    "shot": "wide",
+    "shot": "mid",
     "on": [
-     "noah"
+     "noah",
+     "fire"
     ],
-    "yaw": 15,
+    "yaw": 20,
     "move": "push",
-    "focus": "noah"
+    "focus": "noah",
+    "dist": 6
    },
    "cams": [
+    [
+     "black",
+     {
+      "shot": "mid",
+      "on": [
+       "fire",
+       "noah"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "fire"
+     }
+    ],
     [
      "soot",
      {
@@ -134,7 +162,7 @@
       "on": [
        "noah"
       ],
-      "yaw": -20,
+      "yaw": 15,
       "move": "in",
       "focus": "noah"
      }
@@ -144,24 +172,23 @@
     {
      "id": "noah",
      "at": [
-      0.3,
-      0.8
+      -3.4,
+      -3.9
      ],
      "enter": [
-      -6,
-      1.5
+      -1,
+      -2.5
      ],
-     "pose": "run",
+     "pose": "talk",
      "then": [
-      "count",
+      "point",
       "coal",
       "shock",
       "black",
       "disgust",
       "soot"
      ],
-     "prop": "paper",
-     "face": 1
+     "face": -1
     }
    ],
    "card": {
@@ -256,18 +283,21 @@
   {
    "part": "mock",
    "loc": {
-    "type": "wallshop",
-    "sign": "WALL CLEANER"
+    "type": "living",
+    "night": false,
+    "tv": false,
+    "wall": "#f4efe2"
    },
    "cam": {
-    "shot": "ots",
+    "shot": "mid",
     "on": [
      "clerk",
      "joe"
     ],
-    "yaw": -35,
+    "yaw": 20,
     "move": "in",
-    "focus": "joe"
+    "focus": "joe",
+    "dist": 6
    },
    "cams": [
     [
@@ -277,7 +307,7 @@
       "on": [
        "clerk"
       ],
-      "yaw": -20,
+      "yaw": 15,
       "move": "in",
       "focus": "clerk"
      }
@@ -290,17 +320,36 @@
        "joe",
        "clerk"
       ],
-      "yaw": 5,
+      "yaw": 25,
       "move": "orbitL"
      }
     ]
    ],
    "cast": [
     {
+     "id": "clerk",
+     "at": [
+      -3.6,
+      -3.9
+     ],
+     "pose": "present",
+     "then": [
+      "laugh",
+      "soot",
+      "point",
+      "Nobody"
+     ],
+     "face": 1
+    },
+    {
      "id": "joe",
      "at": [
-      0.2,
-      -3.3
+      -1.8,
+      -3.6
+     ],
+     "enter": [
+      0,
+      -2.2
      ],
      "pose": "pitch",
      "prop": "putty",
@@ -308,25 +357,6 @@
       "nervous",
       "soot",
       "cry",
-      "Nobody"
-     ],
-     "face": 1
-    },
-    {
-     "id": "clerk",
-     "at": [
-      2.2,
-      -2.4
-     ],
-     "enter": [
-      7,
-      -1
-     ],
-     "pose": "shrug",
-     "then": [
-      "laugh",
-      "soot",
-      "point",
       "Nobody"
      ],
      "face": -1

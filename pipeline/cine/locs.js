@@ -180,7 +180,7 @@ function living(o) {
   box(g, 16, .15, .1, M('#fff'), 0, 0, -5.8, { cast: false });
   K.rug(g, 0, -1.6, 4.4, 3, '#b8484a');
   K.sofa(g, 0, -4.6, { w: 3.0, col: o.sofa || '#5b7c99' });
-  K.tv(g, 0, 1.6, { screen: o.screen || ['NOW', 'STREAMING'], ry: Math.PI });
+  if (o.tv !== false) K.tv(g, 0, 1.6, { screen: o.screen || ['NOW', 'STREAMING'], ry: Math.PI });   // tv: false = old-time room without TV
   box(g, 1.6, .4, .8, M('#7a5236', { tex: ['wood', '#7a5236', 36, 3] }), 0, 0, -2.6);       // coffee table
   // popcorn bowl
   cyl(g, .22, .14, M('#ff4f7b', { rough: .4 }), .3, .4, -2.6, { r2: .14 }); for (let i = 0; i < 9; i++) K.sph(g, .05, M('#fff4c8'), .3 + Math.cos(i) * .12, .56, -2.6 + Math.sin(i) * .12, { cast: false });

@@ -543,7 +543,7 @@ function overlay(t) {
     }
   }
   // escalation counter
-  if (b.level) {
+  if (b.level && b.levelBadge) {   // LVL badge off (Timon 2026-12-09: "das muss weg")
     const p = backOut((t - T0) * 4);
     c.save(); c.translate(W - (LAND ? 120 : 150), LAND ? 130 : 300); c.scale(p, p); c.rotate(.08); if (LAND) c.scale(.8, .8);
     c.fillStyle = INK; ellipse(c, 6, 8, 82, 82); c.fill(); c.fillStyle = PAL.berry; ellipse(c, 0, 0, 82, 82); c.fill(); c.lineWidth = 7; c.strokeStyle = INK; c.stroke();
