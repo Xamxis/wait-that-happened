@@ -24,3 +24,5 @@
 - 2026-12-23: (long, RESERVED Vorrat) Rubik's Cube: inventor needed a month to solve his own cube, toy fairs/buyers said a puzzle won't sell, Ideal Toy, 1980 craze, crash, speedcubing
 - 2026-12-27: (long, RESERVED Vorrat) Walt Disney lost Oswald the Lucky Rabbit to Universal (1928) -> Mickey Mouse; Snow White called "Disney's Folly"; Oswald returned 2006 in a trade for sportscaster Al Michaels
 - 2026-12-30: (long, RESERVED Vorrat) LEGO: plastic bricks dismissed/returned by shops, wooden toy fires, near-bankruptcy 2003/04, comeback to biggest toy company
+- 2027-01-03: (long, RESERVED Vorrat) New Coke 1985: Coca-Cola changed its secret recipe after blind taste tests, Pepsi gave its staff a day off to celebrate, angry fans/hotline calls, old Coke back after 79 days as "Coca-Cola Classic"
+- 2027-01-06: (long, RESERVED Vorrat) James Dyson: 5,127 prototypes for the bagless vacuum, big vacuum makers said no (bags = money), Japan G-Force, own company, won patent case vs Hoover, Hoover boss later regretted not buying it
