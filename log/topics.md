@@ -39,3 +39,14 @@
 - RESERVIERT 2026-12-21 (Vorrat Shorts-1): Chocolate chip cookie recipe traded for free chocolate (Ruth Wakefield / Nestle)
 - RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them
+- RESERVIERT 2026-12-25 (Vorrat Shorts-2): Rudolph the Red-Nosed Reindeer began as a free store coloring book; Gene Autry almost refused the song
+- RESERVIERT 2026-12-26 (Vorrat Shorts-2): Furby was banned by the NSA (1999) as a "spy" toy
+- RESERVIERT 2026-12-28 (Vorrat Shorts-2): Eiffel Tower called ugly by famous artists, meant to be torn down after 20 years
+- RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
+- RESERVIERT 2026-12-31 (Vorrat Shorts-2): Silly Putty – failed fake rubber, sold in plastic eggs
+- RESERVIERT 2027-01-01 (Vorrat Shorts-2): Ketchup was once sold as medicine pills (1830s)
+- RESERVIERT 2027-01-02 (Vorrat Shorts-2): Nintendo before video games – playing cards, instant rice, taxis
+- RESERVIERT 2027-01-04 (Vorrat Shorts-2): Pet Rock – a man sold over a million ordinary rocks (1975)
+- RESERVIERT 2027-01-05 (Vorrat Shorts-2): Superman's creators sold him for $130 (1938)
+- RESERVIERT 2027-01-07 (Vorrat Shorts-2): Nike's first sole was made in a waffle iron (Bill Bowerman)
+- RESERVIERT 2027-01-08 (Vorrat Shorts-2): Teenage Mutant Ninja Turtles began as a joke comic paid with a tax refund
