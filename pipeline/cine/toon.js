@@ -303,6 +303,26 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
       x.fillStyle = '#7fd3ff'; x.strokeStyle = INK; x.lineWidth = 4; for (let i = 0; i < 6; i++) { const ph = (t * 3 + i / 6) % 1; ellipse(x, 300 + ph * 60 + (i % 2) * 10, -30 + (i % 3) * 18 + ph * 20, 10 - ph * 5, 10 - ph * 5); x.fill(); x.stroke(); }
     }
   }
+  else if (name === 'can' || name === 'bluecan') {   // 2026-12-10 (New Coke story): soda can, red (can) or blue (bluecan), plain text label (no logos), bubbles
+    x.rotate(-.08 + Math.sin(t * 3) * .03); const body = name === 'can' ? '#d8302a' : '#2a5bd8', txt = (arg || 'COLA').slice(0, 8);
+    x.fillStyle = body; rr(x, -44, -150, 88, 150, 14); x.fill(); x.stroke();
+    x.fillStyle = '#d6d6de'; rr(x, -40, -164, 80, 20, 8); x.fill(); x.stroke(); x.fillStyle = '#9a9aa6'; rr(x, -12, -162, 24, 8, 3); x.fill();
+    x.fillStyle = '#ffffff'; rr(x, -44, -98, 88, 40, 4); x.fill(); x.stroke();
+    x.fillStyle = body; let f = 30; x.font = f + 'px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; while (x.measureText(txt).width > 80 && f > 12) { f -= 2; x.font = f + 'px Lucky'; }
+    if (facing < 0) x.scale(-1, 1); x.fillText(txt, 0, -76); if (facing < 0) x.scale(-1, 1);
+    x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 8; x.beginPath(); x.moveTo(-28, -138); x.lineTo(-28, -108); x.moveTo(-28, -50); x.lineTo(-28, -16); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.strokeStyle = INK; x.lineWidth = 3; for (let i = 0; i < 4; i++) { const ph = (t * 1.3 + i / 4) % 1; ellipse(x, -6 + (i % 2) * 14 + Math.sin(ph * 9) * 4, -172 - ph * 70, 6 - ph * 3, 6 - ph * 3); x.fill(); x.stroke(); }
+  }
+  else if (name === 'vacuum') {   // 2026-12-10 (Dyson story): upright bagless cyclone vacuum, clear bin with spinning dust; arg = body color
+    x.rotate(.12); const c = arg || '#ffd23f';
+    x.fillStyle = '#7a7a86'; rr(x, -10, -230, 20, 120, 6); x.fill(); x.stroke();                  // handle tube
+    x.fillStyle = INK; rr(x, -34, -260, 68, 34, 14); x.fill();                                        // grip
+    x.fillStyle = 'rgba(200,225,255,.75)'; rr(x, -46, -120, 92, 120, 30); x.fill(); x.stroke();       // clear bin
+    x.strokeStyle = '#8a7a6a'; x.lineWidth = 5; for (let i = 0; i < 3; i++) { const a = t * 9 + i * 2.1; x.beginPath(); x.ellipse(0, -60 + i * 18, 30 - i * 6, 8, 0, a, a + 3.6); x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = c; rr(x, -30, -136, 60, 24, 8); x.fill(); x.stroke(); // cyclone top
+    x.fillStyle = c; rr(x, -70, 0, 140, 46, 16); x.fill(); x.stroke();                               // floor head
+    x.fillStyle = PAL.grape; ellipse(x, -48, 48, 14, 14); x.fill(); x.stroke(); ellipse(x, 48, 48, 14, 14); x.fill(); x.stroke();
+  }
   else if (name === 'burger') { x.fillStyle = '#e0a050'; x.beginPath(); x.ellipse(0, -40, 60, 34, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillStyle = '#6b3a1f'; rr(x, -62, -42, 124, 22, 8); x.fill(); x.stroke(); x.fillStyle = '#e0a050'; rr(x, -58, -20, 116, 22, 8); x.fill(); x.stroke(); }
   x.restore();
 }

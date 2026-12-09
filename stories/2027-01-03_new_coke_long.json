@@ -1,0 +1,6360 @@
+{
+ "style": "cine",
+ "format": "landscape",
+ "slug": "new_coke_79_days",
+ "long": true,
+ "highlight": [
+  "Coke",
+  "Coca-Cola",
+  "Pepsi",
+  "New",
+  "Classic",
+  "angry",
+  "recipe",
+  "blinked",
+  "Dodo",
+  "drain",
+  "seventy-nine",
+  "eight",
+  "Castro",
+  "back",
+  "sweeter",
+  "memories"
+ ],
+ "caps": [
+  [
+   "eighteen eighty-six",
+   "1886"
+  ],
+  [
+   "nineteen eighty-five",
+   "1985"
+  ],
+  [
+   "nineteen-eighties",
+   "1980s"
+  ],
+  [
+   "two thousand two",
+   "2002"
+  ],
+  [
+   "seventy-nine",
+   "79"
+  ],
+  [
+   "eight thousand",
+   "8,000"
+  ],
+  [
+   "four hundred",
+   "400"
+  ],
+  [
+   "Fifteen hundred",
+   "1,500"
+  ],
+  [
+   "two hundred thousand",
+   "200,000"
+  ],
+  [
+   "ninety-nine",
+   "99"
+  ],
+  [
+   "twenty nineteen",
+   "2019"
+  ],
+  [
+   "one hundred",
+   "100"
+  ],
+  [
+   "twenty-third",
+   "23rd"
+  ],
+  [
+   "Coke Two",
+   "Coke II"
+  ]
+ ],
+ "cast": {
+  "goiz": {
+   "preset": "ceo2",
+   "skin": "#e9b48c",
+   "hair": "#2e211b",
+   "hairStyle": "slick",
+   "jacket": "#1f2d4a",
+   "tie": "#d8302a",
+   "shirt": "#ffffff",
+   "beard": false,
+   "glasses": false,
+   "earrings": false,
+   "lashes": false
+  },
+  "keough": {
+   "preset": "ceo1",
+   "skin": "#f2c4a0",
+   "hair": "#e8e8e8",
+   "hairStyle": "swoop",
+   "jacket": "#6a6a78",
+   "tie": "#d8302a",
+   "build": "round",
+   "beard": false,
+   "glasses": true
+  },
+  "enrico": {
+   "preset": "banker1",
+   "skin": "#f0c8a8",
+   "hair": "#3b2416",
+   "hairStyle": "swoop",
+   "vest": "#2a5bd8",
+   "tie": "#7fd3ff",
+   "mustache": true
+  },
+  "pepsi2": {
+   "preset": "lawyer2",
+   "jacket": "#2a5bd8",
+   "tie": "#ffffff"
+  },
+  "chemist": {
+   "preset": "scientist2",
+   "shirt": "#ffd23f"
+  },
+  "mullins": {
+   "preset": "grandpa1",
+   "shirt": "#d8302a",
+   "vest": "#3a3356",
+   "hat": {
+    "type": "cap",
+    "color": "#d8302a"
+   }
+  },
+  "tester1": {
+   "preset": "student1",
+   "shirt": "#2fd6a3",
+   "hairStyle": "ponytail",
+   "hair": "#6b4630"
+  },
+  "tester2": {
+   "preset": "tourist1",
+   "shirt": "#ff8a3d"
+  },
+  "grandma": {
+   "preset": "grandma2",
+   "dress": "#6b4de6"
+  },
+  "operator": {
+   "preset": "clerk1",
+   "hat": {
+    "type": "headset",
+    "color": "#3a3356"
+   },
+   "shirt": "#ffffff"
+  },
+  "anchor": {
+   "preset": "host1",
+   "jacket": "#3a3356",
+   "tie": "#ffd23f"
+  },
+  "judge": {
+   "preset": "judge1"
+  },
+  "senator": {
+   "preset": "lawyer1",
+   "jacket": "#3b4f7a",
+   "tie": "#d8302a",
+   "hair": "#c8c8c8"
+  },
+  "pharm": {
+   "preset": "inventor1",
+   "mustache": true,
+   "hair": "#5a3a20",
+   "outfit": "apron"
+  },
+  "fan": {
+   "preset": "student2",
+   "shirt": "#d8302a"
+  }
+ },
+ "thumb": {
+  "top": "COCA-COLA CHANGED ITS RECIPE",
+  "big": "79 DAYS",
+  "pill": "OF TOTAL CHAOS",
+  "stamp": "TRUE STORY",
+  "tx": 780,
+  "tw": 900,
+  "cast": [
+   {
+    "id": "goiz",
+    "pose": "shock",
+    "prop": "can:NEW",
+    "face": 1,
+    "x": 190,
+    "h": 560,
+    "dy": 60
+   }
+  ]
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "newsroom",
+    "screen": "BREAKING NEWS\nOLD COKE IS BACK",
+    "sign": "SPECIAL REPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "anchor"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "shock",
+     "then": [
+      "point",
+      "America"
+     ],
+     "prop": "paper",
+     "face": -1
+    },
+    {
+     "id": "fan",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "crazy"
+     ],
+     "prop": "can:NEW",
+     "enter": [
+      -6,
+      -0.6
+     ]
+    }
+   ],
+   "say": "Coca-Cola once changed its secret recipe. America went crazy.",
+   "cams": [
+    [
+     "America",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEW RECIPE?!",
+    "sub": "AMERICA WENT CRAZY",
+    "at": 0,
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "town",
+    "sign": "SEATTLE",
+    "window": "OLD COLA DRINKERS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mullins",
+     "fan"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "angry",
+     "then": [
+      "present",
+      "poured",
+      "point",
+      "court"
+     ],
+     "prop": "sign:BRING IT BACK"
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "disgust",
+     "then": [
+      "angry",
+      "court"
+     ],
+     "prop": "can:NEW",
+     "face": -1,
+     "enter": [
+      5,
+      -1.2
+     ]
+    }
+   ],
+   "say": "People protested in the streets. They poured the new drink down the drain. They took the company to court.",
+   "cams": [
+    [
+     "poured",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "court",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DOWN THE DRAIN",
+    "at": "poured",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "COKE HOTLINE",
+    "board": "CALLS PER DAY\n400 > 1,500 > 8,000",
+    "props": [
+     {
+      "type": "rotaryPhone",
+      "at": [
+       1.6,
+       -1.6
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "operator",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "operator"
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "phone",
+     "then": [
+      "scared",
+      "eight",
+      "dizzy",
+      "sorry"
+     ],
+     "prop": "phone",
+     "face": -1
+    },
+    {
+     "id": "keough",
+     "at": [
+      -1.8,
+      -1.2
+     ],
+     "pose": "nervous",
+     "then": [
+      "embarrassed",
+      "sorry"
+     ],
+     "enter": [
+      -6,
+      -1.2
+     ],
+     "enterAt": "after"
+    }
+   ],
+   "say": "The phones rang up to eight thousand times a day. And after just seventy-nine days, Coca-Cola had to say sorry.",
+   "cams": [
+    [
+     "eight",
+     {
+      "shot": "close",
+      "on": "operator",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "sorry",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "79 DAYS",
+    "sub": "THEN THEY SAID SORRY",
+    "at": "seventy-nine",
+    "color": "lemon"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "NEW COKE\nAPRIL 23, 1985"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "goiz",
+     "enrico"
+    ],
+    "move": "orbitR",
+    "yaw": -10,
+    "focus": "goiz"
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "supposed",
+      "shock",
+      "war"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "enrico",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "instead"
+     ],
+     "prop": "bluecan:PEPSI",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "enterAt": "Pepsi"
+    }
+   ],
+   "say": "This is the true story of New Coke. The drink that was supposed to beat Pepsi, and instead started a soda war.",
+   "cams": [
+    [
+     "Pepsi",
+     {
+      "shot": "mid",
+      "on": "enrico",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "war",
+     {
+      "shot": "mid",
+      "on": [
+       "goiz",
+       "enrico"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEW COKE",
+    "sub": "THE SODA WAR",
+    "at": "New",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "PHARMACY",
+    "window": "SODA  5 CENTS",
+    "golden": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "pharm",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "pharm",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "think",
+     "then": [
+      "excited",
+      "mixes",
+      "present",
+      "Coca-Cola"
+     ],
+     "prop": "can:COLA",
+     "enter": [
+      -6,
+      -1.2
+     ]
+    }
+   ],
+   "say": "Let's go back. Way back. To eighteen eighty-six. A pharmacist in Atlanta mixes up a sweet, fizzy drink. He calls it Coca-Cola.",
+   "cams": [
+    [
+     "mixes",
+     {
+      "shot": "mid",
+      "on": "pharm",
+      "move": "in",
+      "yaw": 20
+     }
+    ],
+    [
+     "Coca-Cola",
+     {
+      "shot": "close",
+      "on": "pharm",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "1886",
+    "sub": "THE FIRST COCA-COLA",
+    "at": "eighteen",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "PHARMACY",
+    "window": "SODA  5 CENTS",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pharm",
+     "tester1"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "pharm"
+   },
+   "cast": [
+    {
+     "id": "pharm",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "pitch",
+     "then": [
+      "point",
+      "medicine",
+      "cheer",
+      "popular"
+     ],
+     "prop": "can:COLA"
+    },
+    {
+     "id": "tester1",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "excited",
+     "then": [
+      "dance",
+      "popular"
+     ],
+     "prop": "can:COLA",
+     "face": -1,
+     "enter": [
+      5,
+      -1.2
+     ],
+     "enterAt": "drink"
+    }
+   ],
+   "say": "A pharmacist is someone who sells medicine. But this drink becomes way more popular than any medicine.",
+   "cams": [
+    [
+     "popular",
+     {
+      "shot": "mid",
+      "on": "tester1",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "PHARMACY",
+    "window": "SODA  5 CENTS",
+    "golden": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tester1",
+     "fan"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "dance",
+     "then": [
+      "present",
+      "baseball",
+      "cheer",
+      "planet"
+     ],
+     "prop": "can:COLA"
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "planet"
+     ],
+     "prop": "can:COLA",
+     "face": -1,
+     "enter": [
+      5,
+      -1.2
+     ]
+    }
+   ],
+   "say": "Soon you can buy it everywhere. In shops, at baseball games, at the movies. Over the years, Coke becomes one of the most famous drinks on the planet.",
+   "cams": [
+    [
+     "baseball",
+     {
+      "shot": "mid",
+      "on": "tester1",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "planet",
+     {
+      "shot": "wide",
+      "on": [
+       "tester1",
+       "fan"
+      ],
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "WORLD FAMOUS",
+    "at": "planet",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "museum",
+    "sign": "COLA HISTORY",
+    "props": [
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.95,
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "grandma"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "present",
+     "then": [
+      "wink",
+      "secret",
+      "cheer",
+      "love"
+     ],
+     "prop": "can:COKE"
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "proud",
+     "then": [
+      "clap",
+      "love"
+     ],
+     "prop": "can:COKE",
+     "face": -1
+    }
+   ],
+   "say": "For almost one hundred years, the recipe stays a secret. And it stays the same. People love it exactly the way it is.",
+   "cams": [
+    [
+     "secret",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "love",
+     {
+      "shot": "mid",
+      "on": [
+       "fan",
+       "grandma"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOP SECRET",
+    "sub": "THE RECIPE",
+    "at": "secret",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "museum",
+    "sign": "COLA HISTORY",
+    "props": [
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.95,
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "grandma"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "count",
+     "then": [
+      "proud",
+      "king"
+     ],
+     "prop": "money"
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "king"
+     ],
+     "prop": "can:COKE",
+     "face": -1
+    }
+   ],
+   "say": "After World War Two, about six out of every ten colas people drink are Coca-Cola. Coke is the king of soda.",
+   "cams": [
+    [
+     "six",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "king",
+     {
+      "shot": "wide",
+      "on": [
+       "fan",
+       "grandma"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "6 OUT OF 10",
+    "sub": "COLAS WERE COKE",
+    "at": "six",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "UH OH"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "enrico",
+     "pepsi2"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "enrico"
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "suspicious",
+     "then": [
+      "smug",
+      "Pepsi",
+      "point",
+      "crown"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "excited",
+      "crown"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "But there's another cola. A blue one. It's called Pepsi. And Pepsi wants the crown.",
+   "cams": [
+    [
+     "Pepsi",
+     {
+      "shot": "close",
+      "on": "enrico",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "crown",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "pepsi2"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PEPSI",
+    "sub": "WANTS THE CROWN",
+    "at": "Pepsi",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TASTE CHALLENGE",
+    "props": [
+     {
+      "type": "vendingMachine",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.2,
+       -1.2
+      ],
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pepsi2",
+     "tester1"
+    ],
+    "move": "truckL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "pepsi2",
+     "at": [
+      0.2,
+      -1.0
+     ],
+     "pose": "pitch",
+     "then": [
+      "present",
+      "two",
+      "point",
+      "favorite"
+     ],
+     "prop": "bluecan:???"
+    },
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "think",
+     "then": [
+      "confused",
+      "taste",
+      "excited",
+      "favorite"
+     ],
+     "prop": "coffee",
+     "enter": [
+      -6,
+      -0.6
+     ]
+    }
+   ],
+   "say": "So Pepsi tries a sneaky trick. They set up tables in shopping malls. You get two cups with no labels. You taste both, and pick your favorite.",
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "mid",
+      "on": "tester1",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "favorite",
+     {
+      "shot": "close",
+      "on": "pepsi2",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "BLIND TASTE TEST",
+    "sub": "NO LABELS",
+    "at": "two",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TASTE CHALLENGE",
+    "props": [
+     {
+      "type": "vendingMachine",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.2,
+       -1.2
+      ],
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "tester1",
+     "pepsi2"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "Lots"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      0.2,
+      -1.0
+     ],
+     "pose": "laugh",
+     "then": [
+      "dance",
+      "Lots"
+     ],
+     "prop": "sign:PEPSI WINS",
+     "face": -1
+    }
+   ],
+   "say": "It's called the Pepsi Challenge. And here's the problem for Coke. Lots of people pick Pepsi.",
+   "cams": [
+    [
+     "problem",
+     {
+      "shot": "close",
+      "on": "tester1",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Lots",
+     {
+      "shot": "wide",
+      "on": [
+       "tester1",
+       "pepsi2"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PEPSI CHALLENGE",
+    "at": "Pepsi",
+    "color": "sky"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TASTE CHALLENGE",
+    "props": [
+     {
+      "type": "vendingMachine",
+      "at": [
+       2.6,
+       -1.6
+      ]
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.2,
+       -1.2
+      ],
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "tester1",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "think",
+     "then": [
+      "wink",
+      "sweeter",
+      "present",
+      "wins"
+     ],
+     "prop": "bluecan:PEPSI"
+    }
+   ],
+   "say": "Why? Pepsi is a little sweeter. And when you only take one small sip, sweeter usually wins.",
+   "cams": [
+    [
+     "sip",
+     {
+      "shot": "extreme",
+      "on": "tester1",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "wins",
+     {
+      "shot": "mid",
+      "on": "tester1",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ONE SIP",
+    "sub": "SWEETER WINS",
+    "at": "sip",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SWEETER\nRECIPE",
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       2.2,
+       -1.6
+      ]
+     },
+     {
+      "type": "soda",
+      "at": [
+       -2.0,
+       -1.6
+      ],
+      "y": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chemist",
+     "tester2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "chemist"
+   },
+   "cast": [
+    {
+     "id": "chemist",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "present",
+     "then": [
+      "think",
+      "Surely",
+      "shock",
+      "Nope",
+      "facepalm",
+      "Pepsi"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "tester2",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "Pepsi"
+     ],
+     "prop": "bluecan:???",
+     "face": -1,
+     "enter": [
+      5,
+      -1.0
+     ]
+    }
+   ],
+   "say": "So Coke runs its own secret blind tests. Surely people will pick Coke, right? Nope. Same result. Lots of people pick Pepsi.",
+   "cams": [
+    [
+     "Nope",
+     {
+      "shot": "close",
+      "on": "chemist",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Pepsi",
+     {
+      "shot": "mid",
+      "on": [
+       "chemist",
+       "tester2"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOPE",
+    "sub": "SAME RESULT",
+    "at": "Nope",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "COKE vs PEPSI\nWE ARE LOSING"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "goiz"
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "losing"
+     ]
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "sad",
+     "then": [
+      "point",
+      "Pepsi"
+     ],
+     "prop": "paper",
+     "face": -1
+    }
+   ],
+   "say": "At Coca-Cola, the bosses are worried. Year after year, Coke is losing more and more drinkers to Pepsi.",
+   "cams": [
+    [
+     "losing",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "LOSING",
+    "sub": "YEAR AFTER YEAR",
+    "at": "losing",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "COKE vs PEPSI\nWE ARE LOSING"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "orbitR",
+    "yaw": 10,
+    "focus": "keough"
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "losing",
+      "angry",
+      "laughing"
+     ],
+     "prop": "ball",
+     "face": -1
+    },
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "facepalm",
+     "then": [
+      "angry",
+      "laughing"
+     ]
+    }
+   ],
+   "say": "For Coke, that feels terrible. Imagine your favorite team losing to the team next door. Every single year. And the other team's fans laughing at you.",
+   "cams": [
+    [
+     "losing",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "laughing",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "COKE vs PEPSI\nWE ARE LOSING"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shock",
+     "then": [
+      "count",
+      "pizza",
+      "cry",
+      "slice"
+     ],
+     "prop": "paper"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "facepalm",
+     "then": [
+      "shock",
+      "slice"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "By the early nineteen-eighties, Coke's share is down to less than a quarter. Imagine a pizza cut in four. Coke used to have more than half. Now it has less than one slice.",
+   "cams": [
+    [
+     "pizza",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "slice",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "LESS THAN 1/4",
+    "sub": "OF ALL COLAS",
+    "at": "quarter",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "COKE vs PEPSI\nWE ARE LOSING"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "goiz",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "determined",
+     "then": [
+      "proud",
+      "chemist",
+      "point",
+      "moves"
+     ],
+     "prop": "can:COKE"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "idle",
+     "then": [
+      "clap",
+      "moves"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "The big boss of Coca-Cola is a man named Roberto Goizueta. He's a chemist, and he's not afraid of big moves.",
+   "cams": [
+    [
+     "chemist",
+     {
+      "shot": "mid",
+      "on": "goiz",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ROBERTO GOIZUETA",
+    "sub": "BOSS OF COCA-COLA",
+    "at": "Roberto",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "NEW RECIPE?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "keough"
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "wave",
+     "then": [
+      "think",
+      "question"
+     ],
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ]
+    },
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "point",
+      "change"
+     ],
+     "prop": "can:COKE"
+    }
+   ],
+   "say": "His partner is the company president, Donald Keough. Together, they ask a dangerous question. What if we change the recipe?",
+   "cams": [
+    [
+     "question",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DONALD KEOUGH",
+    "sub": "PRESIDENT",
+    "at": "Donald",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "NEW RECIPE?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "scared",
+     "then": [
+      "nervous",
+      "soccer"
+     ],
+     "prop": "ball",
+     "face": -1
+    },
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shrug",
+     "then": [
+      "wink",
+      "soccer"
+     ]
+    }
+   ],
+   "say": "Remember, nobody has changed the taste of Coke in ninety-nine years. That's like changing the rules of soccer.",
+   "cams": [
+    [
+     "soccer",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "99 YEARS",
+    "sub": "SAME TASTE",
+    "at": "ninety-nine",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "SWEETER\nRECIPE",
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       2.2,
+       -1.6
+      ]
+     },
+     {
+      "type": "soda",
+      "at": [
+       -2.0,
+       -1.6
+      ],
+      "y": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "chemist",
+     "goiz"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "chemist"
+   },
+   "cast": [
+    {
+     "id": "chemist",
+     "at": [
+      -1.2,
+      -0.8
+     ],
+     "pose": "type",
+     "then": [
+      "present",
+      "sweeter",
+      "wink",
+      "Pepsi"
+     ],
+     "prop": "can:TEST"
+    },
+    {
+     "id": "goiz",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "pose": "think",
+     "then": [
+      "excited",
+      "best"
+     ],
+     "face": -1,
+     "enter": [
+      5,
+      -1.0
+     ]
+    }
+   ],
+   "say": "So the Coke scientists get to work. They mix and test new recipes. And the one they like best is sweeter. A lot like Pepsi.",
+   "cams": [
+    [
+     "sweeter",
+     {
+      "shot": "close",
+      "on": "chemist",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Pepsi",
+     {
+      "shot": "mid",
+      "on": "goiz",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SWEETER",
+    "sub": "THE NEW RECIPE",
+    "at": "sweeter",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tester1",
+     "tester2"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "excited",
+     "then": [
+      "count",
+      "hundred",
+      "cheer",
+      "Twice"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "tester2",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "think",
+     "then": [
+      "clap",
+      "Twice"
+     ],
+     "prop": "can:OLD",
+     "face": -1
+    }
+   ],
+   "say": "Then they test it. On almost two hundred thousand people. That's like filling a giant stadium. Twice.",
+   "cams": [
+    [
+     "hundred",
+     {
+      "shot": "mid",
+      "on": [
+       "tester1",
+       "tester2"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Twice",
+     {
+      "shot": "close",
+      "on": "tester2",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "~200,000",
+    "sub": "TASTE TESTERS",
+    "at": "two",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tester1",
+     "tester2",
+     "chemist"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "better"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "tester2",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "disgust",
+     "then": [
+      "shrug",
+      "Pepsi"
+     ],
+     "prop": "bluecan:PEPSI",
+     "face": -1
+    },
+    {
+     "id": "chemist",
+     "at": [
+      2.2,
+      -2.8
+     ],
+     "pose": "proud",
+     "then": [
+      "clap",
+      "amazing"
+     ],
+     "prop": "paper",
+     "face": -1
+    }
+   ],
+   "say": "And the results are amazing. In the tests, most people like the new recipe better than old Coke. And better than Pepsi too.",
+   "cams": [
+    [
+     "new",
+     {
+      "shot": "close",
+      "on": "tester1",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Pepsi",
+     {
+      "shot": "mid",
+      "on": [
+       "tester2",
+       "chemist"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEW WINS!",
+    "at": "new",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chemist",
+     "tester2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "chemist"
+   },
+   "cast": [
+    {
+     "id": "chemist",
+     "at": [
+      2.2,
+      -2.8
+     ],
+     "pose": "think",
+     "then": [
+      "nervous",
+      "Nobody",
+      "shock",
+      "forever"
+     ],
+     "prop": "paper",
+     "face": -1
+    },
+    {
+     "id": "tester2",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "idle",
+     "then": [
+      "sad",
+      "disappeared"
+     ],
+     "prop": "can:OLD",
+     "face": -1
+    }
+   ],
+   "say": "But the testers were asked about taste. Nobody really asked them the big question. How would you feel if the old Coke disappeared forever?",
+   "cams": [
+    [
+     "Nobody",
+     {
+      "shot": "close",
+      "on": "chemist",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "forever",
+     {
+      "shot": "close",
+      "on": "tester2",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "GONE FOREVER?",
+    "sub": "NOBODY ASKED THIS",
+    "at": "forever",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "NEW RECIPE?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "present",
+     "then": [
+      "slam",
+      "away",
+      "cross",
+      "shops"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "thumbs",
+     "then": [
+      "nervous",
+      "Completely"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Here's the crazy part. Coke doesn't just add a new drink. They take the old one away. Completely. No more old Coke in the shops.",
+   "cams": [
+    [
+     "away",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "shops",
+     {
+      "shot": "mid",
+      "on": [
+       "goiz",
+       "keough"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OLD COKE: GONE",
+    "at": "away",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NEW COKE\nAPRIL 23, 1985"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "goiz",
+     "anchor"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "wave",
+     "then": [
+      "proud",
+      "Lights",
+      "cheer",
+      "Music"
+     ],
+     "prop": "can:NEW",
+     "enter": [
+      -6,
+      0.2
+     ]
+    },
+    {
+     "id": "anchor",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Cameras"
+     ],
+     "prop": "mic",
+     "face": -1
+    }
+   ],
+   "say": "April twenty-third, nineteen eighty-five. Coca-Cola invites reporters to a big press event in New York. Lights. Cameras. Music.",
+   "cams": [
+    [
+     "Lights",
+     {
+      "shot": "mid",
+      "on": "goiz",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Music",
+     {
+      "shot": "wide",
+      "on": [
+       "goiz",
+       "anchor"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "APRIL 23, 1985",
+    "at": "April",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "concert",
+    "screen": "NEW COKE\nAPRIL 23, 1985"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "goiz",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -1.0,
+      0.2
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "smoother",
+      "dance",
+      "rounder",
+      "point",
+      "surest"
+     ],
+     "prop": "can:NEW"
+    }
+   ],
+   "say": "Mister Goizueta holds up the new Coke. He says it tastes smoother, rounder, and bolder. And he calls it, quote, the surest move ever made.",
+   "cams": [
+    [
+     "smoother",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "surest",
+     {
+      "shot": "mid",
+      "on": "goiz",
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"THE SUREST MOVE\"",
+    "sub": "EVER MADE",
+    "at": "surest",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "newsroom",
+    "screen": "COKE CHANGES\nITS RECIPE",
+    "sign": "EVENING NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "anchor",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "recipe",
+      "shock",
+      "Every"
+     ],
+     "prop": "paper",
+     "face": -1
+    }
+   ],
+   "say": "The news is everywhere. Coke changed its recipe. Every TV station talks about it.",
+   "cams": [
+    [
+     "recipe",
+     {
+      "shot": "close",
+      "on": "anchor",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "town",
+    "sign": "SEATTLE",
+    "window": "OLD COLA DRINKERS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anchor",
+     "tester2"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.6,
+      -1.4
+     ],
+     "pose": "talk",
+     "then": [
+      "present",
+      "think",
+      "point",
+      "answers"
+     ],
+     "prop": "mic",
+     "face": -1,
+     "enter": [
+      5,
+      -1.4
+     ]
+    },
+    {
+     "id": "tester2",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "disgust",
+     "then": [
+      "shrug",
+      "answers",
+      "facepalm",
+      "great"
+     ],
+     "prop": "can:NEW"
+    }
+   ],
+   "say": "Reporters go out on the street and ask people. What do you think of the new Coke? And the answers are, let's say, not great.",
+   "cams": [
+    [
+     "think",
+     {
+      "shot": "close",
+      "on": "tester2",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "great",
+     {
+      "shot": "mid",
+      "on": [
+       "anchor",
+       "tester2"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOT GREAT",
+    "at": "great",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "THEY BLINKED!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "enrico",
+     "pepsi2"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "enrico"
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "cheer",
+      "day",
+      "dance",
+      "celebrate"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "holiday"
+     ],
+     "prop": "sign:DAY OFF!",
+     "face": -1
+    }
+   ],
+   "say": "And over at Pepsi? They are partying. The Pepsi boss, Roger Enrico, gives all his workers a day off. A holiday. Just to celebrate.",
+   "cams": [
+    [
+     "Roger",
+     {
+      "shot": "close",
+      "on": "enrico",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "holiday",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "pepsi2"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DAY OFF!",
+    "sub": "PEPSI CELEBRATES",
+    "at": "day",
+    "color": "sky"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "THEY BLINKED!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "enrico",
+     "pepsi2"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "newspaper",
+      "laugh",
+      "blinked"
+     ],
+     "prop": "paper"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "clap",
+      "blinked"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Then Pepsi buys a whole page in the newspaper to brag. It basically says: we stared at each other for years. And the other guy just blinked.",
+   "cams": [
+    [
+     "newspaper",
+     {
+      "shot": "close",
+      "on": "enrico",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "blinked",
+     {
+      "shot": "extreme",
+      "on": "enrico",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"THEY BLINKED\"",
+    "sub": "PEPSI BRAGS",
+    "at": "blinked",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "THEY BLINKED!"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "enrico",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "suspicious",
+     "then": [
+      "wink",
+      "blinks",
+      "laugh",
+      "lost"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "suspicious",
+     "then": [
+      "clap",
+      "lost"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "You know a staring contest? Two people stare at each other, and whoever blinks first loses. Pepsi was saying: Coke blinked. Coke lost.",
+   "cams": [
+    [
+     "blinks",
+     {
+      "shot": "extreme",
+      "on": "enrico",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "lost",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "pepsi2"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "STARING CONTEST",
+    "sub": "WHO BLINKS LOSES",
+    "at": "staring",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "THEY BLINKED!"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "enrico",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "copied",
+      "dance",
+      "Ha"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "fall",
+      "Ha"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "In other words: Coke got scared. Coke copied us. Pepsi wins. Ha ha ha.",
+   "cams": [
+    [
+     "copied",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "pepsi2"
+      ],
+      "move": "in",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "HA HA HA",
+    "at": "Ha",
+    "color": "sky"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SUPERMARKET",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tester1",
+     "fan"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "excited",
+     "then": [
+      "present",
+      "try"
+     ],
+     "prop": "can:NEW",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "think",
+     "then": [
+      "shrug",
+      "try"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    }
+   ],
+   "say": "And at first, people do buy New Coke. After all, it's new. Everybody wants to try it.",
+   "cams": [
+    [
+     "new",
+     {
+      "shot": "mid",
+      "on": "tester1",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "try",
+     {
+      "shot": "mid",
+      "on": [
+       "tester1",
+       "fan"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SUPERMARKET",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "tester1"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "wink",
+      "Happy",
+      "cheer",
+      "perfect"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    },
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "dance",
+     "then": [
+      "thumbs",
+      "smiling"
+     ],
+     "prop": "can:NEW"
+    }
+   ],
+   "say": "Coke even makes a big TV commercial for it. Happy people. Fizzy cans. Everybody smiling. It all looks perfect.",
+   "cams": [
+    [
+     "Fizzy",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "perfect",
+     {
+      "shot": "wide",
+      "on": [
+       "fan",
+       "tester1"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SUPERMARKET",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "tester1"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "disgust",
+     "then": [
+      "angry",
+      "angry",
+      "slam",
+      "Really"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    },
+    {
+     "id": "tester1",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "confused",
+     "then": [
+      "scared",
+      "Really"
+     ],
+     "prop": "can:NEW"
+    }
+   ],
+   "say": "But then something strange happens. People don't just dislike the new taste. They are angry. Really angry.",
+   "cams": [
+    [
+     "angry",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ANGRY",
+    "at": "angry",
+    "color": "berry"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SUPERMARKET",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "grandma",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "grandma"
+   },
+   "cast": [
+    {
+     "id": "grandma",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "childhood",
+      "present",
+      "birthday"
+     ],
+     "prop": "can:OLD",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "sad",
+     "then": [
+      "nervous",
+      "picnics"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Because it feels like someone took away a piece of their childhood. Old Coke was the drink at birthday parties, baseball games, summer picnics.",
+   "cams": [
+    [
+     "childhood",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "picnics",
+     {
+      "shot": "mid",
+      "on": [
+       "grandma",
+       "fan"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "THEIR CHILDHOOD",
+    "sub": "TAKEN AWAY",
+    "at": "childhood",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "startup",
+    "sign": "COKE HOTLINE",
+    "board": "CALLS PER DAY\n400 > 1,500 > 8,000",
+    "props": [
+     {
+      "type": "rotaryPhone",
+      "at": [
+       1.6,
+       -1.6
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "operator",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "phone",
+     "then": [
+      "idle",
+      "hundred"
+     ],
+     "prop": "phone",
+     "face": -1
+    }
+   ],
+   "say": "So people pick up the phone. Before the change, Coke's hotline got about four hundred calls a day.",
+   "cams": [
+    [
+     "four",
+     {
+      "shot": "close",
+      "on": "operator",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "400 CALLS",
+    "sub": "A DAY, BEFORE",
+    "at": "four",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "startup",
+    "sign": "COKE HOTLINE",
+    "board": "CALLS PER DAY\n400 > 1,500 > 8,000",
+    "props": [
+     {
+      "type": "rotaryPhone",
+      "at": [
+       1.6,
+       -1.6
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "operator",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "phone",
+     "then": [
+      "wave",
+      "question",
+      "proud",
+      "thank"
+     ],
+     "prop": "phone",
+     "face": -1
+    }
+   ],
+   "say": "A hotline is a phone number you can call to talk to the company. Usually people call to ask a question. Or to say thank you.",
+   "cams": [
+    [
+     "thank",
+     {
+      "shot": "mid",
+      "on": "operator",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "startup",
+    "sign": "COKE HOTLINE",
+    "board": "CALLS PER DAY\n400 > 1,500 > 8,000",
+    "props": [
+     {
+      "type": "rotaryPhone",
+      "at": [
+       1.6,
+       -1.6
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "operator",
+     "tester2"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "operator"
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "phone",
+     "then": [
+      "scared",
+      "eight",
+      "dizzy",
+      "extra"
+     ],
+     "prop": "phone",
+     "face": -1
+    },
+    {
+     "id": "tester2",
+     "at": [
+      -1.3,
+      -0.3
+     ],
+     "pose": "phone",
+     "then": [
+      "wave",
+      "extra"
+     ],
+     "prop": "phone",
+     "enter": [
+      -6,
+      -0.3
+     ],
+     "enterAt": "extra"
+    }
+   ],
+   "say": "Now? Fifteen hundred a day. Then, within weeks, it's up to eight thousand calls a day. The company has to hire extra people just to answer the phone.",
+   "cams": [
+    [
+     "eight",
+     {
+      "shot": "close",
+      "on": "operator",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "extra",
+     {
+      "shot": "wide",
+      "on": [
+       "operator",
+       "tester2"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "8,000 CALLS",
+    "sub": "EVERY DAY",
+    "at": "eight",
+    "color": "berry"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "startup",
+    "sign": "COKE HOTLINE",
+    "board": "CALLS PER DAY\n400 > 1,500 > 8,000",
+    "props": [
+     {
+      "type": "rotaryPhone",
+      "at": [
+       1.6,
+       -1.6
+      ],
+      "y": 0.8
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "operator",
+     "grandma"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      0.6,
+      -0.9
+     ],
+     "pose": "surprised",
+     "then": [
+      "laugh",
+      "Chief"
+     ],
+     "prop": "envelope",
+     "face": -1
+    },
+    {
+     "id": "grandma",
+     "at": [
+      -1.3,
+      -0.3
+     ],
+     "pose": "angry",
+     "then": [
+      "point",
+      "Chief"
+     ],
+     "prop": "paper",
+     "enter": [
+      -6,
+      -0.3
+     ]
+    }
+   ],
+   "say": "And the letters! Thousands of them. One letter is addressed to, quote, Chief Dodo, The Coca-Cola Company.",
+   "cams": [
+    [
+     "Chief",
+     {
+      "shot": "close",
+      "on": "operator",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"CHIEF DODO\"",
+    "sub": "DEAR COCA-COLA...",
+    "at": "Chief",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "CALLS TODAY\n8,000"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "goiz"
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "facepalm",
+      "boss"
+     ],
+     "prop": "envelope"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "nervous",
+      "boss"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "A dodo is a bird that went extinct because it wasn't very smart. So yes. That letter was for the big boss.",
+   "cams": [
+    [
+     "boss",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "SEATTLE",
+    "window": "OLD COLA DRINKERS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "mullins",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "angry",
+     "then": [
+      "present",
+      "club",
+      "proud",
+      "Old"
+     ],
+     "prop": "sign:OLD COLA CLUB",
+     "enter": [
+      -6,
+      -1.2
+     ]
+    }
+   ],
+   "say": "In Seattle, a man named Gay Mullins gets so angry, he starts a club. The Old Cola Drinkers of America.",
+   "cams": [
+    [
+     "club",
+     {
+      "shot": "mid",
+      "on": "mullins",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Old",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "OLD COLA DRINKERS",
+    "sub": "OF AMERICA",
+    "at": "Old",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "SEATTLE",
+    "window": "OLD COLA DRINKERS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mullins",
+     "anchor"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "mullins"
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "disgust",
+     "then": [
+      "present",
+      "drain",
+      "phone",
+      "phone",
+      "cheer",
+      "Thousands"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.6,
+      -1.4
+     ],
+     "pose": "talk",
+     "then": [
+      "shock",
+      "drain"
+     ],
+     "prop": "mic",
+     "face": -1,
+     "enter": [
+      5,
+      -1.4
+     ]
+    }
+   ],
+   "say": "He pours New Coke down the drain in front of reporters. He sets up phone lines for angry fans. Thousands of people join.",
+   "cams": [
+    [
+     "drain",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Thousands",
+     {
+      "shot": "wide",
+      "on": [
+       "mullins",
+       "anchor"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "DOWN THE DRAIN",
+    "at": "drain",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "SEATTLE",
+    "window": "OLD COLA DRINKERS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mullins",
+     "grandma"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "phone",
+     "then": [
+      "sad",
+      "miss",
+      "cry",
+      "soda"
+     ],
+     "prop": "phone"
+    },
+    {
+     "id": "grandma",
+     "at": [
+      0.6,
+      -1.4
+     ],
+     "pose": "phone",
+     "then": [
+      "cry",
+      "support"
+     ],
+     "prop": "phone",
+     "face": -1,
+     "enter": [
+      5,
+      -1.4
+     ]
+    }
+   ],
+   "say": "On the phone, angry fans can talk about how much they miss the old Coke. It's like a support group. For soda.",
+   "cams": [
+    [
+     "miss",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "soda",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SUPPORT GROUP",
+    "sub": "FOR SODA",
+    "at": "support",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "billboard",
+      "at": [
+       3.5,
+       -6.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mullins",
+     "grandma"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "angry",
+     "then": [
+      "point",
+      "march"
+     ],
+     "prop": "sign:WE WANT OLD COKE",
+     "enter": [
+      -6,
+      0.6
+     ]
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "cry",
+     "then": [
+      "present",
+      "children"
+     ],
+     "prop": "sign:REAL COKE!",
+     "face": -1,
+     "enter": [
+      6,
+      0.6
+     ]
+    }
+   ],
+   "say": "But it gets worse. People march with signs. One sign says: our children will never know real refreshment.",
+   "cams": [
+    [
+     "march",
+     {
+      "shot": "mid",
+      "on": "mullins",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "children",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PROTESTS",
+    "at": "march",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "billboard",
+      "at": [
+       3.5,
+       -6.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "grandma",
+     "mullins"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "grandma",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "cry",
+     "then": [
+      "sad",
+      "loved"
+     ],
+     "prop": "sign:REAL COKE!",
+     "face": -1
+    },
+    {
+     "id": "mullins",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "loved"
+     ],
+     "prop": "can:OLD"
+    }
+   ],
+   "say": "Imagine being so sad about a soda that you carry a sign about it. That's how much people loved their Coke.",
+   "cams": [
+    [
+     "loved",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "billboard",
+      "at": [
+       3.5,
+       -6.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "grandma"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "run",
+     "then": [
+      "present",
+      "treasure"
+     ],
+     "prop": "can:OLD",
+     "enter": [
+      -6,
+      0.6
+     ]
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "treasure"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Some fans drive to other countries, where old Coke is still sold, and bring it home like treasure.",
+   "cams": [
+    [
+     "treasure",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mullins",
+     "judge"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "point",
+     "then": [
+      "slam",
+      "force"
+     ],
+     "prop": "paper",
+     "enter": [
+      -6,
+      1.4
+     ]
+    },
+    {
+     "id": "judge",
+     "at": [
+      0.0,
+      -4.8
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "judge"
+     ]
+    }
+   ],
+   "say": "Then Mister Mullins takes Coca-Cola to court. He wants a judge to force them to bring old Coke back.",
+   "cams": [
+    [
+     "judge",
+     {
+      "shot": "mid",
+      "on": "judge",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "back",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "COKE vs FANS",
+    "sub": "IN COURT",
+    "at": "court",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "mullins",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "pitch",
+     "then": [
+      "present",
+      "judge",
+      "cry",
+      "soda"
+     ],
+     "prop": "can:OLD"
+    },
+    {
+     "id": "judge",
+     "at": [
+      0.0,
+      -4.8
+     ],
+     "pose": "bored",
+     "then": [
+      "confused",
+      "soda"
+     ]
+    }
+   ],
+   "say": "Think about that. A man goes to court, in a suit, in front of a judge. Because he misses the taste of his soda.",
+   "cams": [
+    [
+     "judge",
+     {
+      "shot": "wide",
+      "on": [
+       "mullins",
+       "judge"
+      ],
+      "move": "in",
+      "yaw": 0
+     }
+    ],
+    [
+     "soda",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "judge",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "judge",
+     "at": [
+      0.0,
+      -4.8
+     ],
+     "pose": "cross",
+     "then": [
+      "slam",
+      "throws",
+      "wink",
+      "Pepsi"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "mullins",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "shock",
+     "then": [
+      "fall",
+      "Pepsi"
+     ],
+     "face": 1
+    }
+   ],
+   "say": "The judge throws the case out. And then he says something funny. He says he actually prefers Pepsi.",
+   "cams": [
+    [
+     "Pepsi",
+     {
+      "shot": "wide",
+      "on": [
+       "mullins",
+       "judge"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"I LIKE PEPSI\"",
+    "sub": "THE JUDGE",
+    "at": "Pepsi",
+    "color": "sky"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mullins",
+     "anchor"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "mullins"
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "think",
+     "then": [
+      "confused",
+      "blind",
+      "suspicious",
+      "beloved"
+     ],
+     "prop": "coffee",
+     "enter": [
+      -6,
+      -2.4
+     ]
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "labels"
+     ],
+     "prop": "bluecan:???",
+     "face": -1
+    }
+   ],
+   "say": "And here's the funniest part. A newspaper gives Mister Mullins a blind taste test. No labels. Can he find his beloved old Coke?",
+   "cams": [
+    [
+     "blind",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "beloved",
+     {
+      "shot": "mid",
+      "on": [
+       "mullins",
+       "anchor"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "BLIND TEST",
+    "sub": "FOR THE BIGGEST FAN",
+    "at": "blind",
+    "color": "lemon"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "mullins",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "excited",
+     "then": [
+      "shock",
+      "better",
+      "embarrassed",
+      "drain"
+     ],
+     "prop": "can:NEW"
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "clap",
+      "drain"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "He can't. In the blind tests, he actually seems to like New Coke better. The man who poured it down the drain.",
+   "cams": [
+    [
+     "better",
+     {
+      "shot": "extreme",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "drain",
+     {
+      "shot": "mid",
+      "on": [
+       "mullins",
+       "anchor"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OOPS",
+    "sub": "HE PICKED NEW COKE",
+    "at": "better",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anchor",
+     "mullins"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.4,
+      -2.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "leader",
+      "fall",
+      "apart"
+     ],
+     "face": -1
+    },
+    {
+     "id": "mullins",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "facepalm",
+      "apart"
+     ],
+     "prop": "can:OLD"
+    }
+   ],
+   "say": "Wait. Let's say that again. The leader of the old Coke fan club could not tell the two drinks apart.",
+   "cams": [
+    [
+     "leader",
+     {
+      "shot": "close",
+      "on": "anchor",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "apart",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "diner",
+    "sign": "TASTE TEST",
+    "props": [
+     {
+      "type": "soda",
+      "at": [
+       -1.0,
+       -2.9
+      ],
+      "y": 0.9
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.6,
+       -2.9
+      ],
+      "y": 0.9,
+      "col": "#2a5bd8"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "mullins",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "mullins",
+     "at": [
+      -1.4,
+      -2.4
+     ],
+     "pose": "shrug",
+     "then": [
+      "sad",
+      "feeling"
+     ],
+     "prop": "can:NEW"
+    }
+   ],
+   "say": "So it was never really about the taste. It was about the feeling.",
+   "cams": [
+    [
+     "feeling",
+     {
+      "shot": "close",
+      "on": "mullins",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "THE FEELING",
+    "at": "feeling",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "COKE CHANGES\nITS RECIPE",
+    "sign": "EVENING NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "anchor",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "talk",
+     "then": [
+      "laugh",
+      "Castro",
+      "shrug",
+      "apart"
+     ],
+     "prop": "paper",
+     "face": -1
+    }
+   ],
+   "say": "Even Fidel Castro, the leader of Cuba, gets into it. He makes fun of New Coke as a sign that America is falling apart.",
+   "cams": [
+    [
+     "Castro",
+     {
+      "shot": "close",
+      "on": "anchor",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "EVEN CUBA",
+    "sub": "MAKES FUN OF IT",
+    "at": "Castro",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "CALLS TODAY\n8,000"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "goiz"
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "facepalm",
+     "then": [
+      "embarrassed",
+      "joked",
+      "shrug",
+      "Castro"
+     ],
+     "prop": "phone"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "wink",
+      "Castro"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And Mister Goizueta's own father? He hates New Coke too. Goizueta later joked it was the only time his father ever agreed with Castro.",
+   "cams": [
+    [
+     "father",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Castro",
+     {
+      "shot": "mid",
+      "on": [
+       "goiz",
+       "keough"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "EVEN HIS DAD",
+    "at": "father",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "BRING IT\nBACK?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "nervous",
+     "then": [
+      "scared",
+      "calls",
+      "facepalm",
+      "jokes"
+     ]
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "phone",
+     "then": [
+      "dizzy",
+      "letters"
+     ],
+     "prop": "phone",
+     "face": -1
+    }
+   ],
+   "say": "Inside Coca-Cola, the bosses are sweating. Every day, the calls, the letters, the jokes on TV.",
+   "cams": [
+    [
+     "calls",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "jokes",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SWEATING",
+    "at": "sweating",
+    "color": "berry"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "COKE CHANGES\nITS RECIPE",
+    "sign": "EVENING NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "anchor",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "jokes",
+      "fall",
+      "flop"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    }
+   ],
+   "say": "Comedians make jokes about New Coke on TV every night. It becomes the most famous flop in America.",
+   "cams": [
+    [
+     "flop",
+     {
+      "shot": "close",
+      "on": "anchor",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "FLOP",
+    "sub": "OF THE YEAR",
+    "at": "flop",
+    "color": "berry"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "BRING IT\nBACK?"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "goiz",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "determined",
+     "then": [
+      "slam",
+      "decision",
+      "present",
+      "back"
+     ],
+     "prop": "can:OLD"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "surprised",
+     "then": [
+      "cheer",
+      "back"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And then they make a decision. Old Coke is coming back.",
+   "cams": [
+    [
+     "back",
+     {
+      "shot": "mid",
+      "on": [
+       "goiz",
+       "keough"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OLD COKE IS BACK",
+    "at": "back",
+    "color": "mint"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "living",
+    "screen": "SPECIAL\nREPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "grandma",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": -30
+   },
+   "cast": [
+    {
+     "id": "grandma",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "sit",
+     "then": [
+      "shock",
+      "Suddenly"
+     ],
+     "prop": "popcorn"
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "idle",
+     "then": [
+      "surprised",
+      "stops"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    }
+   ],
+   "say": "July tenth, nineteen eighty-five. Millions of people are watching a TV show in the afternoon. Suddenly, the show stops.",
+   "cams": [
+    [
+     "Suddenly",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "push",
+      "yaw": -30
+     }
+    ]
+   ],
+   "card": {
+    "big": "JULY 10, 1985",
+    "at": "July",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "BREAKING NEWS\nOLD COKE IS BACK",
+    "sign": "SPECIAL REPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "anchor",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Breaking",
+      "present",
+      "Old"
+     ],
+     "prop": "can:OLD",
+     "face": -1
+    }
+   ],
+   "say": "A famous news anchor, Peter Jennings, interrupts the show with a special report. Breaking news. Old Coke is coming back.",
+   "cams": [
+    [
+     "Breaking",
+     {
+      "shot": "close",
+      "on": "anchor",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Old",
+     {
+      "shot": "mid",
+      "on": "anchor",
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "BREAKING NEWS",
+    "sub": "OLD COKE IS BACK",
+    "at": "Breaking",
+    "color": "berry"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "living",
+    "screen": "SPECIAL\nREPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "grandma",
+     "fan"
+    ],
+    "move": "orbitR",
+    "yaw": -30
+   },
+   "cast": [
+    {
+     "id": "grandma",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "soda"
+     ],
+     "prop": "can:OLD"
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "big"
+     ],
+     "prop": "can:OLD",
+     "face": -1
+    }
+   ],
+   "say": "A TV show was stopped for a soda. That's how big this was.",
+   "cams": [
+    [
+     "big",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": -25
+     }
+    ]
+   ],
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "BREAKING NEWS\nOLD COKE IS BACK",
+    "sign": "SPECIAL REPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "senator",
+     "anchor"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "senator"
+   },
+   "cast": [
+    {
+     "id": "senator",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "pitch",
+     "then": [
+      "proud",
+      "meaningful",
+      "cheer",
+      "history"
+     ],
+     "prop": "can:OLD",
+     "enter": [
+      -6,
+      -0.6
+     ]
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "clap",
+     "then": [
+      "laugh",
+      "history"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Even a United States senator, David Pryor, talks about it in the Senate. He calls it a meaningful moment in U.S. history.",
+   "cams": [
+    [
+     "meaningful",
+     {
+      "shot": "close",
+      "on": "senator",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "U.S. SENATE",
+    "sub": "\"A MEANINGFUL MOMENT\"",
+    "at": "meaningful",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "hq",
+    "sign": "COCA-COLA"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "keough",
+     "goiz"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "Classic",
+      "count",
+      "seventy-nine"
+     ],
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "goiz",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "wave",
+     "then": [
+      "nervous",
+      "seventy-nine"
+     ],
+     "prop": "can:NEW",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "On July eleventh, Coca-Cola makes it official. The old recipe is back, with a new name. Coca-Cola Classic. Just seventy-nine days after New Coke came out.",
+   "cams": [
+    [
+     "Classic",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "seventy-nine",
+     {
+      "shot": "mid",
+      "on": [
+       "keough",
+       "goiz"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "COCA-COLA CLASSIC",
+    "sub": "AFTER 79 DAYS",
+    "at": "Classic",
+    "color": "berry"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SUPERMARKET",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "tester1"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "think",
+     "then": [
+      "present",
+      "new",
+      "excited",
+      "classic",
+      "run",
+      "grab"
+     ],
+     "prop": "can:CLASSIC",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "tester1",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "grab"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1
+    }
+   ],
+   "say": "Now the shops have two kinds of Coke on the shelf. The new one. And the classic one. And guess which one people grab?",
+   "cams": [
+    [
+     "classic",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "grab",
+     {
+      "shot": "close",
+      "on": "tester1",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NEW or CLASSIC?",
+    "at": "two",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "hq",
+    "sign": "COCA-COLA"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "keough",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "talk",
+     "then": [
+      "think",
+      "measure",
+      "present",
+      "deep",
+      "sad",
+      "friend"
+     ],
+     "prop": "can:CLASSIC"
+    }
+   ],
+   "say": "Mister Keough even explains it on TV. All their tests could not measure how much people loved the old Coke. He calls it a deep and abiding emotional attachment. Basically: people loved it like an old friend.",
+   "cams": [
+    [
+     "measure",
+     {
+      "shot": "close",
+      "on": "keough",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "friend",
+     {
+      "shot": "mid",
+      "on": "keough",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "LIKE AN OLD FRIEND",
+    "at": "friend",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "factory",
+    "col": "#c8352b",
+    "text": "COKE CLASSIC",
+    "props": [
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "container",
+      "at": [
+       4.5,
+       -4.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "mullins"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "wild"
+     ],
+     "prop": "can:CLASSIC",
+     "enter": [
+      -6,
+      0
+     ]
+    },
+    {
+     "id": "mullins",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "flowing"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1
+    }
+   ],
+   "say": "And the fans? They go wild. In the factories, the old recipe starts flowing again.",
+   "cams": [
+    [
+     "wild",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "flowing",
+     {
+      "shot": "wide",
+      "on": [
+       "fan",
+       "mullins"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "IT'S BACK!",
+    "at": "wild",
+    "color": "mint"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "BRING IT\nBACK?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "suspicious",
+     "then": [
+      "wink",
+      "purpose",
+      "shrug",
+      "more"
+     ],
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "think",
+     "then": [
+      "confused",
+      "secret"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Now some people think Coke did all of this on purpose. A secret plan to make people love old Coke even more.",
+   "cams": [
+    [
+     "purpose",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A SECRET PLAN?",
+    "at": "secret",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "BRING IT\nBACK?"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "keough",
+    "move": "in",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "laugh",
+      "dumb",
+      "wink",
+      "smart"
+     ],
+     "face": -1
+    },
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "clap",
+      "smart"
+     ]
+    }
+   ],
+   "say": "Mister Keough had the perfect answer. We're not that dumb. And we're not that smart.",
+   "cams": [
+    [
+     "smart",
+     {
+      "shot": "mid",
+      "on": [
+       "goiz",
+       "keough"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"NOT THAT DUMB\"",
+    "sub": "\"NOT THAT SMART\"",
+    "at": "dumb",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "COCA-COLA",
+    "screen": "BRING IT\nBACK?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "goiz",
+     "keough"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "goiz",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "facepalm",
+      "dodo"
+     ],
+     "prop": "envelope"
+    },
+    {
+     "id": "keough",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "phone",
+     "then": [
+      "dizzy",
+      "eight"
+     ],
+     "prop": "phone",
+     "face": -1
+    }
+   ],
+   "say": "Because no company would ever plan to get eight thousand angry phone calls a day. And letters calling the boss a dodo.",
+   "cams": [
+    [
+     "dodo",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "museum",
+    "sign": "COLA HISTORY",
+    "props": [
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.95,
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "grandma"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "present",
+     "then": [
+      "think",
+      "sip",
+      "proud",
+      "memories"
+     ],
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "idle",
+     "then": [
+      "cry",
+      "memories"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1
+    }
+   ],
+   "say": "You see, the tests asked the wrong question. They asked, which sip tastes better? But nobody buys Coke for one sip. They buy it because of memories.",
+   "cams": [
+    [
+     "sip",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "memories",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "MEMORIES",
+    "sub": "> ONE SIP",
+    "at": "memories",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "museum",
+    "sign": "COLA HISTORY",
+    "props": [
+     {
+      "type": "column",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "s": 0.45
+     },
+     {
+      "type": "soda",
+      "at": [
+       0.0,
+       -1.2
+      ],
+      "y": 0.95,
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "grandma",
+    "move": "orbitR",
+    "yaw": -10
+   },
+   "cast": [
+    {
+     "id": "grandma",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "hips",
+     "then": [
+      "point",
+      "theirs"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1
+    }
+   ],
+   "say": "Coke didn't just change a drink. It took away something people felt was theirs.",
+   "cams": [
+    [
+     "theirs",
+     {
+      "shot": "close",
+      "on": "grandma",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "living",
+    "screen": "SPECIAL\nREPORT"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "grandma",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": -30
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "present",
+     "then": [
+      "laugh",
+      "back",
+      "wink",
+      "summer"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    },
+    {
+     "id": "grandma",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "sit",
+     "then": [
+      "shock",
+      "back",
+      "laugh",
+      "summer"
+     ],
+     "prop": "popcorn"
+    }
+   ],
+   "say": "And the funny thing? In twenty nineteen, New Coke came back for a short time. For a TV show set in the summer of nineteen eighty-five.",
+   "cams": [
+    [
+     "back",
+     {
+      "shot": "close",
+      "on": "fan",
+      "move": "push",
+      "yaw": -25
+     }
+    ]
+   ],
+   "card": {
+    "big": "2019",
+    "sub": "NEW COKE RETURNS (BRIEFLY)",
+    "at": "twenty",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "stadium",
+    "score": "CLASSIC 1  NEW 0"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "tester2"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.4,
+      0.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "Classic"
+     ],
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "tester2",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "sad",
+      "New"
+     ],
+     "prop": "can:NEW",
+     "face": -1
+    }
+   ],
+   "say": "So what happened next? By the end of nineteen eighty-five, Coca-Cola Classic was selling way more than New Coke.",
+   "cams": [
+    [
+     "Classic",
+     {
+      "shot": "mid",
+      "on": "fan",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "New",
+     {
+      "shot": "close",
+      "on": "tester2",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "CLASSIC WINS",
+    "at": "Classic",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "stadium",
+    "score": "CLASSIC 1  NEW 0"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "tester2",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "tester2",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "wave",
+     "then": [
+      "sad",
+      "disappeared"
+     ],
+     "prop": "can:COKE II",
+     "face": -1,
+     "move": [
+      [
+       "disappeared",
+       [
+        6,
+        0.6
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "New Coke was later renamed Coke Two. And in two thousand two, it disappeared for good.",
+   "cams": [
+    [
+     "disappeared",
+     {
+      "shot": "wide",
+      "on": "tester2",
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "COKE II",
+    "sub": "GONE IN 2002",
+    "at": "Two",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "UH OH"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "enrico",
+     "pepsi2"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "enrico"
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "shock",
+      "Classic",
+      "cry",
+      "too"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "pepsi2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "dance",
+     "then": [
+      "fall",
+      "too"
+     ],
+     "prop": "sign:DAY OFF!",
+     "face": -1
+    }
+   ],
+   "say": "And Pepsi? The company that took a day off to celebrate? Coke Classic sold more than Pepsi too.",
+   "cams": [
+    [
+     "Classic",
+     {
+      "shot": "close",
+      "on": "enrico",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "too",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "pepsi2"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "UH OH, PEPSI",
+    "at": "Classic",
+    "color": "sky"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "hq",
+    "sign": "COCA-COLA"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "keough",
+     "goiz"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "keough",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "embarrassed",
+     "then": [
+      "proud",
+      "loved"
+     ],
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "goiz",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "facepalm",
+     "then": [
+      "cheer",
+      "loved"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1
+    }
+   ],
+   "say": "Coca-Cola had made the biggest mistake in its history, and it ended up more loved than ever.",
+   "cams": [
+    [
+     "mistake",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "loved",
+     {
+      "shot": "wide",
+      "on": [
+       "keough",
+       "goiz"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "vendingMachine",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "operator",
+     "fan"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "operator",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "phone",
+     "then": [
+      "proud",
+      "taste",
+      "cheer",
+      "loved"
+     ],
+     "prop": "phone"
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "dance",
+      "loved"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "And all those angry phone calls? They showed Coke something no taste test ever could. People didn't just drink Coke. They loved it.",
+   "cams": [
+    [
+     "taste",
+     {
+      "shot": "close",
+      "on": "operator",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "loved",
+     {
+      "shot": "mid",
+      "on": [
+       "operator",
+       "fan"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "THEY LOVED IT",
+    "at": "loved",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PEPSI",
+    "screen": "UH OH"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "enrico",
+     "goiz"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "goiz"
+   },
+   "cast": [
+    {
+     "id": "enrico",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "Turns",
+      "cry",
+      "seventy-nine"
+     ],
+     "prop": "bluecan:PEPSI"
+    },
+    {
+     "id": "goiz",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "wink",
+     "then": [
+      "present",
+      "closed",
+      "laugh",
+      "seventy-nine"
+     ],
+     "prop": "can:CLASSIC",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "enterAt": "Turns"
+    }
+   ],
+   "say": "Pepsi said the other guy blinked. Turns out, he just closed his eyes for seventy-nine days.",
+   "cams": [
+    [
+     "Turns",
+     {
+      "shot": "close",
+      "on": "goiz",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "seventy-nine",
+     {
+      "shot": "mid",
+      "on": [
+       "enrico",
+       "goiz"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "JUST BLINKED",
+    "sub": "FOR 79 DAYS",
+    "at": "closed",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "vendingMachine",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan",
+     "keough",
+     "enrico"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -1.6,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "keough",
+     "at": [
+      0.0,
+      0.1
+     ],
+     "pose": "wave",
+     "prop": "can:CLASSIC"
+    },
+    {
+     "id": "enrico",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "pose": "facepalm",
+     "prop": "bluecan:PEPSI",
+     "face": -1
+    }
+   ],
+   "say": "Follow for more true stories like this.",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
