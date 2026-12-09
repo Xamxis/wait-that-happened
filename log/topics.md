@@ -29,7 +29,7 @@
 - 2026-12-13: (long, RESERVED Vorrat Lang-A) Enzo Ferrari told tractor maker Ferruccio Lamborghini he could drive a tractor but never handle a Ferrari -> Lamborghini cars (1963), Miura, Countach poster car
 - 2026-12-16: (long, RESERVED Vorrat Lang-A) Adidas vs Puma: Dassler brothers' shoe company split (1948), town Herzogenaurach divided by the river ("town of bent necks"), rival shoes at World Cups, peace soccer match 2009
 - 2026-12-20: (long, RESERVED Vorrat Lang-A) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
-- RESERVIERT 2026-12-11 (Vorrat Shorts-1): Play-Doh was invented as wall cleaner (approved test story 09.12.)
+- 2026-12-11: (Vorrat) Play-Doh was invented as wall cleaner (1930s coal soot, Kutol, gas heat killed sales, teacher Kay Zufall: kids art + name Play-Doh instead of Rainbow Modeling Compound, kids TV every week, 2 billion+ cans)
 - RESERVIERT 2026-12-12 (Vorrat Shorts-1): Velcro inspired by burrs on a dog after a hike (George de Mestral)
 - RESERVIERT 2026-12-14 (Vorrat Shorts-1): Microwave oven invented after a candy bar melted in Percy Spencer's pocket
 - RESERVIERT 2026-12-15 (Vorrat Shorts-1): Slinky – a spring fell off a shelf (Richard James 1943), 400 sold in 90 minutes at Gimbels 1945
