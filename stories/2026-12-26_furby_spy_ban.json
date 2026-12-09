@@ -1,0 +1,774 @@
+{
+ "style": "cine",
+ "slug": "furby_spy_ban",
+ "length": "medium",
+ "highlight": [
+  "spy",
+  "banned",
+  "Furby",
+  "toy",
+  "English",
+  "learning",
+  "secrets",
+  "record",
+  "million"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-eight",
+   "1998"
+  ],
+  [
+   "nineteen ninety-nine",
+   "1999"
+  ],
+  [
+   "fourteen million",
+   "14 MILLION"
+  ]
+ ],
+ "cast": {
+  "agent": {
+   "preset": "detective1",
+   "hat": null,
+   "glasses": true,
+   "jacket": "#1d1d24",
+   "tie": "#1d1d24"
+  },
+  "guard": {
+   "preset": "guard1"
+  },
+  "boss": {
+   "preset": "ceo2",
+   "jacket": "#2b3a5a"
+  },
+  "fan": {
+   "preset": "student2",
+   "shirt": "#2fd6a3"
+  },
+  "clerk": {
+   "preset": "clerk2"
+  },
+  "toyboss": {
+   "preset": "ceo1",
+   "jacket": "#ff8a3d",
+   "tie": "#6b4de6",
+   "hairStyle": "curly",
+   "beard": false
+  },
+  "reporter": {
+   "preset": "reporter1"
+  },
+  "sci": {
+   "preset": "scientist2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "hq",
+    "sign": "NSA",
+    "props": [
+     {
+      "type": "barrier",
+      "at": [
+       3.5,
+       -3.5
+      ]
+     },
+     {
+      "type": "satelliteDish",
+      "at": [
+       -7,
+       -8
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "agent"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "agent",
+    "dist": 4.6
+   },
+   "cast": [
+    {
+     "id": "agent",
+     "at": [
+      -0.4,
+      -3.0
+     ],
+     "pose": "scared",
+     "face": 1,
+     "prop": "furby",
+     "then": [
+      "shock",
+      "spy",
+      "point",
+      "banned"
+     ]
+    },
+    {
+     "id": "guard",
+     "at": [
+      1.4,
+      -3.0
+     ],
+     "pose": "suspicious",
+     "face": -1,
+     "prop": "sign:BANNED!",
+     "then": [
+      "angry",
+      "banned"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    }
+   ],
+   "say": "America's top spy agency once banned a fluffy toy.",
+   "cams": [
+    [
+     "banned",
+     {
+      "shot": "mid",
+      "on": [
+       "agent",
+       "guard"
+      ],
+      "yaw": 5,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "BANNED?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "videostore",
+    "sign": "TOY STORE",
+    "poster": "FURBY",
+    "poster2": "NEW!",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       3.2,
+       -3.4
+      ]
+     },
+     {
+      "type": "teddyBear",
+      "at": [
+       -3.4,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      0.2,
+      -2.8
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "furby:#ff8a3d",
+     "then": [
+      "dance",
+      "hottest",
+      "present",
+      "language"
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "clerk",
+     "at": [
+      2.0,
+      -3.0
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "furby",
+     "then": [
+      "laugh",
+      "made-up"
+     ]
+    }
+   ],
+   "say": "In nineteen ninety-eight, the Furby was the hottest toy around. At first, it only spoke its own made-up language.",
+   "cams": [
+    [
+     "first",
+     {
+      "shot": "close",
+      "on": [
+       "fan"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "fan"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1998",
+    "sub": "HOTTEST TOY",
+    "at": "nineteen",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "night": false,
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "lampFloor",
+      "at": [
+       -4.6,
+       -5.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "furby:#ff8a3d",
+     "then": [
+      "surprised",
+      "English",
+      "excited",
+      "learning"
+     ],
+     "enter": [
+      -3,
+      -1.5
+     ]
+    }
+   ],
+   "say": "Then it slowly switched to English, like it was learning!",
+   "cams": [
+    [
+     "learning",
+     {
+      "shot": "close",
+      "on": [
+       "fan"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "fan"
+     }
+    ]
+   ],
+   "card": {
+    "big": "IT LEARNS?!",
+    "sub": "",
+    "at": "learning",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "TOP SECRET",
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       4.5,
+       -5
+      ]
+     },
+     {
+      "type": "safe",
+      "at": [
+       -4.6,
+       -5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "agent",
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "agent"
+   },
+   "cast": [
+    {
+     "id": "agent",
+     "at": [
+      -1.0,
+      -2.6
+     ],
+     "pose": "scared",
+     "face": 1,
+     "prop": "furby",
+     "then": [
+      "nervous",
+      "secrets",
+      "run",
+      "January"
+     ],
+     "move": [
+      [
+       "January",
+       [
+        -3.4,
+        -2.0
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.0,
+      -2.8
+     ],
+     "pose": "angry",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "slam",
+      "secrets",
+      "point",
+      "banned"
+     ],
+     "enter": [
+      6,
+      -1
+     ]
+    }
+   ],
+   "say": "The spy agency panicked. What if a Furby heard secrets and repeated them? In January nineteen ninety-nine, Furbies were banned from its offices.",
+   "cams": [
+    [
+     "secrets",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "boss"
+     }
+    ],
+    [
+     "banned",
+     {
+      "shot": "mid",
+      "on": [
+       "agent",
+       "boss"
+      ],
+      "yaw": 0,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "FURBY ALERT!",
+    "sub": "NO FURBIES ALLOWED",
+    "at": "January",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "FURBY IS NOT A SPY!",
+    "screenBg": "#ff4f7b"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toyboss"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "toyboss",
+    "dist": 4.5
+   },
+   "cast": [
+    {
+     "id": "toyboss",
+     "at": [
+      -0.4,
+      -0.7
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "furby",
+     "then": [
+      "laugh",
+      "Furby",
+      "shrug",
+      "spy!"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    },
+    {
+     "id": "reporter",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "pose": "talk",
+     "face": -1,
+     "prop": "mic",
+     "then": [
+      "laugh",
+      "spy!"
+     ]
+    }
+   ],
+   "say": "But it gets funnier. The toy company's boss had to say: Furby is not a spy!",
+   "cams": [
+    [
+     "Furby",
+     {
+      "shot": "close",
+      "on": [
+       "toyboss"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "toyboss"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOT A SPY!",
+    "sub": "",
+    "at": "Furby",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "NO RECORDER",
+     "WORDS BUILT IN"
+    ],
+    "props": [
+     {
+      "type": "microscope",
+      "at": [
+       3.8,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sci"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "sci"
+   },
+   "cast": [
+    {
+     "id": "sci",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "furby",
+     "then": [
+      "shrug",
+      "record",
+      "point",
+      "built"
+     ]
+    },
+    {
+     "id": "agent",
+     "at": [
+      1.4,
+      -2.4
+     ],
+     "pose": "nervous",
+     "face": -1,
+     "then": [
+      "embarrassed",
+      "built"
+     ],
+     "enter": [
+      6,
+      -1
+     ]
+    }
+   ],
+   "say": "You see, Furby couldn't record anything. Its English words were already built in.",
+   "cams": [
+    [
+     "built",
+     {
+      "shot": "mid",
+      "on": [
+       "sci",
+       "agent"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO RECORDER",
+    "sub": "",
+    "at": "record",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "videostore",
+    "sign": "TOY STORE",
+    "poster": "FURBY",
+    "poster2": "NEW!",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       3.2,
+       -3.4
+      ]
+     },
+     {
+      "type": "teddyBear",
+      "at": [
+       -3.4,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "clerk"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.8,
+      -2.8
+     ],
+     "pose": "cheer",
+     "face": 1,
+     "prop": "furby:#ff8a3d",
+     "then": [
+      "dance",
+      "spies"
+     ]
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.7,
+      -3.0
+     ],
+     "pose": "count",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "laugh",
+      "spies"
+     ]
+    },
+    {
+     "id": "agent",
+     "at": [
+      2.4,
+      -2.2
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "furby",
+     "then": [
+      "facepalm",
+      "Not",
+      "fall",
+      "told"
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true
+    }
+   ],
+   "say": "That year, fans bought fourteen million of these fluffy spies. Not one secret was ever told.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "agent",
+       "clerk"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "agent"
+     }
+    ]
+   ],
+   "card": {
+    "big": "14 MILLION",
+    "sub": "SOLD IN 1999",
+    "at": "fourteen",
+    "color": "lemon",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "videostore",
+    "sign": "TOY STORE",
+    "poster": "FURBY",
+    "poster2": "NEW!",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       3.2,
+       -3.4
+      ]
+     },
+     {
+      "type": "teddyBear",
+      "at": [
+       -3.4,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "clerk",
+     "agent"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.8,
+      -2.8
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "furby:#ff8a3d"
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.7,
+      -3.0
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "furby"
+    },
+    {
+     "id": "agent",
+     "at": [
+      2.4,
+      -2.2
+     ],
+     "pose": "cry",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}

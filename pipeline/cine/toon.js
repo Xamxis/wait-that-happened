@@ -309,6 +309,37 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = INK; ellipse(x, cx, cy, 16, 14); x.fill(); x.fillStyle = '#fff'; for (const s of [-1, 1]) { ellipse(x, cx + s * 6, cy - 3, 4, 5); x.fill(); }
     x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = '#fff'; x.font = '26px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('AMAZING', 0, -167);
   }
+  else if (name === 'puttyegg') {   // 2026-12-10: red plastic egg, top half lifted, pink bouncy putty stretching out of it
+    x.rotate(-.08); const c = arg || '#e0302a', st = Math.abs(Math.sin(t * 2.5));
+    x.fillStyle = c; x.beginPath(); x.ellipse(0, -40, 48, 40, 0, 0, Math.PI); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#ff9fc4'; x.beginPath(); x.moveTo(-30, -42); x.quadraticCurveTo(-24, -70 - st * 50, 0, -78 - st * 60); x.quadraticCurveTo(24, -70 - st * 50, 30, -42); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.5)'; ellipse(x, -8, -60 - st * 40, 6, 10); x.fill();
+    x.save(); x.translate(26, -108 - st * 60); x.rotate(.5); x.fillStyle = c; x.beginPath(); x.ellipse(0, 0, 46, 40, 0, Math.PI, 0); x.closePath(); x.fill(); x.stroke(); x.restore();
+  }
+  else if (name === 'ketchup') {   // 2026-12-10: red squeeze bottle with white cap and KETCHUP label (squeezes)
+    const sq = 1 - Math.abs(Math.sin(t * 3)) * .06; x.rotate(-.1); x.scale(sq, 1);
+    x.fillStyle = '#d8281e'; rr(x, -34, -150, 68, 150, 22); x.fill(); x.stroke(); x.fillStyle = '#fff'; rr(x, -20, -176, 40, 30, 6); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-6, -176); x.lineTo(0, -196); x.lineTo(6, -176); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#fff8e0'; rr(x, -30, -110, 60, 52, 6); x.fill(); x.fillStyle = '#2f9a3a'; ellipse(x, 0, -96, 9, 6); x.fill(); x.fillStyle = '#d8281e'; x.font = '15px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('KETCHUP', 0, -72);
+  }
+  else if (name === 'pills') {   // 2026-12-10: old brown medicine bottle with a tomato on the label, pills jump out
+    x.rotate(-.1); const c = arg || '#7a4a2a';
+    x.fillStyle = c; rr(x, -40, -130, 80, 130, 12); x.fill(); x.stroke(); x.fillStyle = INK; rr(x, -22, -158, 44, 30, 5); x.fill();
+    x.fillStyle = '#f4ead0'; rr(x, -34, -104, 68, 70, 6); x.fill(); x.stroke(); x.fillStyle = '#e0302a'; ellipse(x, 0, -80, 16, 14); x.fill(); x.stroke(); x.fillStyle = '#2f9a3a'; x.fillRect(-6, -98, 12, 6);
+    x.fillStyle = INK; x.font = '13px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('PILLS', 0, -50); if (facing < 0) x.scale(-1, 1);
+    for (let i = 0; i < 3; i++) { const ph = (t * 1.6 + i / 3) % 1; x.fillStyle = '#e8e0f0'; ellipse(x, -10 + i * 10 + ph * 20 * (i - 1), -165 - Math.sin(ph * Math.PI) * 50, 9, 6); x.fill(); x.stroke(); }
+  }
+  else if (name === 'cards') {   // 2026-12-10: fan of small flower playing cards (red/black/white), fan opens and closes a bit
+    const sp = .22 + Math.sin(t * 2) * .05; x.rotate(-.1); const C = ['#e03a3a', '#fbfbf6', '#1d1d24', '#fbfbf6', '#e03a3a'];
+    for (let i = 0; i < 5; i++) { x.save(); x.rotate((i - 2) * sp); x.fillStyle = C[i]; rr(x, -26, -120, 52, 84, 6); x.fill(); x.stroke();
+      x.fillStyle = i % 2 ? '#e03a3a' : '#ffd23f'; ellipse(x, 0, -90, 11, 11); x.fill(); x.fillStyle = '#2f9a3a'; x.fillRect(-3, -78, 6, 22); x.restore(); }
+  }
+  else if (name === 'ricebowl') {   // 2026-12-10: bowl of instant rice with steam + chopsticks
+    x.rotate(-.06); x.fillStyle = '#fbfbf6'; x.beginPath(); x.ellipse(0, -60, 54, 34, 0, Math.PI, 0); x.closePath(); x.fill(); x.stroke();
+    for (const [dx, dy] of [[-30, -64], [-14, -72], [2, -70], [18, -66], [32, -62], [-22, -58], [10, -60]]) { ellipse(x, dx, dy, 9, 6); x.fill(); x.stroke(); }
+    x.fillStyle = arg || '#e03a3a'; x.beginPath(); x.moveTo(-56, -60); x.lineTo(56, -60); x.quadraticCurveTo(50, -6, 0, -4); x.quadraticCurveTo(-50, -6, -56, -60); x.fill(); x.stroke();
+    x.fillStyle = '#8a5a3c'; x.save(); x.translate(20, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
+    x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -85); x.quadraticCurveTo(-24 + w, -110, -12, -135); x.moveTo(6, -85); x.quadraticCurveTo(-4 - w, -110, 8, -135); x.stroke();
+  }
   else if (name === 'rudolph') {   // 2026-12-10: Christmas storybook, reindeer face on the cover, glowing red nose (pulses)
     x.rotate(-.1); x.fillStyle = arg || '#2a7a4a'; rr(x, -78, -175, 156, 190, 10); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.fillRect(-72, 6, 148, 8);
     x.strokeStyle = '#7a4a2a'; x.lineWidth = 9; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 22, -128); x.lineTo(s * 40, -160); x.lineTo(s * 58, -158); x.moveTo(s * 38, -150); x.lineTo(s * 30, -170); x.stroke(); }
