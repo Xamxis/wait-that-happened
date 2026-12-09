@@ -3,7 +3,7 @@
 Channel: **Wait, That Happened?** (YouTube, English, cartoon Shorts about funny true stories and mishaps).
 All times are Europe/Vienna. Every run is a fresh session: follow this file step by step.
 **ONE video per day, fixed at 14:00** (Timon 2026-12-09, from 2026-12-10; before: two Shorts at 14:00 + 18:00). There is no 18:00 slot any more (no slot 2).
-The **P. Production run** (~12:25: story → video → hand-off) and the **U. Upload run** (~13:57: YouTube + Drive archive) work on slot 1 only. **S. Statistics run** updates the Drive sheet at 14:20.
+The **P. Production run** (~12:25: story → video → hand-off) and the **U. Upload run** (~13:57: YouTube + Drive archive) work on slot 1 only. **S. Statistics run** updates the Drive sheet on Wednesdays at 18:00.
 
 The task steps are in one file per section under `runbook/` (index: `RUNBOOK.md`). Uploads (section U) and the statistics sheet (section S) are done by Claude scheduled tasks (GitHub Actions exist but are switched off).
 
