@@ -62,7 +62,7 @@
 - 2027-01-30: (RESERVIERT Vorrat Shorts 26.01.–02.02.) PEZ was a peppermint for adults who wanted to quit smoking (Austria 1927, Eduard Haas), flopped in the US, heads on dispensers for kids
 - 2027-02-01: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Corn Flakes: Kellogg brothers left boiled wheat out too long (1894), flaked it anyway, Will added sugar, brothers fought in court
 - 2027-02-02: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Groundhog Day: a town lets a groundhog (Punxsutawney Phil) predict winter since 1887, right only ~4 in 10 times
-- 2027-02-04: (RESERVIERT Vorrat Shorts 04.–11.02.) Coca-Cola sold only ~9 glasses a day in its first year (1886, pharmacist John Pemberton, spent more on ads than he earned, sold his rights for little, today ~2 billion drinks a day)
+- 2027-02-04: Coca-Cola sold only ~9 glasses a day in its first year (1886, pharmacist John Pemberton, Frank Robinson named it, 5 cents a glass, Pemberton sold piece by piece, Asa Candler owned it all for ~$2,300, free-glass coupons)
 - 2027-02-05: (RESERVIERT Vorrat Shorts 04.–11.02.) Ice cream cone at the 1904 St. Louis World's Fair: ice cream seller ran out of cups, waffle seller next door rolled waffles into cones
 - 2027-02-06: (RESERVIERT Vorrat Shorts 04.–11.02.) Pac-Man was inspired by a pizza with one slice missing (Toru Iwatani 1980, game for everyone incl. girls, ghosts, best-selling arcade game)
 - 2027-02-08: (RESERVIERT Vorrat Shorts 04.–11.02.) Earmuffs invented by 15-year-old Chester Greenwood (1873, cold ears ice skating, wire + fur, patent 1877, factory, Farmington "Earmuff Capital", Chester Greenwood Day)

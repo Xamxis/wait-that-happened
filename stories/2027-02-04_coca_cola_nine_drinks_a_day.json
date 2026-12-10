@@ -1,0 +1,697 @@
+{
+ "style": "cine",
+ "slug": "coca_cola_nine_drinks_a_day",
+ "length": "medium",
+ "highlight": [
+  "nine drinks",
+  "Coca-Cola",
+  "John Pemberton",
+  "two big C's",
+  "five cents",
+  "piece by piece",
+  "Asa Candler",
+  "free glass",
+  "all over the world"
+ ],
+ "caps": [
+  [
+   "eighteen eighty-six",
+   "1886"
+  ],
+  [
+   "two thousand three hundred dollars",
+   "$2,300"
+  ],
+  [
+   "five cents",
+   "5 cents"
+  ],
+  [
+   "nine",
+   "9"
+  ]
+ ],
+ "cast": {
+  "john": {
+   "preset": "doctor1",
+   "outfit": "labcoat",
+   "mustache": true,
+   "hair": "#9a9a9a"
+  },
+  "frank": {
+   "preset": "clerk1",
+   "vest": "#3a3356",
+   "hat": {
+    "type": "top",
+    "color": "#2a2a30"
+   }
+  },
+  "clerk": {
+   "preset": "waiter1",
+   "outfit": "apron",
+   "bowtie": "#d8302a",
+   "hairStyle": "slick"
+  },
+  "guest": {
+   "preset": "grandma1"
+  },
+  "asa": {
+   "preset": "banker1",
+   "jacket": "#2a2a30",
+   "tie": "#d8302a"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff8a3d"
+  },
+  "fan": {
+   "preset": "tourist1",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "diner",
+    "sign": "JACOBS' PHARMACY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "clerk",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "nine",
+     {
+      "shot": "close",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -0.2,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "sodaglass",
+     "then": [
+      "shock",
+      "nine",
+      "sad",
+      "day"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "9 A DAY?!",
+    "sub": "COCA-COLA'S FIRST YEAR",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "Coca-Cola once sold only nine drinks a day."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "SECRET",
+     "SYRUP"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       1.6,
+       -2.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "john"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "john",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "brown",
+     {
+      "shot": "close",
+      "on": [
+       "john"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "john"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -0.3,
+      -1.2
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "present",
+     "prop": "sodaglass",
+     "then": [
+      "think",
+      "brown",
+      "excited",
+      "Atlanta"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1886",
+    "sub": "A PHARMACIST'S NEW SYRUP",
+    "at": "eighteen",
+    "color": "mint"
+   },
+   "say": "In eighteen eighty-six, pharmacist John Pemberton mixed a sweet brown syrup in Atlanta."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "PEMBERTON & CO.",
+    "board": [
+     "NAME?",
+     "COCA-COLA"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "frank",
+     "john"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "frank",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "close",
+      "on": [
+       "frank"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "frank"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "frank",
+     "at": [
+      -0.7,
+      -1.4
+     ],
+     "pose": "write",
+     "prop": "sign:COCA-COLA",
+     "then": [
+      "present",
+      "Coca-Cola",
+      "proud",
+      "ads"
+     ],
+     "face": 1
+    },
+    {
+     "id": "john",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "pose": "think",
+     "prop": "sodaglass",
+     "then": [
+      "clap",
+      "two"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "C + C",
+    "sub": "LOOKS GREAT IN ADS",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "His partner Frank Robinson named it Coca-Cola, because two big C's would look great in ads."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "diner",
+    "sign": "JACOBS' PHARMACY"
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "clerk",
+     "guest"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "clerk",
+    "dist": 5.6
+   },
+   "cams": [
+    [
+     "whole",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -0.7,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "sodaglass",
+     "then": [
+      "nervous",
+      "whole",
+      "sad",
+      "nine"
+     ],
+     "face": 1
+    },
+    {
+     "id": "guest",
+     "at": [
+      0.9,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "talk",
+     "prop": "coffee",
+     "then": [
+      "shrug",
+      "five",
+      "bored",
+      "whole"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "5\u00a2",
+    "sub": "PER GLASS",
+    "at": "five",
+    "until": "whole",
+    "color": "mint"
+   },
+   "say": "A glass cost five cents. But in the whole first year, only about nine glasses were sold each day."
+  },
+  {
+   "part": "esc1",
+   "level": 2,
+   "loc": {
+    "type": "town",
+    "sign": "ATLANTA",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "john",
+     "asa"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "john",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "piece",
+     {
+      "shot": "mid",
+      "on": [
+       "asa",
+       "john"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "asa"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -0.9,
+      -0.6
+     ],
+     "pose": "sad",
+     "prop": "contract",
+     "then": [
+      "present",
+      "sold",
+      "shrug",
+      "piece"
+     ],
+     "face": 1
+    },
+    {
+     "id": "asa",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "smug",
+     "prop": "briefcase",
+     "then": [
+      "count",
+      "piece"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And then it got worse. Pemberton never saw how big it could become, so he sold his business piece by piece."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "boardroom",
+    "sign": "CANDLER"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "asa"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "asa",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "close",
+      "on": [
+       "asa"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "asa"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "asa",
+     "at": [
+      -0.2,
+      0.5
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "smug",
+      "two",
+      "laugh",
+      "hundred"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "$2,300",
+    "sub": "FOR ALL OF COCA-COLA",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "Businessman Asa Candler ended up owning all of it, for about two thousand three hundred dollars."
+  },
+  {
+   "part": "yousee",
+   "level": 3,
+   "loc": {
+    "type": "town",
+    "sign": "ATLANTA",
+    "golden": true
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "asa",
+     "kid",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "asa",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "free",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "fan"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "kid"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "asa",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "point",
+      "free"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid",
+     "at": [
+      0.2,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "sodaglass",
+     "then": [
+      "cheer",
+      "free"
+     ],
+     "face": -1
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.4,
+      -0.6
+     ],
+     "enter": [
+      8,
+      0
+     ],
+     "enterAt": "thousands",
+     "pose": "excited",
+     "prop": "sodaglass",
+     "then": [
+      "dance",
+      "glass"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FREE DRINK!",
+    "sub": "THOUSANDS OF COUPONS",
+    "at": "free",
+    "color": "mint"
+   },
+   "say": "You see, Candler handed out thousands of coupons for a free glass, and people got hooked."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "diner",
+    "sign": "JACOBS' PHARMACY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "clerk",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "nine",
+     {
+      "shot": "close",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "can:COLA",
+     "then": [
+      "proud",
+      "world",
+      "laugh",
+      "nine"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.9,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "cheer",
+     "prop": "sodaglass",
+     "then": [
+      "thumbs",
+      "nine"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WORLDWIDE",
+    "sub": "FROM 9 DRINKS A DAY",
+    "at": "world",
+    "color": "lemon"
+   },
+   "say": "Today, Coca-Cola is sold all over the world. Not bad for nine drinks a day."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "diner",
+    "sign": "JACOBS' PHARMACY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk",
+     "fan"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "wave",
+     "prop": "sodaglass",
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.9,
+      -2.0
+     ],
+     "pose": "wave",
+     "prop": "sodaglass",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
