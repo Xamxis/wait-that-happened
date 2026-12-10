@@ -1,0 +1,60 @@
+import sys; sys.path.insert(0,'/home/claude/build'); from common import C, save
+TOWN={"type":"town","sign":"PEPSI-COLA","golden":True}
+HARB={"type":"harbour","sign":"SUGAR DOCK"}
+OFF={"type":"startup","sign":"PEPSI-COLA","board":["BROKE","AGAIN"]}
+COKE={"type":"startup","sign":"COCA-COLA","board":["NO","THANKS"]}
+SHOP={"type":"supermarket","sign":"BIG BOTTLES"}
+DINER={"type":"diner","sign":"NICKEL BAR"}
+beats=[
+ dict(part="hook",loc=TOWN,cam=C("mid","guth",20,"in",focus="guth",dist=4.2),
+  cams=[["twice",C("close","guth",-10,"push",focus="guth")]],
+  cast=[dict(id="guth",at=[-0.2,-0.6],pose="present",prop="sodabottle",then=["sad","broke","pitch","begged"],face=1)],
+  card=dict(big="BROKE TWICE",sub="THEN BEGGED COCA-COLA",at=0,color="berry"),
+  say="Pepsi went broke twice, then begged Coca-Cola to buy it."),
+ dict(part="setup",loc=HARB,cam=C("mid","owner",15,"push",focus="owner",dist=4.4),
+  cams=[["everything",C("close","owner",-10,"in",focus="owner")]],
+  cast=[dict(id="owner",at=[-0.3,-0.6],enter=[-6,-0.6],pose="shock",prop="paper",then=["cry","crashed","facepalm","everything"],face=1)],
+  card=dict(big="1923",sub="SUGAR PRICES CRASHED",at="nineteen",color="lemon"),
+  say="In nineteen twenty-three, sugar prices crashed and Pepsi lost everything."),
+ dict(part="setup",loc=OFF,cam=C("mid",["guth","owner"],10,"in",focus="guth",dist=4.8),
+  cams=[["dollars",C("close","guth",-10,"in",focus="guth")]],
+  cast=[dict(id="owner",at=[0.8,-1.4],pose="sad",prop="briefcase",then=["cry","again"],face=-1),
+        dict(id="guth",at=[-0.7,-1.4],enter=[-7,-1.4],pose="write",prop="cheque:$10,500",then=["present","Guth","proud","dollars"],face=1)],
+  card=dict(big="$10,500",sub="FOR WHAT WAS LEFT",at="ten",color="mint"),
+  say="Eight years later, during the Great Depression, it went broke again. Businessman Charles Guth bought what was left for just ten thousand five hundred dollars."),
+ dict(part="mock",level=1,loc=COKE,cam=C("full",["guth","boss"],10,"in",focus="boss",dist=5.6),
+  cams=[["again",C("mid","boss",-15,"push",focus="boss")]],
+  cast=[dict(id="guth",at=[-0.8,-1.4],enter=[-7,-1.4],pose="pitch",prop="sodabottle",then=["sad","said","nervous","again"],face=1),
+        dict(id="boss",at=[0.9,-1.4],pose="cross",then=["smug","said","laugh","again"],face=-1)],
+  card=dict(big="NO!",sub="SAID COCA-COLA",at="said",color="berry"),
+  say="Guth offered Pepsi to Coca-Cola. Coke said no, again and again."),
+ dict(part="esc1",level=2,loc=SHOP,cam=C("mid",["guth","shopper"],10,"in",focus="guth",dist=4.6),
+  cams=[["nickel",C("mid",["shopper","guth"],-15,"orbitL",focus="shopper")]],
+  cast=[dict(id="guth",at=[-0.8,-1.4],pose="present",prop="sodabottle:big",then=["cheer","bottle","thumbs","nickel"],face=1),
+        dict(id="shopper",at=[0.7,-1.4],enter=[7,-1.4],pose="surprised",prop="money",then=["excited","nickel"],face=-1)],
+  card=dict(big="12 OZ = 5¢",sub="A BIG BOTTLE FOR A NICKEL",at="twelve",color="lemon"),
+  say="So Pepsi tried something simple. A big twelve-ounce bottle, for just one nickel."),
+ dict(part="yousee",level=3,loc=DINER,cam=C("mid",["farmer","gran"],10,"push",focus="gran",dist=5),
+  cams=[["double",C("mid",["gran","farmer"],-10,"in",focus="gran")],["huge",C("close","gran",-10,"in",focus="gran")]],
+  cast=[dict(id="farmer",at=[-0.8,-2.0],pose="shrug",prop="sodabottle:small",then=["confused","nickel","sad","double"],face=1),
+        dict(id="gran",at=[0.8,-2.0],enter=[7,-1],pose="excited",prop="sodabottle:big",then=["cheer","double","dance","huge"],face=-1)],
+  card=dict(big="6 OZ vs 12 OZ",sub="SAME NICKEL",at="six",color="mint"),
+  say="You see, other sodas gave about six ounces for a nickel. Pepsi gave double, and in hard times, that was huge."),
+ dict(part="payoff",loc=TOWN,cam=C("mid",["guth","boss"],10,"in",focus="guth",dist=5),
+  cams=[["Earth",C("close","guth",-10,"in",focus="guth")]],
+  cast=[dict(id="guth",at=[-0.7,-0.6],pose="present",prop="sodabottle:big",then=["proud","biggest","laugh","nobody"],face=1),
+        dict(id="boss",at=[1.0,-0.6],enter=[7,0],pose="surprised",then=["facepalm","Earth","cry","nobody"],face=-1)],
+  card=dict(big="HUGE TODAY",sub="ONE OF THE BIGGEST DRINKS",at="biggest",color="lemon"),
+  say="Sales shot up, and today Pepsi is one of the biggest drinks on Earth. Not bad for a company nobody wanted."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=TOWN,cam=C("mid",["guth","boss"],0,"out"),
+  cast=[dict(id="guth",at=[-0.7,-0.6],pose="wave",prop="sodabottle:big",face=1),dict(id="boss",at=[1.0,-0.6],pose="cry",face=-1)],say="")
+]
+save('2027-01-25',{"style":"cine","slug":"pepsi_broke_twice","length":"medium",
+ "highlight":["broke twice","Coca-Cola","sugar prices","Charles Guth","ten thousand five hundred dollars","again and again","twelve-ounce","nickel","double","biggest drinks"],
+ "caps":[["nineteen twenty-three","1923"],["ten thousand five hundred dollars","$10,500"],["twelve-ounce","12-ounce"],["six ounces","6 ounces"]],
+ "cast":{"guth":{"preset":"ceo1","jacket":"#6b4a32","tie":"#ffd23f","mustache":True,"beard":False},
+  "owner":{"preset":"banker1","vest":"#6b4de6","tie":"#c8352b"},
+  "boss":{"preset":"investor1","bowtie":"#d8302a"},
+  "shopper":{"preset":"clerk2","shirt":"#ff8a3d"},
+  "farmer":{"preset":"farmer1"},"gran":{"preset":"grandma1","dress":"#ff4f7b"}},
+ "beats":beats})

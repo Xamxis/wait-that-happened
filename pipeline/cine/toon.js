@@ -607,6 +607,16 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = 'rgba(220,240,255,.7)'; rr(x, -30, -22, 60, 14, 5); x.fill(); x.stroke(); rr(x, -8, -8, 16, 8, 3); x.fill(); rr(x, -36, 0, 72, 12, 6); x.fill(); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.8)'; for (let i = 0; i < 5; i++) { const ph = (t * .9 + i / 5) % 1; ellipse(x, -18 + (i * 9) % 36, -40 - ph * 100, 4, 4); x.fill(); }
     x.strokeStyle = 'rgba(255,255,255,.6)'; x.lineWidth = 6; x.beginPath(); x.moveTo(-34, -140); x.lineTo(-22, -40); x.stroke(); }
+  else if (name === 'sodabottle') {   // 2027-01-25 Vorrat (Pepsi story): glass cola bottle with dark cola, blue cap + plain-text label (arg 'big' = 12-oz, taller and wider; 'small' = short 6-oz bottle); bubbles rise
+    const big = arg === 'big', k = big ? 1.35 : .92; x.rotate(-.08 + Math.sin(t * 3) * .03); x.scale(k, k);
+    const body = (d) => { x.beginPath(); x.moveTo(-12 + d, -196); x.lineTo(-12 + d, -156); x.quadraticCurveTo(-40 + d, -136, -38 + d, -100); x.lineTo(-36 + d, -22); x.quadraticCurveTo(-34, -4, -18, -4); x.lineTo(18, -4); x.quadraticCurveTo(34, -4, 36 - d, -22); x.lineTo(38 - d, -100); x.quadraticCurveTo(40 - d, -136, 12 - d, -156); x.lineTo(12 - d, -196); x.closePath(); };
+    x.fillStyle = 'rgba(210,235,245,.6)'; body(0); x.fill(); x.stroke();
+    x.fillStyle = '#4a2414'; body(7); x.save(); x.clip(); x.fillRect(-60, -140, 120, 140); x.restore();
+    x.fillStyle = '#2a5bd8'; rr(x, -16, -212, 32, 18, 4); x.fill(); x.stroke();
+    x.fillStyle = '#2a5bd8'; rr(x, -37, -100, 74, 50, 6); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; x.font = '19px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('COLA', 0, -75); x.restore();
+    x.fillStyle = 'rgba(255,255,255,.8)'; for (let i = 0; i < 4; i++) { const ph = (t * .8 + i / 4) % 1; ellipse(x, -10 + (i * 7) % 24, -20 - ph * 70, 3, 3); x.fill(); }
+    x.strokeStyle = 'rgba(255,255,255,.6)'; x.lineWidth = 5; x.beginPath(); x.moveTo(-28, -128); x.lineTo(-30, -108); x.stroke(); }
   else if (name === 'cone') {   // 2027-02 Vorrat (ice cream cone story): waffle cone with a scoop (arg = scoop color), 'empty' = rolled waffle only, 'waffle' = flat round waffle pastry
     x.rotate(Math.sin(t * 3) * .06); const waf = '#d9a352', dark = '#a8742e';
     if (arg === 'waffle') { x.fillStyle = waf; ellipse(x, 0, -80, 70, 70); x.fill(); x.stroke(); x.strokeStyle = dark; x.lineWidth = 4; for (let i = -2; i <= 2; i++) { x.beginPath(); x.moveTo(-55 + i * 0, -80 + i * 24); x.lineTo(55, -80 + i * 24); x.moveTo(i * 24, -140); x.lineTo(i * 24, -20); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; ellipse(x, 0, -80, 70, 70); x.stroke(); }
