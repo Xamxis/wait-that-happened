@@ -384,6 +384,20 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.strokeStyle = '#fff'; x.lineWidth = 8; x.beginPath(); x.moveTo(-50, -40); x.quadraticCurveTo(0, -36, 40, -62); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
     x.fillStyle = '#f4f0e0'; rr(x, -86, -26, 176, 22, 8); x.fill(); x.stroke(); x.fillStyle = INK; for (let i = 0; i < 10; i++) { x.fillRect(-78 + i * 17, -2, 8, 10); }
   }
+  else if (name === 'turtle') {   // 2026-12-10: simple masked cartoon turtle; arg 'paper' = pencil sketch on a sheet, else a green toy figure that wiggles; mask color via 'toy:#hex' not needed
+    const paper = arg === 'paper', w = paper ? 0 : Math.sin(t * 5) * .12; x.rotate(-.08 + w);
+    if (paper) { x.fillStyle = '#fff'; rr(x, -80, -190, 160, 200, 6); x.fill(); x.stroke(); x.strokeStyle = 'rgba(40,40,60,.85)'; x.lineWidth = 4; }
+    const G = paper ? 'rgba(0,0,0,0)' : '#4caf50', S = paper ? 'rgba(0,0,0,0)' : '#a8743f', M = paper ? 'rgba(0,0,0,0)' : (arg && arg[0] === '#' ? arg : '#2a6fd8');
+    x.fillStyle = S; x.beginPath(); x.ellipse(0, -60, 40, 48, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(-30, -70); x.lineTo(30, -70); x.moveTo(-34, -46); x.lineTo(34, -46); x.stroke();
+    x.fillStyle = G; ellipse(x, 0, -128, 32, 28); x.fill(); x.stroke();
+    x.fillStyle = M; x.fillRect(-33, -138, 66, 14); x.strokeRect(-33, -138, 66, 14); x.beginPath(); x.moveTo(30, -134); x.lineTo(50, -146 + Math.sin(t * 6) * 6); x.lineTo(48, -126); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = paper ? 'rgba(0,0,0,0)' : '#fff'; for (const sx of [-1, 1]) { ellipse(x, sx * 12, -131, 6, 5); x.fill(); if (paper) x.stroke(); }
+    x.beginPath(); x.arc(0, -116, 12, .2, Math.PI - .2); x.stroke();
+    x.fillStyle = G; for (const sx of [-1, 1]) { x.beginPath(); x.ellipse(sx * 48, -72, 12, 26, sx * .6, 0, Math.PI * 2); x.fill(); x.stroke(); x.beginPath(); x.ellipse(sx * 22, -6, 12, 22, 0, 0, Math.PI * 2); x.fill(); x.stroke(); }
+    x.save(); x.translate(60, -96); x.rotate(Math.sin(t * 7) * .8); x.fillStyle = paper ? 'rgba(0,0,0,0)' : '#7a4a2a'; rr(x, -5, -30, 10, 30, 3); x.fill(); x.stroke(); x.beginPath(); x.moveTo(0, -30); x.lineTo(12, -44); x.stroke(); rr(x, 8, -74, 10, 30, 3); x.fill(); x.stroke(); x.restore();
+    x.strokeStyle = INK; x.lineWidth = 7;
+  }
   else if (name === 'rudolph') {   // 2026-12-10: Christmas storybook, reindeer face on the cover, glowing red nose (pulses)
     x.rotate(-.1); x.fillStyle = arg || '#2a7a4a'; rr(x, -78, -175, 156, 190, 10); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.fillRect(-72, 6, 148, 8);
     x.strokeStyle = '#7a4a2a'; x.lineWidth = 9; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 22, -128); x.lineTo(s * 40, -160); x.lineTo(s * 58, -158); x.moveTo(s * 38, -150); x.lineTo(s * 30, -170); x.stroke(); }
