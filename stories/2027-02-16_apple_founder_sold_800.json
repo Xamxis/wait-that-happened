@@ -1,0 +1,816 @@
+{
+ "style": "cine",
+ "slug": "apple_founder_sold_800",
+ "length": "medium",
+ "highlight": [
+  "ten percent",
+  "Apple",
+  "eight hundred dollars",
+  "Ronald Wayne",
+  "contract",
+  "forty-five",
+  "fifteen thousand",
+  "scared",
+  "twelve days",
+  "hundreds of billions",
+  "no regrets"
+ ],
+ "caps": [
+  [
+   "nineteen seventy-six",
+   "1976"
+  ],
+  [
+   "ten percent",
+   "10%"
+  ],
+  [
+   "eight hundred dollars",
+   "$800"
+  ],
+  [
+   "forty-five",
+   "45%"
+  ],
+  [
+   "fifteen thousand dollars",
+   "$15,000"
+  ],
+  [
+   "twelve days",
+   "12 days"
+  ],
+  [
+   "fifteen hundred",
+   "$1,500"
+  ]
+ ],
+ "cast": {
+  "wayne": {
+   "preset": "grandpa1",
+   "build": "slim",
+   "hairStyle": "slick",
+   "hair": "#b8b8c0",
+   "beard": false,
+   "mustache": true,
+   "glasses": true,
+   "shirt": "#fff4e0",
+   "jacket": "#6b4630",
+   "tie": "#2b2545"
+  },
+  "jobs": {
+   "preset": "founder1",
+   "glasses": false,
+   "hairStyle": "swoop",
+   "hair": "#2e211b",
+   "beard": true,
+   "shirt": "#ffffff"
+  },
+  "woz": {
+   "preset": "coder1",
+   "hairStyle": "curly",
+   "hair": "#3a2a20",
+   "beard": true,
+   "build": "round",
+   "shirt": "#2fd6a3"
+  },
+  "banker": {
+   "preset": "banker1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "props": [
+     {
+      "type": "piggyBank",
+      "at": [
+       2.2,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wayne"
+    ],
+    "yaw": -25,
+    "move": "push",
+    "focus": "wayne",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "eight hundred",
+     {
+      "shot": "close",
+      "on": [
+       "wayne"
+      ],
+      "yaw": -30,
+      "move": "in",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wayne",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "proud",
+      "eight hundred"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "10% = $800",
+    "sub": "OF APPLE?!",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "This man sold ten percent of Apple for eight hundred dollars."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "APPLE COMPUTER",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       0.2,
+       -4.4
+      ]
+     },
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "jobs",
+     "woz",
+     "wayne"
+    ],
+    "yaw": 10,
+    "move": "truckL",
+    "focus": "jobs",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "third",
+     {
+      "shot": "mid",
+      "on": [
+       "wayne",
+       "jobs"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jobs",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "pitch",
+     "then": [
+      "point",
+      "third"
+     ],
+     "face": 1
+    },
+    {
+     "id": "woz",
+     "at": [
+      -1.6,
+      -2.4
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "wave",
+      "third"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wayne",
+     "at": [
+      1.0,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "third",
+     "pose": "wave",
+     "prop": "briefcase",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "APRIL 1976",
+    "sub": "3 FOUNDERS",
+    "at": "April",
+    "color": "mint"
+   },
+   "say": "April nineteen seventy-six. Steve Jobs and Steve Wozniak started Apple with a third partner: Ronald Wayne."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": "APPLE",
+    "board": [
+     "JOBS 45%",
+     "WOZ 45%",
+     "WAYNE 10%"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       -2.8,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wayne",
+     "jobs"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "wayne"
+   },
+   "cams": [
+    [
+     "forty-five",
+     {
+      "shot": "mid",
+      "on": [
+       "jobs",
+       "woz"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "jobs"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wayne",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "type",
+     "prop": "contract",
+     "then": [
+      "present",
+      "ten"
+     ],
+     "face": 1
+    },
+    {
+     "id": "jobs",
+     "at": [
+      0.7,
+      -2.2
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "then": [
+      "cheer",
+      "forty-five"
+     ],
+     "face": -1
+    },
+    {
+     "id": "woz",
+     "at": [
+      1.8,
+      -2.6
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "pose": "excited",
+     "then": [
+      "thumbs",
+      "forty-five"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WAYNE: 10%",
+    "sub": "JOBS + WOZ: 45% EACH",
+    "at": "ten",
+    "color": "lemon"
+   },
+   "say": "Wayne typed up the contract and got ten percent. Jobs and Wozniak got forty-five each."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "hq",
+    "sign": "BANK",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       3.4,
+       -2.8
+      ]
+     },
+     {
+      "type": "atm",
+      "at": [
+       -3.6,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jobs",
+     "banker"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "jobs"
+   },
+   "cams": [
+    [
+     "scared",
+     {
+      "shot": "close",
+      "on": [
+       "wayne"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jobs",
+     "at": [
+      3.0,
+      -1.6
+     ],
+     "enter": [
+      -3,
+      0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "excited",
+      "order"
+     ],
+     "face": 1
+    },
+    {
+     "id": "banker",
+     "at": [
+      4.3,
+      -1.8
+     ],
+     "pose": "smug",
+     "prop": "contract",
+     "then": [
+      "point",
+      "borrowed"
+     ],
+     "face": -1
+    },
+    {
+     "id": "wayne",
+     "at": [
+      1.9,
+      -1.4
+     ],
+     "enter": [
+      -4,
+      0
+     ],
+     "enterAt": "scared",
+     "pose": "scared",
+     "then": [
+      "nervous",
+      "own"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "$15,000",
+    "sub": "BORROWED",
+    "at": "fifteen",
+    "color": "berry"
+   },
+   "say": "But Jobs borrowed fifteen thousand dollars for a big computer order. Wayne got scared: if Apple failed, he could lose his own money."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "garage",
+    "sign": "APPLE COMPUTER",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       0.2,
+       -4.4
+      ]
+     },
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wayne",
+     "jobs"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "wayne"
+   },
+   "cams": [
+    [
+     "eight hundred",
+     {
+      "shot": "mid",
+      "on": [
+       "wayne"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wayne",
+     "at": [
+      -0.5,
+      -2.2
+     ],
+     "pose": "present",
+     "prop": "contract",
+     "move": [
+      [
+       "sold",
+       [
+        -3.5,
+        -1.5
+       ]
+      ]
+     ],
+     "then": [
+      "wave",
+      "sold",
+      "run",
+      "eight hundred"
+     ],
+     "face": 1
+    },
+    {
+     "id": "jobs",
+     "at": [
+      0.8,
+      -2.4
+     ],
+     "pose": "shock",
+     "then": [
+      "shrug",
+      "sold"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "12 DAYS",
+    "sub": "THEN HE QUIT",
+    "at": "twelve",
+    "color": "#ff8a3d"
+   },
+   "say": "So just twelve days later, he quit and sold his share for eight hundred dollars."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "props": [
+     {
+      "type": "piggyBank",
+      "at": [
+       2.2,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wayne"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "wayne",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "Apple",
+     {
+      "shot": "close",
+      "on": [
+       "wayne"
+      ],
+      "yaw": -30,
+      "move": "in",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wayne",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "enter": [
+      -5,
+      -2
+     ],
+     "pose": "write",
+     "prop": "cheque:$1,500",
+     "then": [
+      "present",
+      "fifteen",
+      "thumbs",
+      "Apple"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "+ $1,500",
+    "sub": "TO GIVE UP ANY CLAIM",
+    "at": "fifteen",
+    "color": "mint"
+   },
+   "say": "Later he got fifteen hundred more to give up any claim on Apple. And then Apple grew, and grew."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "hq",
+    "sign": "APPLE",
+    "props": [
+     {
+      "type": "goldBars",
+      "at": [
+       3.6,
+       -2.8
+      ]
+     },
+     {
+      "type": "moneyBag",
+      "at": [
+       5.4,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "jobs",
+     "woz"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "jobs",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "billions",
+     {
+      "shot": "mid",
+      "on": [
+       "jobs",
+       "woz"
+      ],
+      "yaw": 0,
+      "move": "in",
+      "focus": "jobs"
+     }
+    ],
+    [
+     "regrets",
+     {
+      "shot": "mid",
+      "on": [
+       "wayne"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "wayne"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jobs",
+     "at": [
+      3.6,
+      -1.4
+     ],
+     "pose": "cheer",
+     "prop": "money",
+     "then": [
+      "count",
+      "billions"
+     ],
+     "face": 1
+    },
+    {
+     "id": "woz",
+     "at": [
+      4.9,
+      -1.6
+     ],
+     "pose": "dance",
+     "then": [
+      "cheer",
+      "billions"
+     ],
+     "face": -1
+    },
+    {
+     "id": "wayne",
+     "at": [
+      2.3,
+      -1.2
+     ],
+     "enter": [
+      -3,
+      0
+     ],
+     "enterAt": "And",
+     "pose": "shrug",
+     "prop": "money",
+     "then": [
+      "wink",
+      "regrets"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "$100s OF BILLIONS",
+    "sub": "WHAT 10% COULD BE WORTH",
+    "at": "hundreds",
+    "until": "regrets",
+    "color": "lemon"
+   },
+   "say": "Today, that ten percent could be worth hundreds of billions of dollars. And Wayne says he has no regrets."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "hq",
+    "sign": "APPLE",
+    "props": [
+     {
+      "type": "goldBars",
+      "at": [
+       3.6,
+       -2.8
+      ]
+     },
+     {
+      "type": "moneyBag",
+      "at": [
+       5.4,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wayne",
+     "jobs",
+     "woz"
+    ],
+    "yaw": 0,
+    "move": "in",
+    "dist": 5.5
+   },
+   "cast": [
+    {
+     "id": "wayne",
+     "at": [
+      2.2,
+      -1.2
+     ],
+     "pose": "wave",
+     "prop": "money",
+     "face": 1
+    },
+    {
+     "id": "jobs",
+     "at": [
+      3.6,
+      -1.4
+     ],
+     "pose": "wave",
+     "face": 1
+    },
+    {
+     "id": "woz",
+     "at": [
+      4.9,
+      -1.6
+     ],
+     "pose": "wave",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
