@@ -21,3 +21,4 @@
 - 2026-12-09 [1]: (long) Nintendo Dumped Sony on Stage, So Sony Made the PlayStation → https://www.youtube.com/watch?v=WeGyPkble00
 - 2026-12-09 [t1]: Nintendo Dumped Sony LIVE on Stage?! #shorts → https://www.youtube.com/watch?v=X7C0bqeQguQ
 - 2026-12-09 [t2]: PlayStation's 3-Word Speech That Shocked Sega #shorts → https://www.youtube.com/watch?v=P6mQH_rpo5s
+- 2026-12-09 [2]: Bubble Wrap Was Supposed to Be Wallpaper #shorts → https://www.youtube.com/watch?v=u1EK29yhGGE (nachgeholt 10.12.)
