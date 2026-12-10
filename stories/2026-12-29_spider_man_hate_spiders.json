@@ -1,0 +1,828 @@
+{
+ "style": "cine",
+ "slug": "spider_man_hate_spiders",
+ "length": "medium",
+ "highlight": [
+  "Spider-Man",
+  "spiders",
+  "hate",
+  "teenager",
+  "no",
+  "sidekicks",
+  "cancelled",
+  "last",
+  "best-selling",
+  "own",
+  "million"
+ ],
+ "caps": [
+  [
+   "nineteen sixty-two",
+   "1962"
+  ],
+  [
+   "twenty twenty-one",
+   "2021"
+  ],
+  [
+   "three point six million dollars",
+   "$3.6 MILLION"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#2b3a5a",
+   "tie": "#ffd23f",
+   "hairStyle": "bald",
+   "beard": false,
+   "build": "round"
+  },
+  "stan": {
+   "preset": "founder1",
+   "glasses": true,
+   "mustache": true,
+   "hairStyle": "swoop",
+   "jacket": "#ff8a3d"
+  },
+  "teen": {
+   "preset": "student1",
+   "glasses": true,
+   "hairStyle": "spiky",
+   "hair": "#6b4630"
+  },
+  "worker": {
+   "preset": "builder2",
+   "hat": {
+    "type": "cap",
+    "color": "#3a3356"
+   }
+  },
+  "fan": {
+   "preset": "gamer1"
+  },
+  "fan2": {
+   "preset": "tourist2"
+  },
+  "auct": {
+   "preset": "host1"
+  },
+  "buyer": {
+   "preset": "investor1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MARVEL COMICS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.4
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.4,
+      0.5
+     ],
+     "pose": "disgust",
+     "face": 1,
+     "prop": "comic",
+     "then": [
+      "scared",
+      "never",
+      "angry",
+      "hate"
+     ]
+    },
+    {
+     "id": "stan",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "sad",
+      "hate"
+     ],
+     "enter": [
+      6,
+      1
+     ]
+    }
+   ],
+   "say": "Spider-Man was almost never made, because people hate spiders.",
+   "cams": [
+    [
+     "hate",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "stan"
+      ],
+      "yaw": 0,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "HATE SPIDERS?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "MARVEL COMICS",
+    "board": [
+     "NEW HERO?",
+     "TEEN + SPIDER"
+    ],
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       3.6,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "stan",
+     "teen"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "stan"
+   },
+   "cast": [
+    {
+     "id": "stan",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "pose": "write",
+     "face": 1,
+     "prop": "pen",
+     "then": [
+      "excited",
+      "hero",
+      "present",
+      "teenager"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "teen",
+     "at": [
+      1.0,
+      -1.6
+     ],
+     "pose": "nervous",
+     "face": -1,
+     "prop": "book",
+     "then": [
+      "proud",
+      "spider"
+     ],
+     "enter": [
+      6,
+      -1
+     ]
+    }
+   ],
+   "say": "In nineteen sixty-two, comic writer Stan Lee wanted a new hero: a nerdy teenager with spider powers.",
+   "cams": [
+    [
+     "teenager",
+     {
+      "shot": "mid",
+      "on": [
+       "stan",
+       "teen"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1962",
+    "sub": "A TEEN WITH SPIDER POWERS",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MARVEL COMICS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "stan"
+    ],
+    "yaw": -15,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      0.5
+     ],
+     "pose": "laugh",
+     "face": 1,
+     "prop": "comic",
+     "then": [
+      "slam",
+      "no.",
+      "scared",
+      "spiders",
+      "point",
+      "sidekicks"
+     ]
+    },
+    {
+     "id": "stan",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "pitch",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "sad",
+      "no.",
+      "facepalm",
+      "sidekicks"
+     ]
+    }
+   ],
+   "say": "According to Lee, his boss said no. People hate spiders, and teenagers can only be sidekicks!",
+   "cams": [
+    [
+     "spiders",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "boss"
+     }
+    ],
+    [
+     "sidekicks",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "stan"
+      ],
+      "yaw": 0,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO WAY!",
+    "sub": "TEENS = SIDEKICKS",
+    "at": "no.",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "factory",
+    "text": "PRINTING",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       -3.4,
+       -3.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       3.2,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "worker"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "worker"
+   },
+   "cast": [
+    {
+     "id": "worker",
+     "at": [
+      -0.6,
+      -1.6
+     ],
+     "pose": "shrug",
+     "face": 1,
+     "prop": "sign:CANCELLED",
+     "then": [
+      "bored",
+      "last",
+      "sleep",
+      "anymore"
+     ]
+    },
+    {
+     "id": "stan",
+     "at": [
+      1.2,
+      -1.4
+     ],
+     "pose": "think",
+     "face": -1,
+     "then": [
+      "excited",
+      "last",
+      "point",
+      "anymore"
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "run": true
+    }
+   ],
+   "say": "But one comic series was about to be cancelled. So its very last issue didn't matter anymore.",
+   "cams": [
+    [
+     "last",
+     {
+      "shot": "mid",
+      "on": [
+       "worker",
+       "stan"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "LAST ISSUE",
+    "sub": "SERIES CANCELLED",
+    "at": "last",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MARVEL COMICS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "stan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "stan"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      0.5
+     ],
+     "pose": "bored",
+     "face": 1,
+     "then": [
+      "shrug",
+      "shrugged",
+      "cross",
+      "Lee"
+     ]
+    },
+    {
+     "id": "stan",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "comic",
+     "then": [
+      "dance",
+      "stuck"
+     ]
+    }
+   ],
+   "say": "The boss shrugged, and Lee stuck Spider-Man in there.",
+   "cams": [
+    [
+     "stuck",
+     {
+      "shot": "close",
+      "on": [
+       "stan"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "stan"
+     }
+    ]
+   ],
+   "card": {
+    "big": "FINE...",
+    "sub": "",
+    "at": "shrugged",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "videostore",
+    "sign": "COMICS",
+    "poster": "NEW HERO!",
+    "poster2": "AMAZING"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.4,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "comic",
+     "then": [
+      "cheer",
+      "best-selling"
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "fan2",
+     "at": [
+      1.3,
+      -2.8
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "comic:#2fd6a3",
+     "then": [
+      "dance",
+      "best-selling"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "boss",
+     "at": [
+      2.6,
+      -2.2
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "count",
+      "comics"
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "weird",
+     "run": true
+    }
+   ],
+   "say": "And then it got weird. That last issue became one of their best-selling comics!",
+   "cams": [
+    [
+     "best-selling",
+     {
+      "shot": "mid",
+      "on": [
+       "fan",
+       "fan2",
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "BEST-SELLER!",
+    "sub": "",
+    "at": "best-selling",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "videostore",
+    "sign": "COMICS",
+    "poster": "NEW HERO!",
+    "poster2": "AMAZING"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "stan",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "stan"
+   },
+   "cast": [
+    {
+     "id": "stan",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "proud",
+     "face": 1,
+     "prop": "comic",
+     "then": [
+      "present",
+      "own"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.0,
+      -2.8
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "comic",
+     "then": [
+      "clap",
+      "own"
+     ]
+    }
+   ],
+   "say": "You see, seven months later, Spider-Man got his very own comic.",
+   "cams": [
+    [
+     "own",
+     {
+      "shot": "close",
+      "on": [
+       "stan"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "stan"
+     }
+    ]
+   ],
+   "card": {
+    "big": "OWN COMIC!",
+    "sub": "1963",
+    "at": "own",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "museum",
+    "paintings": true,
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       1.6,
+       -3.6
+      ],
+      "mark": "podium"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "auct",
+     "buyer",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "buyer"
+   },
+   "cast": [
+    {
+     "id": "auct",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "pose": "point",
+     "face": -1,
+     "prop": "comic",
+     "then": [
+      "cheer",
+      "million"
+     ]
+    },
+    {
+     "id": "buyer",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "cheque:$3,600,000",
+     "then": [
+      "present",
+      "million",
+      "dance",
+      "Not"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      -2.0,
+      -1.8
+     ],
+     "pose": "smug",
+     "face": 1,
+     "then": [
+      "shock",
+      "million",
+      "facepalm",
+      "Not",
+      "fall",
+      "hate"
+     ]
+    }
+   ],
+   "say": "And in twenty twenty-one, one copy of that last issue sold for three point six million dollars. Not bad for a hero people would hate.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "buyer"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$3.6 MILLION",
+    "sub": "FOR ONE COPY (2021)",
+    "at": "three",
+    "color": "lemon",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "museum",
+    "paintings": true,
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       1.6,
+       -3.6
+      ],
+      "mark": "podium"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "auct",
+     "buyer",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "auct",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "comic"
+    },
+    {
+     "id": "buyer",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "cheque:$3,600,000"
+    },
+    {
+     "id": "boss",
+     "at": [
+      -2.2,
+      -1.6
+     ],
+     "pose": "cry",
+     "face": 1
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
