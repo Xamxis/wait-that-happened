@@ -1,0 +1,58 @@
+import sys; sys.path.insert(0,'/mnt/project-files/wait-that-happened/vorrat_build2'); from common import *
+KIT={"type":"living","tv":False,"night":False,"props":[{"type":"stove","at":[2.0,-3.6]},{"type":"kitchenTable","at":[1.4,-1.6],"mark":"table"}]}
+TOWN={"type":"town","sign":"LE ROY, NEW YORK","window":"JELL-O"}
+WARE={"type":"factory","text":"GENESEE FOOD CO.","props":[{"type":"cardboardBox","at":[1.8,0.6]},{"type":"cardboardBox","at":[2.4,0.4]},{"type":"pallet","at":[-2.4,0.4]}]}
+DOOR={"type":"town","sign":"FREE RECIPES","window":"JELL-O"}
+DIN={"type":"diner"}
+beats=[
+ dict(part="hook",loc=TOWN,cam=C("mid",["orator","man"],15,"push",focus="man",dist=4.6),
+  cams=[["sold",C("close","man",-10,"in",focus="man")]],
+  cast=[dict(id="orator",at=[-0.7,-1.4],pose="present",prop="jelly",then=["nervous","sold"],face=1),
+        dict(id="man",at=[0.7,-1.6],pose="cross",prop="cheque:$35",then=["smug","sold"],face=-1)],
+  card=dict(big="$35?!",sub="FOR ALL OF JELL-O",at=0,color="lemon"),
+  say="Jell-O was almost sold for thirty-five dollars."),
+ dict(part="setup",loc=KIT,cam=C("mid",["pearle","may"],15,"in",focus="pearle",dist=4.8),
+  cams=[["May",C("mid",["may","pearle"],-15,"orbitL",focus="may")]],
+  cast=[dict(id="pearle",at=[-0.8,-2.8],enter=[-6,-1],pose="present",prop="jelly",then=["proud","kitchen"],face=1),
+        dict(id="may",at=[0.8,-2.8],pose="think",then=["excited","May","point","Jell-O"],face=-1)],
+  card=dict(big="1897",sub="A FRUITY WOBBLY DESSERT",at="eighteen",color="mint"),
+  say="In eighteen ninety-seven, Pearle Wait made a fruity, wobbly dessert in his kitchen in New York. His wife May named it Jell-O."),
+ dict(part="esc1",level=1,loc=TOWN,cam=C("wide",["pearle","orator"],-10,"truckR",focus="pearle",dist=6),
+  cams=[["neighbor",C("mid",["pearle","orator"],10,"in",focus="orator")]],
+  cast=[dict(id="pearle",at=[-0.7,-1.4],enter=[-7,0],pose="sad",prop="jelly",then=["shrug","sold","present","neighbor"],face=1),
+        dict(id="orator",at=[0.7,-1.6],pose="count",prop="money",then=["thumbs","fifty"],face=-1)],
+  card=dict(big="$450",sub="SOLD TO THE NEIGHBOR",at="four",color="#ff8a3d"),
+  say="But it barely sold. So in eighteen ninety-nine, he sold all of it to his neighbor, Orator Woodward, for four hundred fifty dollars."),
+ dict(part="esc2",level=2,loc=WARE,cam=C("wide","orator",10,"push",focus="orator",dist=6),
+  cams=[["either",C("mid","orator",-10,"in",focus="orator")]],
+  cast=[dict(id="orator",at=[0.2,0.1],enter=[-6,0.5],pose="nervous",prop="jelly",then=["cry","either"],face=1)],
+  card=dict(big="NOBODY BUYS",sub="BOXES PILE UP",at="either",color="berry"),
+  say="Woodward could not sell it either."),
+ dict(part="mock",loc=TOWN,cam=C("mid",["orator","man"],10,"in",focus="orator",dist=4.6),
+  cams=[["no",C("close","man",-10,"push",focus="man")],["mistake",C("mid",["man","orator"],10,"in",focus="man")]],
+  cast=[dict(id="orator",at=[-0.7,-1.4],enter=[-6,0],pose="pitch",prop="cheque:$35",then=["shock","no","sad","mistake"],face=1),
+        dict(id="man",at=[0.7,-1.6],pose="cross",then=["laugh","no","smug","mistake"],face=-1)],
+  card=dict(big="NO THANKS!",sub="NOT EVEN FOR $35",at="no",color="berry"),
+  say="So he offered the whole thing to another man for just thirty-five dollars. The man said no thanks. Big mistake."),
+ dict(part="esc3",level=3,loc=DOOR,cam=C("wide",["sales","lady"],-10,"push",focus="sales",dist=6),
+  cams=[["recipe",C("mid",["sales","lady"],10,"in",focus="sales")]],
+  cast=[dict(id="sales",at=[-0.8,-1.4],enter=[-7,0],pose="present",prop="book:#e8283c",then=["wave","recipe"],face=1),
+        dict(id="lady",at=[0.8,-1.6],pose="surprised",prop="jelly",then=["excited","recipe"],face=-1)],
+  card=dict(big="FREE RECIPES",sub="DOOR TO DOOR",at="recipe",color="lemon"),
+  say="Woodward kept going. His salesmen handed out free recipe books, door to door."),
+ dict(part="payoff",loc=DIN,cam=C("mid",["orator","man"],10,"push",focus="orator",dist=5),
+  cams=[["That",C("mid",["man","orator"],10,"in",focus="man")]],
+  cast=[dict(id="orator",at=[-0.7,-2.0],pose="count",prop="money",then=["cheer","quarter"],face=1),
+        dict(id="man",at=[0.7,-2.1],enter=[7,-1],enterAt="That",pose="shock",prop="jelly",then=["fall","bucks"],face=-1)],
+  card=dict(big="$250,000",sub="A YEAR!",at="quarter",until="That",color="lemon"),
+  say="A few years later, Jell-O was making a quarter of a million dollars a year. That man said no for thirty-five bucks."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=DIN,cam=C("mid",["orator","man"],0,"out"),
+  cast=[dict(id="orator",at=[-0.7,-2.0],pose="wave",prop="jelly",face=1),dict(id="man",at=[0.7,-2.1],pose="cry",face=-1)],say="")
+]
+save('2027-01-15',{"style":"cine","slug":"jello_almost_sold_35_dollars","length":"medium",
+ "highlight":["Jell-O","thirty-five dollars","wobbly","May","four hundred fifty","either","no thanks","Big mistake","recipe","quarter of a million"],
+ "caps":[["eighteen ninety-seven","1897"],["eighteen ninety-nine","1899"],["four hundred fifty dollars","$450"],["thirty-five dollars","$35"],["thirty-five bucks","$35"],["quarter of a million dollars","$250,000"]],
+ "cast":{"pearle":{"preset":"farmer1","mustache":True},"may":{"preset":"chef2","outfit":"apron"},
+  "orator":{"preset":"banker1","hat":{"type":"top","color":"#2a2a33"},"mustache":True},"man":{"preset":"lawyer1","beard":True},
+  "sales":{"preset":"delivery1"},"lady":{"preset":"teacher2"}},
+ "beats":beats})

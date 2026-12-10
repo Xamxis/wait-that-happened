@@ -1,0 +1,58 @@
+import sys; sys.path.insert(0,'/mnt/project-files/wait-that-happened/vorrat_build2'); from common import *
+DENT={"type":"lab","board":["DENTIST","BRUSH TEETH!"],"props":[{"type":"armchair","at":[1.8,-2.2],"mark":"chair"}]}
+SHOP={"type":"diner","props":[{"type":"stove","at":[2.4,-3.2]}]}
+GAR={"type":"garage","carCol":"#ff9fc8","props":[{"type":"gear","at":[2.0,-2.2]}]}
+FAIR={"type":"park","props":[{"type":"foodCart","at":[1.9,-3.4],"ry":-0.4},{"type":"balloons","at":[-2.2,-3.6]},{"type":"flagPole","at":[-3.4,-6]},{"type":"kiosk","at":[3.6,-6]}]}
+FAIR2={"type":"lot","props":[{"type":"foodCart","at":[1.8,-1.4],"ry":-0.3},{"type":"balloons","at":[-2.2,-1.6]}]}
+beats=[
+ dict(part="hook",loc=DENT,cam=C("mid",["morrison"],15,"push",focus="morrison",dist=4.2),
+  cams=[["dentist",C("close","morrison",-10,"in",focus="morrison")]],
+  cast=[dict(id="morrison",at=[-0.6,-1.2],pose="present",prop="cottoncandy",then=["wink","dentist"],face=1)],
+  card=dict(big="A DENTIST?!",sub="INVENTED COTTON CANDY",at=0,color="#ff9fc8"),
+  say="A dentist helped invent cotton candy."),
+ dict(part="setup",loc=DENT,cam=C("wide",["morrison","wharton"],-10,"truckR",focus="morrison",dist=5.5),
+  cams=[["candy",C("mid",["wharton","morrison"],10,"in",focus="wharton")]],
+  cast=[dict(id="morrison",at=[-0.6,-1.2],pose="wave",prop="pen",then=["proud","teamed"],face=1),
+        dict(id="wharton",at=[1.0,-1.0],enter=[6,0],pose="present",prop="candybar",then=["excited","candy"],face=-1)],
+  card=dict(big="1897",sub="DENTIST + CANDY MAKER",at="eighteen",color="mint"),
+  say="In eighteen ninety-seven, dentist William Morrison teamed up with candy maker John Wharton."),
+ dict(part="mock",loc=DENT,cam=C("mid",["patient","morrison"],10,"in",focus="patient",dist=4.6),
+  cams=[["sugar",C("close","patient",-10,"push",focus="patient")]],
+  cast=[dict(id="patient",at=[0.9,-1.0],enter=[6,0],pose="confused",then=["laugh","sugar","point","less"],face=-1),
+        dict(id="morrison",at=[-0.6,-1.2],pose="nervous",prop="cottoncandy",then=["embarrassed","less"],face=1)],
+  card=dict(big="WAIT... WHAT?",sub="THE 'EAT LESS SUGAR' GUY",at="sugar",color="berry"),
+  say="Yes, a dentist. The guy who tells you to eat less sugar."),
+ dict(part="esc1",level=1,loc=GAR,cam=C("mid",["wharton","morrison"],15,"in",focus="wharton",dist=4.8),
+  cams=[["fluffy",C("close","wharton",-10,"push",focus="wharton")]],
+  cast=[dict(id="wharton",at=[-0.6,-1.0],enter=[-6,0],pose="type",prop="cottoncandy:#ffffff",then=["excited","spun","present","fluffy"],face=1),
+        dict(id="morrison",at=[0.9,-1.0],pose="think",then=["shock","fluffy"],face=-1)],
+  card=dict(big="SPUN SUGAR",sub="MELTED + SPUN THROUGH TINY HOLES",at="melted",color="lemon"),
+  say="They built a machine that melted sugar and spun it through tiny holes into fluffy threads."),
+ dict(part="esc2",level=2,loc=FAIR,cam=C("wide",["morrison","wharton"],10,"push",focus="morrison",dist=6),
+  cams=[["World's",C("mid",["morrison","wharton"],-10,"in",focus="morrison")]],
+  cast=[dict(id="morrison",at=[-0.7,-2.4],enter=[-7,-1],pose="present",prop="cottoncandy",then=["cheer","World's"],face=1),
+        dict(id="wharton",at=[0.8,-2.4],enter=[7,-1],pose="present",prop="cottoncandy:#bfe6ff",then=["wave","World's"],face=-1)],
+  card=dict(big="FAIRY FLOSS",sub="1904 WORLD'S FAIR, ST. LOUIS",at="Fairy",color="#ff9fc8"),
+  say="They called it Fairy Floss and took it to the nineteen-oh-four World's Fair in St. Louis."),
+ dict(part="esc3",level=3,loc=FAIR,cam=C("mid",["visitor","morrison"],-10,"in",focus="visitor",dist=4.8),
+  cams=[["half",C("close","visitor",10,"push",focus="visitor")]],
+  cast=[dict(id="visitor",at=[0.8,-2.4],enter=[7,-1],pose="count",prop="money",then=["shock","half"],face=-1),
+        dict(id="morrison",at=[-0.7,-2.4],pose="present",prop="cottoncandy",then=["smug","half"],face=1)],
+  card=dict(big="25 CENTS",sub="HALF THE FAIR TICKET!",at="twenty-five",color="lemon"),
+  say="One box cost twenty-five cents. That was half the price of a ticket to the whole fair!"),
+ dict(part="payoff",loc=FAIR2,cam=C("wide",["visitor","morrison","patient"],0,"push",focus="morrison",dist=6),
+  cams=[["name",C("mid",["patient","morrison"],10,"in",focus="patient")]],
+  cast=[dict(id="visitor",at=[-1.2,0.0],enter=[-7,0.5],pose="cheer",prop="cottoncandy",then=["dance","boxes"],face=1),
+        dict(id="morrison",at=[0.1,0.0],pose="count",prop="money",then=["proud","boxes","wink","dentist"],face=1),
+        dict(id="patient",at=[1.3,0.1],enter=[7,0.5],enterAt="name",pose="shock",prop="cottoncandy",then=["fall","dentist"],face=-1)],
+  card=dict(big="65,000+",sub="BOXES SOLD",at="sixty-five",until="name",color="lemon"),
+  say="They still sold more than sixty-five thousand boxes. And the name cotton candy? That came later, from another dentist."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=FAIR2,cam=C("mid",["visitor","morrison","patient"],0,"out"),
+  cast=[dict(id="visitor",at=[-1.2,0.0],pose="wave",prop="cottoncandy",face=1),dict(id="morrison",at=[0.1,0.0],pose="wave",prop="cottoncandy",face=1),dict(id="patient",at=[1.3,0.1],pose="facepalm",face=-1)],say="")
+]
+save('2027-01-16',{"style":"cine","slug":"cotton_candy_dentist","length":"medium",
+ "highlight":["dentist","cotton candy","candy maker","less sugar","machine","fluffy","Fairy Floss","World's Fair","twenty-five cents","half","sixty-five thousand","another dentist"],
+ "caps":[["eighteen ninety-seven","1897"],["nineteen-oh-four","1904"],["twenty-five cents","25 cents"],["sixty-five thousand","65,000"]],
+ "cast":{"morrison":{"preset":"doctor1","mustache":True,"hairStyle":"slick","hair":"#3a2a20"},"wharton":{"preset":"chef1","beard":True},
+  "patient":{"preset":"investor2"},"visitor":{"preset":"tourist2"}},
+ "beats":beats})

@@ -1,0 +1,55 @@
+import sys; sys.path.insert(0,'/mnt/project-files/wait-that-happened/vorrat_build2'); from common import *
+BATH={"type":"bathroom"}
+BOARD={"type":"boardroom","sign":"KLEENEX ADS","screen":"BEAUTY!"}
+MAIL={"type":"startup","sign":"KLEENEX","board":["LETTERS","NOSES?!"],"props":[{"type":"cardboardBox","at":[1.6,-2.0]},{"type":"cardboardBox","at":[2.3,-2.2]}]}
+TOWN={"type":"town","sign":"PHARMACY","window":"KLEENEX"}
+LIV={"type":"living","tv":False,"night":False}
+beats=[
+ dict(part="hook",loc=LIV,cam=C("mid",["kid"],15,"push",focus="kid",dist=4.2),
+  cams=[["meant",C("close","kid",-10,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.6,-2.8],pose="present",prop="tissues",then=["sad","nose"],face=1)],
+  card=dict(big="NOT FOR NOSES?!",sub="THAT WAS NEVER THE PLAN",at=0,color="lemon"),
+  say="Kleenex was never meant for your nose."),
+ dict(part="setup",loc=BATH,cam=C("mid","lady",20,"in",focus="lady",dist=4.6),
+  cams=[["cold",C("close","lady",-10,"push",focus="lady")]],
+  cast=[dict(id="lady",at=[-0.6,-2.6],enter=[-6,-1],pose="present",prop="tissues:cream",then=["wink","cold","proud","make-up"],face=1)],
+  card=dict(big="1924",sub="TO WIPE OFF COLD CREAM",at="nineteen",color="mint"),
+  say="In nineteen twenty-four, it was sold to wipe off cold cream, a thick make-up remover."),
+ dict(part="mock",loc=BOARD,cam=C("mid",["adboss","research"],25,"in",focus="adboss",dist=5),
+  cams=[["tiny",C("close","adboss",10,"push",focus="adboss")]],
+  cast=[dict(id="adboss",at=[-5.0,-3.4],pose="cross",prop="tissues",then=["laugh","noses","smug","tiny"],face=1),
+        dict(id="research",at=[-3.6,-2.6],enter=[1,0],pose="pitch",prop="tissues:one",then=["nervous","tiny"],face=-1)],
+  card=dict(big="NOSES? PFF!",sub="A BEAUTY PRODUCT!",at="noses",color="berry"),
+  say="One manager said: sell it for colds! But the ad boss said noses? No way, it's a beauty product, and gave the idea only a tiny spot in the ads."),
+ dict(part="esc1",level=1,loc=MAIL,cam=C("wide",["clerk"],10,"push",focus="clerk",dist=6),
+  cams=[["noses",C("mid","clerk",-10,"in",focus="clerk")]],
+  cast=[dict(id="clerk",at=[-1.0,-1.2],enter=[-7,0],pose="present",prop="envelope",then=["shock","flooded","surprised","noses"],face=1)],
+  card=dict(big="FLOODED!",sub="WITH LETTERS",at="flooded",color="#ff8a3d"),
+  say="But then letters flooded in. People were using it to blow their noses."),
+ dict(part="esc2",level=2,loc=BOARD,cam=C("mid",["adboss","clerk"],25,"in",focus="adboss",dist=5),
+  cams=[["better",C("close","adboss",10,"push",focus="adboss")]],
+  cast=[dict(id="adboss",at=[-5.0,-3.4],pose="shock",prop="tissues",then=["facepalm","better"],face=1),
+        dict(id="clerk",at=[-3.6,-2.6],enter=[1,0],pose="present",prop="envelope",then=["point","better"],face=-1)],
+  card=dict(big="ACHOO!",sub="ALL ABOUT NOSES",at="sneezing",color="lemon"),
+  say="Sneezing, colds, runny noses. And then it got even better."),
+ dict(part="esc3",level=3,loc=TOWN,cam=C("wide",["adboss","shopper"],-10,"push",focus="adboss",dist=6),
+  cams=[["throw",C("mid",["adboss","shopper"],10,"in",focus="adboss")]],
+  cast=[dict(id="adboss",at=[-1.0,-1.4],enter=[-7,0],pose="present",prop="sign:THROW AWAY!",then=["cheer","throw"],face=1),
+        dict(id="shopper",at=[0.6,-1.6],enter=[7,0],pose="excited",prop="tissues",then=["thumbs","throw"],face=-1)],
+  card=dict(big="1930",sub="NEW ADS!",at="nineteen",until="throw",color="mint"),
+  say="In nineteen thirty, the company switched its ads: the handkerchief you can throw away."),
+ dict(part="payoff",loc=LIV,cam=C("wide",["kid","lady"],0,"push",focus="kid",dist=6),
+  cams=[["famous",C("mid",["kid","lady"],10,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.8,-2.8],enter=[-6,-1],pose="present",prop="tissues:one",then=["cheer","famous"],face=1),
+        dict(id="lady",at=[0.8,-2.8],pose="shrug",prop="tissues:cream",then=["shock","tissue","laugh","nose"],face=-1)],
+  card=dict(big="SALES SHOT UP",sub="TODAY: 'PASS ME A KLEENEX'",at="Sales",color="lemon"),
+  say="Sales shot up. Today, Kleenex is so famous, people say it for any tissue. All thanks to your nose."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=LIV,cam=C("mid",["kid","lady"],0,"out"),
+  cast=[dict(id="kid",at=[-0.8,-2.8],pose="wave",prop="tissues",face=1),dict(id="lady",at=[0.8,-2.8],pose="laugh",prop="tissues:one",face=-1)],say="")
+]
+save('2027-01-14',{"style":"cine","slug":"kleenex_makeup_remover","length":"medium",
+ "highlight":["Kleenex","nose","cold cream","make-up","beauty","tiny","letters","blow","throw away","famous"],
+ "caps":[["nineteen twenty-four","1924"],["nineteen thirty","1930"]],
+ "cast":{"kid":{"preset":"student2"},"lady":{"preset":"popstar2","dress":"#ff9fc8"},"adboss":{"preset":"ceo1","mustache":True,"tie":"#e03a3a"},
+  "research":{"preset":"scientist2"},"clerk":{"preset":"mail1"},"shopper":{"preset":"grandpa2"}},
+ "beats":beats})

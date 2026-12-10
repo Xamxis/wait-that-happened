@@ -331,6 +331,45 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = 'rgba(255,255,255,.5)'; ellipse(x, -8, -60 - st * 40, 6, 10); x.fill();
     x.save(); x.translate(26, -108 - st * 60); x.rotate(.5); x.fillStyle = c; x.beginPath(); x.ellipse(0, 0, 46, 40, 0, Math.PI, 0); x.closePath(); x.fill(); x.stroke(); x.restore();
   }
+  else if (name === 'glue') {   // 2026-12-10 (Vorrat 09.-16.01.): small silver super-glue tube with red cap; arg 'drop' = a drop forms at the nozzle
+    x.rotate(-.35); x.fillStyle = '#c9ccd4'; x.beginPath(); x.moveTo(-34, -20); x.lineTo(34, -20); x.lineTo(26, -120); x.lineTo(-26, -120); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#e8e8ee'; x.fillRect(-36, -26, 72, 10); x.fillStyle = '#ffd23f'; rr(x, -24, -98, 48, 52, 5); x.fill(); x.stroke();
+    x.fillStyle = '#e03a3a'; x.font = '18px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('GLUE', 0, -72); x.restore();
+    x.fillStyle = '#9aa0a8'; x.beginPath(); x.moveTo(-12, -120); x.lineTo(12, -120); x.lineTo(4, -150); x.lineTo(-4, -150); x.closePath(); x.fill(); x.stroke();
+    if (arg === 'drop') { const d = (t * .8) % 1; x.fillStyle = 'rgba(220,240,255,.95)'; ellipse(x, 0, -158 - d * 4, 6 + d * 6, 7 + d * 8); x.fill(); x.lineWidth = 4; x.stroke(); }
+    else { x.fillStyle = '#e03a3a'; rr(x, -14, -178, 28, 30, 6); x.fill(); x.stroke(); }
+  }
+  else if (name === 'tape') {   // 2026-12-10: roll of tape; arg 'masking' (beige paper tape, strip hangs down) | 'clear' (see-through) | color
+    x.rotate(Math.sin(t * 2.5) * .12); const mask = !arg || arg === 'masking', clr = arg === 'clear', col = mask ? '#e6d29a' : clr ? 'rgba(210,235,255,.55)' : arg;
+    const sw = Math.sin(t * 3) * 10; x.fillStyle = col; x.beginPath(); x.moveTo(40, -50); x.lineTo(56, -50); x.lineTo(60 + sw, 40); x.lineTo(44 + sw, 40); x.closePath(); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7;
+    x.fillStyle = col; ellipse(x, 0, -70, 62, 62); x.fill(); x.stroke(); x.fillStyle = clr ? 'rgba(170,200,230,.8)' : '#c9b37a'; ellipse(x, 0, -70, 46, 46); x.fill();
+    x.fillStyle = '#d9b98a'; ellipse(x, 0, -70, 34, 34); x.fill(); x.stroke(); x.fillStyle = PAL.paper; ellipse(x, 0, -70, 24, 24); x.fill(); x.stroke();
+  }
+  else if (name === 'gum') {   // 2026-12-10: pink bubble gum; default = wrapped piece, arg 'bubble' = pink bubble that grows and pops, 'box' = box of gum pieces
+    if (arg === 'bubble') { const c = (t * .45) % 1, r = c < .9 ? 20 + c * 90 : 0; if (r) { x.fillStyle = '#ff8ac0'; ellipse(x, 0, -40 - r, r, r * .95); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.6)'; ellipse(x, -r * .35, -40 - r * 1.35, r * .22, r * .14); x.fill(); } else { x.fillStyle = '#ff8ac0'; for (const [dx, dy] of [[-30, -60], [25, -50], [0, -90], [-20, -20], [30, -100]]) { ellipse(x, dx, dy, 10, 8); x.fill(); x.stroke(); } } }
+    else if (arg === 'box') { x.rotate(-.06); x.fillStyle = '#fff'; rr(x, -85, -110, 170, 100, 8); x.fill(); x.stroke(); for (let i = 0; i < 6; i++) { const cx = -55 + (i % 3) * 55, cy = -92 + Math.floor(i / 3) * 30; x.fillStyle = '#ff8ac0'; rr(x, cx - 22, cy, 44, 24, 6); x.fill(); x.lineWidth = 4; x.stroke(); } x.lineWidth = 7; x.fillStyle = '#e03a3a'; rr(x, -85, -40, 170, 30, 4); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '20px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('BUBBLE GUM', 0, -24); x.restore(); }
+    else { x.rotate(-.2 + Math.sin(t * 3) * .1); x.fillStyle = '#ffffff'; rr(x, -60, -70, 120, 56, 8); x.fill(); x.stroke(); x.fillStyle = '#ff8ac0'; rr(x, -36, -64, 72, 44, 8); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7; x.fillStyle = '#e03a3a'; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 60, -70); x.lineTo(s * 84, -84); x.lineTo(s * 84, -0); x.lineTo(s * 60, -14); x.closePath(); x.fill(); x.stroke(); } }
+  }
+  else if (name === 'tissues') {   // 2026-12-10: tissue box with a tissue fluttering out; arg 'one' = single tissue held up, 'cream' = jar of cold cream
+    if (arg === 'one') { x.rotate(-.1); const f = Math.sin(t * 4) * 10; x.fillStyle = '#ffffff'; x.beginPath(); x.moveTo(-50, -20); x.quadraticCurveTo(-60 + f, -90, -40, -150); x.quadraticCurveTo(0, -165 + f, 45, -148); x.quadraticCurveTo(60 - f, -80, 50, -20); x.quadraticCurveTo(0, -5, -50, -20); x.fill(); x.stroke(); }
+    else if (arg === 'cream') { x.fillStyle = '#ff9fc8'; rr(x, -50, -60, 100, 60, 10); x.fill(); x.stroke(); x.fillStyle = '#fff4f8'; rr(x, -44, -88, 88, 30, 8); x.fill(); x.stroke(); x.fillStyle = '#fff'; ellipse(x, 0, -92, 34, 14); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7; x.fillStyle = INK; x.font = '18px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('CREAM', 0, -30); x.restore(); }
+    else { x.rotate(-.06); x.fillStyle = arg || '#7fb8ff'; rr(x, -90, -90, 180, 90, 8); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 3; i++) { ellipse(x, -50 + i * 50, -40, 16, 16); x.fill(); } x.fillStyle = 'rgba(0,0,0,.2)'; rr(x, -40, -94, 80, 14, 7); x.fill();
+      const f = Math.sin(t * 5) * 14; x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-26, -90); x.quadraticCurveTo(-40 + f, -140, -10 + f, -180); x.quadraticCurveTo(10, -150, 30 + f * .6, -175); x.quadraticCurveTo(30, -130, 26, -90); x.closePath(); x.fill(); x.stroke(); }
+  }
+  else if (name === 'jelly') {   // 2026-12-10: wobbly gelatin dessert on a plate (wobbles); arg = color (default red)
+    const c = arg || '#e8283c', w = Math.sin(t * 9) * .08; x.fillStyle = '#fff'; ellipse(x, 0, -14, 100, 26); x.fill(); x.stroke();
+    x.save(); x.translate(0, -24); x.transform(1, 0, w, 1, 0, 0); x.scale(1 - w * .5, 1 + w * .5);
+    x.fillStyle = c; x.globalAlpha = .9; x.beginPath(); x.moveTo(-70, 0); x.lineTo(-58, -110); x.quadraticCurveTo(0, -130, 58, -110); x.lineTo(70, 0); x.quadraticCurveTo(0, 14, -70, 0); x.fill(); x.globalAlpha = 1; x.stroke();
+    x.strokeStyle = 'rgba(0,0,0,.18)'; x.lineWidth = 5; for (const dx of [-30, 0, 30]) { x.beginPath(); x.moveTo(dx * 1.15, 4); x.lineTo(dx, -118); x.stroke(); }
+    x.fillStyle = 'rgba(255,255,255,.55)'; rr(x, -46, -100, 14, 70, 7); x.fill(); x.restore();
+  }
+  else if (name === 'cottoncandy') {   // 2026-12-10: fluffy cotton candy on a paper cone/stick (fluff wobbles); arg = color (default pink)
+    const c = arg || '#ffa6d2'; x.rotate(-.15 + Math.sin(t * 2.4) * .06); x.fillStyle = '#fffaf0'; x.beginPath(); x.moveTo(-10, 40); x.lineTo(10, 40); x.lineTo(16, -60); x.lineTo(-16, -60); x.closePath(); x.fill(); x.stroke();
+    const P = [[0, -120, 62], [-44, -100, 42], [44, -104, 44], [-26, -160, 40], [28, -160, 42], [0, -190, 34], [-50, -140, 32], [52, -138, 32]];
+    x.fillStyle = c; for (const [cx, cy, r] of P) { ellipse(x, cx + Math.sin(t * 3 + cx) * 3, cy, r, r * .9); x.fill(); x.stroke(); }
+    for (const [cx, cy, r] of P) { ellipse(x, cx + Math.sin(t * 3 + cx) * 3, cy, r - 4, r * .9 - 4); x.fill(); }
+    x.fillStyle = 'rgba(255,255,255,.45)'; for (const [cx, cy, r] of P.slice(0, 5)) { ellipse(x, cx - r * .3, cy - r * .35, r * .3, r * .2); x.fill(); }
+  }
   else if (name === 'ketchup') {   // 2026-12-10: red squeeze bottle with white cap and KETCHUP label (squeezes)
     const sq = 1 - Math.abs(Math.sin(t * 3)) * .06; x.rotate(-.1); x.scale(sq, 1);
     x.fillStyle = '#d8281e'; rr(x, -34, -150, 68, 150, 22); x.fill(); x.stroke(); x.fillStyle = '#fff'; rr(x, -20, -176, 40, 30, 6); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-6, -176); x.lineTo(0, -196); x.lineTo(6, -176); x.closePath(); x.fill(); x.stroke();
