@@ -1,0 +1,680 @@
+{
+ "style": "cine",
+ "slug": "toy_story_black_friday",
+ "length": "medium",
+ "highlight": [
+  "Toy Story",
+  "cancelled",
+  "jerk",
+  "computers",
+  "edgy",
+  "mean",
+  "Tom Hanks",
+  "disaster",
+  "stopped",
+  "two weeks",
+  "biggest"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-three",
+   "1993"
+  ],
+  [
+   "nineteen ninety-five",
+   "1995"
+  ],
+  [
+   "November nineteenth",
+   "NOV 19"
+  ],
+  [
+   "two weeks",
+   "2 WEEKS"
+  ]
+ ],
+ "cast": {
+  "cowboy": {
+   "preset": "cowboy1",
+   "shirt": "#ffd23f",
+   "vest": "#3a3356"
+  },
+  "john": {
+   "preset": "founder1",
+   "shirt": "#ff4f7b",
+   "glasses": true,
+   "build": "round"
+  },
+  "nerd": {
+   "preset": "coder2"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#3a3356"
+  },
+  "boss2": {
+   "preset": "ceo2",
+   "jacket": "#6b4de6",
+   "glasses": true
+  },
+  "actor": {
+   "preset": "host1",
+   "jacket": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "concert",
+    "screen": "TOY STORY - TEST SCREENING"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cowboy"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "cowboy",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "jerk",
+     {
+      "shot": "close",
+      "on": [
+       "cowboy"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "cowboy"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "cowboy",
+     "at": [
+      -0.2,
+      -1.4
+     ],
+     "pose": "angry",
+     "then": [
+      "smug",
+      "Woody",
+      "slam",
+      "jerk"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "CANCELLED?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   },
+   "fx": "shake",
+   "say": "Toy Story almost got cancelled because Woody was a jerk."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "PIXAR",
+    "board": [
+     "TOY STORY",
+     "SCENE 12"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "john",
+     "nerd"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "john",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "first",
+     {
+      "shot": "mid",
+      "on": [
+       "john",
+       "nerd"
+      ],
+      "yaw": -10,
+      "move": "orbitR",
+      "focus": "john"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -0.6,
+      -1.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "laptop",
+     "then": [
+      "excited",
+      "first"
+     ],
+     "face": 1
+    },
+    {
+     "id": "nerd",
+     "at": [
+      0.9,
+      -1.8
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "thumbs",
+      "computers"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1993",
+    "sub": "FIRST MOVIE MADE ON COMPUTERS",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen ninety-three, a small studio called Pixar was making the first full-length movie animated completely on computers."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "hq",
+    "sign": "DISNEY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "john"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "mean",
+     {
+      "shot": "mid",
+      "on": [
+       "cowboy",
+       "john"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "cowboy"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      3.4,
+      -2.5
+     ],
+     "pose": "point",
+     "prop": "contract",
+     "then": [
+      "smug",
+      "edgy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "john",
+     "at": [
+      4.7,
+      -2.6
+     ],
+     "pose": "nervous",
+     "prop": "laptop",
+     "then": [
+      "shock",
+      "mean"
+     ],
+     "face": -1
+    },
+    {
+     "id": "cowboy",
+     "at": [
+      5.9,
+      -2.4
+     ],
+     "enter": [
+      11,
+      -1
+     ],
+     "enterAt": "edgy",
+     "pose": "smug",
+     "then": [
+      "angry",
+      "bossy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "MAKE IT EDGY",
+    "sub": "DISNEY'S ORDERS",
+    "at": "edgy",
+    "color": "berry"
+   },
+   "level": 1,
+   "say": "But Disney's bosses wanted Woody to be edgy. So he got mean and bossy."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "newsroom",
+    "screen": "VOICE RECORDING",
+    "screenBg": "#3a3356",
+    "props": [
+     {
+      "type": "micStand",
+      "at": [
+       0.9,
+       -2.2
+      ],
+      "s": 1.1
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "actor"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "actor",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "jerk",
+     {
+      "shot": "close",
+      "on": [
+       "actor"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "actor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.2,
+      -1.6
+     ],
+     "pose": "talk",
+     "prop": "paper",
+     "then": [
+      "confused",
+      "Hanks",
+      "facepalm",
+      "jerk"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "\"A REAL JERK\"",
+    "sub": "SAID WOODY'S OWN VOICE",
+    "at": "jerk",
+    "color": "#ff8a3d"
+   },
+   "say": "Even Woody's own voice, Tom Hanks, said he sounded like a real jerk."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "concert",
+    "screen": "TOY STORY - TEST SCREENING"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss2",
+     "john"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "boss2",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "disaster",
+     {
+      "shot": "mid",
+      "on": [
+       "boss2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boss2"
+     }
+    ],
+    [
+     "stopped",
+     {
+      "shot": "mid",
+      "on": [
+       "boss2",
+       "john"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "john"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss2",
+     "at": [
+      -0.9,
+      -1.5
+     ],
+     "pose": "cross",
+     "then": [
+      "disgust",
+      "disaster",
+      "slam",
+      "stopped"
+     ],
+     "face": 1
+    },
+    {
+     "id": "john",
+     "at": [
+      0.7,
+      -1.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "clapper",
+     "then": [
+      "scared",
+      "disaster",
+      "cry",
+      "stopped"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "BLACK FRIDAY",
+    "sub": "NOVEMBER 19, 1993",
+    "at": "November",
+    "color": "berry"
+   },
+   "fx": "shake",
+   "say": "On November nineteenth, Pixar showed Disney the first half. A disaster! Disney's animation boss stopped the movie."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "startup",
+    "sign": "PIXAR",
+    "board": [
+     "TOY STORY",
+     "SCENE 12"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "john",
+     "nerd"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "john"
+   },
+   "cams": [
+    [
+     "likable",
+     {
+      "shot": "full",
+      "on": [
+       "john",
+       "nerd",
+       "cowboy"
+      ],
+      "yaw": -10,
+      "move": "orbitL",
+      "focus": "cowboy"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -1.2,
+      -1.8
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "determined",
+      "rewrote",
+      "cheer",
+      "likable"
+     ],
+     "face": 1
+    },
+    {
+     "id": "nerd",
+     "at": [
+      0.1,
+      -1.8
+     ],
+     "pose": "write",
+     "prop": "paper",
+     "then": [
+      "thumbs",
+      "likable"
+     ],
+     "face": -1
+    },
+    {
+     "id": "cowboy",
+     "at": [
+      1.3,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "rewrote",
+     "pose": "wave",
+     "then": [
+      "wink",
+      "likable"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 WEEKS",
+    "sub": "TO FIX THE STORY",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "Pixar got two weeks to fix it. They rewrote the story and made Woody likable."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "town",
+    "sign": "CINEMA",
+    "window": "TOY STORY",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "john",
+     "cowboy"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "john"
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "boss2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boss2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -1.0,
+      -0.8
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "dance",
+      "America"
+     ],
+     "face": 1
+    },
+    {
+     "id": "cowboy",
+     "at": [
+      0.3,
+      -0.9
+     ],
+     "pose": "cheer",
+     "prop": "popcorn",
+     "face": -1
+    },
+    {
+     "id": "boss2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "shock",
+     "prop": "popcorn",
+     "then": [
+      "fall",
+      "cancelled"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "#1 MOVIE",
+    "sub": "OF 1995 IN THE USA",
+    "at": "biggest",
+    "until": "Not",
+    "color": "lemon"
+   },
+   "say": "In nineteen ninety-five, Toy Story became the biggest movie of the year in America. Not bad for a movie that almost got cancelled."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "town",
+    "sign": "CINEMA",
+    "window": "TOY STORY",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "john",
+     "cowboy",
+     "boss2"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "john",
+     "at": [
+      -1.0,
+      -0.8
+     ],
+     "pose": "wave",
+     "prop": "money",
+     "face": 1
+    },
+    {
+     "id": "cowboy",
+     "at": [
+      0.3,
+      -0.9
+     ],
+     "pose": "wave",
+     "face": -1
+    },
+    {
+     "id": "boss2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "facepalm",
+     "prop": "popcorn",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
