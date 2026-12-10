@@ -1,0 +1,817 @@
+{
+ "style": "cine",
+ "slug": "nike_waffle_iron",
+ "length": "medium",
+ "highlight": [
+  "Nike",
+  "waffle",
+  "iron",
+  "sole",
+  "grid",
+  "shoe",
+  "glued",
+  "forever",
+  "Olympic",
+  "rusty",
+  "archive",
+  "thousand"
+ ],
+ "caps": [
+  [
+   "nineteen seventies",
+   "1970s"
+  ],
+  [
+   "nineteen seventy-two",
+   "1972"
+  ],
+  [
+   "twenty nineteen",
+   "2019"
+  ],
+  [
+   "four hundred thirty-seven thousand dollars",
+   "$437,500"
+  ]
+ ],
+ "cast": {
+  "bill": {
+   "preset": "coach1",
+   "hairStyle": "slick",
+   "hair": "#c8c8c8"
+  },
+  "barb": {
+   "preset": "grandma2",
+   "outfit": "apron"
+  },
+  "run": {
+   "preset": "soccer2",
+   "number": "7"
+  },
+  "son": {
+   "preset": "mechanic1",
+   "hat": {
+    "type": "cap",
+    "color": "#e03a3a"
+   }
+  },
+  "cur": {
+   "preset": "scientist1",
+   "hairStyle": "bob"
+  },
+  "buyer": {
+   "preset": "investor1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "night": false,
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "stove",
+      "at": [
+       -4.4,
+       -5.2
+      ]
+     },
+     {
+      "type": "fridge",
+      "at": [
+       -5.6,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bill"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "bill",
+    "dist": 4.2
+   },
+   "cast": [
+    {
+     "id": "bill",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "waffleiron",
+     "then": [
+      "excited",
+      "sole",
+      "point",
+      "waffle"
+     ]
+    },
+    {
+     "id": "barb",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "sneaker",
+     "then": [
+      "confused",
+      "waffle"
+     ],
+     "enter": [
+      3,
+      -3
+     ]
+    }
+   ],
+   "say": "Nike's famous sole was cooked in a waffle iron.",
+   "cams": [
+    [
+     "waffle",
+     {
+      "shot": "mid",
+      "on": [
+       "bill",
+       "barb"
+      ],
+      "yaw": -25,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "A WAFFLE IRON?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "stadium",
+    "score": "TRIALS 1972"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bill",
+     "run"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "bill"
+   },
+   "cast": [
+    {
+     "id": "bill",
+     "at": [
+      -0.6,
+      -3.6
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "sneaker",
+     "then": [
+      "point",
+      "coach",
+      "present",
+      "sole"
+     ]
+    },
+    {
+     "id": "run",
+     "at": [
+      1.4,
+      -3.8
+     ],
+     "pose": "run",
+     "face": -1,
+     "then": [
+      "nervous",
+      "better",
+      "shrug",
+      "runners"
+     ],
+     "enter": [
+      -8,
+      -4
+     ],
+     "run": true
+    }
+   ],
+   "say": "In the early nineteen seventies, running coach Bill Bowerman, one of Nike's founders, wanted a better sole for his runners.",
+   "cams": [
+    [
+     "sole",
+     {
+      "shot": "close",
+      "on": [
+       "bill"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "bill"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1970s",
+    "sub": "NEEDED: A BETTER SOLE",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "night": false,
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "stove",
+      "at": [
+       -4.4,
+       -5.2
+      ]
+     },
+     {
+      "type": "fridge",
+      "at": [
+       -5.6,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "barb",
+     "bill"
+    ],
+    "yaw": -30,
+    "move": "push",
+    "focus": "barb"
+   },
+   "cast": [
+    {
+     "id": "barb",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "waffleiron",
+     "then": [
+      "talk",
+      "stared",
+      "confused",
+      "Perfect"
+     ],
+     "enter": [
+      -4,
+      -2
+     ]
+    },
+    {
+     "id": "bill",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "think",
+     "face": -1,
+     "then": [
+      "surprised",
+      "grid",
+      "excited",
+      "Perfect",
+      "point",
+      "shoe"
+     ]
+    }
+   ],
+   "say": "One morning, he stared at his wife Barbara's waffle iron. That grid pattern! Perfect for a shoe!",
+   "cams": [
+    [
+     "grid",
+     {
+      "shot": "close",
+      "on": [
+       "bill"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "bill"
+     }
+    ],
+    [
+     "Perfect",
+     {
+      "shot": "mid",
+      "on": [
+       "barb",
+       "bill"
+      ],
+      "yaw": -30,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "THAT GRID!",
+    "sub": "",
+    "at": "grid",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "living",
+    "night": false,
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "stove",
+      "at": [
+       -4.4,
+       -5.2
+      ]
+     },
+     {
+      "type": "fridge",
+      "at": [
+       -5.6,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bill",
+     "barb"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "bill"
+   },
+   "cast": [
+    {
+     "id": "bill",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "nervous",
+     "face": 1,
+     "prop": "waffleiron:stuck",
+     "then": [
+      "scared",
+      "glued",
+      "embarrassed",
+      "forever"
+     ]
+    },
+    {
+     "id": "barb",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "angry",
+      "glued",
+      "facepalm",
+      "forever"
+     ]
+    }
+   ],
+   "say": "So he poured liquid plastic right into it. The waffle iron was glued shut forever!",
+   "cams": [
+    [
+     "glued",
+     {
+      "shot": "close",
+      "on": [
+       "bill"
+      ],
+      "yaw": -30,
+      "move": "in",
+      "focus": "bill"
+     }
+    ],
+    [
+     "forever",
+     {
+      "shot": "close",
+      "on": [
+       "barb"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "barb"
+     }
+    ]
+   ],
+   "card": {
+    "big": "GLUED SHUT!",
+    "sub": "NO MORE WAFFLES",
+    "at": "glued",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "stadium",
+    "score": "TRIALS 1972"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "run"
+    ],
+    "yaw": 10,
+    "move": "truckR",
+    "focus": "run"
+   },
+   "cast": [
+    {
+     "id": "run",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "run",
+     "face": 1,
+     "prop": "sneaker",
+     "then": [
+      "cheer",
+      "Olympic"
+     ],
+     "enter": [
+      -8,
+      -4
+     ],
+     "run": true
+    },
+    {
+     "id": "bill",
+     "at": [
+      -1.6,
+      -3.4
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "sneaker:#ff8a3d",
+     "then": [
+      "cheer",
+      "worked",
+      "clap",
+      "Olympic"
+     ]
+    }
+   ],
+   "say": "But the sole worked. Runners wore the first waffle shoes at the Olympic trials in nineteen seventy-two.",
+   "cams": [
+    [
+     "Olympic",
+     {
+      "shot": "mid",
+      "on": [
+       "run",
+       "bill"
+      ],
+      "yaw": 10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "OLYMPIC TRIALS",
+    "sub": "1972",
+    "at": "Olympic",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       -2.4,
+       -2.0
+      ]
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       2.6,
+       -2.4
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.4,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "son"
+    ],
+    "yaw": -10,
+    "move": "push",
+    "focus": "son"
+   },
+   "cast": [
+    {
+     "id": "son",
+     "at": [
+      1.4,
+      -1.8
+     ],
+     "pose": "surprised",
+     "face": 1,
+     "prop": "waffleiron:rust",
+     "then": [
+      "shock",
+      "found",
+      "present",
+      "rusty",
+      "laugh",
+      "pit"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    }
+   ],
+   "say": "Years later, his son found the ruined iron, all rusty, in a trash pit.",
+   "cams": [
+    [
+     "rusty",
+     {
+      "shot": "close",
+      "on": [
+       "son"
+      ],
+      "yaw": -5,
+      "move": "in",
+      "focus": "son"
+     }
+    ]
+   ],
+   "card": {
+    "big": "FOUND IT!",
+    "sub": "RUSTY, IN THE TRASH",
+    "at": "found",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "museum",
+    "paintings": true,
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       0.2,
+       -3.8
+      ],
+      "mark": "podium"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cur",
+     "son"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "cur"
+   },
+   "cast": [
+    {
+     "id": "cur",
+     "at": [
+      -0.4,
+      -2.6
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "waffleiron:rust",
+     "then": [
+      "proud",
+      "archive"
+     ]
+    },
+    {
+     "id": "son",
+     "at": [
+      1.3,
+      -2.4
+     ],
+     "pose": "excited",
+     "face": -1,
+     "then": [
+      "clap",
+      "archive"
+     ],
+     "enter": [
+      6,
+      -1
+     ]
+    }
+   ],
+   "say": "Now it's kept in Nike's own archive.",
+   "card": {
+    "big": "NIKE ARCHIVE",
+    "sub": "",
+    "at": "archive",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "SOLD: $437,500",
+    "screenBg": "#2fd6a3"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "buyer",
+     "barb"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "buyer",
+    "dist": 5.6
+   },
+   "cast": [
+    {
+     "id": "buyer",
+     "at": [
+      -0.5,
+      -0.7
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "sneaker",
+     "then": [
+      "cheer",
+      "thousand",
+      "dance",
+      "Best"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    },
+    {
+     "id": "barb",
+     "at": [
+      1.2,
+      -0.5
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "waffleiron:stuck",
+     "then": [
+      "laugh",
+      "Best",
+      "wink",
+      "ever"
+     ]
+    }
+   ],
+   "say": "And in twenty nineteen, one pair of those early waffle shoes sold for four hundred thirty-seven thousand dollars. Best waffles ever.",
+   "cams": [
+    [
+     "Best",
+     {
+      "shot": "mid",
+      "on": [
+       "barb"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "barb",
+      "dist": 4.6
+     }
+    ]
+   ],
+   "card": {
+    "big": "$437,500",
+    "sub": "FOR ONE PAIR (2019)",
+    "at": "four",
+    "color": "lemon",
+    "until": "Best"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "newsroom",
+    "screen": "SOLD: $437,500",
+    "screenBg": "#2fd6a3"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "buyer",
+     "barb"
+    ],
+    "yaw": 15,
+    "move": "out",
+    "dist": 5.6
+   },
+   "cast": [
+    {
+     "id": "buyer",
+     "at": [
+      -0.5,
+      -0.7
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "sneaker"
+    },
+    {
+     "id": "barb",
+     "at": [
+      1.2,
+      -0.5
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "waffleiron:stuck"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
