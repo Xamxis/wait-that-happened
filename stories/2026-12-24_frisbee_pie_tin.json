@@ -1,0 +1,727 @@
+{
+ "style": "cine",
+ "slug": "frisbee_pie_tin",
+ "length": "medium",
+ "highlight": [
+  "Frisbee",
+  "pie tin",
+  "Frisbie",
+  "yelling",
+  "beach",
+  "quarter",
+  "Pluto Platter",
+  "Wham-O",
+  "renamed",
+  "hundred million"
+ ],
+ "caps": [
+  [
+   "nineteen fifty-seven",
+   "1957"
+  ],
+  [
+   "nineteen seventy-seven",
+   "1977"
+  ],
+  [
+   "a quarter",
+   "25 CENTS"
+  ],
+  [
+   "a hundred million",
+   "100 MILLION"
+  ]
+ ],
+ "cast": {
+  "stu": {
+   "preset": "student1",
+   "shirt": "#6b4de6"
+  },
+  "stu2": {
+   "preset": "student2",
+   "shirt": "#ffd23f"
+  },
+  "baker": {
+   "preset": "chef2",
+   "hair": "#c8c8c8"
+  },
+  "fred": {
+   "preset": "pilot1",
+   "hat": {
+    "type": "cap",
+    "color": "#ff8a3d"
+   }
+  },
+  "lu": {
+   "preset": "popstar2"
+  },
+  "guy": {
+   "preset": "tourist1"
+  },
+  "boss": {
+   "preset": "ceo2",
+   "jacket": "#2fd6a3",
+   "glasses": true
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.2,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "stu"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "stu",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "tin",
+     {
+      "shot": "close",
+      "on": [
+       "stu"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "stu"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "stu",
+     "at": [
+      -0.2,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "pietin",
+     "then": [
+      "excited",
+      "started",
+      "point",
+      "tin"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "A PIE TIN?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "The Frisbee started as an empty pie tin."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "FRISBIE PIES",
+    "props": [
+     {
+      "type": "cake",
+      "at": [
+       0.9,
+       -4.2
+      ],
+      "y": 1.13
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "baker",
+     "stu"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "baker",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "pies",
+     {
+      "shot": "mid",
+      "on": [
+       "stu",
+       "baker"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "stu"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "baker",
+     "at": [
+      -0.7,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "pietin:pie",
+     "then": [
+      "proud",
+      "Frisbie"
+     ],
+     "face": 1
+    },
+    {
+     "id": "stu",
+     "at": [
+      0.8,
+      -1.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "pies"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FRISBIE PIES",
+    "sub": "CONNECTICUT, USA",
+    "at": "Frisbie",
+    "color": "mint"
+   },
+   "say": "College students in Connecticut loved the pies from the Frisbie Pie Company."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.2,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "stu",
+     "stu2"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "stu",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "yelling",
+     {
+      "shot": "mid",
+      "on": [
+       "stu2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "stu2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "stu",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "point",
+     "prop": "pietin",
+     "then": [
+      "cheer",
+      "threw"
+     ],
+     "face": 1
+    },
+    {
+     "id": "stu2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "pietin",
+     "then": [
+      "cheer",
+      "yelling"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "\"FRISBIE!\"",
+    "sub": "",
+    "at": "yelling",
+    "color": "#ff8a3d"
+   },
+   "say": "Then they threw the empty tins to each other, yelling: Frisbie!"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "beach"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fred",
+     "lu"
+    ],
+    "yaw": 15,
+    "move": "truckL",
+    "focus": "fred",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "beach",
+     {
+      "shot": "mid",
+      "on": [
+       "fred",
+       "lu"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "fred"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fred",
+     "at": [
+      -1.2,
+      -0.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "point",
+     "prop": "pietin",
+     "then": [
+      "cheer",
+      "beach"
+     ],
+     "face": 1
+    },
+    {
+     "id": "lu",
+     "at": [
+      1.0,
+      -0.4
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "beach"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "CALIFORNIA",
+    "sub": "FRED AND LU",
+    "at": "California",
+    "color": "mint"
+   },
+   "say": "Meanwhile in California, Fred Morrison and his girlfriend Lu tossed a cake pan on the beach."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "beach"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guy",
+     "fred"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "guy"
+   },
+   "cams": [
+    [
+     "quarter",
+     {
+      "shot": "close",
+      "on": [
+       "fred"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "fred"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "guy",
+     "at": [
+      -0.9,
+      -0.4
+     ],
+     "pose": "pitch",
+     "prop": "money",
+     "then": [
+      "laugh",
+      "quarter"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fred",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "confused",
+     "prop": "pietin",
+     "then": [
+      "shock",
+      "quarter",
+      "count",
+      "it"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "25 CENTS!",
+    "sub": "FOR A CAKE PAN?!",
+    "at": "twenty",
+    "color": "lemon"
+   },
+   "say": "A stranger laughed and offered them a quarter for it!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "factory",
+    "text": "WHAM-O TOYS",
+    "col": "#2fd6a3"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fred"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "fred",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "Wham",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "fred"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "fred",
+     "at": [
+      -0.5,
+      -2.6
+     ],
+     "pose": "present",
+     "prop": "pietin:#ff4f7b",
+     "then": [
+      "proud",
+      "Platter"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.9,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "nineteen",
+     "pose": "write",
+     "prop": "cheque:DEAL!",
+     "then": [
+      "cheer",
+      "bought"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "PLUTO PLATTER",
+    "sub": "SOLD TO WHAM-O IN 1957",
+    "at": "Pluto",
+    "color": "#ff8a3d"
+   },
+   "say": "Fred made a plastic one called the Pluto Platter, and in nineteen fifty-seven, a toy company named Wham-O bought it."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "factory",
+    "text": "WHAM-O TOYS",
+    "col": "#2fd6a3"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "Frisbee",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.0,
+      -2.6
+     ],
+     "pose": "think",
+     "prop": "sign:FRISBIE?",
+     "then": [
+      "excited",
+      "renamed",
+      "present",
+      "Frisbee"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "FRISBEE",
+    "sub": "NAMED AFTER THE PIE TINS",
+    "at": "Frisbee",
+    "color": "lemon"
+   },
+   "say": "Then Wham-O heard about the college kids yelling Frisbie, and renamed the toy: Frisbee!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.2,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "stu",
+     "fred"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "stu",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "baker"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "baker"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "stu",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "cheer",
+     "prop": "pietin:#2fd6a3",
+     "then": [
+      "dance",
+      "million"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fred",
+     "at": [
+      0.2,
+      -0.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "baker",
+     "at": [
+      1.5,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "shock",
+     "prop": "pietin:pie",
+     "then": [
+      "fall",
+      "tin"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "100 MILLION+",
+    "sub": "SOLD BY 1977",
+    "at": "hundred",
+    "until": "Not",
+    "color": "lemon"
+   },
+   "say": "By nineteen seventy-seven, more than a hundred million were sold. Not bad for an empty pie tin."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.2,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "stu",
+     "fred",
+     "baker"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "stu",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "wave",
+     "prop": "pietin:#2fd6a3",
+     "face": 1
+    },
+    {
+     "id": "fred",
+     "at": [
+      0.2,
+      -0.6
+     ],
+     "pose": "wave",
+     "prop": "pietin:#ff4f7b",
+     "face": -1
+    },
+    {
+     "id": "baker",
+     "at": [
+      1.5,
+      -0.6
+     ],
+     "pose": "facepalm",
+     "prop": "pietin:pie",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
