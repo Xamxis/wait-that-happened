@@ -394,6 +394,38 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#8a5a3c'; x.save(); x.translate(20, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
     x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -85); x.quadraticCurveTo(-24 + w, -110, -12, -135); x.moveTo(6, -85); x.quadraticCurveTo(-4 - w, -110, 8, -135); x.stroke();
   }
+  else if (name === 'popsicle') {   // 2026-12-10: ice pop on a wooden stick (arg color; 'twin' = double stick; 'glass' = frozen glass of soda with the stick in it)
+    x.rotate(-.12 + Math.sin(t * 2.5) * .08); const c = (arg && arg[0] === '#') ? arg : '#ff4f7b';
+    if (arg === 'glass') { x.fillStyle = 'rgba(200,230,255,.55)'; rr(x, -38, -120, 76, 120, 8); x.fill(); x.stroke(); x.fillStyle = '#c05a2a'; rr(x, -32, -90, 64, 84, 6); x.fill(); x.fillStyle = 'rgba(255,255,255,.7)'; for (const [dx, dy] of [[-18, -80], [10, -60], [-6, -30], [16, -24]]) { ellipse(x, dx, dy, 5, 3); x.fill(); } x.fillStyle = '#e0b878'; rr(x, -6, -190, 12, 110, 4); x.fill(); x.stroke(); }
+    else { const tw = arg === 'twin'; x.fillStyle = '#e0b878'; for (const dx of (tw ? [-22, 22] : [0])) { rr(x, dx - 7, -50, 14, 60, 5); x.fill(); x.stroke(); }
+      x.fillStyle = tw ? '#ff8a3d' : c; rr(x, tw ? -56 : -38, -170, tw ? 112 : 76, 128, 30); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.45)'; rr(x, tw ? -44 : -26, -156, 12, 80, 6); x.fill();
+      const d = (Math.sin(t * 2) * .5 + .5) * 10; x.fillStyle = tw ? '#ff8a3d' : c; ellipse(x, 20, -40 + d, 5, 8); x.fill(); }
+  }
+  else if (name === 'teddy') {   // 2026-12-10: held stuffed teddy bear (arg fur color), waves an arm
+    const f = arg || '#b07a48', w = Math.sin(t * 3) * .3; x.rotate(Math.sin(t * 2) * .06); x.fillStyle = f;
+    ellipse(x, 0, -60, 46, 54); x.fill(); x.stroke(); x.save(); x.translate(-40, -80); x.rotate(-.5 + w); ellipse(x, 0, -20, 15, 26); x.fill(); x.stroke(); x.restore(); ellipse(x, 40, -66, 15, 24); x.fill(); x.stroke();
+    ellipse(x, -24, -10, 18, 14); x.fill(); x.stroke(); ellipse(x, 24, -10, 18, 14); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { ellipse(x, s * 30, -176, 16, 16); x.fill(); x.stroke(); } ellipse(x, 0, -140, 44, 40); x.fill(); x.stroke();
+    x.fillStyle = '#ecd2a8'; ellipse(x, 0, -60, 26, 32); x.fill(); ellipse(x, 0, -126, 18, 13); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, 0, -132, 7, 5); x.fill(); ellipse(x, -15, -150, 5, 6); x.fill(); ellipse(x, 15, -150, 5, 6); x.fill();
+    x.fillStyle = '#e03a3a'; x.beginPath(); x.moveTo(0, -104); x.lineTo(-22, -114); x.lineTo(-22, -94); x.closePath(); x.moveTo(0, -104); x.lineTo(22, -114); x.lineTo(22, -94); x.closePath(); x.fill(); x.stroke();
+  }
+  else if (name === 'pez') {   // 2026-12-10: candy dispenser (arg: 'plain' = lighter-like adult dispenser, else head color); head tips back, candy pops out
+    const op = (Math.sin(t * 2.5) * .5 + .5); x.rotate(-.1); const plain = arg === 'plain';
+    x.fillStyle = plain ? '#9aa0a8' : '#2fd6a3'; rr(x, -20, -150, 40, 150, 6); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '16px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.save(); x.translate(0, -70); x.rotate(-Math.PI / 2); x.fillText('CANDY', 0, 0); x.restore(); x.restore();
+    x.save(); x.translate(-20, -150); x.rotate(-op * .7);
+    if (plain) { x.fillStyle = '#c8ccd2'; rr(x, 0, -24, 40, 24, 4); x.fill(); x.stroke(); }
+    else { const hc = arg || '#ffd23f'; x.fillStyle = hc; ellipse(x, 22, -36, 30, 32); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, 12, -42, 4, 5); x.fill(); ellipse(x, 32, -42, 4, 5); x.fill(); x.lineWidth = 3; x.beginPath(); x.arc(22, -30, 10, .2, Math.PI - .2); x.stroke(); x.lineWidth = 7; x.fillStyle = '#e03a3a'; rr(x, -8, -70, 60, 12, 5); x.fill(); x.stroke(); }
+    x.restore(); if (op > .5) { x.fillStyle = '#ff8acb'; rr(x, -12, -164 - op * 16, 24, 12, 4); x.fill(); x.stroke(); }
+  }
+  else if (name === 'groundhog') {   // 2026-12-10: held chubby brown groundhog, blinking, whiskers twitch (arg 'hat' = tiny top hat)
+    const bl = (t % 3) < .12, w = Math.sin(t * 6) * 3; x.rotate(Math.sin(t * 2) * .05);
+    x.fillStyle = '#8a5a32'; ellipse(x, 0, -70, 54, 66); x.fill(); x.stroke(); for (const s of [-1, 1]) { ellipse(x, s * 34, -138, 10, 9); x.fill(); x.stroke(); }
+    ellipse(x, 0, -130, 40, 36); x.fill(); x.stroke(); x.fillStyle = '#c89a6a'; ellipse(x, 0, -60, 34, 46); x.fill(); ellipse(x, 0, -116, 22, 16); x.fill();
+    x.fillStyle = INK; if (bl) { x.fillRect(-20, -140, 12, 3); x.fillRect(8, -140, 12, 3); } else { ellipse(x, -14, -138, 5, 6); x.fill(); ellipse(x, 14, -138, 5, 6); x.fill(); } ellipse(x, 0, -122, 7, 5); x.fill();
+    x.fillStyle = '#fff'; x.fillRect(-7, -112, 6, 10); x.fillRect(1, -112, 6, 10); x.strokeStyle = INK; x.lineWidth = 2; for (const s of [-1, 1]) for (const k of [-4, 4]) { x.beginPath(); x.moveTo(s * 10, -118); x.lineTo(s * 40, -120 + k + w * s * .3); x.stroke(); }
+    x.lineWidth = 5; x.fillStyle = '#6a4222'; for (const s of [-1, 1]) { ellipse(x, s * 30, -84, 12, 16); x.fill(); x.stroke(); }
+    if (arg === 'hat') { x.fillStyle = INK; rr(x, -30, -166, 60, 8, 3); x.fill(); rr(x, -20, -206, 40, 42, 4); x.fill(); x.fillStyle = '#e03a3a'; x.fillRect(-20, -176, 40, 7); }
+  }
   else if (name === 'petrock') {   // 2026-12-10: pet carrier cardboard box with air holes + straw, a plain grey rock sitting on top (arg 'nobox' = rock only)
     x.rotate(-.06); const b = Math.abs(Math.sin(t * 3)) * 4;
     if (arg !== 'nobox') { x.fillStyle = '#d8a865'; rr(x, -78, -92, 156, 96, 6); x.fill(); x.stroke(); x.fillStyle = '#5a3a1a'; for (let i = 0; i < 4; i++) { ellipse(x, -48 + i * 32, -60, 7, 7); x.fill(); }
