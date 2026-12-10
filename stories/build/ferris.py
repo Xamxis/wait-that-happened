@@ -5,12 +5,12 @@ PARIS={"type":"park","props":[{"type":"eiffel","at":[0,-28],"h":34,"mark":"tower
 MEET={"type":"startup","sign":"WORLD'S FAIR","board":["BEAT","EIFFEL?"]}
 LAB={"type":"lab","board":["SAFE?","YES!"]}
 beats=[
- dict(part="hook",loc=FAIR,cam=C("low","george",20,"in",focus="george",dist=5.5,lookH=3.5),
+ dict(part="hook",loc=FAIR,cam=C("mid","george",20,"in",focus="george",dist=6.5,h=1.6,lookH=2.8),
   cams=[["everywhere",C("mid","george",-10,"push",focus="george")]],
   cast=[dict(id="george",at=[-0.4,-0.8],pose="present",prop="paper",then=["point","crazy","proud","everywhere"],face=1)],
   card=dict(big="CRAZY?!",sub="",at=0,color="lemon"),
   say="This giant wheel was called crazy. Now it's everywhere."),
- dict(part="setup",loc=PARIS,cam=C("low",["boss"],15,"push",focus="boss",dist=6,lookH=3.5),
+ dict(part="setup",loc=PARIS,cam=C("full",["boss"],-30,"push",focus="boss",dist=8,h=1.5,lookH=3),
   cams=[["beat",C("mid","boss",-15,"in",focus="boss")]],
   cast=[dict(id="boss",at=[0,-1.0],enter=[-7,0],pose="angry",then=["point","Eiffel","slam","beat"],face=1)],
   card=dict(big="1893",sub="BEAT THE EIFFEL TOWER!",at="beat",color="mint"),
@@ -28,7 +28,7 @@ beats=[
         dict(id="eng",at=[0.8,-1.4],enter=[7,0],pose="present",prop="contract",then=["thumbs","engineers"],face=-1)],
   card=dict(big="SAFE!",sub="HE PAID FOR THE TESTS",at="safety",color="mint"),
   say="So Ferris paid for safety tests himself, and came back with top engineers on his side."),
- dict(part="esc2",level=2,loc=FAIR,cam=C("low","wheel",0,"rise",dist=34,lookH=12),
+ dict(part="esc2",level=2,loc=FAIR,cam=C("wide","wheel",35,"rise",dist=46,lookH=12),
   cams=[["thirty-six",C("full",["george","boss"],15,"in",focus="george",dist=7,lookH=2)]],
   cast=[dict(id="george",at=[-0.8,-0.8],pose="proud",then=["present","thirty-six"],prop="paper",face=1),
         dict(id="boss",at=[0.8,-0.8],pose="shock",then=["surprised","sixty"],face=-1)],
