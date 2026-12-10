@@ -1,0 +1,736 @@
+{
+ "style": "cine",
+ "slug": "nintendo_rice_taxis",
+ "length": "medium",
+ "highlight": [
+  "Nintendo",
+  "rice",
+  "taxis",
+  "cards",
+  "taxi",
+  "pay",
+  "flopped",
+  "broke",
+  "toys",
+  "games",
+  "biggest"
+ ],
+ "caps": [
+  [
+   "eighteen eighty-nine",
+   "1889"
+  ],
+  [
+   "nineteen sixties",
+   "1960s"
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "preset": "ceo2",
+   "hairStyle": "slick",
+   "lashes": false,
+   "earrings": "#3a3356",
+   "glasses": true,
+   "jacket": "#e03a3a",
+   "tie": "#fbfbf6",
+   "build": "slim"
+  },
+  "old": {
+   "preset": "grandpa1",
+   "outfit": "robe",
+   "robe": "#3a3356"
+  },
+  "buyer": {
+   "preset": "tourist1"
+  },
+  "kid": {
+   "preset": "gamer2"
+  },
+  "driver": {
+   "preset": "delivery1",
+   "hat": {
+    "type": "cap",
+    "color": "#ffd23f"
+   }
+  },
+  "driver2": {
+   "preset": "delivery2",
+   "hat": {
+    "type": "cap",
+    "color": "#ffd23f"
+   }
+  },
+  "eater": {
+   "preset": "student2"
+  },
+  "dev": {
+   "preset": "coder2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "town",
+    "sign": "NINTENDO TAXI",
+    "light": "green"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.4
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "ricebowl",
+     "then": [
+      "excited",
+      "rice",
+      "point",
+      "taxis"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.4,
+      -1.2
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "sign:TAXI",
+     "then": [
+      "confused",
+      "taxis"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Nintendo once sold instant rice and drove taxis.",
+   "cams": [
+    [
+     "taxis",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "kid"
+      ],
+      "yaw": 5,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "RICE? TAXIS?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "NINTENDO",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "old"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "old"
+   },
+   "cast": [
+    {
+     "id": "old",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "cards",
+     "then": [
+      "proud",
+      "Japan",
+      "count",
+      "hand"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "buyer",
+     "at": [
+      1.4,
+      -1.2
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "clap",
+      "cards"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Nintendo started in eighteen eighty-nine in Japan, making playing cards by hand.",
+   "cams": [
+    [
+     "cards",
+     {
+      "shot": "close",
+      "on": [
+       "old"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "old"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1889",
+    "sub": "PLAYING CARDS",
+    "at": "eighteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "NINTENDO TAXI",
+    "light": "green"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.9,
+      -0.4
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "cards",
+     "then": [
+      "excited",
+      "bigger",
+      "point",
+      "taxi"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    },
+    {
+     "id": "driver",
+     "at": [
+      0.6,
+      0.3
+     ],
+     "pose": "wave",
+     "face": -1,
+     "then": [
+      "thumbs",
+      "company"
+     ],
+     "ride": "taxi"
+    }
+   ],
+   "say": "Decades later, its boss wanted something bigger. So in the nineteen sixties, Nintendo opened a taxi company!",
+   "cams": [
+    [
+     "So",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "taxi"
+      ],
+      "yaw": 20,
+      "move": "truckL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NINTENDO TAXI",
+    "sub": "1960s",
+    "at": "taxi",
+    "color": "lemon"
+   },
+   "level": 1,
+   "vehicles": [
+    {
+     "id": "taxi",
+     "type": "car",
+     "col": "#ffd23f",
+     "taxi": true,
+     "from": [
+      16,
+      -2.7
+     ],
+     "to": [
+      1.2,
+      -2.7
+     ],
+     "dur": 3,
+     "stop": true,
+     "start": "So"
+    }
+   ]
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "town",
+    "sign": "NINTENDO TAXI",
+    "light": "green"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "driver",
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "driver"
+   },
+   "cast": [
+    {
+     "id": "driver",
+     "at": [
+      0.4,
+      -0.6
+     ],
+     "pose": "angry",
+     "face": -1,
+     "prop": "sign:MORE PAY!",
+     "then": [
+      "slam",
+      "pay"
+     ]
+    },
+    {
+     "id": "driver2",
+     "at": [
+      1.7,
+      -0.5
+     ],
+     "pose": "angry",
+     "face": -1,
+     "prop": "sign:MORE PAY!",
+     "then": [
+      "point",
+      "afford"
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true
+    },
+    {
+     "id": "boss",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "nervous",
+     "face": 1,
+     "prop": "money",
+     "then": [
+      "shock",
+      "afford",
+      "wave",
+      "bye-bye"
+     ]
+    }
+   ],
+   "say": "But the drivers wanted more pay than Nintendo could afford. So, bye-bye taxis.",
+   "cams": [
+    [
+     "bye-bye",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "taxi"
+      ],
+      "yaw": 15,
+      "move": "out"
+     }
+    ]
+   ],
+   "card": {
+    "big": "BYE, TAXIS!",
+    "sub": "",
+    "at": "bye-bye",
+    "color": "berry"
+   },
+   "level": 1,
+   "vehicles": [
+    {
+     "id": "taxi",
+     "type": "car",
+     "col": "#ffd23f",
+     "taxi": true,
+     "from": [
+      1.2,
+      -2.7
+     ],
+     "to": [
+      30,
+      -2.7
+     ],
+     "dur": 3,
+     "go": true,
+     "start": "bye-bye"
+    }
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "diner",
+    "sign": "INSTANT RICE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "eater"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "ricebowl",
+     "then": [
+      "excited",
+      "rice!",
+      "sad",
+      "flopped"
+     ],
+     "enter": [
+      -5,
+      0
+     ]
+    },
+    {
+     "id": "eater",
+     "at": [
+      1.0,
+      -1.4
+     ],
+     "pose": "sit",
+     "face": -1,
+     "then": [
+      "disgust",
+      "Nobody",
+      "laugh",
+      "flopped"
+     ]
+    }
+   ],
+   "say": "And then it got weird. Next up: instant rice! Nobody wanted it. It flopped fast.",
+   "cams": [
+    [
+     "Nobody",
+     {
+      "shot": "close",
+      "on": [
+       "eater"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "eater"
+     }
+    ],
+    [
+     "flopped",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "eater"
+      ],
+      "yaw": 0,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "FLOP!",
+    "sub": "INSTANT RICE",
+    "at": "flopped",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "startup",
+    "sign": "NINTENDO",
+    "board": [
+     "NEW PLAN:",
+     "TOYS + GAMES"
+    ],
+    "props": [
+     {
+      "type": "gameConsole",
+      "at": [
+       3.4,
+       -3.0
+      ]
+     },
+     {
+      "type": "arcade",
+      "at": [
+       -4.2,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.4,
+      -1.8
+     ],
+     "pose": "cry",
+     "face": 1,
+     "prop": "bag",
+     "then": [
+      "nervous",
+      "broke",
+      "think",
+      "thing",
+      "excited",
+      "toys",
+      "present",
+      "games"
+     ]
+    },
+    {
+     "id": "dev",
+     "at": [
+      1.4,
+      -1.6
+     ],
+     "pose": "type",
+     "face": -1,
+     "prop": "gamepad",
+     "then": [
+      "cheer",
+      "video"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "enterAt": "toys"
+    }
+   ],
+   "say": "You see, all these wild ideas almost made Nintendo go broke. So the boss tried one more thing: toys, and then video games.",
+   "cams": [
+    [
+     "toys",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "dev"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "ALMOST BROKE",
+    "sub": "THEN: TOYS + GAMES",
+    "at": "broke",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "screen": "GAME ON!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "boss"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "gamepad",
+     "then": [
+      "cheer",
+      "biggest",
+      "dance",
+      "Not"
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "proud",
+     "face": -1,
+     "prop": "ricebowl",
+     "then": [
+      "laugh",
+      "Not",
+      "wink",
+      "taxi"
+     ],
+     "enter": [
+      3,
+      -3
+     ]
+    }
+   ],
+   "say": "Today, Nintendo is one of the biggest game makers on Earth. Not bad for a rice and taxi company.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "card": {
+    "big": "GAME GIANT",
+    "sub": "",
+    "at": "biggest",
+    "color": "mint",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "screen": "GAME ON!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "boss"
+    ],
+    "yaw": -30,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "gamepad"
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "ricebowl"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}

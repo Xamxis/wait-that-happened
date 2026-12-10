@@ -40,7 +40,6 @@
 - RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them
 - RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
-- RESERVIERT 2027-01-02 (Vorrat Shorts-2): Nintendo before video games – playing cards, instant rice, taxis
 - RESERVIERT 2027-01-04 (Vorrat Shorts-2): Pet Rock – a man sold over a million ordinary rocks (1975)
 - RESERVIERT 2027-01-05 (Vorrat Shorts-2): Superman's creators sold him for $130 (1938)
 - RESERVIERT 2027-01-07 (Vorrat Shorts-2): Nike's first sole was made in a waffle iron (Bill Bowerman)
@@ -50,3 +49,4 @@
 - 2026-12-28: Famous artists called the Eiffel Tower useless and monstrous (1887 letter in Le Temps, ~40 signers incl. Maupassant, 'black factory chimney'; 20-year permit, saved by radio; legend: Maupassant lunched inside to avoid seeing it; millions of visitors a year)
 - 2026-12-31: Silly Putty began as a failed fake rubber (1940s silicone experiments too soft, Peter Hodgson borrowed $147, plastic eggs for $1, New Yorker mention -> 250,000+ orders in 3 days, Apollo 8 1968)
 - 2027-01-01: Ketchup was sold as medicine (1830s Dr. John Cook Bennett: tomatoes cure tummy trouble, eat them as ketchup; tomato pills by Miles/Phelps; farming magazine called it quackery; many pills had no tomato)
+- 2027-01-02: Nintendo tried instant rice and taxis (1960s under Hiroshi Yamauchi: Daiya taxi company, love hotels, instant rice flopped; playing cards first, then toys and video games)
