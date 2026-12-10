@@ -68,15 +68,15 @@
 - 2027-02-08: (RESERVIERT Vorrat Shorts 04.–11.02.) Earmuffs invented by 15-year-old Chester Greenwood (1873, cold ears ice skating, wire + fur, patent 1877, factory, Farmington "Earmuff Capital", Chester Greenwood Day)
 - 2027-02-09: (RESERVIERT Vorrat Shorts 04.–11.02.) Tetris: Soviet programmer Alexey Pajitnov made it in 1984 at work, got no money for years (state owned it), Game Boy 1989, royalties only from 1996
 - 2027-02-11: (RESERVIERT Vorrat Shorts 04.–11.02.) Crocs called the ugliest shoe ever: 2002 boat show, all 200 pairs sold, people mocked them, hundreds of millions sold
-- 2027-01-18: (RESERVIERT Vorrat Shorts 18.–25.01.) Jell-O: inventor sold it for $450 (1899), sales so bad the new owner offered it to his factory boss for $35, he said no; later a huge hit
+- 2027-01-18: (RESERVIERT Vorrat Shorts 18.–25.01.) G.I. Joe: Hasbro 1964 – boys "won't play with dolls", so Hasbro called it an "action figure" and banned the word doll, first action figure, giant hit
 - 2027-01-19: (RESERVIERT Vorrat Shorts 18.–25.01.) Kitty Litter: Ed Lowe gave a neighbor clay instead of frozen sand (1947), shops doubted anyone would pay for dirt, he gave bags away free, became a giant business
-- 2027-01-21: (RESERVIERT Vorrat Shorts 18.–25.01.) Bank boss told Ford's lawyer Horace Rackham "the horse is here to stay"; Rackham invested $5,000 in Ford (1903) anyway, sold for ~$12.5 million
+- 2027-01-21: (RESERVIERT Vorrat Shorts 18.–25.01.) Ring doorbell: Jamie Siminoff built a video doorbell in his garage (could not hear the bell), TV investors on Shark Tank 2013 said no, Amazon bought Ring for ~$1 billion (2018)
 - 2027-01-22: (RESERVIERT Vorrat Shorts 18.–25.01.) Ferris wheel: George Ferris called "a man with wheels in his head", 1893 Chicago World's Fair answer to the Eiffel Tower, 2,000+ riders at once
 - 2027-01-23: (RESERVIERT Vorrat Shorts 18.–25.01.) Etch A Sketch: Andre Cassagnes' magic screen, toy company Ohio Art first said no (1959 toy fair), then changed its mind, Christmas 1960 hit
-- 2027-01-25: (RESERVIERT Vorrat Shorts 18.–25.01.) Computer boss Ken Olsen (DEC) 1977: "no reason for any individual to have a computer in his home"; his company was later bought by a home-PC maker (Compaq 1998)
 - 2027-01-09: (RESERVIERT Vorrat Shorts 09.–16.01.) Super Glue: Harry Coover rejected it in 1942 because it stuck to everything, rediscovered 1951, sold 1958, a drop lifted a TV host off the ground
 - 2027-01-11: (RESERVIERT Vorrat Shorts 09.–16.01.) Scotch tape: angry car painter told Richard Drew to take his tape back to his "Scotch" (stingy) bosses (1925), the insult became the brand name
 - 2027-01-12: (RESERVIERT Vorrat Shorts 09.–16.01.) Bubble gum is pink because pink was the only food color on the shelf: accountant Walter Diemer at Fleer (1928), Dubble Bubble
 - 2027-01-14: (RESERVIERT Vorrat Shorts 09.–16.01.) Kleenex was sold as a make-up remover (1924), customers blew their noses in it, Kimberly-Clark switched the ads
 - 2027-01-15: (RESERVIERT Vorrat Shorts 09.–16.01.) Jell-O: inventor Pearle Wait sold it for $450 (1899), new owner almost sold it for $35, a few years later sales passed $1 million
 - 2027-01-16: (RESERVIERT Vorrat Shorts 09.–16.01.) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
+- 2027-01-25: (RESERVIERT Vorrat Shorts 18.–25.01.) Pepsi went bankrupt (1923, 1931) and offered itself to Coca-Cola three times (1922–1933), Coke said no; 12-ounce bottle for a nickel made it a giant
