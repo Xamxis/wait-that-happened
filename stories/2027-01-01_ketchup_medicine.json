@@ -1,0 +1,706 @@
+{
+ "style": "cine",
+ "slug": "ketchup_medicine",
+ "length": "medium",
+ "highlight": [
+  "Ketchup",
+  "medicine",
+  "tomatoes",
+  "tummy",
+  "ketchup",
+  "pills",
+  "quackery",
+  "fake",
+  "no",
+  "toilet",
+  "fries"
+ ],
+ "caps": [
+  [
+   "eighteen thirties",
+   "1830s"
+  ]
+ ],
+ "cast": {
+  "doc": {
+   "preset": "doctor1",
+   "outfit": "trench",
+   "coat": "#3a3356",
+   "hat": {
+    "type": "top",
+    "color": "#1d1d24"
+   },
+   "mustache": true
+  },
+  "cook": {
+   "preset": "chef2"
+  },
+  "seller": {
+   "preset": "investor2",
+   "jacket": "#ff4f7b",
+   "bowtie": "#ffd23f",
+   "hat": {
+    "type": "top",
+    "color": "#6b4de6"
+   }
+  },
+  "buyer": {
+   "preset": "grandpa2"
+  },
+  "farmer": {
+   "preset": "farmer1"
+  },
+  "sci": {
+   "preset": "scientist2",
+   "hairStyle": "bun"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "diner",
+    "sign": "FRIES & KETCHUP"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "doc"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "doc",
+    "dist": 4.2
+   },
+   "cast": [
+    {
+     "id": "doc",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "ketchup",
+     "then": [
+      "excited",
+      "sold",
+      "point",
+      "medicine"
+     ]
+    },
+    {
+     "id": "cook",
+     "at": [
+      1.4,
+      -1.4
+     ],
+     "pose": "confused",
+     "face": -1,
+     "prop": "burger",
+     "then": [
+      "shock",
+      "medicine"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Ketchup was once sold as medicine.",
+   "cams": [
+    [
+     "medicine",
+     {
+      "shot": "mid",
+      "on": [
+       "doc",
+       "cook"
+      ],
+      "yaw": 0,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "MEDICINE?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": [
+     "TOMATOES",
+     "CURE TUMMY ACHES?"
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "doc",
+     "board"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "doc",
+    "h": 2.2
+   },
+   "cast": [
+    {
+     "id": "doc",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "point",
+     "face": 1,
+     "prop": "ketchup",
+     "then": [
+      "proud",
+      "doctor",
+      "present",
+      "tomatoes",
+      "cheer",
+      "tummy"
+     ]
+    }
+   ],
+   "say": "In the eighteen thirties, a doctor named John Cook Bennett said tomatoes could fix tummy aches.",
+   "cams": [
+    [
+     "tomatoes",
+     {
+      "shot": "mid",
+      "on": [
+       "doc"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "doc",
+      "h": 2.6,
+      "lookH": 1.2
+     }
+    ]
+   ],
+   "card": {
+    "big": "1830s",
+    "sub": "TOMATOES = MEDICINE?",
+    "at": "eighteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "school",
+    "board": [
+     "TOMATOES",
+     "CURE TUMMY ACHES?"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "doc"
+    ],
+    "yaw": -15,
+    "move": "in",
+    "focus": "doc",
+    "h": 2.6,
+    "lookH": 1.2
+   },
+   "cast": [
+    {
+     "id": "doc",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "ketchup",
+     "then": [
+      "think",
+      "tip",
+      "count",
+      "raw",
+      "cheer",
+      "ketchup",
+      "disgust",
+      "fish"
+     ]
+    }
+   ],
+   "say": "His tip? Eat them raw, cooked, or as ketchup! Back then, most ketchup was made from fish or mushrooms!",
+   "cams": [
+    [
+     "ketchup",
+     {
+      "shot": "close",
+      "on": [
+       "doc"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "doc"
+     }
+    ],
+    [
+     "fish",
+     {
+      "shot": "mid",
+      "on": [
+       "doc"
+      ],
+      "yaw": -20,
+      "move": "orbitL",
+      "h": 2.6,
+      "lookH": 1.2
+     }
+    ]
+   ],
+   "card": {
+    "big": "KETCHUP!",
+    "sub": "DOCTOR'S ORDERS",
+    "at": "ketchup",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "town",
+    "sign": "TOMATO PILLS",
+    "golden": true,
+    "props": [
+     {
+      "type": "foodCart",
+      "at": [
+       4.4,
+       -3.8
+      ]
+     },
+     {
+      "type": "billboard",
+      "at": [
+       -6,
+       -8
+      ],
+      "text": "TOMATO PILLS!"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "seller"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "seller"
+   },
+   "cast": [
+    {
+     "id": "seller",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "pitch",
+     "face": 1,
+     "prop": "pills",
+     "then": [
+      "present",
+      "pills",
+      "cheer",
+      "country"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "buyer",
+     "at": [
+      1.4,
+      -1.4
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "count",
+      "advertised"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    }
+   ],
+   "say": "Soon, sellers made tomato pills and advertised them all over the country.",
+   "cams": [
+    [
+     "advertised",
+     {
+      "shot": "mid",
+      "on": [
+       "seller",
+       "buyer"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOMATO PILLS",
+    "sub": "",
+    "at": "pills",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "town",
+    "sign": "NEWS",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       -1.8,
+       -2.0
+      ]
+     },
+     {
+      "type": "kiosk",
+      "at": [
+       3.0,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "farmer"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "farmer"
+   },
+   "cast": [
+    {
+     "id": "farmer",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "pose": "laugh",
+     "face": 1,
+     "prop": "paper",
+     "then": [
+      "point",
+      "quackery",
+      "smug",
+      "fake"
+     ]
+    },
+    {
+     "id": "seller",
+     "at": [
+      1.4,
+      -1.2
+     ],
+     "pose": "smug",
+     "face": -1,
+     "prop": "pills",
+     "then": [
+      "shock",
+      "quackery",
+      "angry",
+      "fake"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "But a farming magazine laughed and called it quackery. That is a funny old word for fake medicine.",
+   "cams": [
+    [
+     "quackery",
+     {
+      "shot": "mid",
+      "on": [
+       "farmer",
+       "seller"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "QUACKERY!",
+    "sub": "= FAKE MEDICINE",
+    "at": "quackery",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "bathroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "buyer"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "buyer"
+   },
+   "cast": [
+    {
+     "id": "buyer",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "confused",
+     "face": 1,
+     "prop": "pills",
+     "then": [
+      "shock",
+      "no",
+      "scared",
+      "run"
+     ],
+     "run": true,
+     "move": [
+      [
+       "run",
+       [
+        2.4,
+        -3.2
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "sci",
+     "at": [
+      -2.0,
+      -1.6
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "paper",
+     "then": [
+      "point",
+      "no",
+      "laugh",
+      "toilet"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    }
+   ],
+   "say": "And here's the crazy part. Many tomato pills had no tomato in them at all! Some just made you run to the toilet.",
+   "cams": [
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": [
+       "buyer"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "buyer"
+     }
+    ],
+    [
+     "run",
+     {
+      "shot": "mid",
+      "on": [
+       "buyer",
+       "tub"
+      ],
+      "yaw": 10,
+      "move": "truckR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO TOMATO!",
+    "sub": "IN THE TOMATO PILLS",
+    "at": "no",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "diner",
+    "sign": "FRIES & KETCHUP"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cook",
+     "doc"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "cook"
+   },
+   "cast": [
+    {
+     "id": "cook",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "ketchup",
+     "then": [
+      "cheer",
+      "stayed",
+      "dance",
+      "fries"
+     ]
+    },
+    {
+     "id": "doc",
+     "at": [
+      0.9,
+      -1.5
+     ],
+     "pose": "proud",
+     "face": -1,
+     "prop": "burger",
+     "then": [
+      "laugh",
+      "fries"
+     ]
+    },
+    {
+     "id": "seller",
+     "at": [
+      2.5,
+      -1.0
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "pills",
+     "then": [
+      "cry",
+      "disappeared",
+      "fall",
+      "fries"
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true
+    }
+   ],
+   "say": "The pills disappeared. But tomato ketchup stayed. Today it sits right next to your fries.",
+   "cams": [
+    [
+     "ketchup",
+     {
+      "shot": "mid",
+      "on": [
+       "seller",
+       "doc"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "seller"
+     }
+    ]
+   ],
+   "card": {
+    "big": "BYE, PILLS!",
+    "sub": "",
+    "at": "disappeared",
+    "color": "mint",
+    "until": "Today"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "diner",
+    "sign": "FRIES & KETCHUP"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cook",
+     "doc",
+     "seller"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "cook",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "ketchup"
+    },
+    {
+     "id": "doc",
+     "at": [
+      0.9,
+      -1.5
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "burger"
+    },
+    {
+     "id": "seller",
+     "at": [
+      2.5,
+      -1.0
+     ],
+     "pose": "facepalm",
+     "face": -1,
+     "prop": "pills"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
