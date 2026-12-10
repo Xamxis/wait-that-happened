@@ -1,0 +1,752 @@
+{
+ "style": "cine",
+ "slug": "scotch_tape_insult",
+ "length": "medium",
+ "highlight": [
+  "Scotch tape",
+  "insult",
+  "Richard Drew",
+  "sandpaper",
+  "Two-color",
+  "edges",
+  "fell",
+  "Scotch bosses",
+  "stingy",
+  "see-through",
+  "stuck"
+ ],
+ "caps": [
+  [
+   "nineteen twenty-five",
+   "1925"
+  ],
+  [
+   "nineteen thirty",
+   "1930"
+  ]
+ ],
+ "cast": {
+  "richard": {
+   "preset": "inventor1",
+   "outfit": "labcoat",
+   "hairStyle": "swoop",
+   "hair": "#6a4a2a"
+  },
+  "painter": {
+   "preset": "mechanic1",
+   "outfit": "overalls",
+   "shirt": "#3fb6a8",
+   "hat": {
+    "type": "cap",
+    "color": "#e03a3a"
+   }
+  },
+  "boss": {
+   "preset": "banker1"
+  },
+  "kid": {
+   "preset": "teacher1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "garage",
+    "carCol": "#3fb6a8",
+    "props": [
+     {
+      "type": "toolbox",
+      "at": [
+       2.2,
+       -2.0
+      ]
+     },
+     {
+      "type": "ladder",
+      "at": [
+       -2.6,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "painter",
+     "richard"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "painter",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "insult",
+     {
+      "shot": "close",
+      "on": [
+       "painter"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "painter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "painter",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "pose": "angry",
+     "prop": "tape:masking",
+     "then": [
+      "point",
+      "insult"
+     ],
+     "face": -1
+    },
+    {
+     "id": "richard",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "shock",
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "AN INSULT?!",
+    "sub": "THAT BECAME A BRAND",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Scotch tape is named after an insult."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "SANDPAPER CO."
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "richard"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "richard",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "sandpaper",
+     {
+      "shot": "mid",
+      "on": [
+       "richard"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "richard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "richard",
+     "at": [
+      -0.6,
+      0.0
+     ],
+     "enter": [
+      -6,
+      0.5
+     ],
+     "pose": "wave",
+     "prop": "paper",
+     "then": [
+      "proud",
+      "sandpaper"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1925",
+    "sub": "RICHARD DREW, MINNESOTA",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen twenty-five, young Richard Drew worked at a sandpaper company in Minnesota."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "garage",
+    "carCol": "#3fb6a8",
+    "props": [
+     {
+      "type": "toolbox",
+      "at": [
+       2.2,
+       -2.0
+      ]
+     },
+     {
+      "type": "ladder",
+      "at": [
+       -2.6,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "painter",
+     "richard"
+    ],
+    "yaw": -15,
+    "move": "orbitR",
+    "focus": "painter",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "cover",
+     {
+      "shot": "mid",
+      "on": [
+       "painter"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "painter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "painter",
+     "at": [
+      0.6,
+      -1.0
+     ],
+     "pose": "nervous",
+     "prop": "paper",
+     "then": [
+      "angry",
+      "cover",
+      "slam",
+      "other"
+     ],
+     "face": -1
+    },
+    {
+     "id": "richard",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "think",
+     "then": [
+      "nervous",
+      "cover"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "2-COLOR CARS",
+    "sub": "THE BIG TREND",
+    "at": "Two",
+    "color": "#ff8a3d"
+   },
+   "say": "At car shops, painters were cursing. Two-color cars were the big trend, and painters needed a tape to cover one color while spraying the other."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "lab",
+    "board": [
+     "MASKING",
+     "TAPE v1"
+    ],
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       1.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "richard"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "richard",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "edges",
+     {
+      "shot": "close",
+      "on": [
+       "richard"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "richard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "richard",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "present",
+     "prop": "tape:masking",
+     "then": [
+      "wink",
+      "edges",
+      "shock",
+      "fell"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "EDGES ONLY",
+    "sub": "TO SAVE GLUE",
+    "at": "edges",
+    "color": "lemon"
+   },
+   "say": "So Richard made a tape. But to save glue, it was only sticky on the edges. It fell right off."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "garage",
+    "carCol": "#3fb6a8",
+    "props": [
+     {
+      "type": "toolbox",
+      "at": [
+       2.2,
+       -2.0
+      ]
+     },
+     {
+      "type": "ladder",
+      "at": [
+       -2.6,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "painter",
+     "richard"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "painter",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "Scotch",
+     {
+      "shot": "close",
+      "on": [
+       "painter"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "painter"
+     }
+    ],
+    [
+     "more",
+     {
+      "shot": "mid",
+      "on": [
+       "richard",
+       "painter"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "richard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "painter",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "angry",
+     "prop": "tape:masking",
+     "then": [
+      "point",
+      "Scotch",
+      "slam",
+      "more"
+     ],
+     "face": -1
+    },
+    {
+     "id": "richard",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "nervous",
+     "then": [
+      "embarrassed",
+      "more"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "\"SCOTCH BOSSES\"",
+    "sub": "PUT MORE GLUE ON IT!",
+    "at": "Scotch",
+    "color": "berry"
+   },
+   "say": "An angry painter yelled: Take this tape back to your Scotch bosses and tell them to put more on it!"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "factory",
+    "text": "SANDPAPER CO."
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "richard",
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "stingy",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.6,
+      0.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "smug",
+      "stingy",
+      "nervous",
+      "spend"
+     ],
+     "face": -1
+    },
+    {
+     "id": "richard",
+     "at": [
+      -0.8,
+      0.0
+     ],
+     "enter": [
+      -6,
+      0.5
+     ],
+     "pose": "talk",
+     "prop": "tape:masking",
+     "then": [
+      "point",
+      "stingy"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "SCOTCH = STINGY",
+    "sub": "A MEAN WORD BACK THEN",
+    "at": "stingy",
+    "color": "#ff8a3d"
+   },
+   "say": "You see, back then, Scotch was a mean word for stingy, someone who hates to spend money."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "lab",
+    "board": [
+     "MASKING",
+     "TAPE v1"
+    ],
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       1.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "richard"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "richard",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "see-through",
+     {
+      "shot": "mid",
+      "on": [
+       "richard"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "richard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "richard",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "type",
+     "prop": "tape:clear",
+     "then": [
+      "cheer",
+      "stuck",
+      "present",
+      "see-through"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1930",
+    "sub": "SEE-THROUGH TAPE",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "Richard fixed it, but the name stuck. In nineteen thirty, he even made a see-through tape."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "town",
+    "sign": "OFFICE SUPPLIES",
+    "window": "SCOTCH TAPE"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "richard",
+     "painter"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "insult",
+     {
+      "shot": "mid",
+      "on": [
+       "painter",
+       "richard"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "painter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.0,
+      -1.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "tape:clear",
+     "then": [
+      "cheer",
+      "Scotch"
+     ],
+     "face": 1
+    },
+    {
+     "id": "richard",
+     "at": [
+      0.0,
+      -1.5
+     ],
+     "pose": "proud",
+     "prop": "tape:clear",
+     "then": [
+      "wink",
+      "insult"
+     ],
+     "face": 1
+    },
+    {
+     "id": "painter",
+     "at": [
+      1.1,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "insult",
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "stuck"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WORLDWIDE",
+    "sub": "STILL CALLED SCOTCH TAPE",
+    "at": "Today",
+    "until": "insult",
+    "color": "lemon"
+   },
+   "say": "Today, people all over the world still call it Scotch tape. The insult stuck, just like the tape."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "town",
+    "sign": "OFFICE SUPPLIES",
+    "window": "SCOTCH TAPE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "richard",
+     "painter"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.0,
+      -1.4
+     ],
+     "pose": "wave",
+     "prop": "tape:clear",
+     "face": 1
+    },
+    {
+     "id": "richard",
+     "at": [
+      0.0,
+      -1.5
+     ],
+     "pose": "wave",
+     "prop": "tape:masking",
+     "face": 1
+    },
+    {
+     "id": "painter",
+     "at": [
+      1.1,
+      -1.6
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
