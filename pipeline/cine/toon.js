@@ -352,6 +352,38 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#8a5a3c'; x.save(); x.translate(20, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
     x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -85); x.quadraticCurveTo(-24 + w, -110, -12, -135); x.moveTo(6, -85); x.quadraticCurveTo(-4 - w, -110, 8, -135); x.stroke();
   }
+  else if (name === 'petrock') {   // 2026-12-10: pet carrier cardboard box with air holes + straw, a plain grey rock sitting on top (arg 'nobox' = rock only)
+    x.rotate(-.06); const b = Math.abs(Math.sin(t * 3)) * 4;
+    if (arg !== 'nobox') { x.fillStyle = '#d8a865'; rr(x, -78, -92, 156, 96, 6); x.fill(); x.stroke(); x.fillStyle = '#5a3a1a'; for (let i = 0; i < 4; i++) { ellipse(x, -48 + i * 32, -60, 7, 7); x.fill(); }
+      x.fillStyle = '#e8c860'; for (let i = 0; i < 9; i++) { x.save(); x.translate(-64 + i * 16, -94); x.rotate(-.6 + (i % 3) * .5); x.fillRect(-2, -16, 4, 22); x.restore(); }
+      x.fillStyle = '#fff'; rr(x, -50, -36, 100, 26, 4); x.fill(); x.stroke(); x.fillStyle = INK; x.font = '18px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('PET ROCK', 0, -22); if (facing < 0) x.scale(-1, 1); }
+    const y0 = arg === 'nobox' ? -40 : -118; x.fillStyle = '#8a8a92'; x.beginPath(); x.ellipse(0, y0 - b, 46, 32, -.1, 0, Math.PI * 2); x.fill(); x.stroke();
+    x.fillStyle = '#a6a6ae'; ellipse(x, -14, y0 - 10 - b, 14, 8); x.fill(); x.fillStyle = '#6a6a72'; ellipse(x, 18, y0 + 8 - b, 6, 4); x.fill(); ellipse(x, -22, y0 + 12 - b, 4, 3); x.fill();
+  }
+  else if (name === 'herocomic') {   // 2026-12-10: 1930s comic book, ACTION title band, generic caped hero silhouette flying (no logo)
+    x.rotate(-.12); const c = arg || '#ffd23f', f = Math.sin(t * 3) * 4; x.fillStyle = c; rr(x, -72, -190, 144, 200, 6); x.fill(); x.stroke();
+    x.fillStyle = '#2a6fd8'; rr(x, -72, -190, 144, 44, 6); x.fill(); x.stroke();
+    x.save(); x.translate(4, -95 + f); x.rotate(-.35); x.fillStyle = '#e03a3a'; x.beginPath(); x.moveTo(-6, -10); x.quadraticCurveTo(-46, 0 + f, -52, 26); x.lineTo(-10, 12); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#2a6fd8'; rr(x, -14, -16, 50, 26, 10); x.fill(); x.stroke(); x.fillStyle = '#f2c4a0'; ellipse(x, 44, -6, 12, 12); x.fill(); x.stroke(); x.fillStyle = INK; x.fillRect(34, -20, 20, 6);
+    x.fillStyle = '#2a6fd8'; rr(x, 30, -28, 30, 10, 4); x.fill(); x.stroke(); x.restore();
+    x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-60, -60 + i * 14); x.lineTo(-30, -66 + i * 14); x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = '#fff'; x.font = '28px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1); x.fillText('ACTION', 0, -167);
+  }
+  else if (name === 'waffleiron') {   // 2026-12-10: round 1930s waffle iron, lid opens and closes, grid inside, steam; arg 'stuck' = lid glued shut + goo, 'rust' = old rusty
+    x.rotate(-.06); const rust = arg === 'rust', stuck = arg === 'stuck' || rust, body = rust ? '#8a5a3c' : '#c9ccd2', op = stuck ? 0 : .35 + Math.abs(Math.sin(t * 1.6)) * .5;
+    x.fillStyle = body; x.beginPath(); x.ellipse(0, -30, 70, 26, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#1d1d24'; rr(x, 64, -40, 46, 14, 6); x.fill();
+    if (!stuck) { x.fillStyle = '#e8b860'; x.beginPath(); x.ellipse(0, -36, 58, 18, 0, 0, Math.PI * 2); x.fill(); x.strokeStyle = '#b8863a'; x.lineWidth = 3; for (let i = -4; i <= 4; i++) { x.beginPath(); x.moveTo(i * 12, -52); x.lineTo(i * 12, -20); x.stroke(); x.beginPath(); x.moveTo(-56, -36 + i * 4); x.lineTo(56, -36 + i * 4); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; }
+    x.save(); x.translate(-62, -36); x.rotate(-op * 1.4); x.fillStyle = body; x.beginPath(); x.ellipse(62, -6, 70, 24, 0, Math.PI, 0); x.closePath(); x.fill(); x.stroke(); x.fillStyle = '#1d1d24'; ellipse(x, 62, -26, 10, 6); x.fill(); x.restore();
+    if (stuck) { x.fillStyle = rust ? '#6a3a1a' : '#f0ead8'; for (const dx of [-40, -10, 22, 48]) { x.beginPath(); x.ellipse(dx, -20, 9, 14, 0, 0, Math.PI * 2); x.fill(); x.stroke(); } }
+    if (rust) { x.fillStyle = 'rgba(120,60,20,.7)'; for (const [a, b] of [[-30, -40], [20, -28], [40, -46], [-50, -24]]) { ellipse(x, a, b, 9, 5); x.fill(); } }
+    else { x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-10, -70); x.quadraticCurveTo(-20 + w, -95, -8, -120); x.moveTo(12, -70); x.quadraticCurveTo(2 - w, -95, 14, -120); x.stroke(); }
+  }
+  else if (name === 'sneaker') {   // 2026-12-10: 1970s running shoe, held sole-out so the waffle grid shows; arg = upper color
+    x.rotate(-.25 + Math.sin(t * 2) * .06); const c = arg || '#2a6fd8';
+    x.fillStyle = c; x.beginPath(); x.moveTo(-80, -40); x.quadraticCurveTo(-82, -90, -40, -96); x.lineTo(-10, -78); x.quadraticCurveTo(40, -70, 80, -48); x.quadraticCurveTo(92, -34, 80, -24); x.lineTo(-80, -24); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = '#fff'; x.lineWidth = 8; x.beginPath(); x.moveTo(-50, -40); x.quadraticCurveTo(0, -36, 40, -62); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = '#f4f0e0'; rr(x, -86, -26, 176, 22, 8); x.fill(); x.stroke(); x.fillStyle = INK; for (let i = 0; i < 10; i++) { x.fillRect(-78 + i * 17, -2, 8, 10); }
+  }
   else if (name === 'rudolph') {   // 2026-12-10: Christmas storybook, reindeer face on the cover, glowing red nose (pulses)
     x.rotate(-.1); x.fillStyle = arg || '#2a7a4a'; rr(x, -78, -175, 156, 190, 10); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.fillRect(-72, 6, 148, 8);
     x.strokeStyle = '#7a4a2a'; x.lineWidth = 9; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 22, -128); x.lineTo(s * 40, -160); x.lineTo(s * 58, -158); x.moveTo(s * 38, -150); x.lineTo(s * 30, -170); x.stroke(); }
