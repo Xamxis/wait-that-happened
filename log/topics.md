@@ -60,7 +60,7 @@
 - 2027-02-18: (RESERVIERT Vorrat Shorts 12.–19.02.) Scrabble: Alfred Butts' word game rejected by game companies (1930s), Macy's boss played it on vacation 1952, huge orders
 - 2027-02-19: (RESERVIERT Vorrat Shorts 12.–19.02.) New York Times 1920 mocked Robert Goddard (rockets can't work in space), printed a correction in July 1969 during Apollo 11
 - 2027-01-26: (Vorrat) Popsicle invented by accident by 11-year-old Frank Epperson (1905, soda + stir stick left outside on a freezing night, 1923 sold/patent 'Epsicle', kids renamed it Pop's 'sicle, twin stick 5 cents, hundreds of millions a year)
-- 2027-01-28: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Teddy bear: President Teddy Roosevelt refused to shoot a tied-up bear (1902), cartoon, Morris Michtom asked to use his name, Teddy bear craze
+- 2027-01-28: (Vorrat) Teddy bear: President Theodore Roosevelt refused to shoot a bear tied to a tree (Nov 1902, Mississippi), Berryman newspaper cartoon, Brooklyn candy shop owners Morris + Rose Michtom made 'Teddy's bear' with his permission, started a toy company
 - 2027-01-29: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Potato chips: famous story of chef George Crum, picky guest sent fries back "too thick", 1853 Saratoga Springs, paper-thin revenge became a hit
 - 2027-01-30: (RESERVIERT Vorrat Shorts 26.01.–02.02.) PEZ was a peppermint for adults who wanted to quit smoking (Austria 1927, Eduard Haas), flopped in the US, heads on dispensers for kids
 - 2027-02-01: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Corn Flakes: Kellogg brothers left boiled wheat out too long (1894), flaked it anyway, Will added sugar, brothers fought in court
