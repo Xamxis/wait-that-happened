@@ -56,3 +56,9 @@
 - 2027-02-16: (RESERVIERT Vorrat Shorts 12.–19.02.) Ronald Wayne, third Apple founder, sold his 10% for $800 after 12 days (1976)
 - 2027-02-18: (RESERVIERT Vorrat Shorts 12.–19.02.) Scrabble: Alfred Butts' word game rejected by game companies (1930s), Macy's boss played it on vacation 1952, huge orders
 - 2027-02-19: (RESERVIERT Vorrat Shorts 12.–19.02.) New York Times 1920 mocked Robert Goddard (rockets can't work in space), printed a correction in July 1969 during Apollo 11
+- 2027-01-26: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Popsicle: 11-year-old Frank Epperson left soda with a stir stick outside overnight (1905), patent 1923 "Epsicle", his kids called it "Pop's 'sicle"
+- 2027-01-28: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Teddy bear: President Teddy Roosevelt refused to shoot a tied-up bear (1902), cartoon, Morris Michtom asked to use his name, Teddy bear craze
+- 2027-01-29: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Potato chips: famous story of chef George Crum, picky guest sent fries back "too thick", 1853 Saratoga Springs, paper-thin revenge became a hit
+- 2027-01-30: (RESERVIERT Vorrat Shorts 26.01.–02.02.) PEZ was a peppermint for adults who wanted to quit smoking (Austria 1927, Eduard Haas), flopped in the US, heads on dispensers for kids
+- 2027-02-01: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Corn Flakes: Kellogg brothers left boiled wheat out too long (1894), flaked it anyway, Will added sugar, brothers fought in court
+- 2027-02-02: (RESERVIERT Vorrat Shorts 26.01.–02.02.) Groundhog Day: a town lets a groundhog (Punxsutawney Phil) predict winter since 1887, right only ~4 in 10 times
