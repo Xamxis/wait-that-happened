@@ -1,0 +1,856 @@
+{
+ "style": "cine",
+ "slug": "barbie_moms_wont_buy",
+ "length": "medium",
+ "highlight": [
+  "doll",
+  "Ruth Handler",
+  "Barbie",
+  "Mattel",
+  "never",
+  "Toy Fair",
+  "not impressed",
+  "anything",
+  "three hundred thousand",
+  "famous"
+ ],
+ "caps": [
+  [
+   "fifties",
+   "1950s"
+  ],
+  [
+   "nineteen fifty-nine",
+   "1959"
+  ],
+  [
+   "three hundred thousand",
+   "300,000"
+  ],
+  [
+   "three dollars",
+   "$3"
+  ]
+ ],
+ "cast": {
+  "ruth": {
+   "preset": "ceo2",
+   "hairStyle": "bob",
+   "hair": "#5a3a22",
+   "jacket": "#ff4f7b",
+   "necklace": "#ffffff"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#4a4a52"
+  },
+  "boss2": {
+   "preset": "banker1"
+  },
+  "buyer": {
+   "preset": "clerk1",
+   "jacket": "#6b4de6"
+  },
+  "buyer2": {
+   "preset": "lawyer1"
+  },
+  "clerk": {
+   "preset": "clerk2",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -3.3
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -2.4,
+       -3.3
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ruth"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "ruth",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "close",
+      "on": [
+       "ruth"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "ruth"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      -0.2,
+      -2.6
+     ],
+     "pose": "present",
+     "prop": "doll",
+     "then": [
+      "nervous",
+      "never"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ALMOST NEVER",
+    "sub": "MADE!",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "This famous doll was almost never made."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.2,
+       -4.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ruth"
+    ],
+    "yaw": -25,
+    "move": "truckL",
+    "focus": "ruth",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "paper",
+     {
+      "shot": "mid",
+      "on": [
+       "ruth"
+      ],
+      "yaw": -35,
+      "move": "in",
+      "focus": "ruth",
+      "dist": 5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "enter": [
+      -5,
+      -2
+     ],
+     "pose": "think",
+     "prop": "paper",
+     "then": [
+      "present",
+      "paper",
+      "excited",
+      "grown"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1950s",
+    "sub": "PAPER DOLLS",
+    "at": "fifties",
+    "color": "mint"
+   },
+   "say": "In the fifties, Ruth Handler saw her daughter Barbara play with paper dolls of grown-up women."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "MATTEL",
+    "screen": "NO WAY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ruth",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "ruth"
+   },
+   "cams": [
+    [
+     "mom",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "boss2"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      -1.0,
+      -0.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "pitch",
+     "prop": "doll",
+     "then": [
+      "shock",
+      "mom"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.4,
+      -0.6
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "company",
+      "shrug",
+      "mom"
+     ],
+     "face": -1
+    },
+    {
+     "id": "boss2",
+     "at": [
+      1.6,
+      -1.0
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "mom"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO WAY!",
+    "sub": "MOMS WON'T BUY IT",
+    "at": "mom",
+    "color": "berry"
+   },
+   "say": "Ruth wanted a real grown-up doll. But people at her own company, Mattel, said moms would never buy it."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": "MATTEL",
+    "board": [
+     "NEW DOLL?",
+     "GROWN-UP!"
+    ],
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -3.6
+      ]
+     },
+     {
+      "type": "teddyBear",
+      "at": [
+       -2.6,
+       -3.4
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ruth"
+    ],
+    "yaw": 10,
+    "move": "orbitR",
+    "focus": "ruth"
+   },
+   "cams": [
+    [
+     "Barbie",
+     {
+      "shot": "close",
+      "on": [
+       "ruth"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "ruth"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      0.0,
+      -2.2
+     ],
+     "pose": "determined",
+     "prop": "doll",
+     "then": [
+      "slam",
+      "pushing",
+      "present",
+      "Barbie"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "BARBIE",
+    "sub": "NAMED AFTER BARBARA",
+    "at": "Barbie",
+    "color": "lemon"
+   },
+   "say": "Ruth kept pushing, and she named the doll Barbie."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "hq",
+    "sign": "TOY FAIR 1959",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       3.6,
+       -3.2
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       6.4,
+       -3.6
+      ]
+     },
+     {
+      "type": "kiosk",
+      "at": [
+       -3.8,
+       -4.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ruth",
+     "buyer"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "ruth",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "Toy",
+     {
+      "shot": "mid",
+      "on": [
+       "ruth",
+       "buyer"
+      ],
+      "yaw": 0,
+      "move": "in",
+      "focus": "ruth"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      3.6,
+      -1.4
+     ],
+     "enter": [
+      -3,
+      0
+     ],
+     "pose": "wave",
+     "prop": "doll",
+     "then": [
+      "present",
+      "Toy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "buyer",
+     "at": [
+      5.0,
+      -1.6
+     ],
+     "enter": [
+      10,
+      -1
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "Toy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "MARCH 1959",
+    "sub": "TOY FAIR, NEW YORK",
+    "at": "March",
+    "color": "mint"
+   },
+   "say": "In March nineteen fifty-nine, she showed Barbie at the big Toy Fair in New York."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "hq",
+    "sign": "TOY FAIR 1959",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       3.6,
+       -3.2
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       6.4,
+       -3.6
+      ]
+     },
+     {
+      "type": "kiosk",
+      "at": [
+       -3.8,
+       -4.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "buyer",
+     "buyer2"
+    ],
+    "yaw": -15,
+    "move": "in",
+    "focus": "buyer"
+   },
+   "cams": [
+    [
+     "doubted",
+     {
+      "shot": "mid",
+      "on": [
+       "ruth",
+       "buyer"
+      ],
+      "yaw": 10,
+      "move": "orbitL",
+      "focus": "ruth"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "buyer",
+     "at": [
+      5.0,
+      -1.6
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "impressed",
+      "shrug",
+      "doubted"
+     ],
+     "face": -1
+    },
+    {
+     "id": "buyer2",
+     "at": [
+      6.2,
+      -2.0
+     ],
+     "enter": [
+      11,
+      -1
+     ],
+     "pose": "bored",
+     "then": [
+      "laugh",
+      "doubted"
+     ],
+     "face": -1
+    },
+    {
+     "id": "ruth",
+     "at": [
+      3.6,
+      -1.4
+     ],
+     "pose": "nervous",
+     "prop": "doll",
+     "then": [
+      "sad",
+      "doubted"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "MEH...",
+    "sub": "BUYERS DOUBTED HER",
+    "at": "doubted",
+    "color": "berry"
+   },
+   "say": "The toy buyers were not impressed. They doubted she would sell. But here's the crazy part."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -3.3
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -2.4,
+       -3.3
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ruth",
+     "clerk"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "ruth"
+   },
+   "cams": [
+    [
+     "anything",
+     {
+      "shot": "close",
+      "on": [
+       "ruth"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "ruth"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ruth",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "point",
+     "prop": "doll",
+     "then": [
+      "present",
+      "Barbie",
+      "proud",
+      "anything"
+     ],
+     "face": 1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.8,
+      -2.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "surprised",
+     "prop": "money",
+     "then": [
+      "excited",
+      "anything"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "BE ANYTHING",
+    "sub": "NOT JUST A BABY",
+    "at": "anything",
+    "color": "lemon"
+   },
+   "say": "You see, almost every doll back then was a baby. Barbie was a grown-up who could be anything."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -3.3
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -2.4,
+       -3.3
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "clerk",
+     "ruth",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "ruth",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "three dollars",
+     {
+      "shot": "mid",
+      "on": [
+       "ruth",
+       "clerk"
+      ],
+      "yaw": 0,
+      "move": "in",
+      "focus": "ruth"
+     }
+    ],
+    [
+     "famous",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "ruth"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      0.8,
+      -2.8
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "three dollars"
+     ],
+     "face": -1
+    },
+    {
+     "id": "ruth",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "cheer",
+     "prop": "doll",
+     "then": [
+      "proud",
+      "famous"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      2.2,
+      -3.0
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "enterAt": "three dollars",
+     "pose": "shock",
+     "then": [
+      "fall",
+      "famous"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "300,000",
+    "sub": "SOLD IN YEAR ONE",
+    "at": "three hundred",
+    "until": "famous",
+    "color": "lemon"
+   },
+   "say": "Mattel sold three hundred thousand Barbies in the first year, for three dollars each. Now she's the most famous doll in the world."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -3.3
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -2.4,
+       -3.3
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk",
+     "ruth",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      0.8,
+      -2.8
+     ],
+     "pose": "wave",
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "ruth",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "wave",
+     "prop": "doll",
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      2.2,
+      -3.0
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

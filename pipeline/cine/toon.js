@@ -632,6 +632,31 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = shade2(c, -.2); rr(x, -104, -14, 210, 24, 12); x.fill(); x.stroke();
     x.fillStyle = shade2(c, -.45); for (const [hx, hy] of [[-10, -70], [18, -66], [46, -56], [4, -48], [32, -40], [60, -34], [-22, -52]]) { ellipse(x, hx, hy, 6, 6); x.fill(); }
     x.strokeStyle = shade2(c, -.15); x.lineWidth = 12; x.beginPath(); x.arc(-70, -60, 32, Math.PI * .55, Math.PI * 1.35); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; ellipse(x, -40, -64, 8, 8); x.fillStyle = shade2(c, -.15); x.fill(); x.stroke(); }
+  else if (name === 'doll') {   // 2026-12-10 (Barbie story, own drawing): grown-up fashion doll in a striped swimsuit, ponytail; arg = swimsuit color; sways
+    const col = arg || '#222'; x.rotate(Math.sin(t * 3) * .07); x.lineWidth = 6;
+    x.fillStyle = '#f6d2b8'; rr(x, -9, -20, 8, 70, 4); x.fill(); x.stroke(); rr(x, 3, -20, 8, 70, 4); x.fill(); x.stroke();
+    x.fillStyle = col; x.beginPath(); x.moveTo(-20, -110); x.lineTo(20, -110); x.lineTo(16, -18); x.lineTo(-16, -18); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = '#fff'; x.lineWidth = 5; for (let i = 0; i < 4; i++) { x.beginPath(); x.moveTo(-18, -96 + i * 20); x.lineTo(18, -96 + i * 20); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 6;
+    x.fillStyle = '#f6d2b8'; rr(x, -30, -108, 9, 56, 4); x.fill(); x.stroke(); rr(x, 21, -108, 9, 56, 4); x.fill(); x.stroke(); rr(x, -6, -124, 12, 16, 3); x.fill(); x.stroke();
+    ellipse(x, 0, -146, 22, 26); x.fill(); x.stroke();
+    x.fillStyle = '#ffd23f'; x.beginPath(); x.ellipse(0, -156, 24, 18, 0, Math.PI, 0); x.fill(); x.stroke(); x.beginPath(); x.moveTo(18, -162); x.quadraticCurveTo(44 + Math.sin(t * 5) * 6, -150, 30, -112); x.lineTo(22, -118); x.quadraticCurveTo(30, -146, 14, -150); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, -8, -146, 3, 4); x.fill(); ellipse(x, 8, -146, 3, 4); x.fill(); x.fillStyle = '#ff4f7b'; ellipse(x, 0, -132, 6, 3); x.fill(); }
+  else if (name === 'flyer') {  // 2026-12-10 (Wright story, own drawing): model biplane with two wings, struts, twin propellers spinning
+    x.rotate(-.12 + Math.sin(t * 3) * .05); x.lineWidth = 6; const w = '#f1e4c4';
+    x.fillStyle = w; rr(x, -130, -110, 260, 22, 6); x.fill(); x.stroke(); rr(x, -130, -40, 260, 22, 6); x.fill(); x.stroke();
+    x.strokeStyle = '#7a4a2a'; for (const sx of [-110, -55, 55, 110]) { x.beginPath(); x.moveTo(sx, -88); x.lineTo(sx, -40); x.stroke(); }
+    x.strokeStyle = INK; x.fillStyle = w; rr(x, 70, -86, 70, 14, 4); x.fill(); x.stroke(); rr(x, -175, -96, 40, 34, 4); x.fill(); x.stroke();
+    x.fillStyle = '#7a4a2a'; for (const sx of [-30, 30]) { x.save(); x.translate(sx, -64); x.rotate(t * 25); rr(x, -4, -26, 8, 52, 3); x.fill(); x.restore(); } }
+  else if (name === 'snurfer') { // 2026-12-10 (snowboard story, own drawing): wooden snow board with a rope at the nose, held upright; arg = color
+    const col = arg || '#d9a35f'; x.rotate(-.15); x.scale(1.45, 1.45); x.lineWidth = 6; x.fillStyle = col; rr(x, -26, -200, 52, 250, 26); x.fill(); x.stroke();
+    x.strokeStyle = shade2(col, -.3); x.lineWidth = 4; for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(-14, -150 + i * 30); x.lineTo(14, -150 + i * 30); x.stroke(); }
+    x.strokeStyle = '#c0392b'; x.lineWidth = 6; x.beginPath(); x.moveTo(0, -190); x.quadraticCurveTo(50, -160 + Math.sin(t * 4) * 10, 30, -100); x.stroke(); }
+  else if (name === 'minirocket') { // 2026-12-10 (Goddard story, own drawing): small rocket model with fins + flickering flame
+    x.rotate(-.1); x.lineWidth = 6; x.fillStyle = '#f2f2f2'; rr(x, -22, -170, 44, 150, 12); x.fill(); x.stroke();
+    x.fillStyle = '#ff4f7b'; x.beginPath(); x.moveTo(-22, -165); x.quadraticCurveTo(0, -230, 22, -165); x.closePath(); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(-22, -60); x.lineTo(-48, -14); x.lineTo(-22, -24); x.closePath(); x.fill(); x.stroke(); x.beginPath(); x.moveTo(22, -60); x.lineTo(48, -14); x.lineTo(22, -24); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#7fd3ff'; ellipse(x, 0, -125, 11, 11); x.fill(); x.stroke();
+    const f = 40 + Math.sin(t * 30) * 12; x.fillStyle = '#ffd23f'; x.beginPath(); x.moveTo(-14, -20); x.quadraticCurveTo(0, -20 + f * 1.6, 14, -20); x.closePath(); x.fill(); x.fillStyle = '#ff8a3d'; x.beginPath(); x.moveTo(-8, -20); x.quadraticCurveTo(0, -20 + f, 8, -20); x.closePath(); x.fill(); }
   else if (name === 'burger') { x.fillStyle = '#e0a050'; x.beginPath(); x.ellipse(0, -40, 60, 34, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillStyle = '#6b3a1f'; rr(x, -62, -42, 124, 22, 8); x.fill(); x.stroke(); x.fillStyle = '#e0a050'; rr(x, -58, -20, 116, 22, 8); x.fill(); x.stroke(); }
   x.restore();
 }
