@@ -1,0 +1,805 @@
+{
+ "style": "cine",
+ "slug": "snowboard_banned_snurfer",
+ "length": "medium",
+ "highlight": [
+  "banned",
+  "Snowboards",
+  "Christmas",
+  "two skis",
+  "Snurfer",
+  "snurfing",
+  "No way",
+  "lifts",
+  "years",
+  "Olympic"
+ ],
+ "caps": [
+  [
+   "nineteen eighty-five",
+   "1985"
+  ],
+  [
+   "forty",
+   "40"
+  ],
+  [
+   "three ski hills",
+   "3 ski hills"
+  ],
+  [
+   "nineteen sixty-five",
+   "1965"
+  ],
+  [
+   "nineteen ninety-eight",
+   "1998"
+  ]
+ ],
+ "cast": {
+  "sherman": {
+   "preset": "inventor1",
+   "shirt": "#2f6fd8",
+   "jacket": "#c0392b",
+   "hat": {
+    "type": "beanie",
+    "color": "#c0392b"
+   },
+   "scarf": "#2fd6a3"
+  },
+  "nancy": {
+   "preset": "teacher2",
+   "hat": {
+    "type": "beanie",
+    "color": "#ff4f7b"
+   },
+   "scarf": "#ffffff"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#2b3a5a",
+   "beard": false,
+   "mustache": true
+  },
+  "rider": {
+   "preset": "student1",
+   "outfit": "hoodie",
+   "shirt": "#ff8a3d",
+   "hat": {
+    "type": "beanie",
+    "color": "#6b4de6"
+   }
+  },
+  "guard": {
+   "preset": "guard1"
+  },
+  "guard2": {
+   "preset": "guard2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "snowvillage",
+    "sign": "SKI RESORT",
+    "props": [
+     {
+      "type": "barrier",
+      "at": [
+       3.4,
+       -3.4
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "streetSign",
+      "at": [
+       -2.6,
+       -2.6
+      ]
+     },
+     {
+      "type": "mountain",
+      "at": [
+       6,
+       -28
+      ],
+      "s": 3.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guard",
+     "rider"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "guard",
+    "dist": 5.2
+   },
+   "cams": [
+    [
+     "banned",
+     {
+      "shot": "mid",
+      "on": [
+       "guard",
+       "rider"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "guard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "guard",
+     "at": [
+      0.6,
+      -1.8
+     ],
+     "pose": "angry",
+     "prop": "sign:NO BOARDS",
+     "then": [
+      "point",
+      "banned"
+     ],
+     "face": -1
+    },
+    {
+     "id": "rider",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "present",
+     "prop": "snurfer",
+     "then": [
+      "shock",
+      "banned"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "BANNED!",
+    "sub": "NO SNOWBOARDS",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "Snowboards were once banned from ski hills."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "POPPEN",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       0.2,
+       -4.4
+      ]
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sherman"
+    ],
+    "yaw": -15,
+    "move": "truckR",
+    "focus": "sherman",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "tied",
+     {
+      "shot": "close",
+      "on": [
+       "sherman"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "sherman"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "sherman",
+     "at": [
+      -0.2,
+      -2.6
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "type",
+     "prop": "snurfer",
+     "then": [
+      "present",
+      "tied",
+      "proud",
+      "daughter"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "XMAS 1965",
+    "sub": "TWO SKIS TIED TOGETHER",
+    "at": "Christmas",
+    "color": "mint"
+   },
+   "say": "On Christmas Day, nineteen sixty-five, engineer Sherman Poppen tied two skis together, so his daughter could ride the snow standing up."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "snowvillage",
+    "props": [
+     {
+      "type": "snowman",
+      "at": [
+       3.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "mountain",
+      "at": [
+       -8,
+       -30
+      ],
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "sherman",
+     "nancy"
+    ],
+    "yaw": 15,
+    "move": "truckL",
+    "focus": "sherman",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "Snurfer",
+     {
+      "shot": "mid",
+      "on": [
+       "sherman",
+       "nancy"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "nancy"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "sherman",
+     "at": [
+      -0.7,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "cheer",
+     "prop": "snurfer",
+     "then": [
+      "excited",
+      "named"
+     ],
+     "face": 1
+    },
+    {
+     "id": "nancy",
+     "at": [
+      0.8,
+      -2.0
+     ],
+     "pose": "think",
+     "then": [
+      "point",
+      "Snurfer",
+      "wink",
+      "surfer"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SNURFER",
+    "sub": "SNOW + SURFER",
+    "at": "Snurfer",
+    "color": "lemon"
+   },
+   "say": "His wife Nancy named it the Snurfer: snow plus surfer."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "factory",
+    "text": "SNURFER"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "sherman"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "snurfing",
+     {
+      "shot": "wide",
+      "on": [
+       "boss",
+       "sherman"
+      ],
+      "yaw": -10,
+      "move": "orbitR",
+      "focus": "sherman",
+      "dist": 6.5
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.6,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "thumbs",
+      "toy"
+     ],
+     "face": -1
+    },
+    {
+     "id": "sherman",
+     "at": [
+      -0.7,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "snurfer",
+     "then": [
+      "dance",
+      "snurfing"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "A TOY HIT",
+    "sub": "1966",
+    "at": "toy",
+    "color": "mint"
+   },
+   "say": "A big company sold it as a toy, and soon hundreds of thousands of people were snurfing."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "snowvillage",
+    "sign": "SKI RESORT",
+    "props": [
+     {
+      "type": "barrier",
+      "at": [
+       3.4,
+       -3.4
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "streetSign",
+      "at": [
+       -2.6,
+       -2.6
+      ]
+     },
+     {
+      "type": "mountain",
+      "at": [
+       6,
+       -28
+      ],
+      "s": 3.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guard",
+     "rider"
+    ],
+    "yaw": 0,
+    "move": "in",
+    "focus": "guard",
+    "dist": 5.2
+   },
+   "cams": [
+    [
+     "lifts",
+     {
+      "shot": "mid",
+      "on": [
+       "guard",
+       "guard2",
+       "rider"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "guard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rider",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "snurfer",
+     "then": [
+      "sad",
+      "lifts"
+     ],
+     "face": 1
+    },
+    {
+     "id": "guard",
+     "at": [
+      0.6,
+      -1.8
+     ],
+     "pose": "cross",
+     "then": [
+      "slam",
+      "No",
+      "laugh",
+      "lifts"
+     ],
+     "face": -1
+    },
+    {
+     "id": "guard2",
+     "at": [
+      2.0,
+      -2.2
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "pose": "smug",
+     "prop": "sign:SKIS ONLY",
+     "then": [
+      "laugh",
+      "lifts"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO BOARDS!",
+    "sub": "NOT ON OUR LIFTS",
+    "at": "lifts",
+    "color": "berry"
+   },
+   "say": "But ski resorts said: No way! Snowboarders were not allowed on the lifts."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "snowvillage",
+    "props": [
+     {
+      "type": "snowman",
+      "at": [
+       3.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "mountain",
+      "at": [
+       -8,
+       -30
+      ],
+      "s": 3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "rider"
+    ],
+    "yaw": -15,
+    "move": "truckR",
+    "focus": "rider",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "better",
+     {
+      "shot": "mid",
+      "on": [
+       "rider"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "rider"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rider",
+     "at": [
+      0.0,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "nervous",
+     "prop": "snurfer",
+     "move": [
+      [
+       "forty",
+       [
+        1.2,
+        -2.2
+       ]
+      ]
+     ],
+     "then": [
+      "sad",
+      "forty",
+      "determined",
+      "better"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ONLY ~40",
+    "sub": "RESORTS SAID YES (1985)",
+    "at": "forty",
+    "color": "#ff8a3d"
+   },
+   "say": "Even in nineteen eighty-five, only about forty ski resorts in America let them ride. But it gets better."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "stadium",
+    "score": "NAGANO 1998",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       0.2,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "rider",
+     "guard"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "rider",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "Olympic",
+     {
+      "shot": "mid",
+      "on": [
+       "rider",
+       "guard"
+      ],
+      "yaw": 0,
+      "move": "in",
+      "focus": "rider"
+     }
+    ],
+    [
+     "three",
+     {
+      "shot": "mid",
+      "on": [
+       "guard"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "guard"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rider",
+     "at": [
+      0.2,
+      -2.6
+     ],
+     "y": 0.6,
+     "pose": "cheer",
+     "prop": "trophy",
+     "then": [
+      "proud",
+      "Olympic"
+     ],
+     "face": 1
+    },
+    {
+     "id": "guard",
+     "at": [
+      1.8,
+      -2.2
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "enterAt": "Olympic",
+     "pose": "shock",
+     "prop": "snurfer",
+     "then": [
+      "fall",
+      "three"
+     ],
+     "face": -1
+    },
+    {
+     "id": "sherman",
+     "at": [
+      -1.4,
+      -2.2
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "clap",
+     "then": [
+      "proud",
+      "three"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "OLYMPICS!",
+    "sub": "NAGANO, JAPAN, 1998",
+    "at": "nineteen",
+    "until": "three",
+    "color": "lemon"
+   },
+   "say": "In nineteen ninety-eight, snowboarding became an Olympic sport. And today, only three ski hills in North America still ban it."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "stadium",
+    "score": "NAGANO 1998",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       0.2,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sherman",
+     "rider",
+     "guard"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "sherman",
+     "at": [
+      -1.4,
+      -2.2
+     ],
+     "pose": "wave",
+     "prop": "snurfer",
+     "face": 1
+    },
+    {
+     "id": "rider",
+     "at": [
+      0.2,
+      -2.6
+     ],
+     "y": 0.6,
+     "pose": "wave",
+     "prop": "trophy",
+     "face": 1
+    },
+    {
+     "id": "guard",
+     "at": [
+      1.8,
+      -2.2
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
