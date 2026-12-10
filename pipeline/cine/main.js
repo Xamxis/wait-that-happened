@@ -334,6 +334,7 @@ function renderFrame(t) {
   scene.environment = L.envMap; scene.fog = L.fog;
   sun.color.set(L.light.sun); sun.intensity = L.light.sunI ?? 3; hemi.color.set(L.light.sky); hemi.groundColor.set(L.light.ground); hemi.intensity = L.light.hemiI ?? 1;
   renderer.shadowMap.enabled = true;
+  for (const tk of L.ticks || []) tk(t);   // animated props (2026-12-10: ferrisWheel)
   // vehicles of this beat
   for (const v of Object.values(vehicles)) v.obj.visible = false;
   for (const vs of (b.vehicles || [])) { const v = vehicles[vs.id]; if (!v) continue; v.spec = vs; const p = vehPos(bi, vs, t); v.obj.visible = true; v.obj.position.set(p.x, 0, p.z); v.obj.rotation.y = p.ry;
@@ -408,7 +409,7 @@ async function init() {
     if (locs[key]) return;
     if (!ALLLOCS[spec.type]) throw new Error('unknown loc ' + spec.type);
     const L = ALLLOCS[spec.type](spec, DATA.story); L.group.position.set(n++ * 1000, 0, 0); scene.add(L.group);
-    (spec.props || []).forEach(pr => { const f = OBJ[pr.type]; if (!f) throw new Error('unknown prop ' + pr.type); const at = pr.at || [0, 0]; const g = f(L.group, at[0], at[1], pr); if (g && pr.y != null) g.position.y = pr.y; if (pr.mark && g) L.marks[pr.mark] = [at[0], at[1]]; });
+    (spec.props || []).forEach(pr => { const f = OBJ[pr.type]; if (!f) throw new Error('unknown prop ' + pr.type); const at = pr.at || [0, 0]; const g = f(L.group, at[0], at[1], pr); if (g && pr.y != null) g.position.y = pr.y; if (pr.mark && g) L.marks[pr.mark] = [at[0], at[1]]; if (g && g.userData.tick) (L.ticks = L.ticks || []).push(g.userData.tick); });
     L.light.dir = V(...(L.light.dirArr || [.5, .8, .35]));
     const sky = makeSky({ ...L.sky, sunDir: L.light.dir }); sky.position.copy(L.group.position); L.group.add(sky); sky.position.set(0, 0, 0);
     // environment map from this location's sky

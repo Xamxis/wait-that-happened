@@ -1,0 +1,724 @@
+{
+ "style": "cine",
+ "slug": "ring_doorbell_tv_investors_said_no",
+ "length": "medium",
+ "highlight": [
+  "said no",
+  "doorbell",
+  "Big mistake",
+  "garage",
+  "camera",
+  "your phone",
+  "turned it down",
+  "Ring",
+  "billion",
+  "rich investors"
+ ],
+ "caps": [
+  [
+   "twenty thirteen",
+   "2013"
+  ],
+  [
+   "twenty eighteen",
+   "2018"
+  ],
+  [
+   "one billion dollars",
+   "$1 BILLION"
+  ]
+ ],
+ "cast": {
+  "jamie": {
+   "preset": "coder1",
+   "shirt": "#2f6fd8"
+  },
+  "rich1": {
+   "preset": "investor2"
+  },
+  "rich2": {
+   "preset": "banker1",
+   "vest": "#6b4de6"
+  },
+  "mail": {
+   "preset": "mail1"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#ff8a3d",
+   "tie": "#3a3356",
+   "hairStyle": "bald",
+   "beard": false
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "newsroom",
+    "sign": "INVESTOR SHOW",
+    "screen": "PITCH TIME",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.6,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich1",
+     "jamie"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "rich1",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "mistake",
+     {
+      "shot": "close",
+      "on": [
+       "jamie"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "jamie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich1",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "no"
+     ],
+     "face": 1
+    },
+    {
+     "id": "jamie",
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "doorbell",
+     "then": [
+      "wink",
+      "mistake"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO THANKS!",
+    "sub": "TO THIS DOORBELL",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "TV millionaires said no to this doorbell. Big mistake."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "HOME",
+    "window": "DING DONG?"
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "mail",
+     "jamie"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "mail",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "mid",
+      "on": [
+       "jamie"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "jamie",
+      "dist": 4.2
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "mail",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "phone",
+     "prop": "bag",
+     "then": [
+      "angry",
+      "never",
+      "slam",
+      "doorbell"
+     ],
+     "face": 1
+    },
+    {
+     "id": "jamie",
+     "at": [
+      1.2,
+      -0.6
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "sleep",
+      "never"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "DING DONG?",
+    "sub": "HE NEVER HEARD IT",
+    "at": "never",
+    "color": "lemon"
+   },
+   "say": "Jamie Siminoff worked in his garage, and he could never hear his doorbell."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "garage",
+    "carCol": "#2fd6a3",
+    "props": [
+     {
+      "type": "toolbox",
+      "at": [
+       2.4,
+       -3.0
+      ]
+     },
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jamie"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "jamie",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "phone",
+     {
+      "shot": "close",
+      "on": [
+       "jamie"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "jamie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jamie",
+     "at": [
+      -0.2,
+      -1.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "doorbell",
+     "then": [
+      "excited",
+      "camera",
+      "phone",
+      "phone"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "SMART DOORBELL",
+    "sub": "WITH A CAMERA",
+    "at": "camera",
+    "color": "mint"
+   },
+   "say": "So he built a doorbell with a camera that rings your phone instead, so you can answer the door from anywhere!"
+  },
+  {
+   "part": "mock",
+   "level": 2,
+   "loc": {
+    "type": "newsroom",
+    "sign": "INVESTOR SHOW",
+    "screen": "PITCH TIME",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.6,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "jamie",
+     "rich1",
+     "rich2"
+    ],
+    "yaw": 5,
+    "move": "in",
+    "focus": "jamie",
+    "dist": 7.5
+   },
+   "cams": [
+    [
+     "said",
+     {
+      "shot": "mid",
+      "on": [
+       "rich1",
+       "rich2"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "rich2"
+     }
+    ],
+    [
+     "one",
+     {
+      "shot": "close",
+      "on": [
+       "jamie"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "jamie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jamie",
+     "at": [
+      -1.4,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "pitch",
+     "prop": "doorbell",
+     "then": [
+      "nervous",
+      "said",
+      "shrug",
+      "turned"
+     ],
+     "face": 1
+    },
+    {
+     "id": "rich1",
+     "at": [
+      0.2,
+      -1.2
+     ],
+     "pose": "think",
+     "then": [
+      "laugh",
+      "said"
+     ],
+     "face": -1
+    },
+    {
+     "id": "rich2",
+     "at": [
+      1.6,
+      -1.2
+     ],
+     "pose": "cross",
+     "then": [
+      "smug",
+      "said",
+      "present",
+      "one"
+     ],
+     "prop": "contract",
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2013",
+    "sub": "RICH INVESTORS SAY NO",
+    "at": "said",
+    "color": "berry"
+   },
+   "say": "In twenty thirteen, he showed it on a TV show where rich investors buy into inventions. They said no. Only one made an offer, and Jamie turned it down."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "town",
+    "sign": "HOME",
+    "window": "DING DONG?"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mail",
+     "jamie"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "jamie",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "loved",
+     {
+      "shot": "mid",
+      "on": [
+       "jamie",
+       "mail"
+      ],
+      "yaw": 10,
+      "move": "orbitL",
+      "focus": "mail"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jamie",
+     "at": [
+      1.0,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "doorbell",
+     "then": [
+      "proud",
+      "Ring"
+     ],
+     "face": -1
+    },
+    {
+     "id": "mail",
+     "at": [
+      -0.8,
+      -0.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "phone",
+     "prop": "phone",
+     "then": [
+      "cheer",
+      "loved"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "RING!",
+    "sub": "A NEW NAME",
+    "at": "Ring",
+    "color": "lemon"
+   },
+   "say": "But it gets better. He renamed it Ring, and people loved it."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "hq",
+    "sign": "AMAZON",
+    "props": [
+     {
+      "type": "moneyBag",
+      "at": [
+       5.6,
+       -1.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "jamie"
+    ],
+    "yaw": 5,
+    "move": "in",
+    "focus": "boss",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "billion",
+     {
+      "shot": "close",
+      "on": [
+       "jamie"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "jamie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      3.2,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "cheque:$1 BILLION",
+     "then": [
+      "thumbs",
+      "billion"
+     ],
+     "face": 1
+    },
+    {
+     "id": "jamie",
+     "at": [
+      4.6,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "doorbell",
+     "then": [
+      "dance",
+      "billion"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$1 BILLION",
+    "sub": "AMAZON BUYS RING",
+    "at": "billion",
+    "color": "lemon"
+   },
+   "say": "In twenty eighteen, Amazon bought Ring for about one billion dollars."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "sign": "INVESTOR SHOW",
+    "screen": "PITCH TIME",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.6,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "jamie",
+     "rich1",
+     "rich2"
+    ],
+    "yaw": 5,
+    "move": "in",
+    "focus": "jamie",
+    "dist": 7.5
+   },
+   "cams": [
+    [
+     "back",
+     {
+      "shot": "mid",
+      "on": [
+       "rich1",
+       "rich2"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "rich1"
+     }
+    ],
+    [
+     "investors",
+     {
+      "shot": "close",
+      "on": [
+       "jamie"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "jamie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jamie",
+     "at": [
+      -1.4,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "wave",
+     "prop": "doorbell",
+     "then": [
+      "proud",
+      "investors",
+      "smug",
+      "rich"
+     ],
+     "face": 1
+    },
+    {
+     "id": "rich1",
+     "at": [
+      0.2,
+      -1.2
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "back"
+     ],
+     "face": -1
+    },
+    {
+     "id": "rich2",
+     "at": [
+      1.6,
+      -1.2
+     ],
+     "pose": "surprised",
+     "then": [
+      "cry",
+      "investors"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WELCOME BACK!",
+    "sub": "NOW HE'S AN INVESTOR",
+    "at": "invited",
+    "color": "mint"
+   },
+   "say": "And that TV show? That same year, it invited Jamie back, as one of the rich investors."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "newsroom",
+    "sign": "INVESTOR SHOW",
+    "screen": "PITCH TIME",
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.6,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jamie",
+     "rich1",
+     "rich2"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "jamie",
+     "at": [
+      -1.4,
+      -1.0
+     ],
+     "pose": "wave",
+     "prop": "doorbell",
+     "face": 1
+    },
+    {
+     "id": "rich1",
+     "at": [
+      0.2,
+      -1.2
+     ],
+     "pose": "facepalm",
+     "face": -1
+    },
+    {
+     "id": "rich2",
+     "at": [
+      1.6,
+      -1.2
+     ],
+     "pose": "cry",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

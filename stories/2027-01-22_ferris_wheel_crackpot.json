@@ -1,0 +1,767 @@
+{
+ "style": "cine",
+ "slug": "ferris_wheel_crackpot",
+ "length": "medium",
+ "highlight": [
+  "giant wheel",
+  "crazy",
+  "Eiffel Tower",
+  "crackpot",
+  "safety tests",
+  "two hundred sixty-four feet",
+  "thirty-six cars",
+  "one point four million",
+  "Ferris wheel"
+ ],
+ "caps": [
+  [
+   "eighteen ninety-three",
+   "1893"
+  ],
+  [
+   "two hundred sixty-four feet",
+   "264 FEET"
+  ],
+  [
+   "thirty-six cars",
+   "36 CARS"
+  ],
+  [
+   "sixty people",
+   "60 PEOPLE"
+  ],
+  [
+   "two thousand",
+   "2,000"
+  ],
+  [
+   "one point four million",
+   "1.4 MILLION"
+  ]
+ ],
+ "cast": {
+  "george": {
+   "preset": "inventor2",
+   "jacket": "#2f6fd8",
+   "hat": {
+    "type": "top",
+    "color": "#3a3356"
+   }
+  },
+  "boss": {
+   "preset": "investor1",
+   "bowtie": "#ff4f7b"
+  },
+  "eng": {
+   "preset": "builder2"
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ffd23f"
+  },
+  "fan": {
+   "preset": "tourist2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "ferrisWheel",
+      "at": [
+       2,
+       -26
+      ],
+      "r": 11,
+      "mark": "wheel"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "foodCart",
+      "at": [
+       4.5,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "low",
+    "on": [
+     "george"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "george",
+    "dist": 5.5,
+    "lookH": 3.5
+   },
+   "cams": [
+    [
+     "everywhere",
+     {
+      "shot": "mid",
+      "on": [
+       "george"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "george"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.4,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "point",
+      "crazy",
+      "proud",
+      "everywhere"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "CRAZY?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "This giant wheel was called crazy. Now it's everywhere."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "eiffel",
+      "at": [
+       0,
+       -28
+      ],
+      "h": 34,
+      "mark": "tower"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "low",
+    "on": [
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "boss",
+    "dist": 6,
+    "lookH": 3.5
+   },
+   "cams": [
+    [
+     "beat",
+     {
+      "shot": "mid",
+      "on": [
+       "boss"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "angry",
+     "then": [
+      "point",
+      "Eiffel",
+      "slam",
+      "beat"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1893",
+    "sub": "BEAT THE EIFFEL TOWER!",
+    "at": "beat",
+    "color": "mint"
+   },
+   "say": "In eighteen ninety-three, Chicago wanted something huge for its World's Fair, to beat the Eiffel Tower in Paris."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "WORLD'S FAIR",
+    "board": [
+     "BEAT",
+     "EIFFEL?"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "george",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "george",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "crackpot",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "george"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "boss"
+     }
+    ],
+    [
+     "doubted",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.8,
+      -1.4
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "pitch",
+      "wheel",
+      "nervous",
+      "crackpot"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "crackpot",
+      "smug",
+      "doubted"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "CRACKPOT!",
+    "sub": "IT WILL NEVER WORK",
+    "at": "crackpot",
+    "color": "berry"
+   },
+   "say": "Engineer George Ferris drew a giant spinning wheel. The fair's bosses thought he was a crackpot, and doubted it could ever work."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "lab",
+    "board": [
+     "SAFE?",
+     "YES!"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "george",
+     "eng"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "george",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "engineers",
+     {
+      "shot": "mid",
+      "on": [
+       "eng",
+       "george"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "eng"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.7,
+      -1.4
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "write",
+      "tests"
+     ],
+     "face": 1
+    },
+    {
+     "id": "eng",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "present",
+     "prop": "contract",
+     "then": [
+      "thumbs",
+      "engineers"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SAFE!",
+    "sub": "HE PAID FOR THE TESTS",
+    "at": "safety",
+    "color": "mint"
+   },
+   "say": "So Ferris paid for safety tests himself, and came back with top engineers on his side."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "ferrisWheel",
+      "at": [
+       2,
+       -26
+      ],
+      "r": 11,
+      "mark": "wheel"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "foodCart",
+      "at": [
+       4.5,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "low",
+    "on": [
+     "wheel"
+    ],
+    "yaw": 0,
+    "move": "rise",
+    "dist": 34,
+    "lookH": 12
+   },
+   "cams": [
+    [
+     "thirty-six",
+     {
+      "shot": "full",
+      "on": [
+       "george",
+       "boss"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "george",
+      "dist": 7,
+      "lookH": 2
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "thirty-six"
+     ],
+     "prop": "paper",
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "pose": "shock",
+     "then": [
+      "surprised",
+      "sixty"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "264 FEET TALL",
+    "sub": "36 CARS, 60 PEOPLE EACH",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "Here's the crazy part: his wheel was two hundred sixty-four feet tall, with thirty-six cars for sixty people each."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "ferrisWheel",
+      "at": [
+       2,
+       -26
+      ],
+      "r": 11,
+      "mark": "wheel"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "foodCart",
+      "at": [
+       4.5,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "kid",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "million",
+     {
+      "shot": "low",
+      "on": [
+       "wheel"
+      ],
+      "yaw": 15,
+      "move": "rise",
+      "dist": 30,
+      "lookH": 12
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -0.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "run": true,
+     "pose": "cheer",
+     "prop": "popcorn",
+     "then": [
+      "excited",
+      "once"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.8,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "dance",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "million"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1.4 MILLION",
+    "sub": "RIDERS IN ONE SUMMER",
+    "at": "million",
+    "color": "lemon"
+   },
+   "say": "Over two thousand people could ride at once, and more than one point four million people did."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "ferrisWheel",
+      "at": [
+       2,
+       -26
+      ],
+      "r": 11,
+      "mark": "wheel"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "foodCart",
+      "at": [
+       4.5,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "george",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "george",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "named",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "george"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "boss"
+     }
+    ],
+    [
+     "Ferris",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "wave",
+     "prop": "paper",
+     "then": [
+      "proud",
+      "named",
+      "smug",
+      "Ferris"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "crackpot",
+      "cry",
+      "Ferris"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FERRIS WHEEL",
+    "sub": "NAMED AFTER THE CRACKPOT",
+    "at": "Ferris",
+    "color": "lemon"
+   },
+   "say": "Today giant wheels spin all over the world, and every one is named after the crackpot: the Ferris wheel."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "park",
+    "golden": true,
+    "props": [
+     {
+      "type": "ferrisWheel",
+      "at": [
+       2,
+       -26
+      ],
+      "r": 11,
+      "mark": "wheel"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "foodCart",
+      "at": [
+       4.5,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "george",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out",
+    "dist": 7
+   },
+   "cast": [
+    {
+     "id": "george",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "wave",
+     "prop": "paper",
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

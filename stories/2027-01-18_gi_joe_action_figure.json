@@ -1,0 +1,684 @@
+{
+ "style": "cine",
+ "slug": "gi_joe_action_figure",
+ "length": "medium",
+ "highlight": [
+  "doll",
+  "Barbie",
+  "boys",
+  "never",
+  "foot-tall",
+  "Action figure",
+  "first action figure",
+  "superhero"
+ ],
+ "caps": [
+  [
+   "nineteen sixty-four",
+   "1964"
+  ],
+  [
+   "foot-tall",
+   "1-FOOT"
+  ]
+ ],
+ "cast": {
+  "don": {
+   "preset": "founder1",
+   "jacket": "#3a5a8a",
+   "tie": "#ffd23f"
+  },
+  "girl": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#2fd6a3"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#5a3a2a",
+   "tie": "#ff8a3d"
+  },
+  "worker": {
+   "preset": "builder1"
+  },
+  "seller": {
+   "preset": "clerk1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "factory",
+    "sign": "HASBRO",
+    "text": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -3.2
+      ]
+     },
+     {
+      "type": "conveyor",
+      "at": [
+       -2.6,
+       -4.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "don"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "don",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "doll",
+     {
+      "shot": "close",
+      "on": [
+       "don"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "don"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "don",
+     "at": [
+      -0.3,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "soldier",
+     "then": [
+      "angry",
+      "doll"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NOT A DOLL!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "This toy soldier was never allowed to be called a doll."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "girl",
+     "don"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "girl",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "boys",
+     {
+      "shot": "mid",
+      "on": [
+       "don",
+       "girl"
+      ],
+      "yaw": -12,
+      "move": "orbitR",
+      "focus": "don"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "girl",
+     "at": [
+      -0.8,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "cheer",
+     "prop": "sign:DOLLS",
+     "then": [
+      "dance",
+      "crazy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "don",
+     "at": [
+      0.8,
+      -2.4
+     ],
+     "pose": "think",
+     "then": [
+      "point",
+      "boys"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1964",
+    "sub": "GIRLS LOVE BARBIE",
+    "at": "nineteen",
+    "color": "berry"
+   },
+   "say": "In nineteen sixty-four, toy maker Hasbro saw girls go crazy for Barbie dolls, and wanted a hit for boys."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "HASBRO",
+    "board": [
+     "BOYS",
+     "+ DOLLS?"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "don"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5.2
+   },
+   "cams": [
+    [
+     "parents",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "don"
+      ],
+      "yaw": -12,
+      "move": "push",
+      "focus": "boss",
+      "dist": 4.8
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "smug",
+      "parents",
+      "cross",
+      "buy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "don",
+     "at": [
+      0.7,
+      -1.4
+     ],
+     "pose": "present",
+     "prop": "soldier",
+     "then": [
+      "nervous",
+      "never"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO WAY!",
+    "sub": "BOYS WON'T PLAY WITH DOLLS",
+    "at": "never",
+    "color": "berry"
+   },
+   "say": "But people warned: boys will never play with dolls, and parents won't buy them!"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "factory",
+    "sign": "HASBRO",
+    "text": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -3.2
+      ]
+     },
+     {
+      "type": "conveyor",
+      "at": [
+       -2.6,
+       -4.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "don"
+    ],
+    "yaw": -15,
+    "move": "in",
+    "focus": "don",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "bend",
+     {
+      "shot": "close",
+      "on": [
+       "don"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "don"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "don",
+     "at": [
+      0.2,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "soldier",
+     "then": [
+      "excited",
+      "bend",
+      "proud",
+      "pose"
+     ],
+     "face": 1
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.6,
+      -2.2
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "then": [
+      "clap",
+      "pose"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1 FOOT TALL",
+    "sub": "ARMS + LEGS THAT BEND",
+    "at": "foot",
+    "color": "mint"
+   },
+   "say": "So Hasbro built a foot-tall soldier, with arms and legs that could bend into any pose."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "HASBRO",
+    "board": [
+     "ACTION",
+     "FIGURE"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "don"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "don",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "Action",
+     {
+      "shot": "mid",
+      "on": [
+       "don",
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "don"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "don",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "think",
+     "prop": "soldier",
+     "then": [
+      "point",
+      "name",
+      "cheer",
+      "Action"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.0,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "confused",
+     "then": [
+      "surprised",
+      "Action"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ACTION FIGURE!",
+    "sub": "A BRAND NEW WORD",
+    "at": "Action",
+    "color": "lemon"
+   },
+   "say": "Here's the trick: they gave it a brand new name. Action figure!"
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "lot",
+    "sign": "TOY FAIR 1964",
+    "golden": true,
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       2.4,
+       -2.6
+      ],
+      "n": 4,
+      "text": "TOYS"
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.6,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "don",
+     "seller"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "don",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "mid",
+      "on": [
+       "don",
+       "seller"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "seller"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "don",
+     "at": [
+      -0.7,
+      -1.2
+     ],
+     "pose": "angry",
+     "prop": "soldier",
+     "then": [
+      "slam",
+      "never"
+     ],
+     "face": 1
+    },
+    {
+     "id": "seller",
+     "at": [
+      0.9,
+      -1.2
+     ],
+     "pose": "talk",
+     "prop": "sign:DOLL",
+     "then": [
+      "scared",
+      "never"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NEVER SAY DOLL",
+    "sub": "HASBRO'S STRICT RULE",
+    "at": "told",
+    "color": "berry"
+   },
+   "say": "And Hasbro told every store: never, ever call it a doll."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "don"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "kid",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "first",
+     {
+      "shot": "mid",
+      "on": [
+       "don",
+       "boss"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "don"
+     }
+    ],
+    [
+     "doll",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.2,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "cheer",
+     "prop": "soldier",
+     "then": [
+      "dance",
+      "loved"
+     ],
+     "face": 1
+    },
+    {
+     "id": "don",
+     "at": [
+      0.1,
+      -2.4
+     ],
+     "pose": "proud",
+     "prop": "soldier",
+     "then": [
+      "present",
+      "superhero"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.4,
+      -2.4
+     ],
+     "pose": "shock",
+     "then": [
+      "facepalm",
+      "doll"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ACTION FIGURE",
+    "sub": "THE WORLD'S FIRST",
+    "at": "first",
+    "color": "lemon"
+   },
+   "say": "Boys loved it. It became the world's first action figure, and today every superhero toy is called one. Just never a doll."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "don",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.2,
+      -2.4
+     ],
+     "pose": "wave",
+     "prop": "soldier",
+     "face": 1
+    },
+    {
+     "id": "don",
+     "at": [
+      0.1,
+      -2.4
+     ],
+     "pose": "wave",
+     "prop": "soldier",
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.4,
+      -2.4
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

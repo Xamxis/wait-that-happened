@@ -271,6 +271,18 @@ export const OBJ = {
   beachChair(p, x, z, o = {}) { const g = G(), c = M(o.col || '#2fd6a3', { rough: .8 }); box(g, .55, .04, 1.0, c, 0, .3, .1, { rx: .05 }); box(g, .55, .04, .7, c, 0, .4, -.6, { rx: -1.0 }); for (const s of [-1, 1]) box(g, .03, .3, 1.1, M('#ffffff'), s * .28, 0, 0); return put(p, g, x, z, o); },
   lifebuoy(p, x, z, o = {}) { const g = G(); torus(g, .3, .08, M('#ff5a2a', { rough: .5 }), 0, 1.0, 0, {}); cyl(g, .04, 1.4, wood('#8a5a30', 97), 0, 0, -.1); return put(p, g, x, z, o); },
   anchor(p, x, z, o = {}) { const g = G(), c = M('#2d3238', { metal: .8, rough: .4 }); box(g, .15, 1.6, .15, c, 0, 0, 0); torus(g, .7, .07, c, 0, .7, 0, { arc: Math.PI, rz: Math.PI }); torus(g, .15, .05, c, 0, 1.75, 0, {}); box(g, .9, .12, .12, c, 0, 1.3, 0); return put(p, g, x, z, o); },
+  // 2026-12-10 (Ferris wheel story): big 1893-style wheel on two lattice A-towers, 36 gondolas that stay upright while the wheel turns (o.r radius, o.n cars, o.speed rad/s, o.col)
+  ferrisWheel(p, x, z, o = {}) { const g = G(), R = o.r || 9, N = o.n || 36, hub = R + 1.6, steel = M(o.col || '#c8442e', { metal: .5, rough: .45 }), dark = M('#3a3356', { metal: .5, rough: .5 });
+    for (const s of [-1, 1]) for (const dx of [-1, 1]) { const leg = cyl(g, .16, Math.hypot(R * .55, hub) , dark, 0, 0, 0); leg.position.set(dx * R * .275, hub / 2, s * 1.4); leg.rotation.z = dx * Math.atan2(R * .55, hub); }
+    cyl(g, .3, 3.4, dark, 0, 0, 0, { rx: Math.PI / 2 }).position.set(0, hub, 0);
+    const W = G(); W.position.set(0, hub, 0); g.add(W);
+    for (const s of [-1, 1]) { torus(W, R, .14, steel, 0, 0, s * 1.1); torus(W, R * .72, .08, steel, 0, 0, s * 1.1); torus(W, 1.0, .18, steel, 0, 0, s * 1.1); }
+    for (let i = 0; i < 18; i++) { const a = i / 18 * Math.PI * 2; for (const s of [-1, 1]) { const sp = cyl(W, .05, R, steel, 0, 0, 0); sp.position.set(Math.cos(a) * R / 2, Math.sin(a) * R / 2, s * 1.1); sp.rotation.z = a - Math.PI / 2; } }
+    const cols = ['#ffd23f', '#2fd6a3', '#ff8a3d', '#6b4de6', '#ff4f7b', '#7fd3ff'], cars = [];
+    for (let i = 0; i < N; i++) { const c = G(); box(c, 1.0, .7, 1.6, M(cols[i % cols.length], { rough: .4 }), 0, -.9, 0, { r: .1 }); box(c, 1.1, .08, 1.7, dark, 0, -.2, 0); box(c, .9, .3, 1.5, M('#cfe9ff', { rough: .1, metal: .2 }), 0, -.45, 0, { cast: false }); cyl(c, .04, .3, dark, 0, -.3, 0); g.add(c); cars.push(c); }
+    const sp0 = o.spin ?? 0, v = o.speed ?? .12;
+    const tick = (t) => { const r = sp0 + t * v; W.rotation.z = r; cars.forEach((c, i) => { const a = r + i / N * Math.PI * 2; c.position.set(Math.cos(a) * R, hub + Math.sin(a) * R, 0); }); };
+    tick(0); g.userData.tick = tick; return put(p, g, x, z, o); },
   windmill(p, x, z, o = {}) { const g = G(); cyl(g, 1.6, 9, M('#f2ede2', { rough: .7 }), 0, 0, 0, { r2: 1.0, seg: 8 }); cone(g, 1.3, 2, M('#6b4630', { rough: .8 }), 0, 9, 0, { seg: 8 }); const hub = G(); hub.position.set(0, 8.5, 1.4); hub.rotation.z = o.spin || .3; g.add(hub);
     for (let i = 0; i < 4; i++) { const a = G(); a.rotation.z = i * Math.PI / 2; hub.add(a); box(a, .5, 5, .05, wood('#e8dcc0', 98), .4, 0, 0, { cast: true }); } return put(p, g, x, z, o); },
   well(p, x, z, o = {}) { const g = G(); cyl(g, .8, .8, M('#fff', { tex: ['cobble', '#a8a29a', 15] }), 0, 0, 0, { seg: 16 }); for (const s of [-1, 1]) box(g, .1, 1.6, .1, wood('#6b4630', 99), s * .75, .8, 0); cone(g, 1.2, .7, M('#9c4a32', { rough: .8 }), 0, 2.3, 0, { seg: 4 }).rotation.y = Math.PI / 4; return put(p, g, x, z, o); },

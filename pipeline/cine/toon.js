@@ -483,6 +483,53 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 8; x.beginPath(); x.moveTo(-28, -138); x.lineTo(-28, -108); x.moveTo(-28, -50); x.lineTo(-28, -16); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.85)'; x.strokeStyle = INK; x.lineWidth = 3; for (let i = 0; i < 4; i++) { const ph = (t * 1.3 + i / 4) % 1; ellipse(x, -6 + (i % 2) * 14 + Math.sin(ph * 9) * 4, -172 - ph * 70, 6 - ph * 3, 6 - ph * 3); x.fill(); x.stroke(); }
   }
+  else if (name === 'soldier') {   // 2026-12-10 (G.I. Joe story): 12-inch toy soldier action figure, jointed arms/legs wiggle, helmet; arg = uniform color
+    const c = arg || '#5f7a3a', w = Math.sin(t * 5) * .35; x.rotate(-.05); x.scale(1.45, 1.45);
+    const limb = (ax, ay, len, ang, col) => { x.save(); x.translate(ax, ay); x.rotate(ang); x.fillStyle = col; rr(x, -9, 0, 18, len, 8); x.fill(); x.stroke(); x.restore(); };
+    limb(-14, -40, 70, .15 - w * .3, c); limb(14, -40, 70, -.15 + w * .3, c);   // legs
+    x.fillStyle = '#3a2a1a'; rr(x, -28, 22, 24, 14, 5); x.fill(); x.stroke(); rr(x, 4, 22, 24, 14, 5); x.fill(); x.stroke();
+    x.fillStyle = c; rr(x, -24, -112, 48, 76, 12); x.fill(); x.stroke(); x.fillStyle = '#3a3a2a'; x.fillRect(-24, -46, 48, 8);
+    limb(-26, -108, 62, .5 + w, c); limb(26, -108, 62, -.5 - w, c);
+    x.fillStyle = '#f0c09a'; ellipse(x, 0, -134, 22, 24); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, -7, -134, 3, 4); x.fill(); ellipse(x, 7, -134, 3, 4); x.fill();
+    x.fillStyle = '#4a6a2a'; x.beginPath(); x.ellipse(0, -146, 28, 18, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillRect(-30, -148, 60, 6);
+  }
+  else if (name === 'cat') {   // 2026-12-10 (Kitty Litter story): cartoon cat held in the arms, tail swishes, blinks; arg = fur color
+    const c = arg || '#ff8a3d', sw = Math.sin(t * 3.4); x.rotate(-.04);
+    x.strokeStyle = INK; x.lineWidth = 16; x.lineCap = 'round'; x.beginPath(); x.moveTo(40, -40); x.quadraticCurveTo(95, -50 + sw * 20, 80 + sw * 25, -120); x.stroke(); x.strokeStyle = c; x.lineWidth = 9; x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = c; ellipse(x, 0, -45, 62, 44); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(-50, -118); x.lineTo(-40, -160); x.lineTo(-14, -128); x.moveTo(50, -118); x.lineTo(40, -160); x.lineTo(14, -128); x.fill(); x.stroke();
+    ellipse(x, 0, -110, 50, 40); x.fill(); x.stroke();
+    const bl = (t % 3.2) < .15; x.fillStyle = INK; if (bl) { x.fillRect(-26, -114, 16, 4); x.fillRect(10, -114, 16, 4); } else { ellipse(x, -18, -112, 7, 9); x.fill(); ellipse(x, 18, -112, 7, 9); x.fill(); }
+    x.fillStyle = '#ff9ec4'; x.beginPath(); x.moveTo(-6, -100); x.lineTo(6, -100); x.lineTo(0, -93); x.fill();
+    x.lineWidth = 3; x.beginPath(); for (const s of [-1, 1]) { x.moveTo(s * 14, -96); x.lineTo(s * 48, -102); x.moveTo(s * 14, -92); x.lineTo(s * 46, -88); } x.stroke(); x.lineWidth = 7;
+    x.fillStyle = c; for (const s of [-1, 1]) { ellipse(x, s * 30, -10, 16, 11); x.fill(); x.stroke(); }
+  }
+  else if (name === 'litter') {   // 2026-12-10 (Kitty Litter story): brown paper sack with grey clay granules on top, label (arg, default KITTY LITTER)
+    x.rotate(-.05); x.scale(1.35, 1.35); const txt = (arg || 'KITTY LITTER').toUpperCase();
+    x.fillStyle = '#9a9aa2'; for (let i = 0; i < 14; i++) { ellipse(x, -50 + (i * 37) % 100, -168 + (i % 3) * 6 - Math.abs(Math.sin(t * 2 + i)) * 3, 9, 7); x.fill(); x.stroke(); }
+    x.fillStyle = '#c89a5a'; x.beginPath(); x.moveTo(-62, -160); x.lineTo(62, -160); x.lineTo(68, 10); x.lineTo(-68, 10); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = '#8a6430'; x.lineWidth = 4; x.beginPath(); x.moveTo(-58, -146); x.lineTo(58, -146); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = '#fff'; rr(x, -54, -110, 108, 64, 8); x.fill(); x.stroke(); x.fillStyle = INK; x.textAlign = 'center'; x.textBaseline = 'middle'; if (facing < 0) x.scale(-1, 1);
+    const ws = txt.split(' '); let f = 24; x.font = f + 'px Lucky'; while (Math.max(...ws.map(w => x.measureText(w).width)) > 96 && f > 12) { f -= 2; x.font = f + 'px Lucky'; }
+    ws.slice(0, 2).forEach((w, i) => x.fillText(w, 0, ws.length > 1 ? -90 + i * 26 : -78)); if (facing < 0) x.scale(-1, 1);
+  }
+  else if (name === 'doorbell') {   // 2026-12-10 (Ring story): video doorbell, dark body, camera lens, glowing ring button (pulses)
+    x.rotate(-.08); const pu = .5 + .5 * Math.sin(t * 5);
+    x.fillStyle = '#2a2c34'; rr(x, -36, -170, 72, 170, 26); x.fill(); x.stroke(); x.fillStyle = '#d6d6de'; rr(x, -28, -160, 56, 60, 18); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, 0, -130, 16, 16); x.fill(); x.fillStyle = '#5b8de0'; ellipse(x, -4, -134, 5, 5); x.fill();
+    x.lineWidth = 10; x.strokeStyle = `rgba(90,200,255,${.55 + .45 * pu})`; ellipse(x, 0, -50, 24, 24); x.stroke(); x.lineWidth = 5; x.strokeStyle = INK; ellipse(x, 0, -50, 30, 30); x.stroke(); x.fillStyle = '#e8e8f0'; ellipse(x, 0, -50, 16, 16); x.fill(); x.stroke(); x.lineWidth = 7;
+  }
+  else if (name === 'etch') {   // 2026-12-10 (Etch A Sketch story): red drawing toy, grey screen, two white knobs that turn; a line drawing grows over time; arg 'shake' = shaking + erasing, 'blank' = empty screen
+    const sh = arg === 'shake' ? Math.sin(t * 40) * 10 : 0; x.translate(sh, Math.cos(t * 37) * (sh ? 5 : 0)); x.rotate(-.05 + (sh ? Math.sin(t * 30) * .05 : 0));
+    x.fillStyle = '#d8302a'; rr(x, -120, -170, 240, 180, 22); x.fill(); x.stroke();
+    x.fillStyle = '#c4c6c8'; rr(x, -98, -152, 196, 122, 8); x.fill(); x.stroke();
+    if (arg !== 'blank') { const pts = [[-80, -50], [-80, -90], [-40, -90], [-40, -130], [0, -130], [0, -90], [40, -90], [40, -130], [80, -130]]; const k = arg === 'shake' ? Math.max(0, 1 - (t % 2.5) / 1.2) : Math.min(1, (t % 6) / 4);
+      let tot = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const l = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(l); tot += l; }
+      x.strokeStyle = arg === 'shake' ? `rgba(60,60,64,${k})` : '#3c3c40'; x.lineWidth = 4; x.beginPath(); x.moveTo(...pts[0]); let left = (arg === 'shake' ? 1 : k) * tot;
+      for (let i = 1; i < pts.length && left > 0; i++) { const f = Math.min(1, left / seg[i - 1]); x.lineTo(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f); left -= seg[i - 1]; } x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; }
+    for (const s of [-1, 1]) { x.save(); x.translate(s * 92, -12); x.fillStyle = '#f4f4f0'; ellipse(x, 0, 0, 18, 18); x.fill(); x.stroke(); x.rotate(t * 3 * s); x.lineWidth = 4; x.beginPath(); x.moveTo(0, -14); x.lineTo(0, 14); x.stroke(); x.restore(); }
+    x.lineWidth = 7;
+  }
   else if (name === 'vacuum') {   // 2026-12-10 (Dyson story): upright bagless cyclone vacuum, clear bin with spinning dust; arg = body color
     x.rotate(.12); const c = arg || '#ffd23f';
     x.fillStyle = '#7a7a86'; rr(x, -10, -230, 20, 120, 6); x.fill(); x.stroke();                  // handle tube
