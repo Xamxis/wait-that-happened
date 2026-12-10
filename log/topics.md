@@ -27,7 +27,7 @@
 - 2026-12-30: (long, RESERVED Vorrat) LEGO: plastic bricks dismissed/returned by shops, wooden toy fires, near-bankruptcy 2003/04, comeback to biggest toy company
 - 2027-01-03: (long, RESERVED Vorrat) New Coke 1985: Coca-Cola changed its secret recipe after blind taste tests, Pepsi gave its staff a day off to celebrate, angry fans/hotline calls, old Coke back after 79 days as "Coca-Cola Classic"
 - 2027-01-06: (long, RESERVED Vorrat) James Dyson: 5,127 prototypes for the bagless vacuum, big vacuum makers said no (bags = money), Japan G-Force, own company, won patent case vs Hoover, Hoover boss later regretted not buying it
-- 2026-12-13: (long, RESERVED Vorrat Lang-A) Enzo Ferrari told tractor maker Ferruccio Lamborghini he could drive a tractor but never handle a Ferrari -> Lamborghini cars (1963), Miura, Countach poster car
+- 2026-12-13: (long, produced Vorrat Lang-A, + teasers t1/t2 13.12., t3 14.12.) Enzo Ferrari told tractor maker Ferruccio Lamborghini he could drive a tractor but never handle a Ferrari -> Lamborghini cars (1963), Miura, Countach poster car
 - 2026-12-16: (long, RESERVED Vorrat Lang-A) Adidas vs Puma: Dassler brothers' shoe company split (1948), town Herzogenaurach divided by the river ("town of bent necks"), rival shoes at World Cups, peace soccer match 2009
 - 2026-12-20: (long, RESERVED Vorrat Lang-A) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
 - 2026-12-11: (Vorrat) Play-Doh was invented as wall cleaner (1930s coal soot, Kutol, gas heat killed sales, teacher Kay Zufall: kids art + name Play-Doh instead of Rainbow Modeling Compound, kids TV every week, 2 billion+ cans)
