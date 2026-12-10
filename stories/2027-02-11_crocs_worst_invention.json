@@ -1,0 +1,694 @@
+{
+ "style": "cine",
+ "slug": "crocs_worst_invention",
+ "length": "medium",
+ "highlight": [
+  "worst inventions",
+  "three friends",
+  "holes",
+  "boat show",
+  "two hundred pairs",
+  "laughed",
+  "ugly",
+  "Time magazine",
+  "kept buying",
+  "hundreds of millions"
+ ],
+ "caps": [
+  [
+   "two thousand two",
+   "2002"
+  ],
+  [
+   "two hundred",
+   "200"
+  ],
+  [
+   "twenty ten",
+   "2010"
+  ],
+  [
+   "fifty",
+   "50"
+  ]
+ ],
+ "cast": {
+  "host": {
+   "preset": "host1",
+   "jacket": "#6b4de6"
+  },
+  "f1": {
+   "preset": "tourist1",
+   "shirt": "#2fd6a3"
+  },
+  "f2": {
+   "preset": "founder2",
+   "shirt": "#ff8a3d"
+  },
+  "f3": {
+   "preset": "student1",
+   "shirt": "#ffd23f",
+   "hat": {
+    "type": "cap",
+    "color": "#2f6fd8"
+   }
+  },
+  "buyer": {
+   "preset": "captain1"
+  },
+  "buyer2": {
+   "preset": "grandma2"
+  },
+  "critic": {
+   "preset": "artist2",
+   "outfit": "dress",
+   "dress": "#1d1d24",
+   "glasses": true
+  },
+  "kid": {
+   "preset": "student2"
+  },
+  "nurse": {
+   "preset": "nurse1"
+  },
+  "chef": {
+   "preset": "chef1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "newsroom",
+    "screen": "50 WORST INVENTIONS",
+    "screenBg": "#d8302a"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "host",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "worst",
+     {
+      "shot": "close",
+      "on": [
+       "host"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "host"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      -0.2,
+      -0.7
+     ],
+     "pose": "present",
+     "prop": "clog",
+     "then": [
+      "disgust",
+      "worst",
+      "laugh",
+      "inventions"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "WORST?!",
+    "sub": "ONE OF THE 50 WORST INVENTIONS",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "These shoes were called one of the worst inventions ever."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "sign": "COLORADO"
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "f1",
+     "f2",
+     "f3"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "f2",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "holes",
+     {
+      "shot": "mid",
+      "on": [
+       "f2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "f2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "f1",
+     "at": [
+      -1.1,
+      -0.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "clog:#2fd6a3",
+     "then": [
+      "thumbs",
+      "holes"
+     ],
+     "face": 1
+    },
+    {
+     "id": "f2",
+     "at": [
+      0.1,
+      -0.6
+     ],
+     "pose": "present",
+     "prop": "clog:#ff8a3d",
+     "then": [
+      "excited",
+      "foamy",
+      "proud",
+      "holes"
+     ],
+     "face": 1
+    },
+    {
+     "id": "f3",
+     "at": [
+      1.3,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "cheer",
+     "prop": "clog:#ffd23f",
+     "then": [
+      "dance",
+      "holes"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2002",
+    "sub": "3 FRIENDS FROM COLORADO",
+    "at": "two",
+    "color": "mint"
+   },
+   "say": "In two thousand two, three friends from Colorado started selling foamy clogs with holes. The very first model was called the Beach."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "harbour",
+    "sign": "BOAT SHOW",
+    "props": [
+     {
+      "type": "sailboat",
+      "at": [
+       2.4,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "f2",
+     "buyer"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "f2",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "full",
+      "on": [
+       "f2",
+       "buyer",
+       "buyer2"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "buyer"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "f2",
+     "at": [
+      -0.8,
+      -0.6
+     ],
+     "pose": "pitch",
+     "prop": "clog:#ff8a3d",
+     "then": [
+      "present",
+      "boat",
+      "cheer",
+      "sold"
+     ],
+     "face": 1
+    },
+    {
+     "id": "buyer",
+     "at": [
+      0.5,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "money",
+     "then": [
+      "count",
+      "two"
+     ],
+     "face": -1
+    },
+    {
+     "id": "buyer2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "enter": [
+      8,
+      0
+     ],
+     "enterAt": "two",
+     "run": true,
+     "pose": "excited",
+     "prop": "clog:#2f6fd8",
+     "then": [
+      "dance",
+      "sold"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SOLD OUT!",
+    "sub": "ALL 200 PAIRS",
+    "at": "sold",
+    "color": "lemon"
+   },
+   "say": "They showed it at a boat show in Florida, and all two hundred pairs sold out!"
+  },
+  {
+   "part": "mock",
+   "level": 2,
+   "loc": {
+    "type": "town",
+    "sign": "SHOE STORE",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "critic",
+     "f1"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "critic",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "ugly",
+     {
+      "shot": "close",
+      "on": [
+       "critic"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "critic"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "critic",
+     "at": [
+      -0.7,
+      -0.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "laugh",
+     "prop": "clog:#2fd6a3",
+     "then": [
+      "disgust",
+      "ugly",
+      "point",
+      "laughed"
+     ],
+     "face": 1
+    },
+    {
+     "id": "f1",
+     "at": [
+      0.8,
+      -0.6
+     ],
+     "pose": "proud",
+     "prop": "clog:#ffd23f",
+     "then": [
+      "shock",
+      "ugly",
+      "embarrassed",
+      "laughed"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "UGLY!",
+    "sub": "SAID FASHION EXPERTS",
+    "at": "ugly",
+    "color": "berry"
+   },
+   "say": "But then, lots of people laughed. Fashion experts called them ugly. Some people even called them the ugliest shoes ever made."
+  },
+  {
+   "part": "esc2",
+   "level": 3,
+   "loc": {
+    "type": "newsroom",
+    "screen": "50 WORST INVENTIONS",
+    "screenBg": "#d8302a"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "host",
+    "dist": 4.4
+   },
+   "fx": "shake",
+   "cams": [
+    [
+     "fifty",
+     {
+      "shot": "close",
+      "on": [
+       "host"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "host"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      -0.3,
+      -0.7
+     ],
+     "pose": "present",
+     "prop": "clog",
+     "then": [
+      "laugh",
+      "list",
+      "point",
+      "fifty"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "TOP 50 WORST",
+    "sub": "TIME MAGAZINE, 2010",
+    "at": "fifty",
+    "color": "#ff8a3d"
+   },
+   "say": "In twenty ten, Time magazine even put them on its list of the fifty worst inventions."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "supermarket",
+    "sign": "SHOES"
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "kid",
+     "nurse",
+     "chef"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "buying",
+     {
+      "shot": "mid",
+      "on": [
+       "nurse",
+       "chef"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "nurse"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.1,
+      -2.6
+     ],
+     "enter": [
+      -7,
+      -2
+     ],
+     "run": true,
+     "pose": "present",
+     "prop": "clog:#ff4f7b",
+     "then": [
+      "cheer",
+      "buying"
+     ],
+     "face": 1
+    },
+    {
+     "id": "nurse",
+     "at": [
+      0.1,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -2
+     ],
+     "pose": "present",
+     "prop": "clog:#7fd3ff",
+     "then": [
+      "dance",
+      "buying"
+     ],
+     "face": -1
+    },
+    {
+     "id": "chef",
+     "at": [
+      1.3,
+      -2.6
+     ],
+     "enter": [
+      8,
+      -2
+     ],
+     "enterAt": "buying",
+     "pose": "excited",
+     "prop": "clog:#ffd23f",
+     "then": [
+      "thumbs",
+      "anyway"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WHO CARES?",
+    "sub": "PEOPLE KEPT BUYING",
+    "at": "buying",
+    "color": "mint"
+   },
+   "say": "But here's the crazy part. People didn't care what the experts said. Kids, nurses and chefs kept buying them anyway."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "50 WORST INVENTIONS",
+    "screenBg": "#d8302a"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host",
+     "f2"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "f2",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "worst",
+     {
+      "shot": "close",
+      "on": [
+       "host"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "host"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "f2",
+     "at": [
+      -0.7,
+      -0.7
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "present",
+     "prop": "clog:#ff8a3d",
+     "then": [
+      "proud",
+      "millions",
+      "laugh",
+      "worst"
+     ],
+     "face": 1
+    },
+    {
+     "id": "host",
+     "at": [
+      0.8,
+      -0.7
+     ],
+     "pose": "shock",
+     "prop": "clog",
+     "then": [
+      "facepalm",
+      "worst"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "MILLIONS",
+    "sub": "HUNDREDS OF MILLIONS OF PAIRS",
+    "at": "hundreds",
+    "color": "lemon"
+   },
+   "say": "Crocs has now sold hundreds of millions of pairs. Pretty good for one of the worst inventions ever."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "newsroom",
+    "screen": "50 WORST INVENTIONS",
+    "screenBg": "#d8302a"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "f2",
+     "host"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "f2",
+     "at": [
+      -0.7,
+      -0.7
+     ],
+     "pose": "wave",
+     "prop": "clog:#ff8a3d",
+     "face": 1
+    },
+    {
+     "id": "host",
+     "at": [
+      0.8,
+      -0.7
+     ],
+     "pose": "facepalm",
+     "prop": "clog",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
