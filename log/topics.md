@@ -37,7 +37,7 @@
 - RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
 - 2026-12-19: (Vorrat) Elvis told to go back to driving a truck (per Elvis; Jim Denny denied it): delivery driver 1954 age 19, one song at Grand Ole Opry 2 Oct 1954, polite applause, never sang there again, 2 weeks later Louisiana Hayride, King of Rock and Roll
 - 2026-12-21: (Vorrat) Chocolate chip cookie recipe sold for $1: Ruth Wakefield, Toll House Inn (1930), chopped Nestle bar 1938, chocolate bar sales jumped, Nestle deal 1939: recipe on package for $1 + lifetime chocolate, morsels 1939/40
-- RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
+- 2026-12-22: (Vorrat) Doritos from Disneyland leftovers (famous story): Casa de Fritos 1955, stale tortillas thrown away, Alex Foods salesman: cut and fry, Arch West 1964 deal, national 1966, name = little golden things
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them
 - RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
 - RESERVIERT 2027-01-04 (Vorrat Shorts-2): Pet Rock – a man sold over a million ordinary rocks (1975)

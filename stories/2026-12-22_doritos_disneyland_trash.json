@@ -1,0 +1,837 @@
+{
+ "style": "cine",
+ "slug": "doritos_disneyland_trash",
+ "length": "medium",
+ "highlight": [
+  "Doritos",
+  "Disneyland",
+  "throwing away",
+  "Casa de Fritos",
+  "trash",
+  "fry",
+  "loved",
+  "Arch West",
+  "America",
+  "little golden things",
+  "famous"
+ ],
+ "caps": [
+  [
+   "nineteen fifty-five",
+   "1955"
+  ],
+  [
+   "nineteen sixty-four",
+   "1964"
+  ]
+ ],
+ "cast": {
+  "cook": {
+   "preset": "chef1",
+   "shirt": "#fff4e0",
+   "mustache": true
+  },
+  "guest": {
+   "preset": "tourist2",
+   "shirt": "#2fd6a3"
+  },
+  "sales": {
+   "preset": "delivery1",
+   "shirt": "#ffd23f"
+  },
+  "arch": {
+   "preset": "ceo1",
+   "jacket": "#ff8a3d",
+   "tie": "#3a3356",
+   "beard": false,
+   "mustache": true,
+   "hair": "#c8c8c8"
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff4f7b"
+  },
+  "kid2": {
+   "preset": "grandma1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "diner",
+    "sign": "CASA DE FRITOS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       1.8,
+       -2.6
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "s": 1.1
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cook"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "cook",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "throwing",
+     {
+      "shot": "mid",
+      "on": [
+       "cook"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "cook"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "cook",
+     "at": [
+      -0.2,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "chips:one",
+     "then": [
+      "excited",
+      "Disneyland",
+      "disgust",
+      "throwing"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "FROM TRASH?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Doritos were made from tortillas Disneyland was throwing away."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "castle",
+    "flag": "#ff4f7b"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "guest"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "guest",
+    "dist": 8
+   },
+   "cams": [
+    [
+     "restaurant",
+     {
+      "shot": "mid",
+      "on": [
+       "guest",
+       "cook"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "cook"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "guest",
+     "at": [
+      -0.8,
+      0.0
+     ],
+     "enter": [
+      -8,
+      1
+     ],
+     "pose": "excited",
+     "prop": "popcorn",
+     "then": [
+      "cheer",
+      "Disneyland"
+     ],
+     "face": 1
+    },
+    {
+     "id": "cook",
+     "at": [
+      0.7,
+      0.0
+     ],
+     "enter": [
+      8,
+      1
+     ],
+     "enterAt": "restaurant",
+     "pose": "wave",
+     "prop": "chips:tortilla",
+     "then": [
+      "proud",
+      "Casa"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1955",
+    "sub": "A RESTAURANT IN DISNEYLAND",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen fifty-five, a snack company opened a restaurant inside Disneyland called Casa de Fritos."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "CASA DE FRITOS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       1.8,
+       -2.6
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "s": 1.1
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "cook"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "cook",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "trash",
+     {
+      "shot": "mid",
+      "on": [
+       "cook"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "cook"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "cook",
+     "at": [
+      0.4,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "chips:tortilla",
+     "then": [
+      "sad",
+      "leftover",
+      "slam",
+      "trash"
+     ],
+     "move": [
+      [
+       "straight",
+       [
+        1.2,
+        -2.0
+       ]
+      ]
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "IN THE TRASH",
+    "sub": "LEFTOVER TORTILLAS",
+    "at": "trash",
+    "color": "berry"
+   },
+   "say": "As the famous story goes, every day, piles of leftover tortillas went straight into the trash."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "diner",
+    "sign": "CASA DE FRITOS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       1.8,
+       -2.6
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "s": 1.1
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sales",
+     "cook"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "sales"
+   },
+   "cams": [
+    [
+     "fry",
+     {
+      "shot": "close",
+      "on": [
+       "sales"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "sales"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "sales",
+     "at": [
+      -0.8,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "angry",
+     "prop": "briefcase",
+     "then": [
+      "point",
+      "Cut",
+      "excited",
+      "fry"
+     ],
+     "face": 1
+    },
+    {
+     "id": "cook",
+     "at": [
+      0.8,
+      -1.8
+     ],
+     "pose": "confused",
+     "prop": "chips:tortilla",
+     "then": [
+      "laugh",
+      "fry"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "STOP!",
+    "sub": "CUT THEM UP AND FRY THEM",
+    "at": "stop",
+    "color": "#ff8a3d"
+   },
+   "say": "Then a tortilla salesman said: stop! Cut them up and fry them!"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "diner",
+    "sign": "CASA DE FRITOS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       1.8,
+       -2.6
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "s": 1.1
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guest",
+     "cook"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "guest"
+   },
+   "cams": [
+    [
+     "loved",
+     {
+      "shot": "full",
+      "on": [
+       "guest",
+       "cook",
+       "sales"
+      ],
+      "yaw": 10,
+      "move": "out",
+      "focus": "guest"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "guest",
+     "at": [
+      -1.2,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "chips:one",
+     "then": [
+      "cheer",
+      "loved"
+     ],
+     "face": 1
+    },
+    {
+     "id": "cook",
+     "at": [
+      0.2,
+      -1.8
+     ],
+     "pose": "present",
+     "prop": "chips",
+     "then": [
+      "thumbs",
+      "loved"
+     ],
+     "face": -1
+    },
+    {
+     "id": "sales",
+     "at": [
+      1.5,
+      -1.8
+     ],
+     "pose": "proud",
+     "prop": "chips:one",
+     "then": [
+      "dance",
+      "loved"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "CRUNCH!",
+    "sub": "GUESTS LOVED THEM",
+    "at": "loved",
+    "color": "lemon"
+   },
+   "say": "Leftover chips? Sounds silly. But guests loved them!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "FRITO-LAY",
+    "board": [
+     "NEW SNACK?",
+     "DORITOS"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "arch",
+     "sales"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "arch",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "deal",
+     {
+      "shot": "mid",
+      "on": [
+       "arch",
+       "sales"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "sales"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "arch",
+     "at": [
+      -0.8,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "chips:one",
+     "then": [
+      "excited",
+      "tasted",
+      "write",
+      "deal"
+     ],
+     "face": 1
+    },
+    {
+     "id": "sales",
+     "at": [
+      0.8,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "pitch",
+     "prop": "contract",
+     "then": [
+      "cheer",
+      "deal"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1964",
+    "sub": "SNACK BOSS ARCH WEST",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen sixty-four, snack boss Arch West tasted them and made a deal to make lots more."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "supermarket",
+    "sign": "SNACKS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "arch"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "America",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "arch",
+       "kid2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "arch"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.3,
+      -2.6
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "chips",
+     "then": [
+      "cheer",
+      "America"
+     ],
+     "face": 1
+    },
+    {
+     "id": "arch",
+     "at": [
+      0.1,
+      -2.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "dance",
+      "America"
+     ],
+     "face": -1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.4,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "chips:#2fa050",
+     "then": [
+      "cheer",
+      "America"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1966",
+    "sub": "DORITOS ALL OVER AMERICA",
+    "at": "Two",
+    "color": "lemon"
+   },
+   "fx": "shake",
+   "say": "Two years later, Doritos went on sale all across America!"
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "supermarket",
+    "sign": "SNACKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "arch"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "arch",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "golden",
+     {
+      "shot": "close",
+      "on": [
+       "arch"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "arch"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "arch",
+     "at": [
+      0.1,
+      -2.6
+     ],
+     "pose": "present",
+     "prop": "chips:one",
+     "then": [
+      "wink",
+      "golden"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "LITTLE GOLDEN THINGS",
+    "sub": "WHAT DORITOS MEANS",
+    "at": "little",
+    "color": "#ff8a3d"
+   },
+   "say": "You see, the name Doritos means little golden things in Spanish."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "castle",
+    "flag": "#ff4f7b"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guest",
+     "cook"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "guest",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "trash",
+     {
+      "shot": "mid",
+      "on": [
+       "cook"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "cook"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "guest",
+     "at": [
+      -0.8,
+      0.0
+     ],
+     "pose": "present",
+     "prop": "chips",
+     "then": [
+      "dance",
+      "Earth"
+     ],
+     "face": 1
+    },
+    {
+     "id": "cook",
+     "at": [
+      0.7,
+      0.0
+     ],
+     "pose": "shock",
+     "prop": "chips:tortilla",
+     "then": [
+      "laugh",
+      "trash"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WORLD FAMOUS",
+    "sub": "",
+    "at": "famous",
+    "until": "trash",
+    "color": "lemon"
+   },
+   "say": "Today, Doritos are one of the most famous snacks on Earth. Not bad for Disneyland trash."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "castle",
+    "flag": "#ff4f7b"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "guest",
+     "cook"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "guest",
+     "at": [
+      -0.8,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "chips",
+     "face": 1
+    },
+    {
+     "id": "cook",
+     "at": [
+      0.7,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "chips:one",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
