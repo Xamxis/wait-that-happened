@@ -1,0 +1,676 @@
+{
+ "style": "cine",
+ "slug": "nintendo_ultra_hand",
+ "length": "medium",
+ "highlight": [
+  "Nintendo",
+  "caught",
+  "toy",
+  "playing card",
+  "spare time",
+  "grabbing arm",
+  "trouble",
+  "game",
+  "Ultra Hand",
+  "million",
+  "Game Boy"
+ ],
+ "caps": [
+  [
+   "nineteen sixty-five",
+   "1965"
+  ],
+  [
+   "more than a million",
+   "1 MILLION+"
+  ]
+ ],
+ "cast": {
+  "gun": {
+   "preset": "mechanic1",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "glasses": true
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b",
+   "glasses": true,
+   "beard": false,
+   "hairStyle": "swoop",
+   "hair": "#1d1433"
+  },
+  "kid": {
+   "preset": "student2"
+  },
+  "kid2": {
+   "preset": "tourist2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "factory",
+    "text": "MACHINE SHOP",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -1.4,
+       -3.4
+      ]
+     },
+     {
+      "type": "gear",
+      "at": [
+       1.8,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gun"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "gun",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "caught",
+     {
+      "shot": "mid",
+      "on": [
+       "gun",
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "gun",
+     "at": [
+      -0.3,
+      -2.4
+     ],
+     "pose": "present",
+     "prop": "grabber",
+     "then": [
+      "scared",
+      "caught"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.1,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "worker",
+     "pose": "suspicious",
+     "then": [
+      "angry",
+      "caught"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "CAUGHT!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "A Nintendo worker got caught with a homemade toy at work."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "NINTENDO PLAYING CARDS",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       1.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       1.5,
+       -3.4
+      ],
+      "y": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gun"
+    ],
+    "yaw": 15,
+    "move": "truckL",
+    "focus": "gun",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "Nintendo",
+     {
+      "shot": "mid",
+      "on": [
+       "gun"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "gun"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "gun",
+     "at": [
+      0.0,
+      -2.2
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "type",
+     "prop": "notes:#ff4f7b",
+     "then": [
+      "point",
+      "machines",
+      "present",
+      "cards"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1965",
+    "sub": "NINTENDO MADE PLAYING CARDS",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen sixty-five, Gunpei Yokoi was hired to keep the machines running at Nintendo, which back then mostly made playing cards."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "MACHINE SHOP",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -1.4,
+       -3.4
+      ]
+     },
+     {
+      "type": "gear",
+      "at": [
+       1.8,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gun"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "gun",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "stretched",
+     {
+      "shot": "close",
+      "on": [
+       "gun"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "gun"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "gun",
+     "at": [
+      -0.2,
+      -2.4
+     ],
+     "pose": "think",
+     "prop": "grabber",
+     "then": [
+      "excited",
+      "stretched",
+      "laugh",
+      "fun"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "STRETCHY ARM",
+    "sub": "BUILT JUST FOR FUN",
+    "at": "grabbing",
+    "color": "lemon"
+   },
+   "say": "But in his spare time, he built a grabbing arm that stretched way out, just for fun."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": "PRESIDENT",
+    "board": [
+     "SALES",
+     "DOWN"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "gun"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "trouble",
+     {
+      "shot": "close",
+      "on": [
+       "gun"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "gun"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.8
+     ],
+     "pose": "cross",
+     "then": [
+      "angry",
+      "found",
+      "point",
+      "trouble"
+     ],
+     "face": 1
+    },
+    {
+     "id": "gun",
+     "at": [
+      0.8,
+      -1.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "nervous",
+     "prop": "grabber",
+     "then": [
+      "scared",
+      "trouble"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "UH-OH",
+    "sub": "CALLED TO THE BOSS",
+    "at": "president",
+    "color": "berry"
+   },
+   "say": "Then the company president, Hiroshi Yamauchi, found out. Yokoi was sure he was in big trouble."
+  },
+  {
+   "part": "esc1",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "PRESIDENT",
+    "board": [
+     "SALES",
+     "DOWN"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "gun"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "game",
+     {
+      "shot": "mid",
+      "on": [
+       "gun",
+       "boss"
+      ],
+      "yaw": 15,
+      "move": "orbitR",
+      "focus": "gun"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.8
+     ],
+     "pose": "point",
+     "prop": "ball",
+     "then": [
+      "laugh",
+      "game"
+     ],
+     "face": 1
+    },
+    {
+     "id": "gun",
+     "at": [
+      0.8,
+      -1.8
+     ],
+     "pose": "shock",
+     "prop": "grabber",
+     "then": [
+      "excited",
+      "game",
+      "cheer",
+      "toy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "MAKE IT A GAME!",
+    "sub": "",
+    "at": "Make",
+    "color": "lemon"
+   },
+   "say": "Instead, the boss said: make it a game! Turn it into a toy!"
+  },
+  {
+   "part": "esc2",
+   "level": 3,
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       -1.9,
+       -3.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.0,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "gun"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "million",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "gun",
+       "kid2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "kid"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.2,
+      -2.6
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "grabber:#2fd6a3",
+     "then": [
+      "cheer",
+      "million"
+     ],
+     "face": 1
+    },
+    {
+     "id": "gun",
+     "at": [
+      0.2,
+      -2.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "dance",
+      "million"
+     ],
+     "face": -1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.5,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "Hand",
+     "pose": "present",
+     "prop": "grabber",
+     "then": [
+      "cheer",
+      "million"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1 MILLION+",
+    "sub": "ULTRA HANDS SOLD",
+    "at": "million",
+    "color": "lemon"
+   },
+   "fx": "shake",
+   "say": "He called it the Ultra Hand. Kids everywhere wanted one, and it sold more than a million!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "night": false
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gun",
+     "boss"
+    ],
+    "yaw": -20,
+    "move": "in",
+    "focus": "gun",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "gun",
+     "at": [
+      -1.0,
+      -3.4
+     ],
+     "pose": "present",
+     "prop": "handheld",
+     "then": [
+      "proud",
+      "Boy",
+      "wink",
+      "work"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "enter": [
+      5,
+      -2
+     ],
+     "pose": "surprised",
+     "prop": "grabber",
+     "then": [
+      "laugh",
+      "work"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "GAME BOY",
+    "sub": "INVENTED BY YOKOI",
+    "at": "Game",
+    "until": "Not",
+    "color": "mint"
+   },
+   "say": "And Yokoi? He later invented the famous Game Boy. Not bad for a guy who got caught playing at work."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "night": false
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gun",
+     "boss"
+    ],
+    "yaw": -20,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "gun",
+     "at": [
+      -1.0,
+      -3.4
+     ],
+     "pose": "wave",
+     "prop": "handheld",
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "wave",
+     "prop": "grabber",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
