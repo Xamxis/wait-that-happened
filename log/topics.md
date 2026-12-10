@@ -78,7 +78,7 @@
 - 2027-01-23: (RESERVIERT Vorrat Shorts 18.–25.01.) Etch A Sketch: Andre Cassagnes' magic screen, toy company Ohio Art first said no (1959 toy fair), then changed its mind, Christmas 1960 hit
 - 2027-01-09: (Vorrat) Super Glue: Harry Coover rejected it in 1942 because it stuck to everything, rediscovered 1951, sold 1958, a drop lifted a TV host off the ground
 - 2027-01-11: (Vorrat) Scotch tape: angry car painter told Richard Drew to take his tape back to his "Scotch" (stingy) bosses (1925), the insult became the brand name
-- 2027-01-12: (RESERVIERT Vorrat Shorts 09.–16.01.) Bubble gum is pink because pink was the only food color on the shelf: accountant Walter Diemer at Fleer (1928), Dubble Bubble
+- 2027-01-12: (Vorrat) Bubble gum is pink because pink was the only food color on the shelf: accountant Walter Diemer at Fleer (1928), Dubble Bubble
 - 2027-01-14: (RESERVIERT Vorrat Shorts 09.–16.01.) Kleenex was sold as a make-up remover (1924), customers blew their noses in it, Kimberly-Clark switched the ads
 - 2027-01-15: (RESERVIERT Vorrat Shorts 09.–16.01.) Jell-O: inventor Pearle Wait sold it for $450 (1899), new owner almost sold it for $35, a few years later sales passed $1 million
 - 2027-01-16: (RESERVIERT Vorrat Shorts 09.–16.01.) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair

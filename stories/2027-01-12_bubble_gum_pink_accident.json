@@ -1,0 +1,747 @@
+{
+ "style": "cine",
+ "slug": "bubble_gum_pink_accident",
+ "length": "medium",
+ "highlight": [
+  "Bubble gum",
+  "pink",
+  "accident",
+  "accountant",
+  "Fleer",
+  "flop",
+  "bubble",
+  "pink it was",
+  "crazy",
+  "salesmen",
+  "still pink"
+ ],
+ "caps": [
+  [
+   "nineteen twenty-eight",
+   "1928"
+  ],
+  [
+   "twenty-three",
+   "23"
+  ],
+  [
+   "one hundred pieces",
+   "100 pieces"
+  ]
+ ],
+ "cast": {
+  "walter": {
+   "preset": "clerk1",
+   "glasses": true,
+   "vest": "#ff8ac0",
+   "bowtie": "#e03a3a"
+  },
+  "chef1": {
+   "preset": "chef1"
+  },
+  "chef2": {
+   "preset": "chef2"
+  },
+  "shopper": {
+   "preset": "tourist1"
+  },
+  "shopper2": {
+   "preset": "grandpa1"
+  },
+  "sales": {
+   "preset": "founder1",
+   "jacket": "#2a6fd8"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "gumballMachine",
+      "at": [
+       2.0,
+       -3.4
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.4,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "walter",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "accident",
+     {
+      "shot": "close",
+      "on": [
+       "walter"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "walter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.3,
+      -2.4
+     ],
+     "pose": "present",
+     "prop": "gum:bubble",
+     "then": [
+      "surprised",
+      "accident"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "PINK?!",
+    "sub": "BY PURE ACCIDENT",
+    "at": 0,
+    "color": "#ff8ac0"
+   },
+   "say": "Bubble gum is pink by pure accident."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "FLEER CANDY CO.",
+    "board": [
+     "$ ACCOUNTS $",
+     "1928"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "walter",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "counts",
+     {
+      "shot": "mid",
+      "on": [
+       "walter"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "walter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -1.8,
+      -1.2
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "count",
+      "counts",
+      "nervous",
+      "chef"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1928",
+    "sub": "WALTER DIEMER, 23",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen twenty-eight, Walter Diemer was a twenty-three-year-old accountant at Fleer, a candy company. That's the guy who counts the money, not a candy chef."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "factory",
+    "text": "FLEER CANDY CO.",
+    "col": "#ff8ac0"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "chef1",
+     "chef2",
+     "walter"
+    ],
+    "yaw": -10,
+    "move": "orbitR",
+    "focus": "chef1",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "money",
+     {
+      "shot": "mid",
+      "on": [
+       "chef1",
+       "walter"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "chef1"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chef1",
+     "at": [
+      0.2,
+      0.1
+     ],
+     "pose": "laugh",
+     "prop": "gum",
+     "then": [
+      "point",
+      "money"
+     ],
+     "face": -1
+    },
+    {
+     "id": "chef2",
+     "at": [
+      1.8,
+      0.3
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "money"
+     ],
+     "face": -1
+    },
+    {
+     "id": "walter",
+     "at": [
+      -1.4,
+      0.0
+     ],
+     "enter": [
+      -7,
+      0.5
+     ],
+     "pose": "nervous",
+     "prop": "paper",
+     "then": [
+      "embarrassed",
+      "money"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "TOO STICKY!",
+    "sub": "NEVER EVEN SOLD",
+    "at": "sticky",
+    "color": "berry"
+   },
+   "say": "Fleer's first try at bubble gum was so sticky, it never even reached the stores. And nobody expected the money guy to fix it."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "diner",
+    "props": [
+     {
+      "type": "stove",
+      "at": [
+       2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "walter",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "bubble",
+     {
+      "shot": "close",
+      "on": [
+       "walter"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "walter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.2,
+      -2.0
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "think",
+     "prop": "gum",
+     "then": [
+      "excited",
+      "batch",
+      "present",
+      "bubble"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "IT STRETCHED!",
+    "sub": "AFTER MANY FAILED TESTS",
+    "at": "batch",
+    "color": "lemon"
+   },
+   "say": "But Walter kept testing new gum recipes. And one day, a batch finally stretched into a bubble."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "factory",
+    "text": "FLEER CANDY CO.",
+    "col": "#ff8ac0"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "walter",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "pink",
+     {
+      "shot": "close",
+      "on": [
+       "walter"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "walter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.6,
+      0.0
+     ],
+     "enter": [
+      -6,
+      0.5
+     ],
+     "pose": "shrug",
+     "prop": "gum:box",
+     "then": [
+      "confused",
+      "only",
+      "wink",
+      "pink"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ONLY PINK",
+    "sub": "THE ONLY FOOD COLOR THERE",
+    "at": "only",
+    "color": "#ff8ac0"
+   },
+   "say": "He wanted to add color. The only food coloring in the factory was pink. So, pink it was."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "videostore",
+    "sign": "CANDY STORE",
+    "poster": "BUBBLE GUM 1c",
+    "poster2": "NEW!"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "walter",
+     "shopper",
+     "shopper2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "walter",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "crazy",
+     {
+      "shot": "mid",
+      "on": [
+       "shopper",
+       "shopper2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "shopper"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.5,
+      -2.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "gum:box",
+     "then": [
+      "proud",
+      "crazy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      0.6,
+      -3.0
+     ],
+     "pose": "excited",
+     "prop": "gum",
+     "then": [
+      "cheer",
+      "crazy"
+     ],
+     "face": -1
+    },
+    {
+     "id": "shopper2",
+     "at": [
+      1.7,
+      -2.5
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "crazy",
+     "pose": "run",
+     "prop": "money",
+     "then": [
+      "jump",
+      "crazy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "100 PIECES",
+    "sub": "TO ONE CANDY STORE",
+    "at": "hundred",
+    "until": "crazy",
+    "color": "mint"
+   },
+   "say": "He took one hundred pieces to a candy store, and people went crazy for it."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "gumballMachine",
+      "at": [
+       2.0,
+       -3.4
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.4,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter",
+     "sales"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "sales",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "show",
+     {
+      "shot": "close",
+      "on": [
+       "sales"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "sales"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.8,
+      -2.4
+     ],
+     "pose": "present",
+     "prop": "gum:bubble",
+     "then": [
+      "point",
+      "taught"
+     ],
+     "face": 1
+    },
+    {
+     "id": "sales",
+     "at": [
+      0.8,
+      -2.4
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "pose": "confused",
+     "prop": "gum:bubble",
+     "then": [
+      "excited",
+      "show"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "BUBBLE SCHOOL",
+    "sub": "FOR SALESMEN",
+    "at": "taught",
+    "color": "lemon"
+   },
+   "say": "You see, nobody knew how to blow bubbles yet. So Walter taught the salesmen, so they could show everyone."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "gumballMachine",
+      "at": [
+       2.0,
+       -3.4
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.4,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "walter",
+     "chef1"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "walter",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "hundred",
+     {
+      "shot": "mid",
+      "on": [
+       "walter",
+       "chef1"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "walter"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.7,
+      -2.4
+     ],
+     "pose": "shrug",
+     "prop": "gum:bubble",
+     "then": [
+      "proud",
+      "hundred",
+      "wink",
+      "pink"
+     ],
+     "face": 1
+    },
+    {
+     "id": "chef1",
+     "at": [
+      1.0,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "hundred",
+     "pose": "shock",
+     "prop": "gum",
+     "then": [
+      "fall",
+      "pink"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "STILL PINK",
+    "sub": "ALMOST 100 YEARS LATER",
+    "at": "hundred",
+    "color": "#ff8ac0"
+   },
+   "say": "He never got extra money for his idea. But almost a hundred years later, bubble gum is still pink."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "gumballMachine",
+      "at": [
+       2.0,
+       -3.4
+      ],
+      "s": 1.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.4,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "walter",
+     "chef1"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "walter",
+     "at": [
+      -0.7,
+      -2.4
+     ],
+     "pose": "wave",
+     "prop": "gum:bubble",
+     "face": 1
+    },
+    {
+     "id": "chef1",
+     "at": [
+      1.0,
+      -2.4
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
