@@ -1,0 +1,728 @@
+{
+ "style": "cine",
+ "slug": "elvis_drive_a_truck",
+ "length": "medium",
+ "highlight": [
+  "Elvis",
+  "truck",
+  "delivery driver",
+  "one song",
+  "Grand Ole Opry",
+  "politely",
+  "Memphis",
+  "denied",
+  "never",
+  "album",
+  "King"
+ ],
+ "caps": [
+  [
+   "nineteen fifty-four",
+   "1954"
+  ],
+  [
+   "nineteen year old",
+   "19-year-old"
+  ],
+  [
+   "Two weeks",
+   "2 weeks"
+  ]
+ ],
+ "cast": {
+  "elvis": {
+   "preset": "rockstar1",
+   "hairStyle": "swoop",
+   "hair": "#1d1433",
+   "jacket": "#ff4f7b"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#7a5236",
+   "hat": {
+    "type": "cowboy",
+    "color": "#e8e2d0"
+   }
+  },
+  "fan": {
+   "preset": "cowboy2"
+  },
+  "fan2": {
+   "preset": "grandma2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "town",
+    "sign": "STAGE DOOR",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis",
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "truck",
+     {
+      "shot": "close",
+      "on": [
+       "elvis"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "shock",
+     "prop": "guitar",
+     "then": [
+      "sad",
+      "truck"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "pose": "point",
+     "then": [
+      "laugh",
+      "truck"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "DRIVE A TRUCK?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "Elvis says he was told: go back to driving a truck."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "town",
+    "sign": "MEMPHIS",
+    "golden": true,
+    "props": [
+     {
+      "type": "truck",
+      "at": [
+       -2.6,
+       -0.6
+      ],
+      "ry": 0.0,
+      "s": 0.8,
+      "col": "#2fd6a3",
+      "mark": "truck"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "elvis",
+     "truck"
+    ],
+    "yaw": -15,
+    "move": "truckR",
+    "focus": "elvis",
+    "dist": 8
+   },
+   "cams": [
+    [
+     "electric",
+     {
+      "shot": "mid",
+      "on": [
+       "elvis"
+      ],
+      "yaw": -30,
+      "move": "in",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      0.0,
+      0.4
+     ],
+     "enter": [
+      -4,
+      2.2
+     ],
+     "enterAt": "Elvis",
+     "pose": "wave",
+     "prop": "bag",
+     "then": [
+      "proud",
+      "electric"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1954",
+    "sub": "ELVIS, AGE 19, DELIVERY DRIVER",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen fifty-four, nineteen year old Elvis was a delivery driver for an electric company."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "concert",
+    "screen": "GRAND OLE OPRY"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "elvis"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "elvis",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "famous",
+     {
+      "shot": "mid",
+      "on": [
+       "elvis"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      0.0,
+      -2.0
+     ],
+     "enter": [
+      -7,
+      -2
+     ],
+     "pose": "nervous",
+     "prop": "guitar",
+     "then": [
+      "excited",
+      "Opry",
+      "cheer",
+      "famous"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ONE SONG",
+    "sub": "ON THE GRAND OLE OPRY",
+    "at": "one",
+    "color": "lemon"
+   },
+   "say": "Then he got to sing one song on the Grand Ole Opry, the most famous country music show."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "concert",
+    "screen": "GRAND OLE OPRY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis"
+    ],
+    "yaw": -15,
+    "move": "in",
+    "focus": "elvis"
+   },
+   "cams": [
+    [
+     "crowd",
+     {
+      "shot": "mid",
+      "on": [
+       "fan",
+       "fan2"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "fan"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      -0.4,
+      -2.0
+     ],
+     "pose": "dance",
+     "prop": "guitar",
+     "then": [
+      "nervous",
+      "crowd"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "bored",
+     "then": [
+      "clap",
+      "politely"
+     ],
+     "face": -1
+    },
+    {
+     "id": "fan2",
+     "at": [
+      2.2,
+      0.8
+     ],
+     "pose": "clap",
+     "then": [
+      "bored",
+      "politely"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "*CLAP CLAP*",
+    "sub": "JUST POLITE APPLAUSE",
+    "at": "politely",
+    "color": "berry"
+   },
+   "say": "He sang it fast and wild. The crowd only clapped politely."
+  },
+  {
+   "part": "esc1",
+   "level": 2,
+   "loc": {
+    "type": "town",
+    "sign": "STAGE DOOR",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "elvis"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cams": [
+    [
+     "Memphis",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ],
+    [
+     "truck",
+     {
+      "shot": "close",
+      "on": [
+       "elvis"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "smug",
+     "then": [
+      "point",
+      "Memphis",
+      "laugh",
+      "truck"
+     ],
+     "face": -1
+    },
+    {
+     "id": "elvis",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "sad",
+     "prop": "guitar",
+     "then": [
+      "shock",
+      "truck"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "GO DRIVE A TRUCK",
+    "sub": "ACCORDING TO ELVIS",
+    "at": "go",
+    "color": "#ff8a3d"
+   },
+   "say": "And according to Elvis, the show's manager told him: go back to Memphis and drive a truck!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "town",
+    "sign": "STAGE DOOR",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis",
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "elvis"
+   },
+   "cams": [
+    [
+     "hurt",
+     {
+      "shot": "close",
+      "on": [
+       "elvis"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "pose": "shrug",
+     "then": [
+      "cross",
+      "hurt"
+     ],
+     "face": -1
+    },
+    {
+     "id": "elvis",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "sad",
+     "prop": "guitar",
+     "then": [
+      "cry",
+      "hurt"
+     ],
+     "move": [
+      [
+       "never",
+       [
+        -5,
+        -0.6
+       ]
+      ]
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NEVER AGAIN",
+    "sub": "HE NEVER SANG THERE AGAIN",
+    "at": "never",
+    "color": "#6b4de6"
+   },
+   "say": "The manager later denied it. But Elvis was so hurt, he never sang there again."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "newsroom",
+    "screen": "LIVE ON THE RADIO",
+    "screenBg": "#6b4de6",
+    "props": [
+     {
+      "type": "micStand",
+      "at": [
+       0.8,
+       -1.9
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "elvis",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "album",
+     {
+      "shot": "mid",
+      "on": [
+       "elvis",
+       "fan"
+      ],
+      "yaw": -10,
+      "move": "orbitR",
+      "focus": "elvis"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      0.0,
+      -1.6
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "dance",
+     "prop": "guitar",
+     "then": [
+      "cheer",
+      "album"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.5,
+      -1.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "album",
+     "pose": "excited",
+     "prop": "disc",
+     "then": [
+      "cheer",
+      "TV"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 WEEKS LATER",
+    "sub": "A NEW RADIO SHOW",
+    "at": "Two",
+    "until": "album",
+    "color": "mint"
+   },
+   "say": "Two weeks later, he sang on a different radio show. Then came his first album, and TV."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "concert",
+    "screen": "KING OF ROCK AND ROLL"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis",
+     "fan2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "elvis",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "Good",
+     {
+      "shot": "mid",
+      "on": [
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "pose": "dance",
+     "prop": "guitar",
+     "then": [
+      "proud",
+      "King"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan2",
+     "at": [
+      0.6,
+      -1.2
+     ],
+     "pose": "cheer",
+     "prop": "sign:THE KING",
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.8,
+      -1.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "shock",
+     "then": [
+      "fall",
+      "trucks"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "THE KING",
+    "sub": "OF ROCK AND ROLL",
+    "at": "King",
+    "until": "Good",
+    "color": "lemon"
+   },
+   "say": "Elvis became the King of Rock and Roll. Good thing he didn't go back to driving trucks."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "concert",
+    "screen": "KING OF ROCK AND ROLL"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "elvis",
+     "fan2",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "elvis",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "pose": "wave",
+     "prop": "guitar",
+     "face": 1
+    },
+    {
+     "id": "fan2",
+     "at": [
+      0.6,
+      -1.2
+     ],
+     "pose": "wave",
+     "prop": "sign:THE KING",
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.8,
+      -1.0
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

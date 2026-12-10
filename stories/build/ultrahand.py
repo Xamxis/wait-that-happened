@@ -54,7 +54,7 @@ story={"style":"cine","slug":"nintendo_ultra_hand","length":"medium",
  "highlight":["Nintendo","caught","toy","playing card","spare time","grabbing arm","trouble","game","Ultra Hand","million","Game Boy"],
  "caps":[["nineteen sixty-five","1965"],["more than a million","1 MILLION+"]],
  "cast":{"gun":{"preset":"mechanic1","hair":"#1d1433","hairStyle":"slick","glasses":True},
-  "boss":{"preset":"ceo2","jacket":"#3a3356","tie":"#ff4f7b","glasses":True},
+  "boss":{"preset":"ceo1","jacket":"#3a3356","tie":"#ff4f7b","glasses":True,"beard":False,"hairStyle":"swoop","hair":"#1d1433"},
   "kid":{"preset":"student2"},"kid2":{"preset":"tourist2"}},
  "beats":beats}
 json.dump(story,open('/home/claude/jobs/2026-12-18-1/story.json','w'),indent=1)

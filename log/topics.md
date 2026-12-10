@@ -35,7 +35,7 @@
 - 2026-12-15: (Vorrat) Slinky: Richard James saw a falling spring 'walk' (1943, shipyard engineer), Betty found the name in a dictionary (sleek and graceful), toy stores reluctant, Gimbels demo Nov 1945: 400 sold in 90 min, ~300M sold
 - 2026-12-17: (Vorrat) Toy Story almost cancelled: 1993 Pixar first fully computer-animated feature, Disney wanted Woody edgy -> mean, Tom Hanks: 'real jerk', Black Friday 19 Nov 1993 screening, Schneider halted production, 2 weeks to fix, #1 US movie of 1995
 - RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
-- RESERVIERT 2026-12-19 (Vorrat Shorts-1): Elvis told to go back to driving a truck (Grand Ole Opry 1954)
+- 2026-12-19: (Vorrat) Elvis told to go back to driving a truck (per Elvis; Jim Denny denied it): delivery driver 1954 age 19, one song at Grand Ole Opry 2 Oct 1954, polite applause, never sang there again, 2 weeks later Louisiana Hayride, King of Rock and Roll
 - RESERVIERT 2026-12-21 (Vorrat Shorts-1): Chocolate chip cookie recipe traded for free chocolate (Ruth Wakefield / Nestle)
 - RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them

@@ -57,7 +57,7 @@ story={"style":"cine","slug":"toy_story_black_friday","length":"medium",
  "caps":[["nineteen ninety-three","1993"],["nineteen ninety-five","1995"],["November nineteenth","NOV 19"],["two weeks","2 WEEKS"]],
  "cast":{"cowboy":{"preset":"cowboy1","shirt":"#ffd23f","vest":"#3a3356"},
   "john":{"preset":"founder1","shirt":"#ff4f7b","glasses":True,"build":"round"},
-  "nerd":{"preset":"coder2"},"boss":{"preset":"ceo1","jacket":"#3a3356"},"boss2":{"preset":"ceo2","jacket":"#6b4de6","glasses":True},
+  "nerd":{"preset":"coder2"},"boss":{"preset":"ceo1","jacket":"#3a3356"},"boss2":{"preset":"ceo1","jacket":"#6b4de6","glasses":True,"beard":False,"mustache":True,"hairStyle":"bald","hair":"#8a7a6a"},
   "actor":{"preset":"host1","jacket":"#2fd6a3"}},
  "beats":beats}
 json.dump(story,open('/home/claude/jobs/2026-12-17-1/story.json','w'),indent=1)
