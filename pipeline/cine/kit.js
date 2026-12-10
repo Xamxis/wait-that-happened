@@ -230,6 +230,21 @@ export function car(p, x, z, o = {}) {
   for (const sx of [L * .32, -L * .3]) for (const s of [-1, 1]) wheel(g, sx, .34, s * (W / 2 - .12));
   g.position.set(x, 0, z); g.rotation.y = o.ry || 0; p.add(g); return g;
 }
+export function sportscar(p, x, z, o = {}) {   // 2026-12-10: low wedge supercar (Lamborghini story); o.col, o.text, o.lights
+  const g = new THREE.Group(); g.userData.wheels = []; const paint = M(o.col || '#f2c230', { rough: .18, metal: .6, env: 1.5 }), glass = M('#141a22', { rough: .04, metal: .95, env: 1.6 }), dark = M('#1d1e21', { rough: .6 });
+  const L = 4.4, W = 1.95;
+  box(g, L, .5, W, paint, 0, .45, 0, { r: .14 });                                 // low body (.2 – .7)
+  const nose = box(g, 1.4, .26, W - .04, paint, L / 2 - .5, .66, 0, { r: .08 }); nose.rotation.z = -.16;   // wedge nose
+  const cab = box(g, L * .4, .4, W - .36, glass, -L * .04, .9, 0, { r: .12 }); cab.rotation.z = -.07;   // flat cockpit
+  box(g, L * .28, .12, W - .3, paint, -L * .26, .76, 0, { r: .04 });              // engine deck
+  box(g, .3, .06, W + .1, dark, -L / 2 + .22, 1.12, 0); for (const s of [-1, 1]) box(g, .08, .3, .06, dark, -L / 2 + .26, .92, s * .7);   // rear wing
+  for (const s of [-1, 1]) { box(g, .7, .14, .04, dark, -L * .12, .5, s * (W / 2 + .005), { cast: false });                             // side intake
+    box(g, .06, .08, .42, M('#fffbe8', { emissive: o.lights ? '#fff2c0' : '#000', ei: 2 }), L / 2 - .05, .58, s * .6, { cast: false });
+    box(g, .05, .08, .5, M('#c01818', { emissive: '#600' }), -L / 2 - .01, .6, s * .55, { cast: false }); }
+  if (o.text) for (const s of [-1, 1]) label(g, o.text, L * .4, .22, .2, .45, s * (W / 2 + .01), { color: o.textCol || '#1d1e21', font: 'Lucky', ry: s > 0 ? 0 : Math.PI });
+  for (const sx of [L * .33, -L * .3]) for (const s of [-1, 1]) wheel(g, sx, .34, s * (W / 2 - .1), .34, .3);
+  g.position.set(x, 0, z); g.rotation.y = o.ry || 0; p.add(g); return g;
+}
 export function van(p, x, z, o = {}) {      // delivery van / mail truck
   const g = new THREE.Group(); g.userData.wheels = []; const paint = M(o.col || '#f2efe8', { rough: .35, metal: .3, env: 1.2 }), glass = M('#1c2530', { rough: .05, metal: .9 });
   const L = 5.2, W = 2.0;

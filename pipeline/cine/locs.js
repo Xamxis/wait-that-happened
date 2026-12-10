@@ -3,6 +3,8 @@
 import * as THREE from 'three';
 import * as K from './kit.js';
 import { rnd } from './tex.js';
+import { OBJ as _OBJ } from './objects.js';
+const TRACTOR_OBJ = { OBJ: _OBJ };
 const { M, box, tbox, cyl, sph, plane, label } = K;
 
 const DAY = { sun: '#fff0d8', sunI: 3.4, sky: '#cfe8ff', ground: '#8a7a62', hemiI: .95, dirArr: [-.7, .62, .38], toon: 1.12 };
@@ -209,7 +211,7 @@ export const LOCS = { town, videostore, startup, boardroom, hq, living, skyfligh
 // vehicle factory for beat-level moving vehicles
 export function VEH(v) {
   const g = new THREE.Group();
-  if (v.type === 'van') K.van(g, 0, 0, v); else if (v.type === 'bus') K.bus(g, 0, 0, v); else if (v.type === 'plane') K.plane3d(g, 0, v.y || 0, 0, v); else K.car(g, 0, 0, v);
+  if (v.type === 'van') K.van(g, 0, 0, v); else if (v.type === 'sports') K.sportscar(g, 0, 0, v); else if (v.type === 'tractor') { const { OBJ } = TRACTOR_OBJ; OBJ.tractor(g, 0, 0, { ...v, ry: 0, s: v.s || 1.3 }); } else if (v.type === 'bus') K.bus(g, 0, 0, v); else if (v.type === 'plane') K.plane3d(g, 0, v.y || 0, 0, v); else K.car(g, 0, 0, v);
   g.userData.wheels = g.children[0]?.userData?.wheels || []; return g;
 }
 

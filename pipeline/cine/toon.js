@@ -451,6 +451,33 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = c; rr(x, -70, 0, 140, 46, 16); x.fill(); x.stroke();                               // floor head
     x.fillStyle = PAL.grape; ellipse(x, -48, 48, 14, 14); x.fill(); x.stroke(); ellipse(x, 48, 48, 14, 14); x.fill(); x.stroke();
   }
+  else if (name === 'clutch') {   // 2026-12-10: car clutch disc (Lamborghini story): grey metal disc, friction ring, springs, center hub; wobbles
+    x.rotate(Math.sin(t * 3) * .15); const c = arg || '#b9bec6'; x.fillStyle = '#5a5048'; ellipse(x, 0, -70, 78, 78); x.fill(); x.stroke();
+    x.fillStyle = c; ellipse(x, 0, -70, 56, 56); x.fill(); x.stroke(); x.lineWidth = 5;
+    for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 + t; x.fillStyle = '#7d838c'; rr(x, Math.cos(a) * 34 - 9, -70 + Math.sin(a) * 34 - 6, 18, 12, 4); x.fill(); x.stroke(); }
+    x.fillStyle = '#4a4f57'; ellipse(x, 0, -70, 18, 18); x.fill(); x.stroke(); x.fillStyle = '#1d1e21'; ellipse(x, 0, -70, 7, 7); x.fill(); }
+  else if (name === 'shoe') {   // 2026-12-10: sports shoe / sneaker (Adidas vs Puma story): colored upper (arg), white sole, laces, studs if arg2 = 'studs'; bobs a little
+    const [col, kind] = (arg || '#2f6fd8').split('|'); x.rotate(-.12 + Math.sin(t * 4) * .06); x.fillStyle = col; x.beginPath();
+    x.moveTo(-95, -20); x.quadraticCurveTo(-100, -95, -55, -105); x.lineTo(-20, -100); x.quadraticCurveTo(10, -60, 60, -50); x.quadraticCurveTo(105, -42, 100, -12); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#f4f4f0'; rr(x, -102, -22, 208, 26, 12); x.fill(); x.stroke();
+    x.strokeStyle = '#f4f4f0'; x.lineWidth = 6; for (let i = 0; i < 4; i++) { x.beginPath(); x.moveTo(-40 + i * 16, -92 + i * 9); x.lineTo(-20 + i * 16, -98 + i * 9); x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = shade2(col, -.25); rr(x, -98, -98, 30, 70, 10); x.fill(); x.stroke();
+    if (kind === 'studs') { x.fillStyle = '#d9d9de'; for (const sx of [-80, -45, 30, 70]) { rr(x, sx, 2, 16, 16, 4); x.fill(); x.stroke(); } } }
+  else if (name === 'bird') {   // 2026-12-10: round angry bird (Angry Birds story; own drawing): ball body (arg color), thick angry brows, beak, tuft; wobbles
+    const col = arg || '#d8302a'; x.rotate(Math.sin(t * 5) * .1); x.fillStyle = col; ellipse(x, 0, -70, 72, 68); x.fill(); x.stroke();
+    x.fillStyle = shade2(col, -.25); x.beginPath(); x.moveTo(-10, -136); x.quadraticCurveTo(-22, -170, 6, -160); x.quadraticCurveTo(18, -175, 22, -138); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#f4e6cf'; ellipse(x, 8, -38, 46, 28); x.fill();
+    x.fillStyle = '#fff'; ellipse(x, -22, -84, 17, 19); x.fill(); x.stroke(); ellipse(x, 22, -84, 17, 19); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, -18, -82, 6, 7); x.fill(); ellipse(x, 18, -82, 6, 7); x.fill();
+    x.lineWidth = 14; x.beginPath(); x.moveTo(-46, -112); x.lineTo(-6, -96); x.moveTo(46, -112); x.lineTo(6, -96); x.stroke(); x.lineWidth = 7;
+    x.fillStyle = '#f2b230'; x.beginPath(); x.moveTo(-16, -66); x.lineTo(16, -66); x.lineTo(0, -44); x.closePath(); x.fill(); x.stroke(); }
+  else if (name === 'pig') {   // 2026-12-10: round green pig (Angry Birds story; own drawing): snout, small ears, grin; wobbles
+    const col = arg || '#7fc94a'; x.rotate(Math.sin(t * 4) * .08); x.fillStyle = col; ellipse(x, 0, -70, 70, 64); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * 46, -124, 14, 12, 0, 0, Math.PI * 2); x.fill(); x.stroke(); }
+    x.fillStyle = shade2(col, .18); ellipse(x, 0, -62, 26, 19); x.fill(); x.stroke(); x.fillStyle = shade2(col, -.45); ellipse(x, -9, -62, 5, 7); x.fill(); ellipse(x, 9, -62, 5, 7); x.fill();
+    x.fillStyle = '#fff'; ellipse(x, -32, -94, 11, 12); x.fill(); x.stroke(); ellipse(x, 32, -94, 11, 12); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, -30, -93, 4, 5); x.fill(); ellipse(x, 30, -93, 4, 5); x.fill();
+    x.beginPath(); x.arc(0, -40, 26, .2, Math.PI - .2); x.stroke(); }
   else if (name === 'burger') { x.fillStyle = '#e0a050'; x.beginPath(); x.ellipse(0, -40, 60, 34, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillStyle = '#6b3a1f'; rr(x, -62, -42, 124, 22, 8); x.fill(); x.stroke(); x.fillStyle = '#e0a050'; rr(x, -58, -20, 116, 22, 8); x.fill(); x.stroke(); }
   x.restore();
 }
