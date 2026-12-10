@@ -36,7 +36,7 @@
 - 2026-12-17: (Vorrat) Toy Story almost cancelled: 1993 Pixar first fully computer-animated feature, Disney wanted Woody edgy -> mean, Tom Hanks: 'real jerk', Black Friday 19 Nov 1993 screening, Schneider halted production, 2 weeks to fix, #1 US movie of 1995
 - RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
 - 2026-12-19: (Vorrat) Elvis told to go back to driving a truck (per Elvis; Jim Denny denied it): delivery driver 1954 age 19, one song at Grand Ole Opry 2 Oct 1954, polite applause, never sang there again, 2 weeks later Louisiana Hayride, King of Rock and Roll
-- RESERVIERT 2026-12-21 (Vorrat Shorts-1): Chocolate chip cookie recipe traded for free chocolate (Ruth Wakefield / Nestle)
+- 2026-12-21: (Vorrat) Chocolate chip cookie recipe sold for $1: Ruth Wakefield, Toll House Inn (1930), chopped Nestle bar 1938, chocolate bar sales jumped, Nestle deal 1939: recipe on package for $1 + lifetime chocolate, morsels 1939/40
 - RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them
 - RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
