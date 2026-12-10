@@ -53,9 +53,13 @@
    "jacket": "#3a3356"
   },
   "boss2": {
-   "preset": "ceo2",
+   "preset": "ceo1",
    "jacket": "#6b4de6",
-   "glasses": true
+   "glasses": true,
+   "beard": false,
+   "mustache": true,
+   "hairStyle": "bald",
+   "hair": "#8a7a6a"
   },
   "actor": {
    "preset": "host1",
