@@ -39,19 +39,19 @@ HOME = {'type': 'living', 'tv': False, 'wall': '#e8dcc0'}
 LOT = {'type': 'lot', 'props': [{'type': 'gameBoxStack', 'at': [-2.6, -1.2], 'n': 8, 'text': 'FILM'}]}
 
 CAST = {
- 'walt': {'preset': 'artist1', 'skin': '#f2c4a0', 'hair': '#3a2418', 'hairStyle': 'slick', 'mustache': True, 'hat': None, 'outfit': None, 'shirt': '#ffffff', 'vest': '#6b4a32', 'tie': '#c8352b', 'pants': '#4a3a30'},
+ 'walt': {'preset': 'teacher1', 'skin': '#f2c4a0', 'hair': '#3a2418', 'hairStyle': 'slick', 'mustache': True, 'glasses': False, 'shirt': '#ffffff', 'vest': '#6b4a32', 'tie': '#c8352b', 'pants': '#4a3a30'},
  'roy': {'preset': 'banker1', 'skin': '#f2c4a0', 'hair': '#6b4630', 'hairStyle': 'slick', 'vest': '#3b4f7a', 'tie': '#2f6fd8', 'glasses': True, 'build': 'slim'},
  'ub': {'preset': 'artist2', 'skin': '#f5d0b0', 'hair': '#a0522d', 'hairStyle': 'curly', 'lashes': False, 'earrings': None, 'hat': None, 'glasses': True, 'shirt': '#7fd3ff', 'apron': '#f4f0e6'},
  'mintz': {'preset': 'investor2', 'skin': '#f0c8a8', 'hair': '#2e211b', 'hairStyle': 'bald', 'mustache': True, 'glasses': True, 'build': 'round', 'hat': None, 'jacket': '#1d1d24', 'bowtie': '#ffd23f'},
  'lillian': {'preset': 'popstar2', 'hair': '#3a2418', 'hairStyle': 'bob', 'dress': '#2f6fd8', 'shirt': '#2f6fd8', 'necklace': '#ffffff'},
  'boss': {'preset': 'ceo1', 'skin': '#f0c8a8', 'hair': '#c8c8c8', 'hairStyle': 'swoop', 'beard': False, 'jacket': '#5a6270', 'tie': '#2f6fd8', 'glasses': True},
- 'banker': {'preset': 'banker2', 'skin': '#f0c8a8', 'hair': '#2e211b', 'hairStyle': 'slick', 'lashes': False, 'earrings': None, 'freckles': False, 'mustache': True, 'vest': '#2b3a5a', 'build': 'round'},
+ 'banker': {'preset': 'banker1', 'skin': '#f0c8a8', 'hair': '#2e211b', 'hairStyle': 'slick', 'lashes': False, 'earrings': None, 'freckles': False, 'mustache': True, 'vest': '#2b3a5a', 'build': 'round'},
  'critic': {'preset': 'reporter1', 'jacket': '#5a6270', 'hat': {'type': 'cowboy', 'color': '#5a4a3a'}},
  'anchor': {'preset': 'host2', 'jacket': '#2f6fd8'},
  'fan': {'preset': 'student1', 'hairStyle': 'spiky', 'hair': '#3b2416', 'shirt': '#ff8a3d', 'outfit': None},
  'fan2': {'preset': 'grandma1', 'dress': '#ff4f7b', 'shirt': '#ff4f7b'},
- 'iger': {'preset': 'ceo2', 'skin': '#f2c4a0', 'hair': '#c8c8c8', 'hairStyle': 'swoop', 'lashes': False, 'earrings': None, 'jacket': '#1d1d24', 'tie': '#c8352b', 'build': None},
- 'michaels': {'preset': 'reporter2', 'skin': '#f2c4a0', 'hair': '#3a2418', 'hairStyle': 'slick', 'lashes': False, 'jacket': '#c8352b', 'hat': {'type': 'headset', 'color': '#1d1d24'}},
+ 'iger': {'preset': 'ceo1', 'skin': '#f2c4a0', 'hair': '#c8c8c8', 'hairStyle': 'swoop', 'beard': False, 'jacket': '#1d1d24', 'tie': '#c8352b', 'glasses': True},
+ 'michaels': {'preset': 'reporter1', 'skin': '#f2c4a0', 'hair': '#3a2418', 'hairStyle': 'slick', 'lashes': False, 'jacket': '#c8352b', 'hat': {'type': 'headset', 'color': '#1d1d24'}},
  'lantz': {'preset': 'artist1', 'skin': '#f5d0b0', 'hair': '#d9a040', 'hairStyle': 'swoop', 'hat': {'type': 'beret', 'color': '#2f6fd8'}, 'shirt': '#ffd23f'},
  'presenter': {'preset': 'host1', 'jacket': '#1d1d24'},
 }

@@ -40,12 +40,12 @@ LOT = {'type': 'lot', 'props': [TOWER(-2.6, -1.2, 8, 2, 21), TOWER(2.8, -1.4, 6,
 SNOWV = {'type': 'snowvillage', 'night': True}
 
 CAST = {
- 'ole': {'preset': 'builder1', 'skin': '#f2c4a0', 'hair': '#c8c8c8', 'hairStyle': 'slick', 'mustache': True, 'hat': None, 'outfit': 'apron', 'apron': '#c8a06a', 'shirt': '#ffffff', 'vest': None, 'pants': '#4a3a30', 'glasses': True},
+ 'ole': {'preset': 'grandpa2', 'skin': '#f2c4a0', 'hair': '#c8c8c8', 'hairStyle': 'slick', 'mustache': True, 'freckles': False, 'outfit': 'apron', 'apron': '#c8a06a', 'shirt': '#ffffff', 'pants': '#4a3a30', 'glasses': True},
  'god': {'preset': 'founder1', 'skin': '#f2c4a0', 'hair': '#6b4630', 'hairStyle': 'swoop', 'outfit': None, 'shirt': '#ffffff', 'jacket': '#2b3a5a', 'tie': '#e03a3a', 'freckles': False, 'glasses': False, 'build': 'slim'},
  'critic': {'preset': 'reporter1', 'jacket': '#6b5a48', 'tie': '#1d1d24', 'mustache': True, 'hat': {'type': 'cowboy', 'color': '#4a3a30'}},
  'clerk': {'preset': 'clerk1'},
  'buyer': {'preset': 'grandma2', 'dress': '#2fa050', 'shirt': '#2fa050'},
- 'worker': {'preset': 'builder2', 'shirt': '#e03a3a'},
+ 'worker': {'preset': 'builder1', 'shirt': '#e03a3a', 'hair': '#3a2418'},
  'kjeld': {'preset': 'ceo1', 'skin': '#f2c4a0', 'hair': '#d9a040', 'hairStyle': 'swoop', 'beard': False, 'jacket': '#5a6270', 'tie': '#ffd23f', 'glasses': True},
  'jorgen': {'preset': 'coder1', 'skin': '#f2c4a0', 'hair': '#3a2418', 'hairStyle': 'bald', 'shirt': '#ffffff', 'jacket': '#1d1d24', 'tie': '#2a6fd8', 'glasses': True, 'build': None},
  'anchor': {'preset': 'host2', 'jacket': '#e03a3a'},
@@ -87,7 +87,7 @@ b('setup', SHOP, "But in nineteen twenty-four, a fire starts in a pile of wood s
   [c('ole', [-0.6, -0.6], 'scared', ['shock', 'fire', 'cry', 'burn'], move=[['fire', [0.8, -0.2]]]), c('fireman', [2.0, 0.2], 'run', ['point', 'burn'], face=-1, enter=[6, 0.2], enterAt='fire', run=True)],
   cam('wide', ['ole', 'fireman'], 'in', 10, focus='ole'), [['fire', cam('mid', 'ole', 'in', 10)], ['burn', cam('close', 'ole', 'push', 0)]],
   card={'big': 'FIRE #1', 'sub': '1924', 'at': 'fire', 'color': 'berry'}, fx='shake')
-b('setup', VILLAGE, "Ole doesn't give up. He builds a new workshop. Even bigger than before.",
+b('setup', VILLAGE, "Ole doesn't give up. He builds a new workshop. Even bigger than before. Lesson number one from Ole: when something falls down, build it back bigger.",
   [c('ole', [-1.6, -1.2], 'determined', ['slam', 'new', 'proud', 'bigger'], prop='brick:wood')],
   cam('mid', 'ole', 'crane', 10), [['bigger', cam('wide', 'ole', 'out', 0)]],
   card={'big': 'EVEN BIGGER', 'at': 'bigger', 'color': 'mint'})
@@ -122,7 +122,7 @@ b('setup', SHOP, "According to LEGO's own history, his son Godtfred once tried t
   [c('god', [1.4, -0.6], 'wink', ['present', 'two', 'scared', 'found', 'write', 'again'], prop='brick:wood', face=-1, enter=[6, -0.6]), c('ole', [-0.6, -0.6], 'suspicious', ['angry', 'found', 'point', 'night'])],
   cam('mid', ['god', 'ole'], 'in', 10, focus='god'), [['found', cam('close', 'ole', 'push', 10)], ['again', cam('close', 'god', 'in', -10)]],
   card={'big': '3 COATS, NOT 2', 'at': 'paint', 'color': 'lemon'})
-b('setup', SHOP_N, "Then, in nineteen forty-two, during World War Two, another fire. This time, the whole factory burns down.",
+b('setup', SHOP_N, "Then comes World War Two. Denmark is occupied, and wood, paint and nails are hard to get. And in nineteen forty-two, another fire. This time, the whole factory burns down.",
   [c('ole', [-0.6, -0.6], 'shock', ['cry', 'fire', 'facepalm', 'whole']), c('fireman', [2.0, 0.2], 'run', ['point', 'whole'], face=-1, enter=[6, 0.2], run=True)],
   cam('wide', ['ole', 'fireman'], 'in', 10, focus='ole'), [['fire', cam('close', 'ole', 'push', 0)]],
   card={'big': 'FIRE #2', 'sub': '1942', 'at': 'fire', 'color': 'berry'}, fx='shake')
@@ -156,7 +156,7 @@ b('setup', LAB, "Not the catchiest name. Try saying it five times fast. Automati
   cam('close', 'ole', 'orbitL', -10), [['fast', cam('mid', ['ole', 'god'], 'in', 10)]])
 
 # ================= MOCK
-b('mock', TOYSHOP_P, "And then the bricks go into the shops. And people don't want them.",
+b('mock', TOYSHOP_P, "And then the bricks go into the shops. And people don't want them. Remember, even Godtfred had his doubts.",
   [c('buyer', [-1.2, -0.2], 'disgust', ['shrug', 'want'], prop='brick:wood'), c('clerk', [1.4, -0.2], 'present', ['sad', 'want'], prop='brick', face=-1)],
   cam('mid', ['buyer', 'clerk'], 'in', 10, focus='buyer'), [['want', cam('close', 'clerk', 'push', -10)]],
   card={'big': 'NOBODY WANTS THEM', 'at': 'want', 'color': 'slate'})
@@ -175,7 +175,7 @@ b('mock', NEWS, "Never. That's a big word. Remember it.",
 b('mock', SNOWV, "Selling plastic bricks in nineteen forty-nine is a bit like selling ice cream in a snowstorm. Nobody is lining up.",
   [c('god', [-1.0, 0.0], 'present', ['shrug', 'snowstorm', 'sad', 'Nobody'], prop='brick')],
   cam('mid', 'god', 'truckL', 10), [['snowstorm', cam('wide', 'god', 'out', 0)], ['Nobody', cam('close', 'god', 'push', 0)]])
-b('mock', TOYSHOP_P, "The bricks sell badly. Many shops send boxes of them straight back to LEGO, unsold.",
+b('mock', TOYSHOP_P, "The bricks sell badly. Many shops send boxes of them straight back to LEGO, unsold. Imagine opening the door every morning to another pile of your own toys. Returned.",
   [c('clerk', [1.4, -0.2], 'angry', ['slam', 'badly', 'point', 'back'], prop='brick', face=-1), c('god', [-1.2, -0.2], 'sad', ['facepalm', 'back'], enter=[-6, -0.2])],
   cam('wide', ['clerk', 'god'], 'in', 10, focus='clerk'), [['badly', cam('mid', 'clerk', 'in', -10)], ['back', cam('close', 'god', 'push', 10)]],
   card={'big': 'RETURN TO SENDER', 'at': 'back', 'color': 'berry'})
@@ -196,7 +196,7 @@ b('esc1', LAB, "But first, he has to fix the wobbly bricks. And in nineteen fift
   [c('god', [-1.2, -0.8], 'think', ['point', 'trick', 'present', 'tubes'], prop='brick:#2a6fd8'), c('worker', [1.2, -0.8], 'type', ['surprised', 'tubes'], prop='brick', face=-1)],
   cam('mid', ['god', 'worker'], 'in', 15, focus='god'), [['trick', cam('close', 'god', 'push', 10)], ['tubes', cam('close', 'worker', 'in', -10)]], level=1,
   card={'big': 'TUBES INSIDE', 'sub': '1958', 'at': 'tubes', 'color': 'lemon'})
-b('esc1', LAB, "Now the bumps on top squeeze into the tubes below. Click. The bricks hold tight. But you can still pull them apart. Perfect.",
+b('esc1', LAB, "LEGO calls those bumps studs, by the way. Now the studs on top squeeze into the tubes below. Click. The bricks hold tight. But you can still pull them apart. Perfect.",
   [c('worker', [1.2, -0.8], 'present', ['excited', 'Click', 'cheer', 'Perfect'], prop='brick', face=-1), c('god', [-1.2, -0.8], 'type', ['proud', 'Perfect'], prop='brick:#ffd23f')],
   cam('close', 'worker', 'in', -10), [['Click', cam('mid', ['worker', 'god'], 'orbitR', 10)], ['Perfect', cam('close', 'god', 'push', 10)]], level=1,
   card={'big': 'CLICK!', 'at': 'Click', 'color': 'mint'}, fx='flash')
@@ -248,6 +248,14 @@ b('esc2', SCHOOL, "And let's be honest. LEGO also created the most painful thing
   [c('fan2', [1.6, -2.0], 'shock', ['cry', 'painful', 'fall', 'feet'], prop='brick', face=-1)],
   cam('mid', 'fan2', 'in', -10), [['feet', cam('close', 'fan2', 'push', 0)]], level=2,
   card={'big': 'OUCH!', 'at': 'step', 'color': 'berry'}, fx='shake')
+b('esc2', VILLAGE_G, "Little Billund grows with it. In the nineteen-sixties, LEGO even helps build an airport there, so visitors and business people can fly in. An airport. For a village of farms.",
+  [c('god', [-1.6, -1.2], 'proud', ['point', 'airport', 'laugh', 'farms'], prop='brick', enter=[-6, -1.2]), c('buyer', [1.2, -1.0], 'surprised', ['cheer', 'airport'], prop='bag', face=-1)],
+  cam('wide', ['god', 'buyer'], 'crane', 0), [['airport', cam('mid', 'god', 'in', 10)], ['farms', cam('close', 'buyer', 'push', -10)]], level=2,
+  card={'big': 'AN AIRPORT!', 'sub': 'FOR A TINY VILLAGE', 'at': 'airport', 'color': 'mint'})
+b('esc2', FACTORY_B, "In the nineteen-eighties and nineties, there are LEGO trains, pirates, space stations and castles. Kids can build whole worlds.",
+  [c('fan', [-1.2, -0.2], 'type', ['excited', 'pirates', 'cheer', 'worlds'], prop='brick:#5a6270'), c('fan2', [1.4, -0.2], 'present', ['dance', 'castles'], prop='brick:#2fa050', face=-1, enter=[6, -0.2])],
+  cam('mid', ['fan', 'fan2'], 'in', 10, focus='fan'), [['pirates', cam('close', 'fan', 'push', 10)], ['worlds', cam('wide', ['fan', 'fan2'], 'out', 0)]], level=2,
+  card={'big': 'WHOLE WORLDS', 'at': 'worlds', 'color': 'lemon'})
 b('esc2', FACTORY_B, "For years and years, LEGO grows and grows. Kids all over the world have a box of bricks under their bed. Ole's dream comes true. Sell these bricks all over the world.",
   [c('worker', [-1.2, -0.2], 'type', ['cheer', 'grows'], prop='brick'), c('kjeld', [1.4, -0.2], 'proud', ['present', 'world'], prop='brick:#ffd23f', face=-1, enter=[6, -0.2])],
   cam('wide', ['worker', 'kjeld'], 'truckR', 10), [['grows', cam('mid', 'worker', 'in', 10)], ['world', cam('close', 'kjeld', 'push', -10)]], level=2,
@@ -262,7 +270,7 @@ b('esc2', BOARD0, "One problem: in nineteen eighty-one, LEGO's old brick patent 
   [c('kjeld', [-5.0, -3.4], 'angry', ['shock', 'ran', 'facepalm', 'same'], prop='contract'), c('rival', [-3.6, -2.6], 'smug', ['present', 'same'], prop='brick:#ff8a3d', face=-1, enter=[0, -1.0])],
   cam('mid', ['kjeld', 'rival'], 'in', 20, focus='kjeld'), [['ran', cam('close', 'kjeld', 'push', 10)], ['same', cam('close', 'rival', 'in', -10)]], level=2,
   card={'big': 'COPYCATS', 'at': 'same', 'color': 'slate'})
-b('esc2', BOARD0, "Kids start playing video games instead. So LEGO tries everything. More theme parks. Clothes. Video games. TV shows. Way too many new toys, all at once.",
+b('esc2', BOARD0, "Many kids start to think bricks are for little kids. They play video games instead. So LEGO tries everything. More theme parks. Clothes. Video games. TV shows. Way too many new toys, all at once.",
   [c('kjeld', [-5.0, -3.4], 'pitch', ['count', 'parks', 'present', 'Clothes', 'dizzy', 'once'], prop='tablet'), c('rival', [-3.6, -2.6], 'type', ['laugh', 'video'], prop='gamepad', face=-1)],
   cam('mid', ['kjeld', 'rival'], 'in', 20, focus='kjeld'), [['parks', cam('close', 'kjeld', 'push', 10)], ['once', cam('mid', ['kjeld', 'rival'], 'orbitL', 10)]], level=2,
   card={'big': 'TOO MUCH AT ONCE', 'at': 'once', 'color': 'slate'})
@@ -274,6 +282,10 @@ b('esc2', BOARD, "One LEGO boss later said the company was almost bankrupt. Bank
   [c('kjeld', [-5.0, -3.4], 'scared', ['nervous', 'bankrupt', 'cry', 'close'], prop='money')],
   cam('close', 'kjeld', 'in', 15), [['bankrupt', cam('mid', 'kjeld', 'out', 10)]], level=2,
   card={'big': '"ALMOST BANKRUPT"', 'at': 'bankrupt', 'color': 'berry'})
+b('esc2', BOARD, "Another LEGO boss later admitted: we failed to innovate enough. Innovate means coming up with good new ideas. For a company built on imagination, that hurts.",
+  [c('kjeld', [-5.0, -3.4], 'embarrassed', ['facepalm', 'failed', 'sad', 'hurts'], prop='paper')],
+  cam('mid', 'kjeld', 'orbitR', 15), [['failed', cam('close', 'kjeld', 'push', 10)]], level=2,
+  card={'big': '"WE FAILED"', 'sub': 'TO COME UP WITH NEW IDEAS', 'at': 'failed', 'color': 'slate'})
 b('esc2', NEWS, "Out there, people start to wonder. Is it over for LEGO? Are bricks just old-fashioned now?",
   [c('critic', [1.6, -0.6], 'smug', ['laugh', 'over', 'shrug', 'old-fashioned'], prop='paper', face=-1), c('anchor', [-1.6, -0.6], 'talk', ['think', 'over'], prop='mic')],
   cam('mid', ['critic', 'anchor'], 'orbitR', 10, focus='critic'), [['over', cam('close', 'critic', 'push', -10)]], level=2,
@@ -288,7 +300,7 @@ b('esc3', BOARD2, "It's like cleaning out a messy room and finding your favorite
   [c('jorgen', [-3.6, -2.6], 'slam', ['point', 'sells', 'present', 'brick'], prop='brick', face=-1), c('kjeld', [-5.0, -3.4], 'shock', ['proud', 'brick'], prop='paper')],
   cam('mid', ['jorgen', 'kjeld'], 'orbitR', 10, focus='jorgen'), [['sells', cam('close', 'kjeld', 'push', 10)], ['brick', cam('close', 'jorgen', 'in', -10)]], level=3,
   card={'big': 'BACK TO THE BRICK', 'at': 'brick', 'color': 'lemon'}, fx='shake')
-b('esc3', FACTORY_B, "Some of the smart moves were already there. Since nineteen ninety-nine, LEGO had sets based on famous space movies. Kids loved building ships they knew from the big screen.",
+b('esc3', FACTORY_B, "Some of the smart moves were already there. Since nineteen ninety-nine, LEGO had sets based on famous space movies. Kids loved building ships they knew from the big screen. Later came superheroes, wizards, and even big sets for grown-ups. Today, lots of adults build with bricks too.",
   [c('fan', [-1.2, -0.2], 'type', ['excited', 'space', 'cheer', 'ships'], prop='brick:#5a6270'), c('worker', [1.4, -0.2], 'present', ['proud', 'loved'], prop='brick', face=-1)],
   cam('mid', ['fan', 'worker'], 'in', 10, focus='fan'), [['space', cam('close', 'fan', 'push', 10)], ['ships', cam('wide', ['fan', 'worker'], 'crane', 0)]], level=3,
   card={'big': 'MOVIE SETS', 'sub': 'SINCE 1999', 'at': 'space', 'color': 'mint'})
@@ -331,7 +343,7 @@ story = {
   'highlight': ['LEGO', 'never', 'plastic', 'wooden', 'fire', 'Click', 'bricks', 'brick', 'bankrupt', 'biggest', 'Ole', 'Godtfred', 'million', 'returned'],
   'caps': [['nineteen sixteen', '1916'], ['nineteen twenty-four', '1924'], ['nineteen twenty-nine', '1929'], ['nineteen thirty-four', '1934'], ['nineteen forty-two', '1942'],
            ['nineteen forty-seven', '1947'], ['nineteen forty-nine', '1949'], ['nineteen-fifties', '1950s'], ['nineteen fifty-eight', '1958'], ['nineteen sixty-eight', '1968'],
-           ['nineteen sixty', '1960'], ['nineteen-nineties', '1990s'], ['nineteen ninety-eight', '1998'], ['nineteen ninety-nine', '1999'], ['two thousand four', '2004'],
+           ['nineteen sixty', '1960'], ['nineteen-nineties', '1990s'], ['nineteen-sixties', '1960s'], ['nineteen-eighties', '1980s'], ['nineteen ninety-eight', '1998'], ['nineteen ninety-nine', '1999'], ['two thousand four', '2004'],
            ['twenty fourteen', '2014'], ['nine hundred fifteen million', '915 million'], ['one hundred seventy-four million pounds', '£174 million'],
            ['four hundred sixty-eight million dollars', '$468 million'], ['thirty years', '30 years'], ['ten years', '10 years'], ['nineteen seventy-eight', '1978'], ['nineteen eighty-one', '1981']],
   'cast': CAST,

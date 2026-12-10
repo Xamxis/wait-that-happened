@@ -100,7 +100,7 @@ b('esc1', CAFE, "He bought it on the spot. For about one dollar. He couldn't eve
   cam('mid', ['laczi', 'waiter'], 'orbitR', 10), [['dollar', cam('close', 'laczi', 'push', 10)]], level=1,
   card={'big': '~$1', 'at': 'dollar', 'color': 'lemon'})
 b('esc2', FAIR, "He took it to a giant toy fair in Germany. There, a British toy expert, Tom Kremer, picked it up and couldn't put it down.",
-  [c('laczi', [-1.2, 0.2], 'pitch', ['present', 'giant', 'cheer', 'down'], prop='cube', enter=[-6, 0.2]), c('kremer', [1.4, 0.4], 'think', ['excited', 'down'], prop='cube', face=-1, enter=[6, 0.4], enterAt='Kremer')],
+  [c('laczi', [-0.9, 0.2], 'pitch', ['present', 'giant', 'cheer', 'down'], prop='cube'), c('kremer', [0.9, 0.4], 'think', ['excited', 'down'], prop='cube', face=-1, enter=[5, 0.4])],
   cam('wide', ['laczi', 'kremer'], 'in', 10, focus='laczi'), [['Kremer', cam('mid', 'kremer', 'in', -10)], ['down', cam('close', 'kremer', 'push', 0)]], level=2,
   card={'big': 'TOM KREMER', 'sub': 'TOY EXPERT', 'at': 'Tom', 'color': 'mint'})
 b('esc3', BUDA_BOARD, "Soon an American toy company ordered one million cubes.",

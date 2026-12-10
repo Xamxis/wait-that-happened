@@ -382,7 +382,7 @@ story = {
            ['three seconds', '3 seconds'], ['ten seconds', '10 seconds'], ['five days', '5 days'], ['twenty moves', '20 moves'], ['twenty ten', '2010'], ['twenty-six', '26'], ['half a second', '0.5 seconds']],
   'cast': CAST,
   'thumb': {'top': 'THE INVENTOR NEEDED', 'big': '1 MONTH', 'pill': 'TO SOLVE HIS OWN CUBE', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
-            'cast': [{'id': 'rubik', 'pose': 'confused', 'prop': 'cube', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
+            'cast': [{'id': 'rubik', 'pose': 'shock', 'prop': 'cube', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
   'beats': B,
 }
 json.dump(story, open(sys.argv[1], 'w'), indent=1)
