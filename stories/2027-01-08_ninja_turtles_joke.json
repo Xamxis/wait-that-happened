@@ -1,0 +1,780 @@
+{
+ "style": "cine",
+ "slug": "ninja_turtles_joke",
+ "length": "medium",
+ "highlight": [
+  "Ninja",
+  "Turtles",
+  "joke",
+  "turtle",
+  "laugh",
+  "refund",
+  "uncle",
+  "sold",
+  "cartoon",
+  "billion",
+  "million"
+ ],
+ "caps": [
+  [
+   "nineteen eighty-three",
+   "1983"
+  ],
+  [
+   "nineteen eighty-four",
+   "1984"
+  ],
+  [
+   "five hundred dollar",
+   "$500"
+  ],
+  [
+   "three thousand",
+   "3,000"
+  ],
+  [
+   "one point one billion dollars",
+   "$1.1 BILLION"
+  ],
+  [
+   "two thousand nine",
+   "2009"
+  ],
+  [
+   "sixty million dollars",
+   "$60 MILLION"
+  ]
+ ],
+ "cast": {
+  "kev": {
+   "preset": "gamer1",
+   "hairStyle": "long",
+   "hair": "#3a2418",
+   "shirt": "#4caf50"
+  },
+  "pete": {
+   "preset": "coder1",
+   "beard": true,
+   "glasses": true,
+   "jacket": "#ff8a3d"
+  },
+  "uncle": {
+   "preset": "grandpa1",
+   "vest": "#6b4de6"
+  },
+  "fan": {
+   "preset": "student1"
+  },
+  "fan2": {
+   "preset": "tourist1"
+  },
+  "shop": {
+   "preset": "clerk1",
+   "shirt": "#ffd23f"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#ff8a3d",
+   "tie": "#4caf50",
+   "hairStyle": "bald",
+   "beard": false
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "tv": false,
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       -4.6,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kev"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "kev",
+    "dist": 4.2
+   },
+   "cast": [
+    {
+     "id": "kev",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "turtle:paper",
+     "then": [
+      "laugh",
+      "joke",
+      "point",
+      "drawing"
+     ]
+    },
+    {
+     "id": "pete",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "then": [
+      "fall",
+      "joke"
+     ]
+    }
+   ],
+   "say": "The Ninja Turtles started as a joke drawing.",
+   "cams": [
+    [
+     "joke",
+     {
+      "shot": "mid",
+      "on": [
+       "kev",
+       "pete"
+      ],
+      "yaw": -25,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "A JOKE?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "tv": false,
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       -4.6,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kev",
+     "pete"
+    ],
+    "yaw": -30,
+    "move": "push",
+    "focus": "kev"
+   },
+   "cast": [
+    {
+     "id": "kev",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "write",
+     "face": 1,
+     "prop": "pen",
+     "then": [
+      "present",
+      "turtle",
+      "wink",
+      "laugh."
+     ]
+    },
+    {
+     "id": "pete",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "think",
+     "face": -1,
+     "prop": "coffee",
+     "then": [
+      "confused",
+      "mask",
+      "laugh",
+      "laugh."
+     ]
+    }
+   ],
+   "say": "In nineteen eighty-three, Kevin Eastman drew a turtle with a mask and nunchucks, just to make his friend Peter Laird laugh.",
+   "cams": [
+    [
+     "nunchucks",
+     {
+      "shot": "close",
+      "on": [
+       "kev"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "kev"
+     }
+    ],
+    [
+     "friend",
+     {
+      "shot": "close",
+      "on": [
+       "pete"
+      ],
+      "yaw": -30,
+      "move": "in",
+      "focus": "pete"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1983",
+    "sub": "A TURTLE WITH A MASK",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "tv": false,
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.6
+      ],
+      "mark": "table"
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       -4.6,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pete"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "pete"
+   },
+   "cast": [
+    {
+     "id": "pete",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "turtle:paper",
+     "then": [
+      "write",
+      "drew",
+      "present",
+      "Teenage",
+      "cheer",
+      "turtles!"
+     ]
+    },
+    {
+     "id": "kev",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "clap",
+     "face": 1,
+     "then": [
+      "dance",
+      "Teenage"
+     ]
+    }
+   ],
+   "say": "It worked! Peter laughed, then drew more turtles. Teenage, mutant, ninja turtles!",
+   "cams": [
+    [
+     "Teenage",
+     {
+      "shot": "mid",
+      "on": [
+       "kev",
+       "pete"
+      ],
+      "yaw": -30,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "TEENAGE MUTANT NINJA...",
+    "sub": "...TURTLES!",
+    "at": "Teenage",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "UNCLE'S LOAN"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kev",
+     "uncle"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kev"
+   },
+   "cast": [
+    {
+     "id": "kev",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "count",
+     "face": 1,
+     "prop": "money",
+     "then": [
+      "present",
+      "refund",
+      "nervous",
+      "loan"
+     ],
+     "enter": [
+      -6,
+      1
+     ]
+    },
+    {
+     "id": "uncle",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "cross",
+     "face": -1,
+     "prop": "cheque:LOAN",
+     "then": [
+      "suspicious",
+      "loan",
+      "thumbs",
+      "uncle"
+     ],
+     "enter": [
+      6,
+      1
+     ],
+     "enterAt": "Plus"
+    }
+   ],
+   "say": "To print their own comic, Kevin used his five hundred dollar tax refund. That's money the government paid back to him. Plus a loan from his uncle.",
+   "cams": [
+    [
+     "loan",
+     {
+      "shot": "mid",
+      "on": [
+       "kev",
+       "uncle"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$500",
+    "sub": "TAX REFUND",
+    "at": "five",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "videostore",
+    "sign": "COMIC CONVENTION",
+    "poster": "NINJA TURTLES",
+    "poster2": "SOLD OUT"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kev",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kev"
+   },
+   "cast": [
+    {
+     "id": "kev",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "turtle:paper",
+     "then": [
+      "cheer",
+      "sold"
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.9,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "book:#4caf50",
+     "then": [
+      "dance",
+      "sold"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "fan2",
+     "at": [
+      2.3,
+      -3.0
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "book:#4caf50",
+     "then": [
+      "clap",
+      "weeks"
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "enterAt": "sold",
+     "run": true
+    }
+   ],
+   "say": "In nineteen eighty-four, they printed three thousand copies. They all sold out in a few weeks!",
+   "cams": [
+    [
+     "sold",
+     {
+      "shot": "mid",
+      "on": [
+       "kev",
+       "fan",
+       "fan2"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "3,000 COPIES",
+    "sub": "SOLD OUT!",
+    "at": "three",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "videostore",
+    "sign": "TOY STORE",
+    "poster": "TURTLE TOYS",
+    "poster2": "CARTOON",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       -3.0,
+       -3.4
+      ],
+      "n": 4,
+      "text": "TURTLES"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "shop",
+     "pete"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "shop"
+   },
+   "cast": [
+    {
+     "id": "shop",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "turtle",
+     "then": [
+      "cheer",
+      "toys",
+      "dance",
+      "billion"
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "pete",
+     "at": [
+      1.0,
+      -2.8
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "turtle:#e03a3a",
+     "then": [
+      "cheer",
+      "billion"
+     ]
+    }
+   ],
+   "say": "And then it got weird. There was a cartoon, and the toys sold about one point one billion dollars in just four years!",
+   "cams": [
+    [
+     "billion",
+     {
+      "shot": "mid",
+      "on": [
+       "shop",
+       "pete"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$1.1 BILLION",
+    "sub": "IN TOYS, 4 YEARS",
+    "at": "one",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG TV COMPANY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kev",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "cheque:$60 MILLION",
+     "then": [
+      "cheer",
+      "million",
+      "laugh",
+      "joke"
+     ]
+    },
+    {
+     "id": "pete",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "turtle",
+     "then": [
+      "dance",
+      "million",
+      "wink",
+      "joke"
+     ],
+     "enter": [
+      6,
+      1
+     ]
+    },
+    {
+     "id": "kev",
+     "at": [
+      2.4,
+      0.4
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "turtle:paper",
+     "then": [
+      "fall",
+      "joke"
+     ],
+     "enter": [
+      8,
+      1
+     ],
+     "enterAt": "Not",
+     "run": true
+    }
+   ],
+   "say": "In two thousand nine, the Turtles were sold for sixty million dollars. Not bad for a joke.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "pete",
+       "kev"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "kev"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$60 MILLION",
+    "sub": "SOLD IN 2009",
+    "at": "sixty",
+    "color": "lemon",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG TV COMPANY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "pete",
+     "kev"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "cheque:$60 MILLION"
+    },
+    {
+     "id": "pete",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "turtle"
+    },
+    {
+     "id": "kev",
+     "at": [
+      2.4,
+      0.4
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "turtle:paper"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}

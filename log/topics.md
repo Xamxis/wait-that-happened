@@ -39,7 +39,6 @@
 - 2026-12-21: (Vorrat) Chocolate chip cookie recipe sold for $1: Ruth Wakefield, Toll House Inn (1930), chopped Nestle bar 1938, chocolate bar sales jumped, Nestle deal 1939: recipe on package for $1 + lifetime chocolate, morsels 1939/40
 - 2026-12-22: (Vorrat) Doritos from Disneyland leftovers (famous story): Casa de Fritos 1955, stale tortillas thrown away, Alex Foods salesman: cut and fry, Arch West 1964 deal, national 1966, name = little golden things
 - 2026-12-24: (Vorrat) Frisbee from Frisbie Pie Company tins: students yelling 'Frisbie!', Fred Morrison + Lu cake pan on beach, 25 cents offer, Pluto Platter sold to Wham-O 23 Jan 1957, renamed Frisbee, 100M+ sold by 1977
-- RESERVIERT 2027-01-08 (Vorrat Shorts-2): Teenage Mutant Ninja Turtles began as a joke comic paid with a tax refund
 - 2026-12-25: Rudolph began as a free Montgomery Ward Christmas booklet (Robert May 1939, boss first said no to the red nose, 2.4M copies first year; Gene Autry didn't like the song, wife Ina did, No. 1 by Christmas 1949)
 - 2026-12-26: NSA banned the Furby as a possible spy (Furby launched 1998 ~$35, Furbish then English 'learning', NSA 'Furby Alert' Jan 1999 per Washington Post, Tiger's Roger Shiffman: no recording ability, 14M sold 1999)
 - 2026-12-28: Famous artists called the Eiffel Tower useless and monstrous (1887 letter in Le Temps, ~40 signers incl. Maupassant, 'black factory chimney'; 20-year permit, saved by radio; legend: Maupassant lunched inside to avoid seeing it; millions of visitors a year)
@@ -50,3 +49,4 @@
 - 2027-01-05: Superman rights sold for $130 (Siegel & Shuster 1938 to Detective Comics; Action Comics #1 copy later sold for $3.2M in 2014 / ~$6M 2024)
 - 2026-12-29: Spider-Man was almost rejected because people hate spiders (Stan Lee 1962: publisher Martin Goodman said people hate spiders + teen hero; snuck into last issue of Amazing Fantasy #15, became best-seller; copy sold $3.6M 2021)
 - 2027-01-07: Nike's first sole was made in a waffle iron (Bill Bowerman 1971 poured rubber into wife Barbara's waffle iron, ruined it; Moon Shoe at 1972 Olympic trials; the iron was later dug up / a waffle iron sold at auction)
+- 2027-01-08: Ninja Turtles started as a joke drawing (Kevin Eastman 1983 to make Peter Laird laugh; first comic 1984 funded by $500 tax refund + uncle's loan, 3,000 copies sold out; sold to Viacom 2009 for ~$60M)
