@@ -1,0 +1,774 @@
+{
+ "style": "cine",
+ "slug": "cotton_candy_dentist",
+ "length": "medium",
+ "highlight": [
+  "dentist",
+  "cotton candy",
+  "candy maker",
+  "less sugar",
+  "machine",
+  "fluffy",
+  "Fairy Floss",
+  "World's Fair",
+  "twenty-five cents",
+  "half",
+  "sixty-five thousand",
+  "another dentist"
+ ],
+ "caps": [
+  [
+   "eighteen ninety-seven",
+   "1897"
+  ],
+  [
+   "nineteen-oh-four",
+   "1904"
+  ],
+  [
+   "twenty-five cents",
+   "25 cents"
+  ],
+  [
+   "sixty-five thousand",
+   "65,000"
+  ]
+ ],
+ "cast": {
+  "morrison": {
+   "preset": "doctor1",
+   "mustache": true,
+   "hairStyle": "slick",
+   "hair": "#3a2a20"
+  },
+  "wharton": {
+   "preset": "chef1",
+   "beard": true
+  },
+  "patient": {
+   "preset": "investor2"
+  },
+  "visitor": {
+   "preset": "tourist2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "DENTIST",
+     "BRUSH TEETH!"
+    ],
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       1.8,
+       -2.2
+      ],
+      "mark": "chair"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "morrison"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "morrison",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "dentist",
+     {
+      "shot": "close",
+      "on": [
+       "morrison"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "morrison"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "morrison",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "cottoncandy",
+     "then": [
+      "wink",
+      "dentist"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "A DENTIST?!",
+    "sub": "INVENTED COTTON CANDY",
+    "at": 0,
+    "color": "#ff9fc8"
+   },
+   "say": "A dentist helped invent cotton candy."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "DENTIST",
+     "BRUSH TEETH!"
+    ],
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       1.8,
+       -2.2
+      ],
+      "mark": "chair"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "morrison",
+     "wharton"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "morrison",
+    "dist": 5.5
+   },
+   "cams": [
+    [
+     "candy",
+     {
+      "shot": "mid",
+      "on": [
+       "wharton",
+       "morrison"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "wharton"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "morrison",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "wave",
+     "prop": "pen",
+     "then": [
+      "proud",
+      "teamed"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wharton",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "present",
+     "prop": "candybar",
+     "then": [
+      "excited",
+      "candy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1897",
+    "sub": "DENTIST + CANDY MAKER",
+    "at": "eighteen",
+    "color": "mint"
+   },
+   "say": "In eighteen ninety-seven, dentist William Morrison teamed up with candy maker John Wharton."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "DENTIST",
+     "BRUSH TEETH!"
+    ],
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       1.8,
+       -2.2
+      ],
+      "mark": "chair"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "patient",
+     "morrison"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "patient",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "sugar",
+     {
+      "shot": "close",
+      "on": [
+       "patient"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "patient"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "patient",
+     "at": [
+      0.9,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "confused",
+     "then": [
+      "laugh",
+      "sugar",
+      "point",
+      "less"
+     ],
+     "face": -1
+    },
+    {
+     "id": "morrison",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "nervous",
+     "prop": "cottoncandy",
+     "then": [
+      "embarrassed",
+      "less"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "WAIT... WHAT?",
+    "sub": "THE 'EAT LESS SUGAR' GUY",
+    "at": "sugar",
+    "color": "berry"
+   },
+   "say": "Yes, a dentist. The guy who tells you to eat less sugar."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "garage",
+    "carCol": "#ff9fc8",
+    "props": [
+     {
+      "type": "gear",
+      "at": [
+       2.0,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wharton",
+     "morrison"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "wharton",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "fluffy",
+     {
+      "shot": "close",
+      "on": [
+       "wharton"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "wharton"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wharton",
+     "at": [
+      -0.6,
+      -1.0
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "type",
+     "prop": "cottoncandy:#ffffff",
+     "then": [
+      "excited",
+      "spun",
+      "present",
+      "fluffy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "morrison",
+     "at": [
+      0.9,
+      -1.0
+     ],
+     "pose": "think",
+     "then": [
+      "shock",
+      "fluffy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SPUN SUGAR",
+    "sub": "MELTED + SPUN THROUGH TINY HOLES",
+    "at": "melted",
+    "color": "lemon"
+   },
+   "say": "They built a machine that melted sugar and spun it through tiny holes into fluffy threads."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "foodCart",
+      "at": [
+       1.9,
+       -3.4
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "flagPole",
+      "at": [
+       -3.4,
+       -6
+      ]
+     },
+     {
+      "type": "kiosk",
+      "at": [
+       3.6,
+       -6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "morrison",
+     "wharton"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "morrison",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "World's",
+     {
+      "shot": "mid",
+      "on": [
+       "morrison",
+       "wharton"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "morrison"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "morrison",
+     "at": [
+      -0.7,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "cottoncandy",
+     "then": [
+      "cheer",
+      "World's"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wharton",
+     "at": [
+      0.8,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "cottoncandy:#bfe6ff",
+     "then": [
+      "wave",
+      "World's"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FAIRY FLOSS",
+    "sub": "1904 WORLD'S FAIR, ST. LOUIS",
+    "at": "Fairy",
+    "color": "#ff9fc8"
+   },
+   "say": "They called it Fairy Floss and took it to the nineteen-oh-four World's Fair in St. Louis."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "foodCart",
+      "at": [
+       1.9,
+       -3.4
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.2,
+       -3.6
+      ]
+     },
+     {
+      "type": "flagPole",
+      "at": [
+       -3.4,
+       -6
+      ]
+     },
+     {
+      "type": "kiosk",
+      "at": [
+       3.6,
+       -6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "visitor",
+     "morrison"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "visitor",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "half",
+     {
+      "shot": "close",
+      "on": [
+       "visitor"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "visitor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "visitor",
+     "at": [
+      0.8,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "shock",
+      "half"
+     ],
+     "face": -1
+    },
+    {
+     "id": "morrison",
+     "at": [
+      -0.7,
+      -2.4
+     ],
+     "pose": "present",
+     "prop": "cottoncandy",
+     "then": [
+      "smug",
+      "half"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "25 CENTS",
+    "sub": "HALF THE FAIR TICKET!",
+    "at": "twenty-five",
+    "color": "lemon"
+   },
+   "say": "One box cost twenty-five cents. That was half the price of a ticket to the whole fair!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "foodCart",
+      "at": [
+       1.8,
+       -1.4
+      ],
+      "ry": -0.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.2,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "visitor",
+     "morrison",
+     "patient"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "morrison",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "name",
+     {
+      "shot": "mid",
+      "on": [
+       "patient",
+       "morrison"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "patient"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "visitor",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "enter": [
+      -7,
+      0.5
+     ],
+     "pose": "cheer",
+     "prop": "cottoncandy",
+     "then": [
+      "dance",
+      "boxes"
+     ],
+     "face": 1
+    },
+    {
+     "id": "morrison",
+     "at": [
+      0.1,
+      0.0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "proud",
+      "boxes",
+      "wink",
+      "dentist"
+     ],
+     "face": 1
+    },
+    {
+     "id": "patient",
+     "at": [
+      1.3,
+      0.1
+     ],
+     "enter": [
+      7,
+      0.5
+     ],
+     "enterAt": "name",
+     "pose": "shock",
+     "prop": "cottoncandy",
+     "then": [
+      "fall",
+      "dentist"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "65,000+",
+    "sub": "BOXES SOLD",
+    "at": "sixty-five",
+    "until": "name",
+    "color": "lemon"
+   },
+   "say": "They still sold more than sixty-five thousand boxes. And the name cotton candy? That came later, from another dentist."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "foodCart",
+      "at": [
+       1.8,
+       -1.4
+      ],
+      "ry": -0.3
+     },
+     {
+      "type": "balloons",
+      "at": [
+       -2.2,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "visitor",
+     "morrison",
+     "patient"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "visitor",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "cottoncandy",
+     "face": 1
+    },
+    {
+     "id": "morrison",
+     "at": [
+      0.1,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "cottoncandy",
+     "face": 1
+    },
+    {
+     "id": "patient",
+     "at": [
+      1.3,
+      0.1
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

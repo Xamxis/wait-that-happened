@@ -82,5 +82,5 @@
 - 2027-01-12: (Vorrat) Bubble gum is pink because pink was the only food color on the shelf: accountant Walter Diemer at Fleer (1928), Dubble Bubble
 - 2027-01-14: (Vorrat) Kleenex was sold as a make-up remover (1924), customers blew their noses in it, Kimberly-Clark switched the ads
 - 2027-01-15: (Vorrat) Jell-O: inventor Pearle Wait sold it for $450 (1899), new owner almost sold it for $35, a few years later sales passed $1 million
-- 2027-01-16: (RESERVIERT Vorrat Shorts 09.–16.01.) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
+- 2027-01-16: (Vorrat) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
 - 2027-01-25: (Vorrat, produziert) Pepsi went bankrupt (1923, 1931) and offered itself to Coca-Cola three times (1922–1933), Coke said no; 12-ounce bottle for a nickel made it a giant
