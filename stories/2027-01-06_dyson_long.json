@@ -1,0 +1,7039 @@
+{
+ "style": "cine",
+ "format": "landscape",
+ "slug": "dyson_5127_prototypes",
+ "long": true,
+ "highlight": [
+  "Dyson",
+  "Hoover",
+  "bag",
+  "bags",
+  "cyclone",
+  "prototype",
+  "failures",
+  "no",
+  "Japan",
+  "pink",
+  "copied",
+  "regret",
+  "shelf",
+  "four",
+  "million",
+  "suction"
+ ],
+ "caps": [
+  [
+   "five thousand, one hundred and twenty-seven",
+   "5,127"
+  ],
+  [
+   "five thousand, one hundred and twenty-six",
+   "5,126"
+  ],
+  [
+   "nineteen seventy-eight",
+   "1978"
+  ],
+  [
+   "nineteen eighty-six",
+   "1986"
+  ],
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "nineteen ninety-three",
+   "1993"
+  ],
+  [
+   "two thousand seven",
+   "2007"
+  ],
+  [
+   "two thousand dollars",
+   "$2,000"
+  ],
+  [
+   "four million pounds",
+   "\u00a34 million"
+  ],
+  [
+   "fourteen years",
+   "14 years"
+  ],
+  [
+   "five years",
+   "5 years"
+  ]
+ ],
+ "cast": {
+  "dyson": {
+   "preset": "inventor2",
+   "skin": "#f5d0b0",
+   "hair": "#8a8a8a",
+   "hairStyle": "swoop",
+   "glasses": true,
+   "shirt": "#3b4f7a",
+   "beard": false,
+   "mustache": false,
+   "earrings": false,
+   "lashes": false
+  },
+  "wife": {
+   "preset": "artist1",
+   "dress": "#2fd6a3"
+  },
+  "hboss": {
+   "preset": "ceo1",
+   "skin": "#f2c4a0",
+   "hair": "#3b2416",
+   "hairStyle": "slick",
+   "jacket": "#c8352b",
+   "tie": "#ffd23f",
+   "mustache": true,
+   "beard": false,
+   "build": "round"
+  },
+  "hexec": {
+   "preset": "lawyer2",
+   "jacket": "#c8352b",
+   "tie": "#1d1d24"
+  },
+  "bigboss": {
+   "preset": "banker2",
+   "vest": "#2a5bd8",
+   "tie": "#ff8a3d",
+   "hairStyle": "bald",
+   "glasses": true,
+   "build": "round",
+   "lashes": false,
+   "earrings": false
+  },
+  "jboss": {
+   "preset": "ceo2",
+   "skin": "#f0c8a8",
+   "hair": "#1d1433",
+   "hairStyle": "slick",
+   "jacket": "#2b3a5a",
+   "tie": "#ff7eb6",
+   "earrings": false,
+   "lashes": false
+  },
+  "rutter": {
+   "preset": "banker1",
+   "skin": "#f5d0b0",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "vest": "#c8352b",
+   "tie": "#3a3356",
+   "glasses": true
+  },
+  "judge": {
+   "preset": "judge2"
+  },
+  "anchor": {
+   "preset": "reporter1",
+   "jacket": "#ff4f7b"
+  },
+  "shopper": {
+   "preset": "grandma1",
+   "dress": "#ff8a3d"
+  },
+  "shopper2": {
+   "preset": "student2",
+   "shirt": "#2fd6a3"
+  },
+  "worker": {
+   "preset": "builder2",
+   "shirt": "#6b4de6"
+  },
+  "banker": {
+   "preset": "banker1",
+   "vest": "#2e7d32",
+   "tie": "#ffd23f"
+  },
+  "queen": {
+   "preset": "queen1"
+  }
+ },
+ "thumb": {
+  "top": "HE FAILED 5,126 TIMES",
+  "big": "5,127",
+  "pill": "THEN HOOVER HAD TO PAY HIM",
+  "stamp": "TRUE STORY",
+  "tx": 780,
+  "tw": 900,
+  "cast": [
+   {
+    "id": "dyson",
+    "pose": "present",
+    "prop": "vacuum:#ffd23f",
+    "face": 1,
+    "x": 190,
+    "h": 560,
+    "dy": 60
+   }
+  ]
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "count",
+      "thousand",
+      "cheer",
+      "worked"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "One man built five thousand, one hundred and twenty-seven vacuum cleaners. Before one finally worked.",
+   "cams": [
+    [
+     "thousand",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "worked",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "5,127",
+    "sub": "VACUUM CLEANERS",
+    "at": 0,
+    "color": "lemon"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "NO BAG?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "no"
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "present",
+     "then": [
+      "shock",
+      "no"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ]
+    }
+   ],
+   "say": "Then the biggest vacuum companies looked at his invention. And said: no thanks.",
+   "cams": [
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO THANKS",
+    "at": "no",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "TRIPLE VORTEX"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "judge"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "copied",
+      "shock",
+      "Lost",
+      "cry",
+      "four"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "judge",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "Lost",
+      "point",
+      "four"
+     ],
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "enterAt": "Lost"
+    }
+   ],
+   "say": "Years later, one of them copied it. Lost in court. And had to pay four million pounds.",
+   "cams": [
+    [
+     "Lost",
+     {
+      "shot": "close",
+      "on": "judge",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "four",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\u00a34 MILLION",
+    "sub": "FOR COPYING",
+    "at": "four",
+    "color": "lemon"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -0.6,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "wink",
+      "failed",
+      "dance",
+      "cleaned"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "wife",
+     "at": [
+      1.4,
+      0.0
+     ],
+     "pose": "clap",
+     "then": [
+      "cheer",
+      "cleaned"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "This is the true story of James Dyson. The man who failed five thousand times, and then cleaned up.",
+   "cams": [
+    [
+     "failed",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "cleaned",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "JAMES DYSON",
+    "sub": "INVENTOR",
+    "at": "James",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "wave",
+     "then": [
+      "proud",
+      "designer",
+      "shrug",
+      "housework"
+     ],
+     "prop": "vacuum:#9a9aa6",
+     "enter": [
+      -6,
+      -3.6
+     ]
+    }
+   ],
+   "say": "Let's go back to nineteen seventy-eight, in England. James Dyson is a young designer. And today, he's doing the housework.",
+   "cams": [
+    [
+     "designer",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 15
+     }
+    ],
+    [
+     "housework",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "1978",
+    "sub": "ENGLAND",
+    "at": "nineteen",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitL",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "pitch",
+     "then": [
+      "point",
+      "look",
+      "count",
+      "Chairs",
+      "present",
+      "Anything"
+     ],
+     "prop": "tablet"
+    }
+   ],
+   "say": "A designer is someone who invents how things look and how they work. Chairs, boats, gadgets. Anything.",
+   "cams": [
+    [
+     "Chairs",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Anything",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "wink",
+      "clean",
+      "present",
+      "hard"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "wife",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "hard"
+     ],
+     "prop": "coffee",
+     "face": -1,
+     "enter": [
+      5,
+      -3.6
+     ]
+    }
+   ],
+   "say": "Today, though, he's not inventing anything. He just wants a clean carpet. How hard can that be?",
+   "cams": [
+    [
+     "clean",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "hard",
+     {
+      "shot": "close",
+      "on": "wife",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "think",
+     "then": [
+      "nervous",
+      "Back",
+      "confused",
+      "nothing",
+      "angry",
+      "dust"
+     ],
+     "prop": "vacuum:#9a9aa6",
+     "move": [
+      [
+       "Back",
+       [
+        0.2,
+        -3.6
+       ]
+      ],
+      [
+       "forth",
+       [
+        -1.8,
+        -3.6
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "He pushes his vacuum cleaner across the carpet. Back and forth. And nothing happens. The dust just sits there.",
+   "cams": [
+    [
+     "nothing",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "dust",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOTHING",
+    "sub": "THE DUST STAYS",
+    "at": "nothing",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "bag",
+      "disgust",
+      "clogged"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "wife",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "think",
+     "then": [
+      "nervous",
+      "clogged"
+     ],
+     "face": -1,
+     "enter": [
+      5,
+      -3.6
+     ],
+     "enterAt": "dirt"
+    }
+   ],
+   "say": "Back then, almost every vacuum had a bag inside. The dirt goes into the bag. But as the bag fills up, the tiny holes in it get clogged with dust.",
+   "cams": [
+    [
+     "bag",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "clogged",
+     {
+      "shot": "mid",
+      "on": [
+       "dyson",
+       "wife"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "CLOGGED BAG",
+    "at": "clogged",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "facepalm",
+     "then": [
+      "angry",
+      "suction",
+      "think",
+      "milkshake"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "wife",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "shrug",
+      "straw"
+     ],
+     "prop": "coffee",
+     "face": -1
+    }
+   ],
+   "say": "And when the holes are clogged, the air can't flow. So the vacuum loses its suction. It's like trying to drink a milkshake through a squashed straw.",
+   "cams": [
+    [
+     "suction",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "straw",
+     {
+      "shot": "close",
+      "on": "wife",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO SUCTION",
+    "at": "suction",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "angry",
+      "determined",
+      "accept"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    }
+   ],
+   "say": "Most people would just sigh and buy a new bag. But James Dyson gets angry. Why do we accept a machine that gets worse every time you use it?",
+   "cams": [
+    [
+     "angry",
+     {
+      "shot": "extreme",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "accept",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "think",
+     "then": [
+      "disgust",
+      "clogged",
+      "angry",
+      "Useless"
+     ],
+     "prop": "bag"
+    }
+   ],
+   "say": "He opens the vacuum and looks inside. The bag isn't even full. It's just clogged. Stuffed with fine dust. Useless.",
+   "cams": [
+    [
+     "clogged",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "Useless",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOT EVEN FULL",
+    "at": "full",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "col": "#8a6a40",
+    "text": "SAWMILL",
+    "props": [
+     {
+      "type": "log",
+      "at": [
+       -3.0,
+       -0.8
+      ]
+     },
+     {
+      "type": "log",
+      "at": [
+       -3.4,
+       -1.4
+      ]
+     },
+     {
+      "type": "pipes",
+      "at": [
+       2.8,
+       -2.2
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.2,
+       -0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "surprised",
+     "then": [
+      "excited",
+      "amazing",
+      "point",
+      "cyclone",
+      "dizzy",
+      "spins"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    }
+   ],
+   "say": "Then, at a sawmill, he sees something amazing. A giant metal cone, called a cyclone. It spins the air around super fast.",
+   "cams": [
+    [
+     "amazing",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 15
+     }
+    ],
+    [
+     "spins",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "CYCLONE",
+    "sub": "SPINNING AIR",
+    "at": "cyclone",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "col": "#8a6a40",
+    "text": "SAWMILL",
+    "props": [
+     {
+      "type": "log",
+      "at": [
+       -3.0,
+       -0.8
+      ]
+     },
+     {
+      "type": "log",
+      "at": [
+       -3.4,
+       -1.4
+      ]
+     },
+     {
+      "type": "pipes",
+      "at": [
+       2.8,
+       -2.2
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.2,
+       -0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "worker"
+    ],
+    "move": "orbitR",
+    "yaw": 10,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "think",
+     "then": [
+      "dance",
+      "flung",
+      "cheer",
+      "No"
+     ],
+     "prop": "paper"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "wave",
+      "drop",
+      "thumbs",
+      "No"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And when the air spins, the dust and wood chips get flung out to the sides and drop down. The air gets clean. No bag. No filter clogging up.",
+   "cams": [
+    [
+     "flung",
+     {
+      "shot": "close",
+      "on": "worker",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "No",
+     {
+      "shot": "mid",
+      "on": [
+       "dyson",
+       "worker"
+      ],
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "col": "#8a6a40",
+    "text": "SAWMILL",
+    "props": [
+     {
+      "type": "log",
+      "at": [
+       -3.0,
+       -0.8
+      ]
+     },
+     {
+      "type": "log",
+      "at": [
+       -3.4,
+       -1.4
+      ]
+     },
+     {
+      "type": "pipes",
+      "at": [
+       2.8,
+       -2.2
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.2,
+       -0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitL",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "dance",
+     "then": [
+      "point",
+      "edge",
+      "proud",
+      "cleans"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "Think of a merry-go-round. Spin it fast, and everything on it gets pushed to the edge. That's how a cyclone cleans air.",
+   "cams": [
+    [
+     "edge",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "SPIN = CLEAN",
+    "at": "Spin",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "col": "#8a6a40",
+    "text": "SAWMILL",
+    "props": [
+     {
+      "type": "log",
+      "at": [
+       -3.0,
+       -0.8
+      ]
+     },
+     {
+      "type": "log",
+      "at": [
+       -3.4,
+       -1.4
+      ]
+     },
+     {
+      "type": "pipes",
+      "at": [
+       2.8,
+       -2.2
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.2,
+       -0.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "think",
+     "then": [
+      "excited",
+      "tiny",
+      "cheer",
+      "never"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "And Dyson thinks: what if I put a tiny cyclone inside a vacuum cleaner? Then it would never lose suction.",
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO BAG!",
+    "sub": "A VACUUM WITH A CYCLONE",
+    "at": "cyclone",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "run",
+     "then": [
+      "type",
+      "cardboard",
+      "present",
+      "sticks",
+      "cheer",
+      "works"
+     ],
+     "prop": "vacuum:#c9a27a",
+     "enter": [
+      -6,
+      -3.6
+     ]
+    },
+    {
+     "id": "wife",
+     "at": [
+      0.4,
+      -3.6
+     ],
+     "pose": "surprised",
+     "then": [
+      "clap",
+      "works"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "He rushes home, grabs some cardboard and tape, and builds a tiny cyclone. He sticks it on his old vacuum. And it kind of works.",
+   "cams": [
+    [
+     "cardboard",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "works",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "IT KIND OF WORKS",
+    "at": "kind",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#e8dcc0",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.8,
+      -3.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "think",
+      "really",
+      "shock",
+      "long"
+     ],
+     "prop": "vacuum:#c9a27a"
+    }
+   ],
+   "say": "Kind of. Getting from kind of works to really works? That's the hard part. And it's going to take a very, very long time.",
+   "cams": [
+    [
+     "long",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "type",
+     "then": [
+      "present",
+      "prototype",
+      "proud",
+      "tape"
+     ],
+     "prop": "vacuum:#c9a27a",
+     "enter": [
+      -6,
+      -0.4
+     ]
+    }
+   ],
+   "say": "So he gets to work. In a shed behind his house, he builds his first test model, called a prototype. Out of cardboard and tape.",
+   "cams": [
+    [
+     "prototype",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "tape",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "PROTOTYPE #1",
+    "sub": "CARDBOARD + TAPE",
+    "at": "prototype",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "think",
+      "test",
+      "shock",
+      "doesn"
+     ],
+     "prop": "vacuum:#c9a27a"
+    }
+   ],
+   "say": "A prototype is a first try. A test version to see if an idea works. And his first one? It doesn't work.",
+   "cams": [
+    [
+     "doesn",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "disgust",
+     "then": [
+      "angry",
+      "strong",
+      "facepalm",
+      "slip"
+     ],
+     "prop": "vacuum:#c9a27a"
+    }
+   ],
+   "say": "The dust leaks out. The cyclone isn't strong enough. The tiny bits of dust slip right through.",
+   "cams": [
+    [
+     "strong",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "type",
+     "then": [
+      "facepalm",
+      "either",
+      "determined",
+      "Another",
+      "angry",
+      "Still"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    }
+   ],
+   "say": "So he changes something and builds another one. It doesn't work either. Another one. Nope. Another. Still no.",
+   "cams": [
+    [
+     "either",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "Nope",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 0
+     }
+    ],
+    [
+     "Still",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NOPE",
+    "at": "Nope",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitL",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "sleep",
+     "then": [
+      "type",
+      "Night",
+      "sad",
+      "none"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "Day after day. Night after night. Month after month. Every prototype is a little better. But none of them is good enough.",
+   "cams": [
+    [
+     "Night",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "none",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "MONTH AFTER MONTH",
+    "at": "Month",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "count",
+      "Big",
+      "confused",
+      "Weird",
+      "dizzy",
+      "thousands"
+     ],
+     "prop": "vacuum:#ff7eb6"
+    }
+   ],
+   "say": "The shed slowly fills up with failed vacuums. Big ones. Small ones. Weird ones. Hundreds of them. Then thousands.",
+   "cams": [
+    [
+     "Big",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "thousands",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "THOUSANDS",
+    "sub": "OF FAILED VACUUMS",
+    "at": "thousands",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "school",
+    "board": "ART CLASS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "board",
+    "move": "in",
+    "yaw": 0,
+    "h": 2.2
+   },
+   "cast": [
+    {
+     "id": "wife",
+     "at": [
+      0.25,
+      -4.5
+     ],
+     "pose": "point",
+     "then": [
+      "proud",
+      "teacher",
+      "count",
+      "salary"
+     ],
+     "prop": "money"
+    }
+   ],
+   "say": "Money is tight. His wife is an art teacher, and her salary keeps the family going while he tinkers in the shed.",
+   "cams": [
+    [
+     "salary",
+     {
+      "shot": "mid",
+      "on": "wife",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ART TEACHER",
+    "sub": "PAYS THE BILLS",
+    "at": "teacher",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "wife"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "type",
+     "then": [
+      "dizzy",
+      "crazy",
+      "determined",
+      "Again"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "wife",
+     "at": [
+      1.2,
+      -0.4
+     ],
+     "pose": "suspicious",
+     "then": [
+      "facepalm",
+      "Again"
+     ],
+     "prop": "coffee",
+     "face": -1,
+     "enter": [
+      6,
+      -0.4
+     ]
+    }
+   ],
+   "say": "Neighbors probably think he's a bit crazy. A grown man, in a shed, building vacuum cleaners. Again. And again.",
+   "cams": [
+    [
+     "crazy",
+     {
+      "shot": "close",
+      "on": "wife",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Again",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "count",
+     "then": [
+      "shock",
+      "twenty-six",
+      "proud",
+      "failures"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "It takes him about five years. And five thousand, one hundred and twenty-seven prototypes. That means five thousand, one hundred and twenty-six failures.",
+   "cams": [
+    [
+     "twenty-seven",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "failures",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "5,126 FAILS",
+    "sub": "IN ABOUT 5 YEARS",
+    "at": "failures",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "determined",
+     "then": [
+      "type",
+      "fourteen",
+      "proud",
+      "going"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "If you built one prototype every single day, it would take you fourteen years. He just kept going.",
+   "cams": [
+    [
+     "fourteen",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "14 YEARS",
+    "sub": "AT ONE A DAY",
+    "at": "fourteen",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "cheer",
+      "works",
+      "dance",
+      "never",
+      "proud",
+      "bag"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "wife",
+     "at": [
+      1.2,
+      -0.4
+     ],
+     "pose": "surprised",
+     "then": [
+      "clap",
+      "works",
+      "cheer",
+      "bag"
+     ],
+     "face": -1,
+     "enter": [
+      6,
+      -0.4
+     ],
+     "enterAt": "finally"
+    }
+   ],
+   "say": "And then, finally, number five thousand, one hundred and twenty-seven works. It sucks up dust, and it never loses its suction. No bag at all.",
+   "cams": [
+    [
+     "works",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "bag",
+     {
+      "shot": "wide",
+      "on": [
+       "dyson",
+       "wife"
+      ],
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "IT WORKS!",
+    "at": "works",
+    "color": "mint"
+   },
+   "fx": "flash"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "wife"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "dance",
+     "then": [
+      "proud",
+      "clogged",
+      "run",
+      "world"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "move": [
+      [
+       "world",
+       [
+        5,
+        -0.4
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "wife",
+     "at": [
+      1.2,
+      -0.4
+     ],
+     "pose": "cheer",
+     "then": [
+      "wave",
+      "world"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "He did it. Five long years in a shed, and he finally has a vacuum that never gets clogged. He can't wait to show the world.",
+   "cams": [
+    [
+     "clogged",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "world",
+     {
+      "shot": "wide",
+      "on": [
+       "dyson",
+       "wife"
+      ],
+      "move": "truckR",
+      "yaw": 0
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG VACUUM CO.",
+    "screen": "BAGS = MONEY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bigboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "perfect",
+      "wink",
+      "Easy"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ]
+    },
+    {
+     "id": "bigboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "bored",
+     "then": [
+      "suspicious",
+      "Easy"
+     ]
+    }
+   ],
+   "say": "Now Dyson has the perfect vacuum. All he needs is a big company to build it and sell it. Easy, right?",
+   "cams": [
+    [
+     "perfect",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Easy",
+     {
+      "shot": "close",
+      "on": "bigboss",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG VACUUM CO.",
+    "screen": "BAGS = MONEY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bigboss",
+     "dyson"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "bigboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "then": [
+      "shrug",
+      "one",
+      "point",
+      "no"
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "then": [
+      "nervous",
+      "another",
+      "sad",
+      "no"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1
+    }
+   ],
+   "say": "Wrong. He takes it to the big vacuum makers. One after another. And one after another, they say no.",
+   "cams": [
+    [
+     "makers",
+     {
+      "shot": "close",
+      "on": "bigboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO. NO. NO.",
+    "at": "no",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG VACUUM CO.",
+    "screen": "BAGS = MONEY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bigboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "bigboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "thumbs",
+     "then": [
+      "wave",
+      "last",
+      "shrug",
+      "apart"
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "excited",
+     "then": [
+      "cheer",
+      "promises",
+      "shock",
+      "apart",
+      "sad",
+      "Again"
+     ],
+     "prop": "contract",
+     "face": -1
+    }
+   ],
+   "say": "Some of them almost say yes. Meetings, handshakes, big promises. And then, at the last minute, the deal falls apart. Again.",
+   "cams": [
+    [
+     "handshakes",
+     {
+      "shot": "close",
+      "on": "bigboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "apart",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DEAL OFF",
+    "at": "apart",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG VACUUM CO.",
+    "screen": "BAGS = MONEY"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "bigboss",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "bigboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "nervous",
+     "then": [
+      "smug",
+      "good"
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "confused",
+     "then": [
+      "shock",
+      "good"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1
+    }
+   ],
+   "say": "Why? It's not because the vacuum is bad. It's because it's too good.",
+   "cams": [
+    [
+     "good",
+     {
+      "shot": "mid",
+      "on": [
+       "bigboss",
+       "dyson"
+      ],
+      "move": "in",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOO GOOD",
+    "at": "good",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "supermarket",
+    "sign": "VACUUM BAGS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       -2.9,
+       -1.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "shopper",
+     "hexec"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "count",
+     "then": [
+      "sad",
+      "again",
+      "cry",
+      "money"
+     ],
+     "prop": "money",
+     "enter": [
+      -6,
+      -0.6
+     ]
+    },
+    {
+     "id": "hexec",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "pose": "smug",
+     "then": [
+      "present",
+      "bags",
+      "laugh",
+      "money"
+     ],
+     "prop": "bag",
+     "face": -1
+    }
+   ],
+   "say": "Here's the trick. Those companies don't just sell vacuums. They also sell the bags. And people have to buy new bags again and again. That's a lot of money.",
+   "cams": [
+    [
+     "bags",
+     {
+      "shot": "mid",
+      "on": "hexec",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "money",
+     {
+      "shot": "close",
+      "on": "shopper",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "BAGS = $$$",
+    "sub": "AGAIN AND AGAIN",
+    "at": "bags",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "supermarket",
+    "sign": "VACUUM BAGS",
+    "props": [
+     {
+      "type": "trashBag",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       -2.9,
+       -1.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hexec",
+     "shopper"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hexec",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "ink",
+      "cross",
+      "never"
+     ],
+     "prop": "bag",
+     "face": -1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "pose": "confused",
+     "then": [
+      "shrug",
+      "never"
+     ]
+    }
+   ],
+   "say": "It's like a printer company that makes most of its money from the ink. Why would you sell a machine that never needs ink again?",
+   "cams": [
+    [
+     "ink",
+     {
+      "shot": "close",
+      "on": "hexec",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BIG VACUUM CO.",
+    "screen": "BAGS = MONEY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bigboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "think",
+      "interested",
+      "point",
+      "afraid"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1
+    },
+    {
+     "id": "bigboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "scared",
+     "then": [
+      "nervous",
+      "afraid"
+     ]
+    }
+   ],
+   "say": "Dyson later said it simply. The companies weren't interested in new technology. They were too afraid.",
+   "cams": [
+    [
+     "afraid",
+     {
+      "shot": "close",
+      "on": "bigboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOO AFRAID",
+    "at": "afraid",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "NO BAG?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "cross",
+      "doesn",
+      "smug",
+      "hoovering"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "hoovering"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "Even Hoover, the most famous vacuum company in Britain, doesn't take it. In Britain, people even call vacuuming hoovering.",
+   "cams": [
+    [
+     "doesn",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "hoovering",
+     {
+      "shot": "mid",
+      "on": [
+       "hboss",
+       "hexec"
+      ],
+      "move": "orbitL",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOOVER",
+    "sub": "SAYS NO",
+    "at": "Hoover",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "NO BAG?\nNO THANKS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "point",
+     "then": [
+      "slam",
+      "leave",
+      "wave",
+      "weird"
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "leave"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1,
+     "move": [
+      [
+       "leave",
+       [
+        1.5,
+        -0.8
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "No bag? No money from bags. No thanks. Please leave. And take your weird vacuum with you.",
+   "cams": [
+    [
+     "leave",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "weird",
+     {
+      "shot": "wide",
+      "on": [
+       "hboss",
+       "dyson"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLEASE LEAVE",
+    "at": "leave",
+    "color": "slate"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "close",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "nobody"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "Dyson is stuck. Years of work. A perfect machine. And nobody in Britain wants it.",
+   "cams": [
+    [
+     "nobody",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "STUCK",
+    "at": "stuck",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "airport",
+    "dest": "TOKYO"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.4,
+      0.6
+     ],
+     "pose": "determined",
+     "then": [
+      "wave",
+      "far",
+      "excited",
+      "Japan"
+     ],
+     "prop": "vacuum:#ff7eb6",
+     "enter": [
+      -6,
+      0.6
+     ]
+    }
+   ],
+   "say": "So he looks somewhere else. Somewhere very far away. Japan.",
+   "cams": [
+    [
+     "far",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Japan",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "JAPAN",
+    "at": "Japan",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOKYO",
+    "screen": "G-FORCE\n~$2,000"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "jboss"
+   },
+   "cast": [
+    {
+     "id": "jboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "excited",
+     "then": [
+      "clap",
+      "likes",
+      "present",
+      "pink"
+     ],
+     "prop": "vacuum:#ff7eb6"
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "surprised",
+     "then": [
+      "cheer",
+      "pink"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "In Japan, a company actually likes his idea. In nineteen eighty-six, they start selling his vacuum. It's called the G-Force. And it's bright pink.",
+   "cams": [
+    [
+     "G-Force",
+     {
+      "shot": "close",
+      "on": "jboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "pink",
+     {
+      "shot": "mid",
+      "on": [
+       "jboss",
+       "dyson"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "G-FORCE",
+    "sub": "BRIGHT PINK",
+    "at": "G-Force",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "TOKYO",
+    "screen": "G-FORCE\n~$2,000"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jboss",
+     "dyson"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "jboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "count",
+     "then": [
+      "proud",
+      "thousand",
+      "present",
+      "floor"
+     ],
+     "prop": "money"
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shock",
+     "then": [
+      "dizzy",
+      "laptop"
+     ],
+     "prop": "vacuum:#ff7eb6",
+     "face": -1
+    }
+   ],
+   "say": "And it's not cheap. It costs about two thousand dollars. That's like buying a really nice laptop, just to clean your floor.",
+   "cams": [
+    [
+     "thousand",
+     {
+      "shot": "close",
+      "on": "jboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "laptop",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "~$2,000",
+    "sub": "FOR A VACUUM",
+    "at": "two",
+    "color": "lemon"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "TOKYO",
+    "window": "G-FORCE  NEW!",
+    "night": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "shopper2",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper2",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "surprised",
+     "then": [
+      "point",
+      "pink",
+      "excited",
+      "dust"
+     ],
+     "enter": [
+      -6,
+      -1.2
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "proud",
+     "then": [
+      "present",
+      "sports",
+      "wink",
+      "dust"
+     ],
+     "prop": "vacuum:#ff7eb6",
+     "face": -1
+    }
+   ],
+   "say": "Imagine a bright pink vacuum cleaner sitting in a fancy shop window in Tokyo. Like a sports car. But for dust.",
+   "cams": [
+    [
+     "pink",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "dust",
+     {
+      "shot": "close",
+      "on": "shopper2",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A SPORTS CAR",
+    "sub": "FOR DUST",
+    "at": "sports",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "TOKYO",
+    "window": "G-FORCE  NEW!",
+    "night": true
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "shopper2",
+     "jboss"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper2",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "excited",
+     "then": [
+      "dance",
+      "love"
+     ],
+     "prop": "vacuum:#ff7eb6",
+     "enter": [
+      -6,
+      -1.2
+     ]
+    },
+    {
+     "id": "jboss",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "proud",
+     "then": [
+      "cheer",
+      "everybody"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "But people in Japan love it. It's the fancy, futuristic gadget everybody wants.",
+   "cams": [
+    [
+     "love",
+     {
+      "shot": "mid",
+      "on": "shopper2",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "everybody",
+     {
+      "shot": "close",
+      "on": "jboss",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "town",
+    "sign": "TOKYO",
+    "window": "G-FORCE  NEW!",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "shopper2"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "pose": "shrug",
+     "then": [
+      "wink",
+      "Japan",
+      "sad",
+      "nobody"
+     ],
+     "prop": "vacuum:#ff7eb6",
+     "face": -1
+    },
+    {
+     "id": "shopper2",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "pose": "confused",
+     "then": [
+      "shrug",
+      "who"
+     ],
+     "prop": "vacuum:#ff7eb6"
+    }
+   ],
+   "say": "But here's the funny part. The G-Force is only sold in Japan, and not even under his name. Back home in Britain, still nobody knows who James Dyson is.",
+   "cams": [
+    [
+     "Japan",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "nobody",
+     {
+      "shot": "mid",
+      "on": [
+       "dyson",
+       "shopper2"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ONLY IN JAPAN",
+    "at": "Japan",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "museum",
+    "sign": "DESIGN PRIZE 1991",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "trophy3d",
+      "at": [
+       2.2,
+       -1.2
+      ],
+      "y": 1.0
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "jboss"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "pose": "proud",
+     "then": [
+      "cheer",
+      "prize"
+     ],
+     "prop": "trophy"
+    },
+    {
+     "id": "jboss",
+     "at": [
+      1.2,
+      0.6
+     ],
+     "pose": "clap",
+     "then": [
+      "wave",
+      "prize"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "In nineteen ninety-one, the G-Force even wins a big design prize in Japan.",
+   "cams": [
+    [
+     "prize",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DESIGN PRIZE",
+    "sub": "JAPAN, 1991",
+    "at": "prize",
+    "color": "mint"
+   },
+   "level": 1,
+   "fx": "flash"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "hq",
+    "sign": "BANK"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "banker"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "dyson"
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "count",
+     "then": [
+      "excited",
+      "licence",
+      "proud",
+      "saves"
+     ],
+     "prop": "money"
+    },
+    {
+     "id": "banker",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "thumbs",
+      "saves"
+     ],
+     "prop": "bag",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "And every time a G-Force is sold, Dyson gets a little bit of money. That's called a licence. Little by little, he saves it all up.",
+   "cams": [
+    [
+     "licence",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "saves",
+     {
+      "shot": "mid",
+      "on": [
+       "dyson",
+       "banker"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "LICENCE",
+    "sub": "MONEY FOR EVERY SALE",
+    "at": "licence",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "hq",
+    "sign": "BANK"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "banker"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "banker",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "count",
+     "then": [
+      "present",
+      "America",
+      "thumbs",
+      "enough"
+     ],
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "think",
+     "then": [
+      "determined",
+      "crazy",
+      "excited",
+      "plan"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "A company in North America pays to use his idea too. The money isn't huge. But it's enough for one big, crazy plan.",
+   "cams": [
+    [
+     "America",
+     {
+      "shot": "close",
+      "on": "banker",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "plan",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "ONE CRAZY PLAN",
+    "at": "plan",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "factory",
+    "col": "#6b4de6",
+    "text": "DYSON",
+    "props": [
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "forklift",
+      "at": [
+       4.2,
+       -2.6
+      ],
+      "ry": -0.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "dyson",
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "determined",
+     "then": [
+      "point",
+      "bold",
+      "slam",
+      "himself"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      0
+     ]
+    }
+   ],
+   "say": "And then he does something bold. If no company will build his vacuum, he'll build it himself.",
+   "cams": [
+    [
+     "bold",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "himself",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "DO IT YOURSELF",
+    "at": "himself",
+    "color": "lemon"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "factory",
+    "col": "#6b4de6",
+    "text": "DYSON",
+    "props": [
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "forklift",
+      "at": [
+       4.2,
+       -2.6
+      ],
+      "ry": -0.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "worker"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "proud",
+      "company",
+      "cheer",
+      "sale"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "thumbs",
+      "sale"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "He starts his own company. And in nineteen ninety-three, the first Dyson vacuum goes on sale in Britain.",
+   "cams": [
+    [
+     "company",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "sale",
+     {
+      "shot": "wide",
+      "on": [
+       "dyson",
+       "worker"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "1993",
+    "sub": "THE FIRST DYSON",
+    "at": "ninety-three",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "factory",
+    "col": "#6b4de6",
+    "text": "DYSON",
+    "props": [
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "forklift",
+      "at": [
+       4.2,
+       -2.6
+      ],
+      "ry": -0.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "worker"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "proud",
+     "then": [
+      "point",
+      "factory",
+      "present",
+      "name"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "cheer",
+     "then": [
+      "wave",
+      "workers"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1
+    }
+   ],
+   "say": "Remember the shed full of failed vacuums? Now there's a whole factory. With workers. And boxes. And his name on the wall.",
+   "cams": [
+    [
+     "factory",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "name",
+     {
+      "shot": "wide",
+      "on": [
+       "dyson",
+       "worker"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "factory",
+    "col": "#6b4de6",
+    "text": "DYSON",
+    "props": [
+     {
+      "type": "conveyor",
+      "at": [
+       0,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.0,
+       -0.6
+      ]
+     },
+     {
+      "type": "forklift",
+      "at": [
+       4.2,
+       -2.6
+      ],
+      "ry": -0.6
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "worker"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.0
+     ],
+     "pose": "hips",
+     "then": [
+      "point",
+      "nobody",
+      "determined",
+      "right"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "pose": "nervous",
+     "then": [
+      "shrug",
+      "right"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "face": -1
+    }
+   ],
+   "say": "Remember, all the big companies said nobody would buy a vacuum without a bag. Now it's time to find out who was right.",
+   "cams": [
+    [
+     "nobody",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "right",
+     {
+      "shot": "wide",
+      "on": [
+       "dyson",
+       "worker"
+      ],
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "WHO WAS RIGHT?",
+    "at": "right",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "ELECTRONICS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "washer",
+      "at": [
+       2.7,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "shopper",
+     "dyson"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "surprised",
+     "then": [
+      "present",
+      "see",
+      "excited",
+      "spin"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      -0.2
+     ]
+    },
+    {
+     "id": "dyson",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "proud",
+     "then": [
+      "point",
+      "clear"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "It looks different from every other vacuum. You can see right inside. A clear bin, where you can watch the dust spin around.",
+   "cams": [
+    [
+     "clear",
+     {
+      "shot": "close",
+      "on": "shopper",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "spin",
+     {
+      "shot": "mid",
+      "on": [
+       "shopper",
+       "dyson"
+      ],
+      "move": "orbitL",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SEE-THROUGH",
+    "sub": "WATCH THE DUST SPIN",
+    "at": "clear",
+    "color": "sky"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "ELECTRONICS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "washer",
+      "at": [
+       2.7,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "shopper",
+     "shopper2"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper2",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "suspicious",
+     "then": [
+      "shrug",
+      "anyone"
+     ],
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "think",
+     "then": [
+      "nervous",
+      "expensive"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "And it's expensive. Much more expensive than the normal vacuums. Shops aren't sure anyone will buy it.",
+   "cams": [
+    [
+     "expensive",
+     {
+      "shot": "close",
+      "on": "shopper2",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "ELECTRONICS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "washer",
+      "at": [
+       2.7,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "shopper",
+     "shopper2"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "present",
+     "then": [
+      "shock",
+      "swirling",
+      "disgust",
+      "dirty"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "shopper2",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "shock",
+     "then": [
+      "laugh",
+      "dirty"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "But people try it. And they see the dust swirling around in the clear bin. And they think: wow, that's how dirty my carpet was?",
+   "cams": [
+    [
+     "swirling",
+     {
+      "shot": "close",
+      "on": "shopper",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "dirty",
+     {
+      "shot": "close",
+      "on": "shopper2",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "EWW!",
+    "sub": "SO MUCH DUST",
+    "at": "dirty",
+    "color": "slate"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "ELECTRONICS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "washer",
+      "at": [
+       2.7,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "shopper",
+     "shopper2"
+    ],
+    "move": "truckR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "cheer",
+     "then": [
+      "present",
+      "bags",
+      "dance",
+      "empty"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "shopper2",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "present",
+     "then": [
+      "laugh",
+      "bags"
+     ],
+     "prop": "bag",
+     "face": -1,
+     "move": [
+      [
+       "shop",
+       [
+        4.5,
+        -0.4
+       ]
+      ]
+     ]
+    }
+   ],
+   "say": "And best of all, no more bags. No running out to the shop for new ones. You just empty the bin and keep cleaning.",
+   "cams": [
+    [
+     "bags",
+     {
+      "shot": "mid",
+      "on": "shopper",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "empty",
+     {
+      "shot": "close",
+      "on": "shopper",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "BYE BYE, BAGS",
+    "at": "bags",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "UK BEST SELLER\nDYSON",
+    "sign": "BUSINESS NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anchor",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "best-selling",
+      "cheer",
+      "one"
+     ],
+     "prop": "paper",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "one"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      -0.6
+     ]
+    }
+   ],
+   "say": "In less than two years, the Dyson becomes the best-selling vacuum cleaner in Britain. Number one.",
+   "cams": [
+    [
+     "best-selling",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "one",
+     {
+      "shot": "wide",
+      "on": [
+       "anchor",
+       "dyson"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "NUMBER 1",
+    "sub": "IN BRITAIN",
+    "at": "best-selling",
+    "color": "mint"
+   },
+   "level": 2,
+   "fx": "flash"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "UK BEST SELLER\nDYSON",
+    "sign": "BUSINESS NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "anchor"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "proud",
+     "then": [
+      "wink",
+      "no",
+      "cheer",
+      "country"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "clap",
+     "then": [
+      "present",
+      "country"
+     ],
+     "prop": "paper",
+     "face": -1
+    }
+   ],
+   "say": "The man that every big company said no to now has the most popular vacuum in the whole country.",
+   "cams": [
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "SALES DOWN"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "in",
+    "yaw": 20,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "shock",
+     "then": [
+      "cry",
+      "turned"
+     ],
+     "prop": "paper"
+    },
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "turned"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "It sells more than the vacuums of the very companies that had turned him down.",
+   "cams": [
+    [
+     "turned",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "OUCH",
+    "at": "turned",
+    "color": "berry"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "SALES DOWN"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "sad",
+     "then": [
+      "cry",
+      "throwing"
+     ],
+     "prop": "bag",
+     "face": -1
+    },
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "facepalm",
+     "then": [
+      "angry",
+      "smart"
+     ]
+    }
+   ],
+   "say": "The bag business? Suddenly it doesn't look so smart anymore. People are throwing away their bags.",
+   "cams": [
+    [
+     "throwing",
+     {
+      "shot": "close",
+      "on": "hexec",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "TRIPLE VORTEX"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "in",
+    "yaw": 15,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "then": [
+      "suspicious",
+      "sorry",
+      "wink",
+      "own"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "present",
+     "then": [
+      "laugh",
+      "cyclones"
+     ],
+     "prop": "vacuum:#9a9aa6",
+     "face": -1
+    }
+   ],
+   "say": "So what does Hoover do now? Does it say sorry? Does it ask Dyson to work together? No. It makes its own vacuum with spinning cyclones.",
+   "cams": [
+    [
+     "sorry",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "cyclones",
+     {
+      "shot": "mid",
+      "on": [
+       "hboss",
+       "hexec"
+      ],
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A COPY?",
+    "at": "own",
+    "color": "berry"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "TRIPLE VORTEX"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "smug",
+     "then": [
+      "count",
+      "Triple",
+      "present",
+      "three",
+      "wink",
+      "different"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    },
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "thumbs",
+     "then": [
+      "laugh",
+      "different"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "They call it the Triple Vortex. Dyson's vacuum has two cyclones. Hoover's has three. So it's totally different, right?",
+   "cams": [
+    [
+     "Triple",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "different",
+     {
+      "shot": "close",
+      "on": "hexec",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "TRIPLE VORTEX",
+    "sub": "2 + 1 = NEW?",
+    "at": "Triple",
+    "color": "slate"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "angry",
+     "then": [
+      "present",
+      "patent",
+      "point",
+      "mine",
+      "slam",
+      "copy"
+     ],
+     "prop": "contract"
+    }
+   ],
+   "say": "Dyson doesn't think so. He has a patent on his idea. A patent is a paper that says: this invention is mine. Nobody else may copy it.",
+   "cams": [
+    [
+     "patent",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "copy",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "orbitR",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "PATENT",
+    "sub": "\"THIS IS MINE\"",
+    "at": "patent",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "hboss"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "determined",
+     "then": [
+      "point",
+      "court"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      1.4
+     ]
+    },
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "smug",
+     "then": [
+      "laugh",
+      "giant"
+     ],
+     "prop": "vacuum:#9a9aa6",
+     "face": -1,
+     "enter": [
+      6,
+      1.4
+     ]
+    }
+   ],
+   "say": "So Dyson takes Hoover to court. The giant vacuum company against the man from the shed.",
+   "cams": [
+    [
+     "giant",
+     {
+      "shot": "mid",
+      "on": "hboss",
+      "move": "in",
+      "yaw": -10
+     }
+    ],
+    [
+     "shed",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DYSON vs HOOVER",
+    "at": "court",
+    "color": "berry"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "hboss"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "smug",
+     "then": [
+      "cross",
+      "lawyers"
+     ],
+     "prop": "briefcase",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "present",
+     "then": [
+      "point",
+      "patent",
+      "proud",
+      "first"
+     ],
+     "prop": "contract"
+    }
+   ],
+   "say": "Hoover has lots of lawyers. Dyson has his patent, and thousands of old prototypes that prove the idea was his first.",
+   "cams": [
+    [
+     "lawyers",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "first",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "judge",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "judge",
+     "at": [
+      0.0,
+      -4.8
+     ],
+     "pose": "angry",
+     "then": [
+      "slam",
+      "copied",
+      "point",
+      "purpose"
+     ]
+    },
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "shock",
+     "then": [
+      "scared",
+      "purpose"
+     ],
+     "prop": "vacuum:#9a9aa6",
+     "face": -1
+    }
+   ],
+   "say": "And the judge decides. Hoover copied a key part of Dyson's invention. On purpose.",
+   "cams": [
+    [
+     "copied",
+     {
+      "shot": "wide",
+      "on": [
+       "judge",
+       "hboss"
+      ],
+      "move": "in",
+      "yaw": 0
+     }
+    ],
+    [
+     "purpose",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "COPIED!",
+    "sub": "ON PURPOSE",
+    "at": "copied",
+    "color": "berry"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "hboss"
+    ],
+    "move": "in",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "cry",
+     "then": [
+      "fall",
+      "four"
+     ],
+     "prop": "cheque:\u00a34,000,000",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "surprised",
+     "then": [
+      "cheer",
+      "four",
+      "wink",
+      "no"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "In the end, Hoover has to pay Dyson four million pounds. For copying the vacuum it had once said no to.",
+   "cams": [
+    [
+     "four",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "no",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "\u00a34,000,000",
+    "sub": "HOOVER PAYS DYSON",
+    "at": "four",
+    "color": "lemon"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "courtroom"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "hboss"
+    ],
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      1.4
+     ],
+     "pose": "cry",
+     "then": [
+      "facepalm",
+      "copied"
+     ],
+     "prop": "money",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      1.4
+     ],
+     "pose": "count",
+     "then": [
+      "dance",
+      "mountain",
+      "wink",
+      "door"
+     ],
+     "prop": "money"
+    }
+   ],
+   "say": "Four million pounds. That's a mountain of money. All because they copied the vacuum they once sent out the door.",
+   "cams": [
+    [
+     "mountain",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "door",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "in",
+      "yaw": -10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A MOUNTAIN",
+    "sub": "OF MONEY",
+    "at": "mountain",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "castle",
+    "flag": "#6b4de6"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "queen"
+    ],
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "proud",
+     "then": [
+      "wave",
+      "knight",
+      "cheer",
+      "Sir"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      0.4
+     ]
+    },
+    {
+     "id": "queen",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "present",
+     "then": [
+      "clap",
+      "Sir"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And it keeps getting better for Dyson. In two thousand seven, the man from the shed is made a knight. Sir James Dyson.",
+   "cams": [
+    [
+     "knight",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "Sir",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "SIR JAMES DYSON",
+    "sub": "2007",
+    "at": "Sir",
+    "color": "mint"
+   },
+   "level": 3,
+   "fx": "flash"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "castle",
+    "flag": "#6b4de6"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dyson",
+     "queen"
+    ],
+    "move": "orbitL",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "pose": "dance",
+     "then": [
+      "present",
+      "vacuum",
+      "wink",
+      "shed"
+     ],
+     "prop": "vacuum:#c9a27a"
+    },
+    {
+     "id": "queen",
+     "at": [
+      1.4,
+      0.4
+     ],
+     "pose": "laugh",
+     "then": [
+      "clap",
+      "shed"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "A knight! For a vacuum cleaner! Not bad for a guy who started with cardboard and tape in a shed.",
+   "cams": [
+    [
+     "vacuum",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A KNIGHT!",
+    "sub": "FOR A VACUUM",
+    "at": "knight",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "worker"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "count",
+      "hair",
+      "dance",
+      "richest"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "worker",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "present",
+     "then": [
+      "cheer",
+      "richest"
+     ],
+     "prop": "money",
+     "face": -1,
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Today, his company makes vacuums, hair dryers, fans and much more. And he is one of the richest people in Britain.",
+   "cams": [
+    [
+     "hair",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ],
+    [
+     "richest",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "BILLIONAIRE",
+    "at": "richest",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "think",
+     "then": [
+      "wink",
+      "failed",
+      "type",
+      "Over",
+      "proud",
+      "learned"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "You see, Dyson didn't succeed because he was lucky. He succeeded because he failed. Over and over. And learned something every single time.",
+   "cams": [
+    [
+     "failed",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "learned",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "FAIL. LEARN. REPEAT.",
+    "at": "failed",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "orbitR",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "count",
+     "then": [
+      "shrug",
+      "terrible",
+      "point",
+      "didn",
+      "proud",
+      "better"
+     ],
+     "prop": "vacuum:#9a9aa6"
+    }
+   ],
+   "say": "Five thousand failures sounds terrible. But every failure told him one more thing that didn't work. So the next one could be a little better.",
+   "cams": [
+    [
+     "terrible",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "better",
+     {
+      "shot": "mid",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "SALES DOWN"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "hexec"
+    ],
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "scared",
+     "then": [
+      "nervous",
+      "bad",
+      "cry",
+      "bag"
+     ],
+     "prop": "bag"
+    },
+    {
+     "id": "hexec",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "facepalm",
+      "bag"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And the big companies? They said no, not because the idea was bad, but because they were scared of losing their bag money.",
+   "cams": [
+    [
+     "scared",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SCARED",
+    "sub": "OF LOSING BAG MONEY",
+    "at": "scared",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "boardroom",
+    "sign": "HOOVER",
+    "screen": "SALES DOWN"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "hboss",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "present",
+     "then": [
+      "sad",
+      "lost"
+     ],
+     "prop": "bag"
+    }
+   ],
+   "say": "They protected the bags. And lost the future.",
+   "cams": [
+    [
+     "lost",
+     {
+      "shot": "mid",
+      "on": "hboss",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "supermarket",
+    "sign": "ELECTRONICS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.9,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "washer",
+      "at": [
+       2.7,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "shopper",
+     "shopper2"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "shopper",
+     "at": [
+      -1.2,
+      -0.2
+     ],
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "never"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "shopper2",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "pose": "disgust",
+     "then": [
+      "wave",
+      "back"
+     ],
+     "prop": "bag",
+     "face": -1
+    }
+   ],
+   "say": "Because once people saw a vacuum without a bag, they never wanted to go back.",
+   "cams": [
+    [
+     "never",
+     {
+      "shot": "close",
+      "on": "shopper2",
+      "move": "push",
+      "yaw": -10
+     }
+    ]
+   ]
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "HOOVER BOSS:\n\"I DO REGRET...\"",
+    "sign": "TV INTERVIEW"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anchor",
+     "rutter"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "rutter"
+   },
+   "cast": [
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "talk",
+     "then": [
+      "point",
+      "Rutter"
+     ],
+     "prop": "mic",
+     "face": -1
+    },
+    {
+     "id": "rutter",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "nervous",
+     "then": [
+      "think",
+      "amazing"
+     ],
+     "enter": [
+      -6,
+      -0.6
+     ]
+    }
+   ],
+   "say": "Years later, a Hoover boss named Mike Rutter was asked about it on British TV. And he said something amazing.",
+   "cams": [
+    [
+     "Rutter",
+     {
+      "shot": "close",
+      "on": "rutter",
+      "move": "push",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOOVER BOSS",
+    "sub": "ON TV",
+    "at": "Rutter",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "HOOVER BOSS:\n\"I DO REGRET...\"",
+    "sign": "TV INTERVIEW"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "rutter",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "rutter",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "sad",
+     "then": [
+      "embarrassed",
+      "regret"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "He said: I do regret that Hoover did not take the technology off Dyson.",
+   "cams": [
+    [
+     "regret",
+     {
+      "shot": "extreme",
+      "on": "rutter",
+      "move": "push",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"I DO REGRET...\"",
+    "at": "regret",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "HOOVER BOSS:\n\"I DO REGRET...\"",
+    "sign": "TV INTERVIEW"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rutter",
+     "anchor"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "rutter",
+     "at": [
+      -1.6,
+      -0.6
+     ],
+     "pose": "shrug",
+     "then": [
+      "present",
+      "bought",
+      "facepalm",
+      "shelf"
+     ],
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "anchor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "shock",
+     "then": [
+      "fall",
+      "used"
+     ],
+     "face": -1
+    }
+   ],
+   "say": "And then he explained why. Because if Hoover had bought it, it would have lain on the shelf and not been used.",
+   "cams": [
+    [
+     "shelf",
+     {
+      "shot": "close",
+      "on": "rutter",
+      "move": "push",
+      "yaw": 10
+     }
+    ],
+    [
+     "used",
+     {
+      "shot": "wide",
+      "on": [
+       "rutter",
+       "anchor"
+      ],
+      "move": "out",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "ON THE SHELF",
+    "sub": "NEVER USED",
+    "at": "shelf",
+    "color": "slate"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "hboss",
+     "dyson"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "hboss"
+   },
+   "cast": [
+    {
+     "id": "hboss",
+     "at": [
+      1.2,
+      0.0
+     ],
+     "pose": "smug",
+     "then": [
+      "embarrassed",
+      "missed",
+      "facepalm",
+      "hide"
+     ],
+     "prop": "bag",
+     "face": -1
+    },
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "wink",
+     "then": [
+      "laugh",
+      "hide"
+     ],
+     "prop": "vacuum:#ffd23f",
+     "enter": [
+      -6,
+      0
+     ]
+    }
+   ],
+   "say": "So Hoover's only regret? Not that it missed a great idea. But that it didn't get the chance to hide it.",
+   "cams": [
+    [
+     "missed",
+     {
+      "shot": "close",
+      "on": "hboss",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "hide",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "in",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "HIDE IT?!",
+    "at": "hide",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       -2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.6,
+       -1.8
+      ],
+      "s": 1.2
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       -2.8,
+       -0.8
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.9,
+       -1.0
+      ],
+      "s": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "dyson",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "pose": "proud",
+     "then": [
+      "count",
+      "failures",
+      "present",
+      "buried"
+     ],
+     "prop": "vacuum:#ffd23f"
+    }
+   ],
+   "say": "Five thousand, one hundred and twenty-six failures. And one vacuum the biggest company in Britain wished it could have buried.",
+   "cams": [
+    [
+     "failures",
+     {
+      "shot": "close",
+      "on": "dyson",
+      "move": "push",
+      "yaw": 0
+     }
+    ],
+    [
+     "buried",
+     {
+      "shot": "wide",
+      "on": "dyson",
+      "move": "crane",
+      "yaw": 0
+     }
+    ]
+   ],
+   "card": {
+    "big": "1 WINNER",
+    "sub": "AFTER 5,126 FAILS",
+    "at": "buried",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dyson",
+     "wife",
+     "hboss"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "dyson",
+     "at": [
+      -1.6,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "vacuum:#ffd23f"
+    },
+    {
+     "id": "wife",
+     "at": [
+      0.0,
+      0.1
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "hboss",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "pose": "facepalm",
+     "prop": "bag",
+     "face": -1
+    }
+   ],
+   "say": "Follow for more true stories like this.",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
