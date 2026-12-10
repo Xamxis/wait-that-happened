@@ -101,5 +101,5 @@ b('payoff', SENATE, "A senator even called it a meaningful moment in U.S. histor
   [c('senator', [-1.6, 1.4], 'pitch', ['proud', 'meaningful', 'cheer', 'Senate'], prop='can:CLASSIC', enter=[-6, 1.4]), c('keough', [1.6, 1.4], 'surprised', ['laugh', 'Senate'], prop='can:CLASSIC', face=-1)],
   cam('mid', 'senator', 'in', 10), [['soda', cam('wide', ['senator', 'keough'], 'in', 0)]],
   card={'big': '"MEANINGFUL"', 'sub': 'U.S. SENATE', 'at': 'meaningful', 'color': 'lemon'}, level=3, fx='shake')
-outro(LIVING, [c('grandma', [-0.6, -2.8], 'cheer', prop='can:CLASSIC'), c('fan', [0.7, -3.7], 'wave', prop='can:CLASSIC', face=-1)], ['grandma', 'fan'])
+outro(LOT, [c('grandma', [-1.0, 0.0], 'cheer', prop='can:CLASSIC'), c('fan', [1.0, 0.0], 'wave', prop='can:CLASSIC', face=-1)], ['grandma', 'fan'])
 make('2027-01-03-t3', {'highlight': ['soda', 'Dodo', 'Castro', 'Old', 'Coke', 'Senate', 'meaningful', 'seventy-nine'], 'caps': CAPS})

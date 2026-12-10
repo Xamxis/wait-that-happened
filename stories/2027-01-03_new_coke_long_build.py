@@ -394,7 +394,7 @@ story = {
            ['eight thousand', '8,000'], ['four hundred', '400'], ['Fifteen hundred', '1,500'], ['two hundred thousand', '200,000'], ['ninety-nine', '99'], ['twenty nineteen', '2019'],
            ['one hundred', '100'], ['twenty-third', '23rd'], ['Coke Two', 'Coke II']],
   'cast': CAST,
-  'thumb': {'top': 'COCA-COLA CHANGED ITS RECIPE', 'big': '79 DAYS', 'pill': 'OF TOTAL CHAOS', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
+  'thumb': {'top': 'COKE CHANGED ITS RECIPE', 'big': '79 DAYS', 'pill': 'OF TOTAL CHAOS', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
             'cast': [{'id': 'goiz', 'pose': 'shock', 'prop': 'can:NEW', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
   'beats': B,
 }
