@@ -40,7 +40,6 @@
 - 2026-12-22: (Vorrat) Doritos from Disneyland leftovers (famous story): Casa de Fritos 1955, stale tortillas thrown away, Alex Foods salesman: cut and fry, Arch West 1964 deal, national 1966, name = little golden things
 - 2026-12-24: (Vorrat) Frisbee from Frisbie Pie Company tins: students yelling 'Frisbie!', Fred Morrison + Lu cake pan on beach, 25 cents offer, Pluto Platter sold to Wham-O 23 Jan 1957, renamed Frisbee, 100M+ sold by 1977
 - RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
-- RESERVIERT 2027-01-05 (Vorrat Shorts-2): Superman's creators sold him for $130 (1938)
 - RESERVIERT 2027-01-07 (Vorrat Shorts-2): Nike's first sole was made in a waffle iron (Bill Bowerman)
 - RESERVIERT 2027-01-08 (Vorrat Shorts-2): Teenage Mutant Ninja Turtles began as a joke comic paid with a tax refund
 - 2026-12-25: Rudolph began as a free Montgomery Ward Christmas booklet (Robert May 1939, boss first said no to the red nose, 2.4M copies first year; Gene Autry didn't like the song, wife Ina did, No. 1 by Christmas 1949)
@@ -50,3 +49,4 @@
 - 2027-01-01: Ketchup was sold as medicine (1830s Dr. John Cook Bennett: tomatoes cure tummy trouble, eat them as ketchup; tomato pills by Miles/Phelps; farming magazine called it quackery; many pills had no tomato)
 - 2027-01-02: Nintendo tried instant rice and taxis (1960s under Hiroshi Yamauchi: Daiya taxi company, love hotels, instant rice flopped; playing cards first, then toys and video games)
 - 2027-01-04: Pet Rock made Gary Dahl a millionaire (1975 idea in a bar, rocks from Rosarito Beach in a box with straw + training manual, $3.95 each, ~1.5 million sold in months)
+- 2027-01-05: Superman rights sold for $130 (Siegel & Shuster 1938 to Detective Comics; Action Comics #1 copy later sold for $3.2M in 2014 / ~$6M 2024)

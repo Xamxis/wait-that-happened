@@ -1,0 +1,762 @@
+{
+ "style": "cine",
+ "slug": "superman_130_dollars",
+ "length": "medium",
+ "highlight": [
+  "Superman",
+  "hero",
+  "planet",
+  "no",
+  "years",
+  "yes",
+  "page",
+  "everything",
+  "cents",
+  "sold",
+  "million"
+ ],
+ "caps": [
+  [
+   "one hundred thirty dollars",
+   "$130"
+  ],
+  [
+   "nineteen thirties",
+   "1930s"
+  ],
+  [
+   "nineteen thirty-eight",
+   "1938"
+  ],
+  [
+   "ten cents",
+   "10\u00a2"
+  ],
+  [
+   "two hundred thousand",
+   "200,000"
+  ],
+  [
+   "twenty twenty-six",
+   "2026"
+  ],
+  [
+   "fifteen million dollars",
+   "$15 MILLION"
+  ],
+  [
+   "ten dollars",
+   "$10"
+  ]
+ ],
+ "cast": {
+  "jerry": {
+   "preset": "student1",
+   "glasses": true,
+   "hairStyle": "slick",
+   "hair": "#2e211b",
+   "shirt": "#2fd6a3"
+  },
+  "joe": {
+   "preset": "artist1",
+   "glasses": true,
+   "hairStyle": "curly",
+   "hair": "#2e211b"
+  },
+  "boss": {
+   "preset": "investor2",
+   "hat": {
+    "type": "top",
+    "color": "#1d1d24"
+   },
+   "jacket": "#3a3356"
+  },
+  "editor": {
+   "preset": "reporter1",
+   "hat": {
+    "type": "cap",
+    "color": "#8a5a3c"
+   },
+   "vest": "#8a5a3c"
+  },
+  "fan": {
+   "preset": "student2"
+  },
+  "fan2": {
+   "preset": "tourist1"
+  },
+  "seller": {
+   "preset": "mail1"
+  },
+  "auct": {
+   "preset": "host2"
+  },
+  "buyer": {
+   "preset": "banker2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "DETECTIVE COMICS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jerry"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "jerry",
+    "dist": 4.4
+   },
+   "cast": [
+    {
+     "id": "jerry",
+     "at": [
+      -0.4,
+      0.5
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "cheque:$130",
+     "then": [
+      "shock",
+      "sold",
+      "sad",
+      "dollars"
+     ]
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "pose": "smug",
+     "face": -1,
+     "prop": "herocomic",
+     "then": [
+      "laugh",
+      "dollars"
+     ],
+     "enter": [
+      6,
+      1
+     ]
+    }
+   ],
+   "say": "Superman was sold for just one hundred thirty dollars.",
+   "cams": [
+    [
+     "sold",
+     {
+      "shot": "mid",
+      "on": [
+       "jerry",
+       "boss"
+      ],
+      "yaw": 0,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$130?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "tv": false,
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.2,
+       -3.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       -4.6,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jerry",
+     "joe"
+    ],
+    "yaw": -30,
+    "move": "push",
+    "focus": "jerry"
+   },
+   "cast": [
+    {
+     "id": "jerry",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "write",
+     "face": 1,
+     "prop": "paper",
+     "then": [
+      "excited",
+      "hero",
+      "point",
+      "planet"
+     ],
+     "enter": [
+      -4,
+      -2
+     ]
+    },
+    {
+     "id": "joe",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "write",
+     "face": -1,
+     "prop": "pen",
+     "then": [
+      "present",
+      "hero",
+      "proud",
+      "planet"
+     ]
+    }
+   ],
+   "say": "In the nineteen thirties, two young friends, Jerry Siegel and Joe Shuster, dreamed up a super strong hero from another planet.",
+   "cams": [
+    [
+     "hero",
+     {
+      "shot": "close",
+      "on": [
+       "joe"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "joe"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1930s",
+    "sub": "A HERO FROM SPACE",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "NEWSPAPER CO.",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       3.4,
+       -3.2
+      ]
+     },
+     {
+      "type": "newspaperStack",
+      "at": [
+       -3.8,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor",
+     "jerry"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "editor"
+   },
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      -0.6,
+      -1.6
+     ],
+     "pose": "laugh",
+     "face": 1,
+     "prop": "paper",
+     "then": [
+      "slam",
+      "no.",
+      "point",
+      "Again",
+      "cross",
+      "years"
+     ]
+    },
+    {
+     "id": "jerry",
+     "at": [
+      1.2,
+      -1.4
+     ],
+     "pose": "pitch",
+     "face": -1,
+     "prop": "herocomic",
+     "then": [
+      "sad",
+      "no.",
+      "cry",
+      "years"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "But the newspaper companies said no. Again and again, for years.",
+   "cams": [
+    [
+     "Again",
+     {
+      "shot": "close",
+      "on": [
+       "editor"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "editor"
+     }
+    ],
+    [
+     "years",
+     {
+      "shot": "mid",
+      "on": [
+       "editor",
+       "jerry"
+      ],
+      "yaw": 0,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO! NO! NO!",
+    "sub": "FOR YEARS",
+    "at": "no.",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "DETECTIVE COMICS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "jerry"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "count",
+     "face": 1,
+     "prop": "money",
+     "then": [
+      "present",
+      "page",
+      "smug",
+      "everything"
+     ],
+     "enter": [
+      -6,
+      1
+     ]
+    },
+    {
+     "id": "jerry",
+     "at": [
+      0.9,
+      0.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "cheque:$130",
+     "then": [
+      "cheer",
+      "yes",
+      "shock",
+      "everything"
+     ]
+    },
+    {
+     "id": "joe",
+     "at": [
+      2.3,
+      0.4
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "herocomic",
+     "then": [
+      "dance",
+      "yes",
+      "confused",
+      "everything"
+     ],
+     "enter": [
+      7,
+      1
+     ]
+    }
+   ],
+   "say": "Finally, a comic book company said yes. It paid ten dollars a page. Thirteen pages. One hundred thirty dollars, for everything!",
+   "cams": [
+    [
+     "Thirteen",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "boss"
+     }
+    ],
+    [
+     "everything",
+     {
+      "shot": "mid",
+      "on": [
+       "jerry",
+       "joe"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$10 A PAGE",
+    "sub": "13 PAGES = $130",
+    "at": "ten",
+    "color": "lemon"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "town",
+    "sign": "NEWS",
+    "props": [
+     {
+      "type": "kiosk",
+      "at": [
+       2.8,
+       -2.6
+      ]
+     },
+     {
+      "type": "newspaperStack",
+      "at": [
+       -2.2,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fan",
+     "seller"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "fan"
+   },
+   "cast": [
+    {
+     "id": "fan",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "herocomic",
+     "then": [
+      "cheer",
+      "cents",
+      "dance",
+      "sold"
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "run": true
+    },
+    {
+     "id": "seller",
+     "at": [
+      1.2,
+      -1.4
+     ],
+     "pose": "count",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "shock",
+      "thousand",
+      "cheer",
+      "out!"
+     ]
+    },
+    {
+     "id": "fan2",
+     "at": [
+      2.4,
+      -1.2
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "herocomic:#2fd6a3",
+     "then": [
+      "clap",
+      "sold"
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "thousand",
+     "run": true
+    }
+   ],
+   "say": "In nineteen thirty-eight, the comic cost ten cents. All two hundred thousand copies sold out!",
+   "cams": [
+    [
+     "thousand",
+     {
+      "shot": "mid",
+      "on": [
+       "fan",
+       "seller",
+       "fan2"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "SOLD OUT!",
+    "sub": "200,000 COPIES",
+    "at": "sold",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "museum",
+    "paintings": true,
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       1.6,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "auct",
+     "buyer",
+     "editor"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "buyer"
+   },
+   "cast": [
+    {
+     "id": "auct",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "pose": "point",
+     "face": -1,
+     "prop": "herocomic",
+     "then": [
+      "cheer",
+      "million"
+     ]
+    },
+    {
+     "id": "buyer",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "cheque:$15 MILLION",
+     "then": [
+      "present",
+      "million",
+      "dance",
+      "Not"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "editor",
+     "at": [
+      -2.0,
+      -1.8
+     ],
+     "pose": "smug",
+     "face": 1,
+     "prop": "paper",
+     "then": [
+      "shock",
+      "million",
+      "facepalm",
+      "Not",
+      "fall",
+      "wanted"
+     ]
+    }
+   ],
+   "say": "And in twenty twenty-six, one copy of that ten-cent comic sold for fifteen million dollars. Not bad for a hero nobody wanted.",
+   "cams": [
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "editor",
+       "buyer"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$15 MILLION",
+    "sub": "FOR ONE COPY (2026)",
+    "at": "fifteen",
+    "color": "lemon",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "museum",
+    "paintings": true,
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       1.6,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "auct",
+     "buyer",
+     "editor"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "auct",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "herocomic"
+    },
+    {
+     "id": "buyer",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "cheque:$15 MILLION"
+    },
+    {
+     "id": "editor",
+     "at": [
+      -2.0,
+      -1.8
+     ],
+     "pose": "cry",
+     "face": 1,
+     "prop": "paper"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
