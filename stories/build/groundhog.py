@@ -51,7 +51,7 @@ beats=[
   say="You see, weather scientists checked. Over ten years, Phil was right only about three times out of ten."),
  dict(part="payoff",loc=PARTY,cam=C("mid",["boss","sci"],10,"in",focus="sci",dist=5),
   cams=[["party",C("close","boss",-10,"in",focus="boss")]],
-  cast=[dict(id="sci",at=[0.8,-0.6],enter=[7,0],pose="present",prop="money",then=["laugh","coin"],face=-1),
+  cast=[dict(id="sci",at=[0.8,-0.6],pose="present",prop="money",then=["laugh","coin"],face=-1),
         dict(id="boss",at=[-0.7,-0.6],pose="proud",prop="groundhog:hat",then=["shock","coin","dance","party"],face=1)],
   card=dict(big="COIN FLIP: 5/10",sub="PHIL: ABOUT 3/10",at="coin",color="lemon"),
   say="A coin flip would do better. But nobody throws a party for a coin."),
