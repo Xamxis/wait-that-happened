@@ -1,0 +1,66 @@
+import json
+C=lambda shot,on,yaw=0,move='in',**k: dict(shot=shot,on=on if isinstance(on,list) else [on],yaw=yaw,move=move,**k)
+BAKERY={"type":"diner","sign":"FRISBIE PIES","props":[{"type":"cake","at":[0.9,-4.2],"y":1.13}]}
+CAMPUS={"type":"park","props":[{"type":"bookStack","at":[2.2,-2.2]}]}
+BEACH={"type":"beach"}
+FAC={"type":"factory","text":"WHAM-O TOYS","col":"#2fd6a3"}
+beats=[
+ dict(part="hook",loc=CAMPUS,cam=C("mid","stu",20,"in",focus="stu",dist=4.2),
+  cams=[["tin",C("close","stu",-10,"push",focus="stu")]],
+  cast=[dict(id="stu",at=[-0.2,-0.6],pose="present",prop="pietin",then=["excited","started","point","tin"],face=1)],
+  card=dict(big="A PIE TIN?!",sub="",at=0,color="lemon"),
+  say="The Frisbee started as an empty pie tin."),
+ dict(part="setup",loc=BAKERY,cam=C("mid",["baker","stu"],10,"in",focus="baker",dist=5),
+  cams=[["pies",C("mid",["stu","baker"],-15,"orbitR",focus="stu")]],
+  cast=[dict(id="baker",at=[-0.7,-1.8],pose="present",prop="pietin:pie",then=["proud","Frisbie"],face=1),
+        dict(id="stu",at=[0.8,-1.8],enter=[7,-1],pose="excited",prop="money",then=["cheer","pies"],face=-1)],
+  card=dict(big="FRISBIE PIES",sub="CONNECTICUT, USA",at="Frisbie",color="mint"),
+  say="College students in Connecticut loved the pies from the Frisbie Pie Company."),
+ dict(part="setup",loc=CAMPUS,cam=C("wide",["stu","stu2"],15,"push",focus="stu",dist=7),
+  cams=[["yelling",C("mid",["stu2"],-10,"in",focus="stu2")]],
+  cast=[dict(id="stu",at=[-1.6,-0.6],pose="point",prop="pietin",then=["cheer","threw"],face=1),
+        dict(id="stu2",at=[1.6,-0.6],enter=[7,0],run=True,pose="excited",prop="pietin",then=["cheer","yelling"],face=-1)],
+  card=dict(big='"FRISBIE!"',sub="",at="yelling",color="#ff8a3d"),
+  say="Then they threw the empty tins to each other, yelling: Frisbie!"),
+ dict(part="esc1",level=1,loc=BEACH,cam=C("wide",["fred","lu"],15,"truckL",focus="fred",dist=7),
+  cams=[["beach",C("mid",["fred","lu"],-10,"in",focus="fred")]],
+  cast=[dict(id="fred",at=[-1.2,-0.4],enter=[-7,0],pose="point",prop="pietin",then=["cheer","beach"],face=1),
+        dict(id="lu",at=[1.0,-0.4],pose="excited",then=["clap","beach"],face=-1)],
+  card=dict(big="CALIFORNIA",sub="FRED AND LU",at="California",color="mint"),
+  say="Meanwhile in California, Fred Morrison and his girlfriend Lu tossed a cake pan on the beach."),
+ dict(part="mock",level=1,loc=BEACH,cam=C("mid",["guy","fred"],10,"in",focus="guy"),
+  cams=[["quarter",C("close","fred",-10,"in",focus="fred")]],
+  cast=[dict(id="guy",at=[-1.0,-0.4],enter=[-7,0],pose="pitch",prop="money",then=["laugh","quarter"],face=1),
+        dict(id="fred",at=[0.6,-0.4],pose="confused",prop="pietin",then=["shock","quarter","count","it"],face=-1)],
+  card=dict(big="25 CENTS!",sub="FOR A CAKE PAN?!",at="twenty",color="lemon"),
+  say="A stranger laughed and offered them a quarter for it!"),
+ dict(part="esc2",level=2,loc=FAC,cam=C("mid",["fred","boss"],10,"in",focus="fred",dist=4.8),
+  cams=[["Wham",C("mid",["boss","fred"],-15,"orbitR",focus="boss")]],
+  cast=[dict(id="fred",at=[-0.8,-2.6],pose="present",prop="pietin:#ff4f7b",then=["proud","Platter"],face=1),
+        dict(id="boss",at=[0.8,-2.6],enter=[7,-1],enterAt="toy",pose="write",prop="cheque:DEAL!",then=["cheer","bought"],face=-1)],
+  card=dict(big="PLUTO PLATTER",sub="SOLD TO WHAM-O IN 1957",at="Pluto",color="#ff8a3d"),
+  say="Fred made a plastic one called the Pluto Platter, and in nineteen fifty-seven, a toy company named Wham-O bought it."),
+ dict(part="esc3",level=3,loc=FAC,cam=C("mid",["boss"],-10,"in",focus="boss",dist=4.4),
+  cams=[["Frisbee",C("close","boss",10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[0.0,-2.6],pose="think",prop="sign:FRISBIE?",then=["excited","renamed","present","Frisbee"],face=1)],
+  card=dict(big="FRISBEE",sub="NAMED AFTER THE PIE TINS",at="Frisbee",color="lemon"),
+  say="Then Wham-O heard about the college kids yelling Frisbie, and renamed the toy: Frisbee!"),
+ dict(part="payoff",loc=CAMPUS,cam=C("mid",["stu","fred"],10,"in",focus="stu",dist=5),
+  cams=[["Not",C("mid",["baker"],-10,"in",focus="baker")]],
+  cast=[dict(id="stu",at=[-1.2,-0.6],pose="cheer",prop="pietin:#2fd6a3",then=["dance","million"],face=1),
+        dict(id="fred",at=[0.2,-0.6],pose="count",prop="money",face=-1),
+        dict(id="baker",at=[1.5,-0.6],enter=[7,0],pose="shock",prop="pietin:pie",then=["fall","tin"],face=-1)],
+  card=dict(big="100 MILLION+",sub="SOLD BY 1977",at="hundred",until="Not",color="lemon"),
+  say="By nineteen seventy-seven, more than a hundred million were sold. Not bad for an empty pie tin."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=CAMPUS,cam=C("mid",["stu","fred","baker"],0,"out"),
+  cast=[dict(id="stu",at=[-1.2,-0.6],pose="wave",prop="pietin:#2fd6a3",face=1),dict(id="fred",at=[0.2,-0.6],pose="wave",prop="pietin:#ff4f7b",face=-1),dict(id="baker",at=[1.5,-0.6],pose="facepalm",prop="pietin:pie",face=-1)],say="")
+]
+story={"style":"cine","slug":"frisbee_pie_tin","length":"medium",
+ "highlight":["Frisbee","pie tin","Frisbie","yelling","beach","quarter","Pluto Platter","Wham-O","renamed","hundred million"],
+ "caps":[["nineteen fifty-seven","1957"],["nineteen seventy-seven","1977"],["a quarter","25 CENTS"],["a hundred million","100 MILLION"]],
+ "cast":{"stu":{"preset":"student1","shirt":"#6b4de6"},"stu2":{"preset":"student2","shirt":"#ffd23f"},
+  "baker":{"preset":"chef2","hair":"#c8c8c8"},"fred":{"preset":"pilot1","hat":{"type":"cap","color":"#ff8a3d"}},
+  "lu":{"preset":"popstar2"},"guy":{"preset":"tourist1"},"boss":{"preset":"ceo2","jacket":"#2fd6a3","glasses":True}},
+ "beats":beats}
+json.dump(story,open('/home/claude/jobs/2026-12-24-1/story.json','w'),indent=1)
+print(sum(len(b['say'].split()) for b in beats))

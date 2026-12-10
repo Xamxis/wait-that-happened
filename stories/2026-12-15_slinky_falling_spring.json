@@ -1,0 +1,839 @@
+{
+ "style": "cine",
+ "slug": "slinky_falling_spring",
+ "length": "medium",
+ "highlight": [
+  "spring",
+  "toy",
+  "ships",
+  "Flip",
+  "flop",
+  "dictionary",
+  "Slinky",
+  "didn't",
+  "ramp",
+  "Four hundred",
+  "three hundred million"
+ ],
+ "caps": [
+  [
+   "nineteen forty-three",
+   "1943"
+  ],
+  [
+   "nineteen forty-five",
+   "1945"
+  ],
+  [
+   "Four hundred",
+   "400"
+  ],
+  [
+   "ninety minutes",
+   "90 MINUTES"
+  ],
+  [
+   "three hundred million",
+   "300 MILLION"
+  ]
+ ],
+ "cast": {
+  "rich": {
+   "preset": "inventor2",
+   "outfit": "overalls",
+   "shirt": "#2fd6a3",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "glasses": false
+  },
+  "pal": {
+   "preset": "builder1"
+  },
+  "betty": {
+   "preset": "teacher1",
+   "dress": "#ff4f7b",
+   "hairStyle": "curly"
+  },
+  "clerk": {
+   "preset": "clerk2",
+   "vest": "#6b4de6"
+  },
+  "kid1": {
+   "preset": "tourist1"
+  },
+  "kid2": {
+   "preset": "grandpa2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "factory",
+    "text": "SHIPYARD",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       1.4,
+       -3.6
+      ]
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       1.2,
+       -3.6
+      ],
+      "y": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "rich",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "toy",
+     {
+      "shot": "close",
+      "on": [
+       "rich"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -0.2,
+      -2.6
+     ],
+     "pose": "present",
+     "prop": "slinky",
+     "then": [
+      "surprised",
+      "falling",
+      "excited",
+      "toy"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "OOPS!",
+    "sub": "",
+    "at": 0,
+    "until": "toy",
+    "color": "lemon"
+   },
+   "say": "One falling spring became a world famous toy."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "harbour"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "rich"
+    ],
+    "yaw": 20,
+    "move": "truckL",
+    "focus": "rich",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "springs",
+     {
+      "shot": "mid",
+      "on": [
+       "rich"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      0.0,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "point",
+     "prop": "paper",
+     "then": [
+      "think",
+      "springs"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1943",
+    "sub": "ENGINEER AT A SHIPYARD",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen forty-three, engineer Richard James was working with springs for ships."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "SHIPYARD",
+    "props": [
+     {
+      "type": "workbench",
+      "at": [
+       1.4,
+       -3.6
+      ]
+     },
+     {
+      "type": "toolbox",
+      "at": [
+       1.2,
+       -3.6
+      ],
+      "y": 0.9
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich",
+     "pal"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "rich"
+   },
+   "cams": [
+    [
+     "flip",
+     {
+      "shot": "close",
+      "on": [
+       "rich"
+      ],
+      "yaw": 15,
+      "move": "in",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -0.6,
+      -2.6
+     ],
+     "pose": "shock",
+     "prop": "slinky",
+     "then": [
+      "surprised",
+      "stepping",
+      "dance",
+      "flip"
+     ],
+     "face": 1
+    },
+    {
+     "id": "pal",
+     "at": [
+      1.0,
+      -2.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "confused",
+     "then": [
+      "laugh",
+      "flip"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FLIP! FLOP!",
+    "sub": "IT KEPT WALKING",
+    "at": "flip",
+    "color": "#ff8a3d"
+   },
+   "say": "He saw a spring fall, and instead of just landing, it kept stepping. Flip, flop, flip!"
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "night": true,
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       0.3,
+       -2.6
+      ],
+      "y": 0.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "betty",
+     "rich"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "betty",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "Slinky",
+     {
+      "shot": "close",
+      "on": [
+       "betty"
+      ],
+      "yaw": -20,
+      "move": "in",
+      "focus": "betty"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "betty",
+     "at": [
+      -0.8,
+      -3.4
+     ],
+     "pose": "think",
+     "prop": "book",
+     "then": [
+      "excited",
+      "Slinky",
+      "proud",
+      "graceful"
+     ],
+     "face": 1
+    },
+    {
+     "id": "rich",
+     "at": [
+      0.6,
+      -3.6
+     ],
+     "enter": [
+      5,
+      -2
+     ],
+     "pose": "present",
+     "prop": "slinky",
+     "then": [
+      "cheer",
+      "Slinky"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SLINKY",
+    "sub": "= SLEEK AND GRACEFUL",
+    "at": "Slinky",
+    "color": "lemon"
+   },
+   "say": "His wife Betty flipped through a dictionary for a name and found Slinky. It means sleek and graceful."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       1.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -1.8,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich",
+     "clerk"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "clerk"
+   },
+   "cams": [
+    [
+     "nobody",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk",
+       "rich"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -0.8,
+      -2.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "pitch",
+     "prop": "slinky",
+     "then": [
+      "nervous",
+      "nobody",
+      "sad",
+      "bought"
+     ],
+     "face": 1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.8,
+      -2.8
+     ],
+     "pose": "cross",
+     "then": [
+      "laugh",
+      "want",
+      "shrug",
+      "nobody"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO THANKS",
+    "sub": "TOY STORES SAID NO",
+    "at": "want",
+    "color": "berry"
+   },
+   "say": "But toy stores didn't want it. And at first, almost nobody bought one."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "supermarket",
+    "sign": "GIMBELS TOYS",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       -1.8,
+       -3.6
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.2,
+       -3.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "rich"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "rich",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "ramp",
+     {
+      "shot": "mid",
+      "on": [
+       "rich",
+       "kid1"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "slinky",
+     "then": [
+      "point",
+      "ramp",
+      "excited",
+      "store"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid1",
+     "at": [
+      1.5,
+      -2.8
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "enterAt": "ramp",
+     "pose": "surprised",
+     "then": [
+      "excited",
+      "store"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "LIVE DEMO",
+    "sub": "NOVEMBER 1945",
+    "at": "November",
+    "color": "mint"
+   },
+   "say": "So in November nineteen forty-five, Richard let it walk down a ramp in a big Philadelphia store."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "supermarket",
+    "sign": "GIMBELS TOYS",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       -1.8,
+       -3.6
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.2,
+       -3.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid1",
+     "kid2",
+     "rich"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "kid1"
+   },
+   "cams": [
+    [
+     "ninety",
+     {
+      "shot": "full",
+      "on": [
+       "rich",
+       "kid1",
+       "kid2"
+      ],
+      "yaw": 10,
+      "move": "out",
+      "focus": "rich"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -1.4,
+      -2.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "ninety"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid1",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "pose": "cheer",
+     "prop": "slinky",
+     "then": [
+      "dance",
+      "ninety"
+     ],
+     "face": -1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.3,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "ninety"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "400",
+    "sub": "SOLD IN 90 MINUTES",
+    "at": "Four",
+    "color": "lemon"
+   },
+   "fx": "shake",
+   "say": "Four hundred Slinkys sold in ninety minutes!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       1.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -1.8,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich",
+     "betty"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "rich"
+   },
+   "cams": [
+    [
+     "fell",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -1.2,
+      -2.8
+     ],
+     "pose": "proud",
+     "prop": "slinky",
+     "then": [
+      "dance",
+      "million"
+     ],
+     "face": 1
+    },
+    {
+     "id": "betty",
+     "at": [
+      0.2,
+      -2.8
+     ],
+     "pose": "cheer",
+     "prop": "slinky:#ff4f7b",
+     "face": -1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "shock",
+     "then": [
+      "fall",
+      "fell"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "300 MILLION",
+    "sub": "SOLD",
+    "at": "three",
+    "until": "fell",
+    "color": "lemon"
+   },
+   "say": "Today, about three hundred million have been sold. Not bad for a spring that fell."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "supermarket",
+    "sign": "TOYS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       1.6,
+       -3.4
+      ]
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -1.8,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "rich",
+     "betty",
+     "clerk"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "rich",
+     "at": [
+      -1.2,
+      -2.8
+     ],
+     "pose": "wave",
+     "prop": "slinky",
+     "face": 1
+    },
+    {
+     "id": "betty",
+     "at": [
+      0.2,
+      -2.8
+     ],
+     "pose": "wave",
+     "prop": "slinky:#ff4f7b",
+     "face": -1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      1.6,
+      -2.6
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

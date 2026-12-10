@@ -32,7 +32,7 @@
 - 2026-12-11: (Vorrat) Play-Doh was invented as wall cleaner (1930s coal soot, Kutol, gas heat killed sales, teacher Kay Zufall: kids art + name Play-Doh instead of Rainbow Modeling Compound, kids TV every week, 2 billion+ cans)
 - 2026-12-12: (Vorrat) Velcro copied from burrs on George de Mestral's dog (1941 Alps hike, microscope hooks, few took it seriously/some laughed, one weaver in Lyon, cotton wore out -> nylon, ~10 years, patent 1955, velours+crochet, 60M yards/year, astronauts)
 - 2026-12-14: (Vorrat) Microwave invented after a candy bar melted in Percy Spencer's pocket (story as told; 1940s radar, popcorn, Radarange ~6 ft, 750 lb, $5,000; 1967 countertop; 9 of 10 US homes; $2 patent bonus)
-- RESERVIERT 2026-12-15 (Vorrat Shorts-1): Slinky – a spring fell off a shelf (Richard James 1943), 400 sold in 90 minutes at Gimbels 1945
+- 2026-12-15: (Vorrat) Slinky: Richard James saw a falling spring 'walk' (1943, shipyard engineer), Betty found the name in a dictionary (sleek and graceful), toy stores reluctant, Gimbels demo Nov 1945: 400 sold in 90 min, ~300M sold
 - RESERVIERT 2026-12-17 (Vorrat Shorts-1): Toy Story almost cancelled by Disney ("Black Friday" 1993)
 - RESERVIERT 2026-12-18 (Vorrat Shorts-1): Nintendo Ultra Hand – a maintenance worker's toy caught by the boss (Gunpei Yokoi)
 - RESERVIERT 2026-12-19 (Vorrat Shorts-1): Elvis told to go back to driving a truck (Grand Ole Opry 1954)
