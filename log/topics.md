@@ -50,3 +50,9 @@
 - 2026-12-29: Spider-Man was almost rejected because people hate spiders (Stan Lee 1962: publisher Martin Goodman said people hate spiders + teen hero; snuck into last issue of Amazing Fantasy #15, became best-seller; copy sold $3.6M 2021)
 - 2027-01-07: Nike's first sole was made in a waffle iron (Bill Bowerman 1971 poured rubber into wife Barbara's waffle iron, ruined it; Moon Shoe at 1972 Olympic trials; the iron was later dug up / a waffle iron sold at auction)
 - 2027-01-08: Ninja Turtles started as a joke drawing (Kevin Eastman 1983 to make Peter Laird laugh; first comic 1984 funded by $500 tax refund + uncle's loan, 3,000 copies sold out; sold to Viacom 2009 for ~$60M)
+- 2027-02-12: (RESERVIERT Vorrat Shorts 12.–19.02.) Barbie: Mattel's (male) leaders said moms won't buy a doll with a grown-up body; Ruth Handler, Toy Fair 1959, buyers skeptical, ~350,000 sold first year
+- 2027-02-13: (RESERVIERT Vorrat Shorts 12.–19.02.) New York Times 1903: flying machine may take 1 to 10 million years; Wright brothers flew 9 weeks later (17 Dec 1903, 12 s)
+- 2027-02-15: (RESERVIERT Vorrat Shorts 12.–19.02.) Snurfer: Sherman Poppen tied two skis together for his daughter (1965), ski resorts banned snowboards for years, Olympic sport 1998
+- 2027-02-16: (RESERVIERT Vorrat Shorts 12.–19.02.) Ronald Wayne, third Apple founder, sold his 10% for $800 after 12 days (1976)
+- 2027-02-18: (RESERVIERT Vorrat Shorts 12.–19.02.) Scrabble: Alfred Butts' word game rejected by game companies (1930s), Macy's boss played it on vacation 1952, huge orders
+- 2027-02-19: (RESERVIERT Vorrat Shorts 12.–19.02.) New York Times 1920 mocked Robert Goddard (rockets can't work in space), printed a correction in July 1969 during Apollo 11
