@@ -1,0 +1,760 @@
+{
+ "style": "cine",
+ "slug": "pac_man_pizza_slice",
+ "length": "medium",
+ "highlight": [
+  "pizza",
+  "Toru Iwatani",
+  "eating",
+  "shooting aliens",
+  "cute",
+  "one slice",
+  "big open mouth",
+  "Pac-Man",
+  "lined up",
+  "most successful arcade game"
+ ],
+ "caps": [
+  [
+   "nineteen eighty",
+   "1980"
+  ]
+ ],
+ "cast": {
+  "toru": {
+   "preset": "coder1",
+   "skin": "#f1c9a0",
+   "hairStyle": "slick",
+   "hair": "#1d1d24",
+   "glasses": true,
+   "shirt": "#ffd23f"
+  },
+  "boy1": {
+   "preset": "gamer1",
+   "shirt": "#3a3356"
+  },
+  "boy2": {
+   "preset": "student1",
+   "hoodie": "#d8302a",
+   "outfit": "hoodie"
+  },
+  "girl": {
+   "preset": "student2",
+   "shirt": "#ff4f7b",
+   "hairStyle": "ponytail"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "diner",
+    "sign": "PIZZA",
+    "props": [
+     {
+      "type": "pizza",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "toru",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "pizza",
+     {
+      "shot": "close",
+      "on": [
+       "toru"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "toru"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.2,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "pizza",
+     "then": [
+      "excited",
+      "started",
+      "wink",
+      "pizza"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "PIZZA?!",
+    "sub": "THE IDEA FOR A FAMOUS GAME",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "One of the most famous video games started with a pizza."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "GAME STUDIO",
+    "board": [
+     "EATING",
+     "GAME?"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.0,
+       -3.0
+      ],
+      "ry": -0.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "toru",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "eating",
+     {
+      "shot": "close",
+      "on": [
+       "toru"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "toru"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "think",
+     "prop": "laptop",
+     "then": [
+      "type",
+      "designer",
+      "think",
+      "eating"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1980",
+    "sub": "A GAME ABOUT EATING?",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen eighty, Japanese game designer Toru Iwatani was thinking about a game all about eating."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "town",
+    "sign": "ARCADE",
+    "night": true,
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       -1.8,
+       -2.2
+      ],
+      "ry": 0.3
+     },
+     {
+      "type": "arcade",
+      "at": [
+       1.9,
+       -2.2
+      ],
+      "ry": -0.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boy1",
+     "boy2"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boy1",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "boys",
+     {
+      "shot": "mid",
+      "on": [
+       "boy2",
+       "boy1"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "boy2"
+     }
+    ]
+   ],
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "boy1",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "pose": "point",
+     "prop": "gamepad",
+     "then": [
+      "angry",
+      "aliens",
+      "laugh",
+      "boys"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boy2",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "gamepad",
+     "then": [
+      "slam",
+      "aliens",
+      "cheer",
+      "boys"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "PEW PEW!",
+    "sub": "SHOOTING GAMES EVERYWHERE",
+    "at": "shooting",
+    "color": "berry"
+   },
+   "say": "Back then, arcade games were mostly about shooting aliens, and mostly boys played them."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": "GAME STUDIO",
+    "board": [
+     "EATING",
+     "GAME?"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.0,
+       -3.0
+      ],
+      "ry": -0.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru",
+     "girl"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "toru",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "couples",
+     {
+      "shot": "mid",
+      "on": [
+       "girl",
+       "toru"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "girl"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.7,
+      -1.4
+     ],
+     "pose": "pitch",
+     "prop": "laptop",
+     "then": [
+      "present",
+      "cute",
+      "proud",
+      "couples"
+     ],
+     "face": 1
+    },
+    {
+     "id": "girl",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "phone",
+     "then": [
+      "clap",
+      "girls",
+      "laugh",
+      "couples"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "FOR EVERYONE",
+    "sub": "CUTE, FUNNY, NO ALIENS",
+    "at": "cute",
+    "color": "mint"
+   },
+   "say": "Iwatani wanted something cute and funny that girls and couples would love too."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "diner",
+    "sign": "PIZZA",
+    "props": [
+     {
+      "type": "pizza",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "toru",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "left",
+     {
+      "shot": "close",
+      "on": [
+       "toru"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "toru"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.3,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "pizza:full",
+     "then": [
+      "think",
+      "slice",
+      "shock",
+      "left"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ONE SLICE",
+    "sub": "TAKEN OUT",
+    "at": "slice",
+    "color": "lemon"
+   },
+   "say": "Here's the crazy part: he took one slice out of his pizza, and looked at what was left."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "diner",
+    "sign": "PIZZA",
+    "props": [
+     {
+      "type": "pizza",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": [
+     "toru"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "toru",
+    "dist": 3.6
+   },
+   "cams": [
+    [
+     "mouth",
+     {
+      "shot": "close",
+      "on": [
+       "toru"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "toru"
+     }
+    ]
+   ],
+   "fx": "shake",
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.3,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "pizza",
+     "then": [
+      "excited",
+      "round",
+      "cheer",
+      "mouth"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "CHOMP!",
+    "sub": "A ROUND HERO WITH A BIG MOUTH",
+    "at": "mouth",
+    "color": "#ff8a3d"
+   },
+   "say": "A round shape with a big open mouth! According to Iwatani, that became his hero."
+  },
+  {
+   "part": "yousee",
+   "level": 3,
+   "loc": {
+    "type": "town",
+    "sign": "ARCADE",
+    "golden": true,
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.2,
+       -2.4
+      ],
+      "ry": -0.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "girl",
+     "boy1",
+     "boy2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "girl",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "lined",
+     {
+      "shot": "mid",
+      "on": [
+       "boy1",
+       "boy2"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boy1"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "girl",
+     "at": [
+      -1.0,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "gamepad:#ffd23f",
+     "then": [
+      "cheer",
+      "ghosts"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boy1",
+     "at": [
+      0.2,
+      -0.8
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "money",
+     "then": [
+      "count",
+      "lined"
+     ],
+     "face": -1
+    },
+    {
+     "id": "boy2",
+     "at": [
+      1.3,
+      -0.8
+     ],
+     "enter": [
+      8,
+      0
+     ],
+     "enterAt": "lined",
+     "run": true,
+     "pose": "excited",
+     "prop": "money",
+     "then": [
+      "dance",
+      "play"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "PAC-MAN",
+    "sub": "1980",
+    "at": "Pac-Man",
+    "color": "lemon"
+   },
+   "say": "You see, add four colorful ghosts and a maze full of dots. Pac-Man came out, and people lined up to play."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "diner",
+    "sign": "PIZZA",
+    "props": [
+     {
+      "type": "pizza",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru",
+     "girl"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "toru",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "slice",
+     {
+      "shot": "close",
+      "on": [
+       "toru"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "toru"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "present",
+     "prop": "pizza",
+     "then": [
+      "proud",
+      "successful",
+      "laugh",
+      "slice"
+     ],
+     "face": 1
+    },
+    {
+     "id": "girl",
+     "at": [
+      0.9,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "cheer",
+     "prop": "trophy",
+     "then": [
+      "thumbs",
+      "slice"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "RECORD!",
+    "sub": "MOST SUCCESSFUL ARCADE GAME",
+    "at": "successful",
+    "color": "lemon"
+   },
+   "say": "Guinness World Records called it the most successful arcade game ever. All from one missing pizza slice."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "diner",
+    "sign": "PIZZA",
+    "props": [
+     {
+      "type": "pizza",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "toru",
+     "girl"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "toru",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "pose": "wave",
+     "prop": "pizza",
+     "face": 1
+    },
+    {
+     "id": "girl",
+     "at": [
+      0.9,
+      -2.0
+     ],
+     "pose": "wave",
+     "prop": "trophy",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
