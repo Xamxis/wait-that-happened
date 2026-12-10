@@ -72,7 +72,7 @@
 - 2027-02-09: (RESERVIERT Vorrat Shorts 04.–11.02.) Tetris: Soviet programmer Alexey Pajitnov made it in 1984 at work, got no money for years (state owned it), Game Boy 1989, royalties only from 1996
 - 2027-02-11: (RESERVIERT Vorrat Shorts 04.–11.02.) Crocs called the ugliest shoe ever: 2002 boat show, all 200 pairs sold, people mocked them, hundreds of millions sold
 - 2027-01-18: (Vorrat) G.I. Joe was never allowed to be called a doll: Hasbro 1964, worry boys won't play with dolls / parents won't buy them, foot-tall soldier with bendable arms and legs, called "action figure", stores told never to say doll, world's first action figure
-- 2027-01-19: (RESERVIERT Vorrat Shorts 18.–25.01.) Kitty Litter: Ed Lowe gave a neighbor clay instead of frozen sand (1947), shops doubted anyone would pay for dirt, he gave bags away free, became a giant business
+- 2027-01-19: (Vorrat) Kitty Litter: Ed Lowe 1947, neighbor Kay Draper's cat sand frozen, ashes left sooty paw prints, he gave her clay (Fuller's earth), 10 bags "Kitty Litter", pet shop owner: sand is cheaper, nobody will pay -> give it away free, company sold 1990 for ~$200 million
 - 2027-01-21: (RESERVIERT Vorrat Shorts 18.–25.01.) Ring doorbell: Jamie Siminoff built a video doorbell in his garage (could not hear the bell), TV investors on Shark Tank 2013 said no, Amazon bought Ring for ~$1 billion (2018)
 - 2027-01-22: (RESERVIERT Vorrat Shorts 18.–25.01.) Ferris wheel: George Ferris called "a man with wheels in his head", 1893 Chicago World's Fair answer to the Eiffel Tower, 2,000+ riders at once
 - 2027-01-23: (RESERVIERT Vorrat Shorts 18.–25.01.) Etch A Sketch: Andre Cassagnes' magic screen, toy company Ohio Art first said no (1959 toy fair), then changed its mind, Christmas 1960 hit
