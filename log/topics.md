@@ -32,7 +32,7 @@
 - 2027-01-06: (teaser) Dyson t1 (5,127 + all said no), t2 (Hoover £4M), t3 (pink $2,000 G-Force, online 07.01.)
 - 2026-12-13: (long, produced Vorrat Lang-A, + teasers t1/t2 13.12., t3 14.12.) Enzo Ferrari told tractor maker Ferruccio Lamborghini he could drive a tractor but never handle a Ferrari -> Lamborghini cars (1963), Miura, Countach poster car
 - 2026-12-16: (long, teasers t1/t2 16.12. + t3 17.12. produced; long video produced too)  Adidas vs Puma: Dassler brothers' shoe company split (1948), town Herzogenaurach divided by the river ("town of bent necks"), rival shoes at World Cups, peace soccer match 2009
-- 2026-12-20: (long, RESERVED Vorrat Lang-A) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
+- 2026-12-20: (long, produced Vorrat Lang-A, + teasers t1/t2 20.12., t3 21.12.) Angry Birds: Rovio made 51 games nobody remembers, nearly broke, game #52 Angry Birds (2009) became the most downloaded game ever, movie
 - 2026-12-11: (Vorrat) Play-Doh was invented as wall cleaner (1930s coal soot, Kutol, gas heat killed sales, teacher Kay Zufall: kids art + name Play-Doh instead of Rainbow Modeling Compound, kids TV every week, 2 billion+ cans)
 - 2026-12-12: (Vorrat) Velcro copied from burrs on George de Mestral's dog (1941 Alps hike, microscope hooks, few took it seriously/some laughed, one weaver in Lyon, cotton wore out -> nylon, ~10 years, patent 1955, velours+crochet, 60M yards/year, astronauts)
 - 2026-12-14: (Vorrat) Microwave invented after a candy bar melted in Percy Spencer's pocket (story as told; 1940s radar, popcorn, Radarange ~6 ft, 750 lb, $5,000; 1967 countertop; 9 of 10 US homes; $2 patent bonus)
