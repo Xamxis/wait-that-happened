@@ -1,0 +1,787 @@
+{
+ "style": "cine",
+ "slug": "wright_brothers_ten_million_years",
+ "length": "medium",
+ "highlight": [
+  "ten million years",
+  "crashed",
+  "New York Times",
+  "laughed",
+  "Wright",
+  "bicycle",
+  "college",
+  "sixty-nine days",
+  "Kitty Hawk",
+  "twelve"
+ ],
+ "caps": [
+  [
+   "nineteen-oh-three",
+   "1903"
+  ],
+  [
+   "ten million",
+   "10 million"
+  ],
+  [
+   "one million",
+   "1 million"
+  ],
+  [
+   "sixty-nine",
+   "69"
+  ],
+  [
+   "twelve",
+   "12"
+  ]
+ ],
+ "cast": {
+  "editor": {
+   "preset": "reporter1",
+   "glasses": true,
+   "jacket": "#3a3356"
+  },
+  "editor2": {
+   "preset": "reporter2"
+  },
+  "pilot": {
+   "preset": "pilot1",
+   "shirt": "#c9b48a"
+  },
+  "orville": {
+   "preset": "inventor1",
+   "hairStyle": "slick",
+   "hair": "#3a2a20",
+   "mustache": true,
+   "shirt": "#ffffff",
+   "vest": "#6b4630",
+   "tie": "#1d1d24",
+   "hat": {
+    "type": "cap",
+    "color": "#6b4630"
+   }
+  },
+  "wilbur": {
+   "preset": "inventor2",
+   "hairStyle": "bald",
+   "hair": "#3a2a20",
+   "shirt": "#ffffff",
+   "jacket": "#2b2545",
+   "tie": "#1d1d24"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "newsroom",
+    "screen": "10,000,000 YEARS",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       2.4,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "editor",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "million",
+     {
+      "shot": "close",
+      "on": [
+       "editor"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      -0.4,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "smug",
+      "flying",
+      "laugh",
+      "million"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "10 MILLION",
+    "sub": "YEARS TO FLY?!",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "A newspaper said flying would take ten million years."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "harbour",
+    "props": [
+     {
+      "type": "boat",
+      "at": [
+       3.5,
+       -7
+      ],
+      "ry": 0.4,
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pilot"
+    ],
+    "yaw": 20,
+    "move": "truckR",
+    "focus": "pilot",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "river",
+     {
+      "shot": "mid",
+      "on": [
+       "pilot"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "pilot"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "pilot",
+     "at": [
+      0.2,
+      -1.6
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "scared",
+     "prop": "flyer",
+     "then": [
+      "fall",
+      "river",
+      "dizzy",
+      "Washington"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "SPLASH!",
+    "sub": "OCTOBER 1903",
+    "at": "crashed",
+    "color": "#ff8a3d"
+   },
+   "fx": "shake",
+   "say": "October nineteen-oh-three. A famous flying machine crashed straight into a river near Washington."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "newsroom",
+    "screen": "10,000,000 YEARS",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       2.4,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor",
+     "editor2"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "editor"
+   },
+   "cams": [
+    [
+     "ten million",
+     {
+      "shot": "close",
+      "on": [
+       "editor"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      -0.4,
+      -1.2
+     ],
+     "pose": "laugh",
+     "prop": "paper",
+     "then": [
+      "type",
+      "wrote",
+      "laugh",
+      "ten million"
+     ],
+     "face": 1
+    },
+    {
+     "id": "editor2",
+     "at": [
+      1.0,
+      -1.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "laugh",
+     "prop": "coffee",
+     "then": [
+      "point",
+      "wrote",
+      "laugh",
+      "ten million"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1,000,000 TO",
+    "sub": "10,000,000 YEARS",
+    "at": "one million",
+    "color": "berry"
+   },
+   "say": "The New York Times laughed. It wrote that a real flying machine might take one million to ten million years."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "garage",
+    "sign": "WRIGHT CYCLE CO.",
+    "props": [
+     {
+      "type": "bicycle",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "bicycle",
+      "at": [
+       -2.6,
+       -3.4
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "workbench",
+      "at": [
+       0.2,
+       -4.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "orville",
+     "wilbur"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "orville"
+   },
+   "cams": [
+    [
+     "plane",
+     {
+      "shot": "mid",
+      "on": [
+       "orville",
+       "wilbur"
+      ],
+      "yaw": -15,
+      "move": "orbitR",
+      "focus": "wilbur"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "orville",
+     "at": [
+      -0.6,
+      -2.2
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "type",
+     "prop": "flyer",
+     "then": [
+      "present",
+      "plane"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wilbur",
+     "at": [
+      0.7,
+      -2.4
+     ],
+     "pose": "think",
+     "prop": "pen",
+     "then": [
+      "excited",
+      "plane"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "BIKE SHOP",
+    "sub": "DAYTON, OHIO",
+    "at": "bicycle",
+    "color": "mint"
+   },
+   "say": "Meanwhile, two bicycle makers from Ohio, Orville and Wilbur Wright, were building their own plane."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "garage",
+    "sign": "WRIGHT CYCLE CO.",
+    "props": [
+     {
+      "type": "bicycle",
+      "at": [
+       2.4,
+       -3.0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "bicycle",
+      "at": [
+       -2.6,
+       -3.4
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "workbench",
+      "at": [
+       0.2,
+       -4.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "wilbur"
+    ],
+    "yaw": -10,
+    "move": "push",
+    "focus": "wilbur"
+   },
+   "cams": [
+    [
+     "lab",
+     {
+      "shot": "mid",
+      "on": [
+       "orville",
+       "wilbur"
+      ],
+      "yaw": 15,
+      "move": "orbitL",
+      "focus": "orville"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "wilbur",
+     "at": [
+      0.7,
+      -2.4
+     ],
+     "pose": "shrug",
+     "then": [
+      "proud",
+      "lab"
+     ],
+     "face": -1
+    },
+    {
+     "id": "orville",
+     "at": [
+      -0.6,
+      -2.2
+     ],
+     "pose": "count",
+     "prop": "flyer",
+     "then": [
+      "thumbs",
+      "lab"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NO DEGREE",
+    "sub": "NO FANCY LAB",
+    "at": "college",
+    "color": "lemon"
+   },
+   "say": "Neither brother had a college degree. No big money. No fancy lab."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "kite",
+      "at": [
+       4.5,
+       -8
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "orville",
+     "wilbur"
+    ],
+    "yaw": 20,
+    "move": "truckL",
+    "focus": "orville",
+    "dist": 5.5
+   },
+   "cams": [
+    [
+     "sixty-nine",
+     {
+      "shot": "mid",
+      "on": [
+       "orville",
+       "wilbur"
+      ],
+      "yaw": 0,
+      "move": "in",
+      "focus": "orville"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "orville",
+     "at": [
+      -0.5,
+      -1.8
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "determined",
+     "prop": "flyer",
+     "then": [
+      "excited",
+      "sixty-nine"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wilbur",
+     "at": [
+      0.5,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "nervous",
+     "then": [
+      "cross",
+      "sixty-nine"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "69 DAYS",
+    "sub": "AFTER THE ARTICLE",
+    "at": "sixty-nine",
+    "color": "mint"
+   },
+   "say": "And then, just sixty-nine days after that article, they went to the windy beach at Kitty Hawk."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "kite",
+      "at": [
+       4.5,
+       -8
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "orville"
+    ],
+    "yaw": -10,
+    "move": "rise",
+    "focus": "orville"
+   },
+   "cams": [
+    [
+     "twelve",
+     {
+      "shot": "full",
+      "on": [
+       "orville",
+       "wilbur"
+      ],
+      "yaw": 15,
+      "move": "rise",
+      "focus": "orville",
+      "dist": 6
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "orville",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "pose": "run",
+     "prop": "flyer",
+     "move": [
+      [
+       "flew",
+       [
+        0.6,
+        -1.6
+       ]
+      ]
+     ],
+     "then": [
+      "cheer",
+      "twelve"
+     ],
+     "face": 1
+    },
+    {
+     "id": "wilbur",
+     "at": [
+      1.8,
+      -2.2
+     ],
+     "pose": "surprised",
+     "then": [
+      "cheer",
+      "twelve"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "12 SECONDS",
+    "sub": "DEC 17, 1903",
+    "at": "twelve",
+    "color": "lemon"
+   },
+   "say": "On December seventeenth, nineteen-oh-three, Orville flew for twelve whole seconds."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "10,000,000 YEARS",
+    "props": [
+     {
+      "type": "newspaperStack",
+      "at": [
+       2.4,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor",
+     "editor2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "editor"
+   },
+   "cams": [
+    [
+     "sixty-nine",
+     {
+      "shot": "close",
+      "on": [
+       "editor"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      -0.4,
+      -1.2
+     ],
+     "pose": "shock",
+     "prop": "paper",
+     "then": [
+      "fall",
+      "sixty-nine"
+     ],
+     "face": 1
+    },
+    {
+     "id": "editor2",
+     "at": [
+      1.0,
+      -1.4
+     ],
+     "pose": "facepalm",
+     "then": [
+      "dizzy",
+      "sixty-nine"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "10,000,000",
+    "sub": "...OR 69 DAYS",
+    "at": "Ten million",
+    "color": "berry"
+   },
+   "say": "Ten million years turned out to be sixty-nine days."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "kite",
+      "at": [
+       4.5,
+       -8
+      ],
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "orville",
+     "wilbur"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "orville",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "pose": "wave",
+     "prop": "flyer",
+     "face": 1
+    },
+    {
+     "id": "wilbur",
+     "at": [
+      0.8,
+      -2.0
+     ],
+     "pose": "wave",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

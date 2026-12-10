@@ -54,7 +54,7 @@
 - 2027-01-07: Nike's first sole was made in a waffle iron (Bill Bowerman 1971 poured rubber into wife Barbara's waffle iron, ruined it; Moon Shoe at 1972 Olympic trials; the iron was later dug up / a waffle iron sold at auction)
 - 2027-01-08: Ninja Turtles started as a joke drawing (Kevin Eastman 1983 to make Peter Laird laugh; first comic 1984 funded by $500 tax refund + uncle's loan, 3,000 copies sold out; sold to Viacom 2009 for ~$60M)
 - 2027-02-12: (Vorrat) Barbie: people at Mattel doubted moms would buy a grown-up doll, Ruth Handler named it after daughter Barbara, Toy Fair March 1959 buyers doubtful, ~300,000 sold first year at $3
-- 2027-02-13: (RESERVIERT Vorrat Shorts 12.–19.02.) New York Times 1903: flying machine may take 1 to 10 million years; Wright brothers flew 9 weeks later (17 Dec 1903, 12 s)
+- 2027-02-13: (Vorrat) New York Times 9 Oct 1903 'Flying Machines Which Do Not Fly': 1 to 10 million years; Langley's machine fell into the Potomac; Wright brothers (bicycle makers, no college degree) flew 17 Dec 1903 at Kitty Hawk, 12 s, 69 days later
 - 2027-02-15: (RESERVIERT Vorrat Shorts 12.–19.02.) Snurfer: Sherman Poppen tied two skis together for his daughter (1965), ski resorts banned snowboards for years, Olympic sport 1998
 - 2027-02-16: (RESERVIERT Vorrat Shorts 12.–19.02.) Ronald Wayne, third Apple founder, sold his 10% for $800 after 12 days (1976)
 - 2027-02-18: (RESERVIERT Vorrat Shorts 12.–19.02.) Scrabble: Alfred Butts' word game rejected by game companies (1930s), Macy's boss played it on vacation 1952, huge orders
