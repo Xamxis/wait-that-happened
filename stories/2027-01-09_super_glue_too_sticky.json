@@ -1,0 +1,720 @@
+{
+ "style": "cine",
+ "slug": "super_glue_too_sticky",
+ "length": "medium",
+ "highlight": [
+  "Super Glue",
+  "too sticky",
+  "Harry Coover",
+  "useless",
+  "jet",
+  "seconds",
+  "on sale",
+  "one drop",
+  "host",
+  "everywhere"
+ ],
+ "caps": [
+  [
+   "nineteen forty-two",
+   "1942"
+  ],
+  [
+   "nineteen fifty-eight",
+   "1958"
+  ],
+  [
+   "nineteen fifty-one",
+   "1951"
+  ],
+  [
+   "Nine years",
+   "9 years"
+  ]
+ ],
+ "cast": {
+  "harry": {
+   "preset": "scientist1",
+   "glasses": true
+  },
+  "boss": {
+   "preset": "ceo1",
+   "hairStyle": "bald",
+   "mustache": true
+  },
+  "helper": {
+   "preset": "inventor2"
+  },
+  "buyer": {
+   "preset": "builder1"
+  },
+  "host": {
+   "preset": "host1",
+   "jacket": "#2a6fd8"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "TOO STICKY",
+     "USELESS?"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       1.6,
+       -2.2
+      ],
+      "y": 1.0
+     },
+     {
+      "type": "microscope",
+      "at": [
+       -2.4,
+       -2.2
+      ],
+      "y": 1.0,
+      "s": 2.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry",
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "harry",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "sticky",
+     {
+      "shot": "close",
+      "on": [
+       "harry"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "glue:drop",
+     "then": [
+      "shock",
+      "sticky"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "pose": "disgust",
+     "then": [
+      "point",
+      "sticky"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "TOO STICKY?!",
+    "sub": "SO THEY PUT IT AWAY",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Super Glue was once put away for being too sticky."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "TOO STICKY",
+     "USELESS?"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       1.6,
+       -2.2
+      ],
+      "y": 1.0
+     },
+     {
+      "type": "microscope",
+      "at": [
+       -2.4,
+       -2.2
+      ],
+      "y": 1.0,
+      "s": 2.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "harry"
+    ],
+    "yaw": -15,
+    "move": "truckR",
+    "focus": "harry",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "plastic",
+     {
+      "shot": "mid",
+      "on": [
+       "harry"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "type",
+     "prop": "glue",
+     "then": [
+      "think",
+      "plastic",
+      "excited",
+      "clear"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1942",
+    "sub": "CHEMIST HARRY COOVER",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen forty-two, chemist Harry Coover was trying to make a crystal-clear plastic."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "TOO STICKY",
+     "USELESS?"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       1.6,
+       -2.2
+      ],
+      "y": 1.0
+     },
+     {
+      "type": "microscope",
+      "at": [
+       -2.4,
+       -2.2
+      ],
+      "y": 1.0,
+      "s": 2.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "useless",
+     {
+      "shot": "full",
+      "on": [
+       "boss",
+       "harry"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "boss",
+      "dist": 6
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "nervous",
+     "prop": "paper",
+     "then": [
+      "embarrassed",
+      "useless"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.0,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "angry",
+     "prop": "glue",
+     "then": [
+      "laugh",
+      "useless",
+      "slam",
+      "away"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "USELESS!",
+    "sub": "EVERYTHING STUCK TO EVERYTHING",
+    "at": "useless",
+    "color": "berry"
+   },
+   "say": "But his new liquid stuck to everything it touched. So the team called it useless and put it away."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "airport",
+    "dest": "TEST FLIGHT",
+    "planeCol": "#d8dde6"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "harry",
+    "dist": 4.5
+   },
+   "cams": [
+    [
+     "jet",
+     {
+      "shot": "mid",
+      "on": [
+       "harry"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -1.4,
+      0.6
+     ],
+     "enter": [
+      -7,
+      1
+     ],
+     "pose": "think",
+     "prop": "glue",
+     "then": [
+      "point",
+      "jet"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1951",
+    "sub": "9 YEARS LATER",
+    "at": "Nine",
+    "color": "mint"
+   },
+   "say": "Nine years later, in nineteen fifty-one, his team tested it again, this time for jet plane windows."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "lab",
+    "board": [
+     "TOO STICKY",
+     "USELESS?"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       1.6,
+       -2.2
+      ],
+      "y": 1.0
+     },
+     {
+      "type": "microscope",
+      "at": [
+       -2.4,
+       -2.2
+      ],
+      "y": 1.0,
+      "s": 2.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "harry",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "realized",
+     {
+      "shot": "mid",
+      "on": [
+       "harry",
+       "helper"
+      ],
+      "yaw": 15,
+      "move": "push",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -0.6,
+      -1.2
+     ],
+     "pose": "present",
+     "prop": "glue:drop",
+     "then": [
+      "surprised",
+      "seconds",
+      "cheer",
+      "realized"
+     ],
+     "face": 1
+    },
+    {
+     "id": "helper",
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "shock",
+     "prop": "paper",
+     "then": [
+      "clap",
+      "realized"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO HEAT",
+    "sub": "NO PRESSING. JUST STICKS!",
+    "at": "heat",
+    "color": "lemon"
+   },
+   "say": "It glued things in seconds. No heat, no pressing. And Harry realized: this was no mistake."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "supermarket",
+    "sign": "HARDWARE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry",
+     "buyer"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "harry",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "crazy",
+     {
+      "shot": "mid",
+      "on": [
+       "harry"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -0.7,
+      -0.6
+     ],
+     "pose": "proud",
+     "prop": "glue",
+     "then": [
+      "wink",
+      "crazy"
+     ],
+     "face": 1
+    },
+    {
+     "id": "buyer",
+     "at": [
+      0.7,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "thumbs",
+      "crazy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1958",
+    "sub": "ON SALE!",
+    "at": "nineteen",
+    "until": "crazy",
+    "color": "mint"
+   },
+   "say": "In nineteen fifty-eight, it went on sale. But here's the crazy part."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "I'VE GOT A SECRET",
+    "screenBg": "#2a6fd8"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry",
+     "host"
+    ],
+    "yaw": 0,
+    "move": "push",
+    "focus": "host",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "drop",
+     {
+      "shot": "mid",
+      "on": [
+       "host",
+       "harry"
+      ],
+      "yaw": 12,
+      "move": "in",
+      "focus": "host"
+     }
+    ],
+    [
+     "sticky",
+     {
+      "shot": "mid",
+      "on": [
+       "harry",
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "harry"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -1.1,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "glue:drop",
+     "then": [
+      "cheer",
+      "ground",
+      "proud",
+      "sticky"
+     ],
+     "face": 1
+    },
+    {
+     "id": "host",
+     "at": [
+      0.3,
+      0.4
+     ],
+     "y": 0.6,
+     "pose": "scared",
+     "prop": "mic",
+     "then": [
+      "excited",
+      "ground"
+     ],
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.6,
+      0.5
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "sticky",
+     "pose": "shock",
+     "then": [
+      "fall",
+      "everywhere"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ONE DROP",
+    "sub": "LIFTED THE TV HOST!",
+    "at": "one",
+    "until": "sticky",
+    "color": "lemon"
+   },
+   "say": "On a TV show, Harry used one drop to lift the host right off the ground. Too sticky? That's why it's everywhere now."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "newsroom",
+    "screen": "I'VE GOT A SECRET",
+    "screenBg": "#2a6fd8"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "harry",
+     "host",
+     "boss"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "harry",
+     "at": [
+      -1.1,
+      0.4
+     ],
+     "pose": "wave",
+     "prop": "glue",
+     "face": 1
+    },
+    {
+     "id": "host",
+     "at": [
+      0.3,
+      0.4
+     ],
+     "y": 0.6,
+     "pose": "wave",
+     "prop": "mic",
+     "face": -1
+    },
+    {
+     "id": "boss",
+     "at": [
+      1.6,
+      0.5
+     ],
+     "pose": "facepalm",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
