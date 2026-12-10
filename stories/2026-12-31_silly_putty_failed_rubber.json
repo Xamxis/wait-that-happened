@@ -1,0 +1,723 @@
+{
+ "style": "cine",
+ "slug": "silly_putty_failed_rubber",
+ "length": "medium",
+ "highlight": [
+  "Silly",
+  "Putty",
+  "rubber",
+  "failed",
+  "Useless",
+  "debt",
+  "eggs",
+  "dollar",
+  "magazine",
+  "orders",
+  "Moon"
+ ],
+ "caps": [
+  [
+   "nineteen forties",
+   "1940s"
+  ],
+  [
+   "one hundred forty-seven dollars",
+   "$147"
+  ],
+  [
+   "two hundred fifty thousand",
+   "250,000"
+  ]
+ ],
+ "cast": {
+  "sci": {
+   "preset": "scientist1",
+   "glasses": true
+  },
+  "sci2": {
+   "preset": "scientist2",
+   "hairStyle": "mohawk",
+   "hair": "#3a2418"
+  },
+  "boss": {
+   "preset": "banker1",
+   "vest": "#ff8a3d"
+  },
+  "pete": {
+   "preset": "founder1",
+   "jacket": "#2fd6a3",
+   "tie": "#ff4f7b",
+   "hairStyle": "curly",
+   "glasses": false,
+   "mustache": false
+  },
+  "clerk": {
+   "preset": "clerk1"
+  },
+  "host": {
+   "preset": "reporter2"
+  },
+  "astro": {
+   "preset": "astronaut1"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "FAKE RUBBER",
+     "TEST No. 47"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       3.4,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sci"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "sci",
+    "dist": 4.4
+   },
+   "cast": [
+    {
+     "id": "sci",
+     "at": [
+      -0.4,
+      -1.8
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "putty:#ff9fc4",
+     "then": [
+      "disgust",
+      "failed",
+      "facepalm",
+      "rubber"
+     ]
+    },
+    {
+     "id": "sci2",
+     "at": [
+      1.4,
+      -1.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "point",
+      "failed"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Silly Putty started out as a failed fake rubber.",
+   "cams": [
+    [
+     "failed",
+     {
+      "shot": "mid",
+      "on": [
+       "sci",
+       "sci2"
+      ],
+      "yaw": 0,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "FAILED RUBBER?!",
+    "sub": "",
+    "at": 0,
+    "color": "berry"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "factory",
+    "text": "RUBBER",
+    "props": [
+     {
+      "type": "oilDrum",
+      "at": [
+       -3.6,
+       -3.2
+      ]
+     },
+     {
+      "type": "oilDrum",
+      "at": [
+       3.6,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "boss"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.4,
+      -1.8
+     ],
+     "pose": "nervous",
+     "face": 1,
+     "prop": "sign:NO RUBBER!",
+     "then": [
+      "shock",
+      "short",
+      "point",
+      "scientists"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "sci",
+     "at": [
+      1.4,
+      -1.6
+     ],
+     "pose": "think",
+     "face": -1,
+     "then": [
+      "excited",
+      "own"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "enterAt": "scientists",
+     "run": true
+    }
+   ],
+   "say": "In the nineteen forties, America was running short of rubber, so scientists tried to make their own.",
+   "cams": [
+    [
+     "scientists",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "sci"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1940s",
+    "sub": "NOT ENOUGH RUBBER",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "FAKE RUBBER",
+     "TEST No. 47"
+    ],
+    "props": [
+     {
+      "type": "testTubes",
+      "at": [
+       3.4,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "sci",
+     "sci2"
+    ],
+    "yaw": -10,
+    "move": "push",
+    "focus": "sci"
+   },
+   "cast": [
+    {
+     "id": "sci",
+     "at": [
+      -0.6,
+      -1.8
+     ],
+     "pose": "excited",
+     "face": 1,
+     "prop": "putty:#ff9fc4",
+     "then": [
+      "present",
+      "stretchy",
+      "sad",
+      "soft"
+     ]
+    },
+    {
+     "id": "sci2",
+     "at": [
+      1.0,
+      -1.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "then": [
+      "point",
+      "Useless",
+      "shrug",
+      "aside"
+     ]
+    }
+   ],
+   "say": "One mix came out bouncy and stretchy, but way too soft. Useless! They put it aside.",
+   "cams": [
+    [
+     "Useless",
+     {
+      "shot": "close",
+      "on": [
+       "sci2"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "sci2"
+     }
+    ]
+   ],
+   "card": {
+    "big": "USELESS!",
+    "sub": "TOO SOFT FOR RUBBER",
+    "at": "Useless",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "night": true,
+    "tv": false,
+    "props": [
+     {
+      "type": "kitchenTable",
+      "at": [
+       0.4,
+       -3.4
+      ],
+      "mark": "table"
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pete"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "pete"
+   },
+   "cast": [
+    {
+     "id": "pete",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "think",
+     "face": 1,
+     "prop": "putty:#ff9fc4",
+     "then": [
+      "excited",
+      "saw",
+      "nervous",
+      "debt",
+      "count",
+      "borrowed"
+     ],
+     "enter": [
+      -4,
+      -1.5
+     ]
+    }
+   ],
+   "say": "Years later, Peter Hodgson saw it. He was already deep in debt, but he borrowed one hundred forty-seven dollars to buy a batch.",
+   "cams": [
+    [
+     "borrowed",
+     {
+      "shot": "close",
+      "on": [
+       "pete"
+      ],
+      "yaw": -25,
+      "move": "in",
+      "focus": "pete"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$147",
+    "sub": "BORROWED",
+    "at": "borrowed",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "videostore",
+    "sign": "TOY STORE",
+    "poster": "SILLY PUTTY",
+    "poster2": "$1"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pete",
+     "clerk"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "pete"
+   },
+   "cast": [
+    {
+     "id": "pete",
+     "at": [
+      -0.2,
+      -2.6
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "puttyegg",
+     "then": [
+      "pitch",
+      "dollar",
+      "sad",
+      "hardly"
+     ],
+     "enter": [
+      -6,
+      -1
+     ]
+    },
+    {
+     "id": "clerk",
+     "at": [
+      1.2,
+      -2.8
+     ],
+     "pose": "bored",
+     "face": -1,
+     "then": [
+      "shrug",
+      "hardly",
+      "sleep",
+      "bought"
+     ]
+    }
+   ],
+   "say": "He packed it into plastic eggs and sold them for a dollar each. At first, hardly anyone bought them.",
+   "cams": [
+    [
+     "hardly",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$1 AN EGG",
+    "sub": "",
+    "at": "dollar",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "MAGAZINE: SILLY PUTTY!",
+    "screenBg": "#ff8a3d"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "host",
+    "dist": 4.5
+   },
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      -0.4,
+      -0.7
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "puttyegg",
+     "then": [
+      "excited",
+      "magazine",
+      "point",
+      "orders"
+     ],
+     "enter": [
+      -6,
+      0
+     ]
+    },
+    {
+     "id": "pete",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "phone",
+     "then": [
+      "cheer",
+      "orders",
+      "dance",
+      "days"
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "enterAt": "orders",
+     "run": true
+    }
+   ],
+   "say": "But then a famous magazine wrote about it, and he got over two hundred fifty thousand orders in three days!",
+   "cams": [
+    [
+     "orders",
+     {
+      "shot": "mid",
+      "on": [
+       "host",
+       "pete"
+      ],
+      "yaw": -5,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "250,000+",
+    "sub": "ORDERS IN 3 DAYS",
+    "at": "two",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "launchpad",
+    "rocketCol": "#f4f4f8"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "astro",
+     "pete"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "astro"
+   },
+   "cast": [
+    {
+     "id": "astro",
+     "at": [
+      -0.7,
+      -1.2
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "puttyegg",
+     "then": [
+      "cheer",
+      "Moon",
+      "wave",
+      "Not"
+     ]
+    },
+    {
+     "id": "pete",
+     "at": [
+      0.9,
+      -1.0
+     ],
+     "pose": "proud",
+     "face": -1,
+     "prop": "puttyegg",
+     "then": [
+      "dance",
+      "astronauts"
+     ]
+    },
+    {
+     "id": "sci2",
+     "at": [
+      2.6,
+      -0.8
+     ],
+     "pose": "shock",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "facepalm",
+      "Not",
+      "fall",
+      "rubber"
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "astronauts",
+     "run": true
+    }
+   ],
+   "say": "It even flew around the Moon with astronauts. Not bad for useless rubber.",
+   "cams": [
+    [
+     "Moon",
+     {
+      "shot": "wide",
+      "on": [
+       "astro",
+       "pete",
+       "rocket"
+      ],
+      "yaw": 15,
+      "move": "rise"
+     }
+    ],
+    [
+     "Not",
+     {
+      "shot": "mid",
+      "on": [
+       "sci2",
+       "pete"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "sci2"
+     }
+    ]
+   ],
+   "card": {
+    "big": "TO THE MOON",
+    "sub": "APOLLO 8, 1968",
+    "at": "Moon",
+    "color": "mint",
+    "until": "Not"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "launchpad",
+    "rocketCol": "#f4f4f8"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "astro",
+     "pete",
+     "sci2"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "astro",
+     "at": [
+      -0.7,
+      -1.2
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "puttyegg"
+    },
+    {
+     "id": "pete",
+     "at": [
+      0.9,
+      -1.0
+     ],
+     "pose": "wave",
+     "face": -1,
+     "prop": "puttyegg"
+    },
+    {
+     "id": "sci2",
+     "at": [
+      2.6,
+      -0.8
+     ],
+     "pose": "cry",
+     "face": -1,
+     "prop": "paper"
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}

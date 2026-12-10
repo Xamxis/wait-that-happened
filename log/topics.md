@@ -40,7 +40,6 @@
 - RESERVIERT 2026-12-22 (Vorrat Shorts-1): Doritos were invented from leftover tortillas at a Disneyland restaurant (Casa de Fritos)
 - RESERVIERT 2026-12-24 (Vorrat Shorts-1): Frisbee began as empty pie tins from the Frisbie Pie Company, students threw them
 - RESERVIERT 2026-12-29 (Vorrat Shorts-2): Spider-Man – publisher said people hate spiders, hid him in a comic that was being cancelled
-- RESERVIERT 2026-12-31 (Vorrat Shorts-2): Silly Putty – failed fake rubber, sold in plastic eggs
 - RESERVIERT 2027-01-01 (Vorrat Shorts-2): Ketchup was once sold as medicine pills (1830s)
 - RESERVIERT 2027-01-02 (Vorrat Shorts-2): Nintendo before video games – playing cards, instant rice, taxis
 - RESERVIERT 2027-01-04 (Vorrat Shorts-2): Pet Rock – a man sold over a million ordinary rocks (1975)
@@ -50,3 +49,4 @@
 - 2026-12-25: Rudolph began as a free Montgomery Ward Christmas booklet (Robert May 1939, boss first said no to the red nose, 2.4M copies first year; Gene Autry didn't like the song, wife Ina did, No. 1 by Christmas 1949)
 - 2026-12-26: NSA banned the Furby as a possible spy (Furby launched 1998 ~$35, Furbish then English 'learning', NSA 'Furby Alert' Jan 1999 per Washington Post, Tiger's Roger Shiffman: no recording ability, 14M sold 1999)
 - 2026-12-28: Famous artists called the Eiffel Tower useless and monstrous (1887 letter in Le Temps, ~40 signers incl. Maupassant, 'black factory chimney'; 20-year permit, saved by radio; legend: Maupassant lunched inside to avoid seeing it; millions of visitors a year)
+- 2026-12-31: Silly Putty began as a failed fake rubber (1940s silicone experiments too soft, Peter Hodgson borrowed $147, plastic eggs for $1, New Yorker mention -> 250,000+ orders in 3 days, Apollo 8 1968)
