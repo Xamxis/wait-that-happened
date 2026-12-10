@@ -1,0 +1,729 @@
+{
+ "style": "cine",
+ "slug": "pet_rock_millionaire",
+ "length": "medium",
+ "highlight": [
+  "rocks",
+  "pets",
+  "pet",
+  "rock",
+  "laughed",
+  "penny",
+  "trick",
+  "dead",
+  "crazy",
+  "million",
+  "millionaire"
+ ],
+ "caps": [
+  [
+   "nineteen seventy-five",
+   "1975"
+  ],
+  [
+   "three dollars and ninety-five cents",
+   "$3.95"
+  ]
+ ],
+ "cast": {
+  "gary": {
+   "preset": "artist1",
+   "hat": null,
+   "beard": true,
+   "hairStyle": "afro",
+   "shirt": "#ff8a3d"
+  },
+  "bob": {
+   "preset": "mechanic1"
+  },
+  "sue": {
+   "preset": "popstar1"
+  },
+  "fan": {
+   "preset": "tourist2"
+  },
+  "fan2": {
+   "preset": "grandma1"
+  },
+  "helper": {
+   "preset": "clerk2",
+   "vest": "#6b4de6"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "videostore",
+    "sign": "GIFT SHOP",
+    "poster": "PET ROCK",
+    "poster2": "$3.95"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "gary",
+    "dist": 4.4
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      -0.4,
+      -2.6
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "petrock",
+     "then": [
+      "proud",
+      "rich",
+      "count",
+      "pets"
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      1.4,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "money",
+     "then": [
+      "cheer",
+      "pets"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    }
+   ],
+   "say": "A man got rich selling ordinary rocks as pets.",
+   "cams": [
+    [
+     "rocks",
+     {
+      "shot": "mid",
+      "on": [
+       "gary",
+       "fan"
+      ],
+      "yaw": 0,
+      "move": "push"
+     }
+    ]
+   ],
+   "card": {
+    "big": "PET ROCKS?!",
+    "sub": "",
+    "at": 0,
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "diner",
+    "sign": "BAR & GRILL"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "bob",
+     "sue"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "bob"
+   },
+   "cast": [
+    {
+     "id": "bob",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "angry",
+     "face": 1,
+     "then": [
+      "slam",
+      "Dogs",
+      "cry",
+      "Cats"
+     ]
+    },
+    {
+     "id": "sue",
+     "at": [
+      0.9,
+      -1.5
+     ],
+     "pose": "sad",
+     "face": -1,
+     "then": [
+      "facepalm",
+      "complain",
+      "angry",
+      "scratch"
+     ]
+    },
+    {
+     "id": "gary",
+     "at": [
+      2.4,
+      -1.2
+     ],
+     "pose": "think",
+     "face": -1,
+     "prop": "coffee",
+     "then": [
+      "bored",
+      "Dogs"
+     ],
+     "enter": [
+      7,
+      0
+     ]
+    }
+   ],
+   "say": "In nineteen seventy-five, Gary Dahl listened to his friends complain about their pets. Dogs chew stuff. Cats scratch everything.",
+   "cams": [
+    [
+     "Dogs",
+     {
+      "shot": "mid",
+      "on": [
+       "bob",
+       "sue",
+       "gary"
+      ],
+      "yaw": -10,
+      "move": "orbitR"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1975",
+    "sub": "PETS = TROUBLE",
+    "at": "nineteen",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "diner",
+    "sign": "BAR & GRILL"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "gary"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      0.4,
+      -1.4
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "petrock:nobox",
+     "then": [
+      "wink",
+      "perfect",
+      "shrug",
+      "laughed"
+     ]
+    },
+    {
+     "id": "bob",
+     "at": [
+      -1.0,
+      -1.4
+     ],
+     "pose": "laugh",
+     "face": 1,
+     "then": [
+      "point",
+      "laughed"
+     ]
+    },
+    {
+     "id": "sue",
+     "at": [
+      1.8,
+      -1.5
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "then": [
+      "fall",
+      "laughed"
+     ]
+    }
+   ],
+   "say": "So he joked: a rock would be the perfect pet! His friends laughed.",
+   "cams": [
+    [
+     "laughed",
+     {
+      "shot": "mid",
+      "on": [
+       "bob",
+       "gary",
+       "sue"
+      ],
+      "yaw": 0,
+      "move": "out"
+     }
+    ]
+   ],
+   "card": {
+    "big": "A ROCK?!",
+    "sub": "THE PERFECT PET",
+    "at": "rock",
+    "color": "berry"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "rock",
+      "at": [
+       2.2,
+       -1.8
+      ]
+     },
+     {
+      "type": "rock",
+      "at": [
+       -2.6,
+       -2.4
+      ],
+      "s": 0.7
+     },
+     {
+      "type": "rock",
+      "at": [
+       3.4,
+       -3.2
+      ],
+      "s": 1.3
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "gary"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      0.0,
+      -1.6
+     ],
+     "pose": "determined",
+     "face": 1,
+     "prop": "petrock:nobox",
+     "then": [
+      "excited",
+      "stones",
+      "count",
+      "penny"
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "run": true
+    }
+   ],
+   "say": "But Dahl did it for real. He bought beach stones from Mexico for less than a penny each.",
+   "cams": [
+    [
+     "stones",
+     {
+      "shot": "low",
+      "on": [
+       "gary"
+      ],
+      "yaw": -10,
+      "move": "rise",
+      "lookH": 1.2
+     }
+    ],
+    [
+     "penny",
+     {
+      "shot": "close",
+      "on": [
+       "gary"
+      ],
+      "yaw": 20,
+      "move": "in",
+      "focus": "gary"
+     }
+    ]
+   ],
+   "card": {
+    "big": "< 1 CENT",
+    "sub": "PER ROCK",
+    "at": "penny",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "garage",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.2,
+       -2.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -3.6,
+       -3.4
+      ],
+      "s": 0.8
+     },
+     {
+      "type": "hayBale",
+      "at": [
+       3.6,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary",
+     "helper"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "gary"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "petrock",
+     "then": [
+      "point",
+      "holes",
+      "think",
+      "trick",
+      "laugh",
+      "dead"
+     ]
+    },
+    {
+     "id": "helper",
+     "at": [
+      1.2,
+      -1.2
+     ],
+     "pose": "write",
+     "face": -1,
+     "prop": "book",
+     "then": [
+      "present",
+      "manual",
+      "fall",
+      "dead"
+     ],
+     "enter": [
+      6,
+      0
+     ]
+    }
+   ],
+   "say": "Each rock got a pet box with air holes, straw, and a training manual. Its best trick? Play dead!",
+   "cams": [
+    [
+     "manual",
+     {
+      "shot": "close",
+      "on": [
+       "helper"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "helper"
+     }
+    ],
+    [
+     "dead",
+     {
+      "shot": "mid",
+      "on": [
+       "gary",
+       "helper"
+      ],
+      "yaw": 0,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "PLAY DEAD!",
+    "sub": "BEST TRICK",
+    "at": "dead",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "videostore",
+    "sign": "GIFT SHOP",
+    "poster": "PET ROCK",
+    "poster2": "$3.95"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gary",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "gary"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      -0.8,
+      -2.6
+     ],
+     "pose": "present",
+     "face": 1,
+     "prop": "petrock",
+     "then": [
+      "count",
+      "crazy"
+     ]
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.8,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "petrock",
+     "then": [
+      "dance",
+      "crazy"
+     ],
+     "enter": [
+      6,
+      -1
+     ],
+     "run": true
+    },
+    {
+     "id": "fan2",
+     "at": [
+      2.2,
+      -3.0
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "petrock",
+     "then": [
+      "clap",
+      "them!"
+     ],
+     "enter": [
+      8,
+      -1
+     ],
+     "enterAt": "crazy",
+     "run": true
+    }
+   ],
+   "say": "He sold them for three dollars and ninety-five cents. And people went crazy for them!",
+   "cams": [
+    [
+     "crazy",
+     {
+      "shot": "mid",
+      "on": [
+       "gary",
+       "fan",
+       "fan2"
+      ],
+      "yaw": -10,
+      "move": "orbitL"
+     }
+    ]
+   ],
+   "card": {
+    "big": "$3.95",
+    "sub": "PER PET ROCK",
+    "at": "three",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PET ROCK INC."
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary",
+     "bob"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "gary"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "count",
+     "face": 1,
+     "prop": "money",
+     "then": [
+      "cheer",
+      "millionaire",
+      "laugh",
+      "laughing"
+     ]
+    },
+    {
+     "id": "bob",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "facepalm",
+      "millionaire",
+      "fall",
+      "now"
+     ],
+     "enter": [
+      6,
+      1
+     ],
+     "run": true
+    }
+   ],
+   "say": "In just a few months, he sold over a million rocks and became a millionaire. Who's laughing now?",
+   "cams": [
+    [
+     "laughing",
+     {
+      "shot": "mid",
+      "on": [
+       "bob",
+       "gary"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "bob"
+     }
+    ]
+   ],
+   "card": {
+    "big": "1 MILLION+",
+    "sub": "ROCKS SOLD",
+    "at": "million",
+    "color": "lemon",
+    "until": "laughing"
+   }
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "boardroom",
+    "sign": "PET ROCK INC."
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gary",
+     "bob"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "gary",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "pose": "wave",
+     "face": 1,
+     "prop": "petrock"
+    },
+    {
+     "id": "bob",
+     "at": [
+      1.0,
+      0.6
+     ],
+     "pose": "cry",
+     "face": -1
+    }
+   ],
+   "say": "",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
