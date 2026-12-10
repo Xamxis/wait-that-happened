@@ -68,3 +68,9 @@
 - 2027-02-08: (RESERVIERT Vorrat Shorts 04.–11.02.) Earmuffs invented by 15-year-old Chester Greenwood (1873, cold ears ice skating, wire + fur, patent 1877, factory, Farmington "Earmuff Capital", Chester Greenwood Day)
 - 2027-02-09: (RESERVIERT Vorrat Shorts 04.–11.02.) Tetris: Soviet programmer Alexey Pajitnov made it in 1984 at work, got no money for years (state owned it), Game Boy 1989, royalties only from 1996
 - 2027-02-11: (RESERVIERT Vorrat Shorts 04.–11.02.) Crocs called the ugliest shoe ever: 2002 boat show, all 200 pairs sold, people mocked them, hundreds of millions sold
+- 2027-01-18: (RESERVIERT Vorrat Shorts 18.–25.01.) Roller skates: inventor John Joseph Merlin rolled into a London party playing the violin (1760s), could not stop or steer, crashed into a huge mirror
+- 2027-01-19: (RESERVIERT Vorrat Shorts 18.–25.01.) Kitty Litter: Ed Lowe gave a neighbor clay instead of frozen sand (1947), shops laughed at paying for dirt, he gave bags away free, became a giant business
+- 2027-01-21: (RESERVIERT Vorrat Shorts 18.–25.01.) Mr. Peanut was drawn by a 14-year-old schoolboy, Antonio Gentile, for a $5 Planters contest (1916)
+- 2027-01-22: (RESERVIERT Vorrat Shorts 18.–25.01.) Trampoline: 16-year-old George Nissen copied circus safety nets (1930s), people thought it was silly, he bounced with a kangaroo to promote it
+- 2027-01-23: (RESERVIERT Vorrat Shorts 18.–25.01.) Wrigley sold soap, gave baking powder away free, then gave gum away free with the baking powder (1890s); the free gum was the real hit
+- 2027-01-25: (RESERVIERT Vorrat Shorts 18.–25.01.) Hollywood sign originally said "HOLLYWOODLAND", a 1923 ad for houses meant to stand ~18 months; "LAND" removed 1949
