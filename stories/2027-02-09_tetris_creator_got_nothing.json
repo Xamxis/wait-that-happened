@@ -1,0 +1,725 @@
+{
+ "style": "cine",
+ "slug": "tetris_creator_got_nothing",
+ "length": "medium",
+ "highlight": [
+  "Tetris",
+  "nothing",
+  "Alexey Pajitnov",
+  "Moscow",
+  "falling blocks",
+  "didn't belong",
+  "ten years",
+  "Game Boy",
+  "thirty million",
+  "nineteen ninety-six",
+  "long block"
+ ],
+ "caps": [
+  [
+   "nineteen eighty-four",
+   "1984"
+  ],
+  [
+   "nineteen eighty-nine",
+   "1989"
+  ],
+  [
+   "nineteen ninety-six",
+   "1996"
+  ],
+  [
+   "thirty million",
+   "30 million"
+  ],
+  [
+   "Twelve years",
+   "12 years"
+  ],
+  [
+   "ten years",
+   "10 years"
+  ]
+ ],
+ "cast": {
+  "alexey": {
+   "preset": "scientist1",
+   "outfit": null,
+   "sweater": "#3a6b4d",
+   "shirt": "#3a6b4d",
+   "hair": "#3a2a1f",
+   "mustache": true,
+   "skin": "#f1c9a0"
+  },
+  "coworker": {
+   "preset": "coder1",
+   "skin": "#f6d2b0",
+   "shirt": "#ffd23f"
+  },
+  "boss": {
+   "preset": "judge1",
+   "jacket": "#5a5a66"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff8a3d"
+  },
+  "fan": {
+   "preset": "gamer1",
+   "shirt": "#2fd6a3"
+  },
+  "mom": {
+   "preset": "teacher2"
+  },
+  "henk": {
+   "preset": "founder1",
+   "shirt": "#6b4de6",
+   "glasses": true
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "COMPUTER",
+     "CENTER"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       1.4,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "alexey",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "nothing",
+     {
+      "shot": "close",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.2,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "tetro",
+     "then": [
+      "proud",
+      "millions",
+      "sad",
+      "nothing"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "$0",
+    "sub": "FOR THE MAN WHO MADE TETRIS",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "Tetris made millions, but its creator got nothing."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "COMPUTER",
+     "CENTER"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       1.4,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey"
+    ],
+    "yaw": 15,
+    "move": "push",
+    "focus": "alexey",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "Moscow",
+     {
+      "shot": "mid",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -15,
+      "move": "orbitL",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.4,
+      -1.0
+     ],
+     "enter": [
+      -6,
+      -1
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "think",
+      "Moscow",
+      "type",
+      "Union"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1984",
+    "sub": "MOSCOW, SOVIET UNION",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "In nineteen eighty-four, Alexey Pajitnov worked at a computer center in Moscow, in the Soviet Union."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": [
+     "COMPUTER",
+     "CENTER"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       1.4,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey",
+     "coworker"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "alexey",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "Tetris",
+     {
+      "shot": "close",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "tetro:I",
+     "then": [
+      "excited",
+      "falling",
+      "cheer",
+      "Tetris"
+     ],
+     "face": 1
+    },
+    {
+     "id": "coworker",
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "tetro",
+     "then": [
+      "laugh",
+      "Tetris"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "TETRIS",
+    "sub": "FALLING BLOCKS",
+    "at": "Tetris",
+    "color": "lemon"
+   },
+   "say": "In his free time, he made a little puzzle game with falling blocks. He called it Tetris."
+  },
+  {
+   "part": "mock",
+   "level": 1,
+   "loc": {
+    "type": "courtroom",
+    "sign": "STATE OFFICE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "alexey"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "years",
+     {
+      "shot": "mid",
+      "on": [
+       "alexey",
+       "boss"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      0.5
+     ],
+     "pose": "smug",
+     "prop": "contract",
+     "then": [
+      "write",
+      "rights",
+      "laugh",
+      "years"
+     ],
+     "face": 1
+    },
+    {
+     "id": "alexey",
+     "at": [
+      0.7,
+      0.5
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "nervous",
+     "prop": "tetro",
+     "then": [
+      "shrug",
+      "rights",
+      "sad",
+      "years"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "10 YEARS",
+    "sub": "RIGHTS GO TO HIS WORKPLACE",
+    "at": "ten",
+    "color": "berry"
+   },
+   "say": "But in the Soviet Union, his game didn't belong to him. He gave the rights to his computer center, for ten years."
+  },
+  {
+   "part": "esc1",
+   "level": 2,
+   "loc": {
+    "type": "videostore",
+    "sign": "GAMES",
+    "poster": "TETRIS",
+    "poster2": "GAME BOY"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "fan"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "kid",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "thirty",
+     {
+      "shot": "full",
+      "on": [
+       "kid",
+       "fan",
+       "mom"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "fan"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.9,
+      -0.6
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "run": true,
+     "pose": "present",
+     "prop": "handheld",
+     "then": [
+      "cheer",
+      "Game"
+     ],
+     "face": 1
+    },
+    {
+     "id": "fan",
+     "at": [
+      0.4,
+      -0.6
+     ],
+     "pose": "excited",
+     "prop": "handheld:#7fd3ff",
+     "then": [
+      "dance",
+      "thirty"
+     ],
+     "face": -1
+    },
+    {
+     "id": "mom",
+     "at": [
+      1.5,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "enterAt": "thirty",
+     "pose": "present",
+     "prop": "handheld:#ff4f7b",
+     "then": [
+      "laugh",
+      "copies"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "30 MILLION+",
+    "sub": "GAME BOY COPIES",
+    "at": "thirty",
+    "color": "lemon"
+   },
+   "say": "Then it came to Nintendo's Game Boy in nineteen eighty-nine, and over thirty million copies were sold!"
+  },
+  {
+   "part": "esc2",
+   "level": 3,
+   "loc": {
+    "type": "living",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey"
+    ],
+    "yaw": -30,
+    "move": "in",
+    "focus": "alexey",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "nothing",
+     {
+      "shot": "close",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -25,
+      "move": "push",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "sad",
+     "prop": "handheld",
+     "then": [
+      "cry",
+      "nothing"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "ROYALTIES: $0",
+    "sub": "",
+    "at": "nothing",
+    "color": "berry"
+   },
+   "say": "And Alexey? For years, he got almost nothing."
+  },
+  {
+   "part": "yousee",
+   "level": 3,
+   "loc": {
+    "type": "startup",
+    "sign": "THE TETRIS COMPANY",
+    "board": [
+     "1996",
+     "TETRIS"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey",
+     "henk"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "alexey",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "finally",
+     {
+      "shot": "close",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.7,
+      -1.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "contract",
+     "then": [
+      "cheer",
+      "finally",
+      "count",
+      "earning"
+     ],
+     "face": 1
+    },
+    {
+     "id": "henk",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "pose": "clap",
+     "prop": "money",
+     "then": [
+      "thumbs",
+      "finally"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1996",
+    "sub": "FINALLY HIS GAME AGAIN",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "say": "You see, only in nineteen ninety-six, when the rights came back to him, did he finally start earning from his own game."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "THE TETRIS COMPANY",
+    "board": [
+     "1996",
+     "TETRIS"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "alexey",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "block",
+     {
+      "shot": "close",
+      "on": [
+       "alexey"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "alexey"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.4,
+      -1.4
+     ],
+     "pose": "present",
+     "prop": "tetro:I",
+     "then": [
+      "laugh",
+      "block",
+      "proud",
+      "finally"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "12 YEARS",
+    "sub": "LIKE WAITING FOR THE LONG BLOCK",
+    "at": "Twelve",
+    "color": "lemon"
+   },
+   "say": "Twelve years of waiting. Just like waiting for that one long block."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "startup",
+    "sign": "THE TETRIS COMPANY",
+    "board": [
+     "1996",
+     "TETRIS"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "alexey",
+     "henk"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "alexey",
+     "at": [
+      -0.7,
+      -1.4
+     ],
+     "pose": "wave",
+     "prop": "tetro:I",
+     "face": 1
+    },
+    {
+     "id": "henk",
+     "at": [
+      0.8,
+      -1.4
+     ],
+     "pose": "wave",
+     "prop": "money",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
