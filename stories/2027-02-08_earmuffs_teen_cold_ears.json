@@ -1,0 +1,812 @@
+{
+ "style": "cine",
+ "slug": "earmuffs_teen_cold_ears",
+ "length": "medium",
+ "highlight": [
+  "fifteen-year-old",
+  "cold",
+  "ice skating",
+  "wire",
+  "fur",
+  "laughed",
+  "patent",
+  "factory",
+  "four hundred thousand",
+  "Chester Greenwood Day"
+ ],
+ "caps": [
+  [
+   "fifteen-year-old",
+   "15-year-old"
+  ],
+  [
+   "eighteen seventy-three",
+   "1873"
+  ],
+  [
+   "eighteen",
+   "18"
+  ],
+  [
+   "four hundred thousand",
+   "400,000"
+  ]
+ ],
+ "cast": {
+  "chester": {
+   "preset": "student1",
+   "hairStyle": "curly",
+   "scarf": "#d8302a",
+   "jacket": "#2f6fd8",
+   "hair": "#c8763a"
+  },
+  "chesterM": {
+   "preset": "student1",
+   "hairStyle": "curly",
+   "hat": {
+    "type": "earmuffs",
+    "color": "#8a5a32"
+   },
+   "scarf": "#d8302a",
+   "jacket": "#2f6fd8",
+   "hair": "#c8763a"
+  },
+  "grandma": {
+   "preset": "grandma1",
+   "outfit": "dress",
+   "dress": "#6b4de6"
+  },
+  "pal1": {
+   "preset": "student2",
+   "hat": {
+    "type": "beanie",
+    "color": "#2fd6a3"
+   },
+   "jacket": "#ffd23f"
+  },
+  "pal2": {
+   "preset": "gamer1",
+   "hat": {
+    "type": "beanie",
+    "color": "#ff4f7b"
+   },
+   "jacket": "#3a3356"
+  },
+  "worker": {
+   "preset": "builder1",
+   "outfit": "overalls"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "snowvillage",
+    "sign": "FARMINGTON",
+    "props": [
+     {
+      "type": "pond",
+      "at": [
+       1.6,
+       -2.6
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "snowman",
+      "at": [
+       -2.2,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chesterM"
+    ],
+    "yaw": 20,
+    "move": "in",
+    "focus": "chesterM",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "cold",
+     {
+      "shot": "close",
+      "on": [
+       "chesterM"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "chesterM"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chesterM",
+     "at": [
+      -0.2,
+      -1.0
+     ],
+     "pose": "present",
+     "prop": "earmuffs",
+     "then": [
+      "proud",
+      "famous",
+      "nervous",
+      "cold"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "AGE 15",
+    "sub": "FAMOUS FOR COLD EARS",
+    "at": 0,
+    "color": "#7fd3ff"
+   },
+   "say": "A fifteen-year-old got famous because his ears were cold."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "snowvillage",
+    "sign": "FARMINGTON",
+    "props": [
+     {
+      "type": "pond",
+      "at": [
+       1.6,
+       -2.6
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "snowman",
+      "at": [
+       -2.2,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "chester",
+     "pal1",
+     "pal2"
+    ],
+    "yaw": 10,
+    "move": "truckR",
+    "focus": "chester",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "skating",
+     {
+      "shot": "mid",
+      "on": [
+       "chester"
+      ],
+      "yaw": -15,
+      "move": "in",
+      "focus": "chester"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chester",
+     "at": [
+      -0.4,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "cheer",
+     "then": [
+      "dance",
+      "skating"
+     ],
+     "face": 1
+    },
+    {
+     "id": "pal1",
+     "at": [
+      1.0,
+      -1.2
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "then": [
+      "wave",
+      "loved"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "1873",
+    "sub": "FARMINGTON, MAINE",
+    "at": "eighteen",
+    "color": "mint"
+   },
+   "say": "In eighteen seventy-three, Chester Greenwood loved ice skating in Farmington, Maine."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "snowvillage",
+    "sign": "FARMINGTON",
+    "props": [
+     {
+      "type": "pond",
+      "at": [
+       1.6,
+       -2.6
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "snowman",
+      "at": [
+       -2.2,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chester"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "chester",
+    "dist": 4.4
+   },
+   "fx": "shake",
+   "cams": [
+    [
+     "home",
+     {
+      "shot": "close",
+      "on": [
+       "chester"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "chester"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chester",
+     "at": [
+      -0.2,
+      -1.0
+     ],
+     "pose": "scared",
+     "then": [
+      "cry",
+      "cold",
+      "sad",
+      "home"
+     ],
+     "face": 1,
+     "move": [
+      [
+       "home",
+       [
+        -5,
+        -1
+       ]
+      ]
+     ]
+    }
+   ],
+   "card": {
+    "big": "BRRR!",
+    "sub": "FROZEN EARS",
+    "at": "cold",
+    "color": "#7fd3ff"
+   },
+   "say": "But his ears got so cold, he always had to stop and go home."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "props": [
+     {
+      "type": "fireplace",
+      "at": [
+       -5.2,
+       -5.6
+      ],
+      "s": 1.5
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chester",
+     "grandma"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "chester",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "grandmother",
+     {
+      "shot": "mid",
+      "on": [
+       "grandma",
+       "chester"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "grandma"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chester",
+     "at": [
+      -3.4,
+      -3.9
+     ],
+     "enter": [
+      -6,
+      -3
+     ],
+     "pose": "think",
+     "prop": "earmuffs:#9aa0a8",
+     "then": [
+      "present",
+      "wire",
+      "point",
+      "fur"
+     ],
+     "face": 1
+    },
+    {
+     "id": "grandma",
+     "at": [
+      -2.0,
+      -3.9
+     ],
+     "pose": "write",
+     "prop": "earmuffs",
+     "then": [
+      "proud",
+      "fur"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "WIRE + FUR",
+    "sub": "SEWN BY GRANDMA",
+    "at": "grandmother",
+    "color": "lemon"
+   },
+   "say": "So he bent two loops of wire, and his grandmother sewed fur onto them."
+  },
+  {
+   "part": "mock",
+   "level": 2,
+   "loc": {
+    "type": "snowvillage",
+    "sign": "FARMINGTON",
+    "props": [
+     {
+      "type": "pond",
+      "at": [
+       1.6,
+       -2.6
+      ],
+      "s": 1.4
+     },
+     {
+      "type": "snowman",
+      "at": [
+       -2.2,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pal1",
+     "chester",
+     "pal2"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "pal1",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "pair",
+     {
+      "shot": "mid",
+      "on": [
+       "pal2",
+       "chester"
+      ],
+      "yaw": -15,
+      "move": "push",
+      "focus": "pal2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "pal1",
+     "at": [
+      -1.0,
+      -1.0
+     ],
+     "pose": "laugh",
+     "then": [
+      "point",
+      "laughed",
+      "shock",
+      "pair"
+     ],
+     "face": 1
+    },
+    {
+     "id": "chester",
+     "at": [
+      0.2,
+      -1.0
+     ],
+     "pose": "proud",
+     "then": [
+      "smug",
+      "pair"
+     ],
+     "face": -1
+    },
+    {
+     "id": "pal2",
+     "at": [
+      1.3,
+      -1.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "laugh",
+     "prop": "money",
+     "then": [
+      "present",
+      "pair"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "HA HA!",
+    "sub": "...CAN I HAVE A PAIR?",
+    "at": "laughed",
+    "until": "soon",
+    "color": "berry"
+   },
+   "say": "His friends laughed at him. But soon, they all wanted a pair too!"
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "courtroom",
+    "sign": "PATENT OFFICE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chester"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "chester",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "patent",
+     {
+      "shot": "close",
+      "on": [
+       "chester"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "chester"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chester",
+     "at": [
+      -0.3,
+      0.4
+     ],
+     "enter": [
+      -6,
+      0
+     ],
+     "pose": "present",
+     "prop": "contract",
+     "then": [
+      "proud",
+      "patent"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "PATENT!",
+    "sub": "AT AGE 18",
+    "at": "patent",
+    "color": "lemon"
+   },
+   "say": "At eighteen, Chester got a patent for his improved ear protectors."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "factory",
+    "text": "GREENWOOD EARMUFFS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       1.8,
+       -2.2
+      ]
+     },
+     {
+      "type": "conveyor",
+      "at": [
+       -2.0,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chesterM",
+     "worker"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "chesterM",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "four",
+     {
+      "shot": "mid",
+      "on": [
+       "chesterM"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "chesterM"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chesterM",
+     "at": [
+      -0.7,
+      -0.8
+     ],
+     "pose": "count",
+     "prop": "earmuffs",
+     "then": [
+      "present",
+      "factory",
+      "cheer",
+      "four"
+     ],
+     "face": 1
+    },
+    {
+     "id": "worker",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "present",
+     "prop": "earmuffs:#d8302a",
+     "then": [
+      "excited",
+      "four"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "400,000",
+    "sub": "PAIRS IN ONE YEAR",
+    "at": "four",
+    "color": "#ff8a3d"
+   },
+   "say": "He built a factory. In its best year, it made over four hundred thousand pairs!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "town",
+    "sign": "FARMINGTON",
+    "golden": true,
+    "props": [
+     {
+      "type": "balloons",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chesterM",
+     "pal1"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "chesterM",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "ears",
+     {
+      "shot": "close",
+      "on": [
+       "chesterM"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "chesterM"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chesterM",
+     "at": [
+      -0.6,
+      -0.6
+     ],
+     "pose": "wave",
+     "prop": "earmuffs",
+     "then": [
+      "proud",
+      "parade",
+      "laugh",
+      "ears"
+     ],
+     "face": 1
+    },
+    {
+     "id": "pal1",
+     "at": [
+      0.9,
+      -0.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "cheer",
+     "prop": "sign:CHESTER DAY",
+     "then": [
+      "dance",
+      "ears"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "CHESTER DAY",
+    "sub": "EVERY DECEMBER",
+    "at": "Chester",
+    "color": "lemon"
+   },
+   "say": "Today his town has a Chester Greenwood Day, with a parade, every December. Not bad for cold ears."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "town",
+    "sign": "FARMINGTON",
+    "golden": true,
+    "props": [
+     {
+      "type": "balloons",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chesterM",
+     "pal1"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "chesterM",
+     "at": [
+      -0.6,
+      -0.6
+     ],
+     "pose": "wave",
+     "prop": "earmuffs",
+     "face": 1
+    },
+    {
+     "id": "pal1",
+     "at": [
+      0.9,
+      -0.6
+     ],
+     "pose": "wave",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
