@@ -75,7 +75,7 @@
 - 2027-01-19: (Vorrat) Kitty Litter: Ed Lowe 1947, neighbor Kay Draper's cat sand frozen, ashes left sooty paw prints, he gave her clay (Fuller's earth), 10 bags "Kitty Litter", pet shop owner: sand is cheaper, nobody will pay -> give it away free, company sold 1990 for ~$200 million
 - 2027-01-21: (Vorrat) Ring doorbell: Jamie Siminoff built a video doorbell in his garage (could not hear the bell), 2013 TV investor show: all said no, one offer he refused, renamed Ring, Amazon bought it ~$1 billion (2018), invited back as guest investor (2018)
 - 2027-01-22: (RESERVIERT Vorrat Shorts 18.–25.01.) Ferris wheel: George Ferris called "a man with wheels in his head", 1893 Chicago World's Fair answer to the Eiffel Tower, 2,000+ riders at once
-- 2027-01-23: (RESERVIERT Vorrat Shorts 18.–25.01.) Etch A Sketch: Andre Cassagnes' magic screen, toy company Ohio Art first said no (1959 toy fair), then changed its mind, Christmas 1960 hit
+- 2027-01-23: (Vorrat) Etch A Sketch: André Cassagnes' L'Écran Magique shown at Nuremberg toy fair 1959, Ohio Art first had no interest, after a second look paid $25,000 (most they'd ever paid for a license), renamed Etch A Sketch, launched 1960 at $2.99, ~600,000 sold in 1960
 - 2027-01-09: (Vorrat) Super Glue: Harry Coover rejected it in 1942 because it stuck to everything, rediscovered 1951, sold 1958, a drop lifted a TV host off the ground
 - 2027-01-11: (Vorrat) Scotch tape: angry car painter told Richard Drew to take his tape back to his "Scotch" (stingy) bosses (1925), the insult became the brand name
 - 2027-01-12: (Vorrat) Bubble gum is pink because pink was the only food color on the shelf: accountant Walter Diemer at Fleer (1928), Dubble Bubble
