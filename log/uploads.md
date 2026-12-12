@@ -25,3 +25,4 @@
 - 2026-12-10 [t3]: A $75 Box Hid the Lost Nintendo PlayStation #shorts → https://www.youtube.com/watch?v=c_vfTr8bD-c (verspätet 16:30, Timon OK)
 - 2026-12-06 [t2]: Monopoly's Real Inventor Got Just $500 #shorts → https://www.youtube.com/watch?v=O8o7E1gKXSE (nachgeholt 11.12.)
 - 2026-12-11 [1]: Play-Doh Was Invented to Clean Dirty Walls #shorts → https://www.youtube.com/watch?v=nG-eYjIPd9k
+- 2026-12-12 [1]: Velcro Was Copied From Burrs on a Dog #shorts → https://www.youtube.com/watch?v=mWjyMVh9gzc
