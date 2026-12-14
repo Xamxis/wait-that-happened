@@ -26,3 +26,7 @@
 - 2026-12-06 [t2]: Monopoly's Real Inventor Got Just $500 #shorts → https://www.youtube.com/watch?v=O8o7E1gKXSE (nachgeholt 11.12.)
 - 2026-12-11 [1]: Play-Doh Was Invented to Clean Dirty Walls #shorts → https://www.youtube.com/watch?v=nG-eYjIPd9k
 - 2026-12-12 [1]: Velcro Was Copied From Burrs on a Dog #shorts → https://www.youtube.com/watch?v=mWjyMVh9gzc
+- 2026-12-13 [long]: Ferrari Told a Tractor Maker to Stick to Tractors. Big Mistake. → https://www.youtube.com/watch?v=8LCsGsB22kw (nachgetragen 14.12.)
+- 2026-12-13 [t1]: Ferrari Told Lamborghini to Stick to Tractors #shorts → https://www.youtube.com/watch?v=5bLfC45HuVw (nachgetragen 14.12.)
+- 2026-12-14 [1]: A Melted Candy Bar Invented the Microwave #shorts → https://www.youtube.com/watch?v=fEP94cVel_U
+- 2026-12-14 [t3]: Why the Man Behind Lamborghini Went Back to a Farm #shorts → https://www.youtube.com/watch?v=lB_VMdLy-vw
