@@ -30,3 +30,4 @@
 - 2026-12-13 [t1]: Ferrari Told Lamborghini to Stick to Tractors #shorts → https://www.youtube.com/watch?v=5bLfC45HuVw (nachgetragen 14.12.)
 - 2026-12-14 [1]: A Melted Candy Bar Invented the Microwave #shorts → https://www.youtube.com/watch?v=fEP94cVel_U
 - 2026-12-14 [t3]: Why the Man Behind Lamborghini Went Back to a Farm #shorts → https://www.youtube.com/watch?v=lB_VMdLy-vw
+- 2026-12-15 [1]: The Slinky Began as a Spring That Fell #shorts → https://www.youtube.com/watch?v=Ejtx5FtTZNQ (Fehlupload zuerst auf Deep Record, dort privat gestellt: DrauvXF62fY)
