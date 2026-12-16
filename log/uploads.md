@@ -31,3 +31,6 @@
 - 2026-12-14 [1]: A Melted Candy Bar Invented the Microwave #shorts → https://www.youtube.com/watch?v=fEP94cVel_U
 - 2026-12-14 [t3]: Why the Man Behind Lamborghini Went Back to a Farm #shorts → https://www.youtube.com/watch?v=lB_VMdLy-vw
 - 2026-12-15 [1]: The Slinky Began as a Spring That Fell #shorts → https://www.youtube.com/watch?v=Ejtx5FtTZNQ (Fehlupload zuerst auf Deep Record, dort privat gestellt: DrauvXF62fY)
+- 2026-12-16 [long]: Two Brothers Fought So Hard They Created Adidas AND Puma → https://www.youtube.com/watch?v=AuZwZC0W-so (Thumbnail per API abgelehnt, manuell in Studio setzen)
+- 2026-12-16 [t1]: Two Brothers Split a Whole Town: Adidas vs Puma #shorts → https://www.youtube.com/watch?v=us6Kron7jjM
+- 2026-12-16 [t2]: Pelé Got Paid to Tie His Shoelaces #shorts → https://www.youtube.com/watch?v=rsxlQbViSqg
