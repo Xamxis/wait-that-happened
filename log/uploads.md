@@ -34,3 +34,5 @@
 - 2026-12-16 [long]: Two Brothers Fought So Hard They Created Adidas AND Puma → https://www.youtube.com/watch?v=AuZwZC0W-so (Thumbnail per API abgelehnt, manuell in Studio setzen)
 - 2026-12-16 [t1]: Two Brothers Split a Whole Town: Adidas vs Puma #shorts → https://www.youtube.com/watch?v=us6Kron7jjM
 - 2026-12-16 [t2]: Pelé Got Paid to Tie His Shoelaces #shorts → https://www.youtube.com/watch?v=rsxlQbViSqg
+- 2026-12-17 [1]: Toy Story Almost Got Cancelled #shorts → https://www.youtube.com/watch?v=B41l4_SVH28
+- 2026-12-17 [t3]: He Won Olympic Gold in Puma, Then Wore Adidas #shorts → https://www.youtube.com/watch?v=rOD5okxekYc
