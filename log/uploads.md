@@ -36,3 +36,4 @@
 - 2026-12-16 [t2]: Pelé Got Paid to Tie His Shoelaces #shorts → https://www.youtube.com/watch?v=rsxlQbViSqg
 - 2026-12-17 [1]: Toy Story Almost Got Cancelled #shorts → https://www.youtube.com/watch?v=B41l4_SVH28
 - 2026-12-17 [t3]: He Won Olympic Gold in Puma, Then Wore Adidas #shorts → https://www.youtube.com/watch?v=rOD5okxekYc
+- 2026-12-18 [1]: A Nintendo Worker Got Caught With a Homemade Toy #shorts → https://www.youtube.com/watch?v=djFo9fLWajQ (Fehlupload zuerst auf Deep Record, dort privat gestellt: 2iwUCsj-WWw)
