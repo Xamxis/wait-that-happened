@@ -38,3 +38,6 @@
 - 2026-12-17 [t3]: He Won Olympic Gold in Puma, Then Wore Adidas #shorts → https://www.youtube.com/watch?v=rOD5okxekYc
 - 2026-12-18 [1]: A Nintendo Worker Got Caught With a Homemade Toy #shorts → https://www.youtube.com/watch?v=djFo9fLWajQ (Fehlupload zuerst auf Deep Record, dort privat gestellt: 2iwUCsj-WWw)
 - 2026-12-19 [1]: Elvis Was Told to Go Back to Driving a Truck #shorts → https://www.youtube.com/watch?v=sxfNfDIotwc
+- 2026-12-20 [long]: 51 Games Flopped. Game #52 Was Angry Birds. → https://www.youtube.com/watch?v=zfE10xcGxo4 (nachgetragen 21.12.)
+- 2026-12-20 [t1]: 51 Games Flopped. Then Came Angry Birds. #shorts → https://www.youtube.com/watch?v=pXBSNrAXp-0 (nachgetragen 21.12.)
+- 2026-12-21 [1]: The Chocolate Chip Cookie Recipe Was Sold for $1 #shorts → https://www.youtube.com/watch?v=ys6b2vAr8a8 (Fehlupload zuerst auf Deep Record, dort privat gestellt: pMy71cP_V3Y)
