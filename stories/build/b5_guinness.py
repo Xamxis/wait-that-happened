@@ -41,7 +41,7 @@ beats=[
  dict(part="esc3",level=3,loc=DIN,cam=C("mid",["tw1","pal"],10,"in",focus="tw1",dist=5.2),
   cams=[["waterproof",C("close","pal",-10,"in",focus="pal")]],
   cast=[dict(id="tw1",at=[-0.8,-2.6],pose="present",prop="book:#d8302a",then=["proud","free","cheer","waterproof"],face=1),
-        dict(id="pal",at=[0.9,-2.6],enter=[7,-1],pose="excited",prop="coffee",then=["wink","waterproof","laugh"],face=-1)],
+        dict(id="pal",at=[0.9,-2.6],enter=[7,-1],pose="excited",prop="coffee",then=["wink","waterproof"],face=-1)],
   card=dict(big="FREE!",sub="WATERPROOF COVERS",at="free",color="sky"),
   say="The first books were given away free in pubs, with waterproof covers in case somebody spilled a drink."),
  dict(part="payoff",loc=STORE,cam=C("mid",["hugh","pal","kid"],10,"in",focus="hugh",dist=5.6),
