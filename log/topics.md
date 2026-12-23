@@ -107,12 +107,12 @@
 - 2027-03-22: (Vorrat) Dr. Seuss' first book rejected by 27 publishers (his own count; others say more), walking home to burn it met old friend Mike McClintock on Madison Ave, Vanguard Press 1937
 - 2027-03-23: (Vorrat) Disney thought Pocahontas would be the hit and The Lion King just an experiment ('I don't know who is going to want to watch that one'); top animators chose Pocahontas; Lion King 1994 ~$763M first run
 - 2027-03-25: RESERVIERT (Vorrat Batch 4) Atari E.T. game made in 5 weeks, 5M cartridges, ~1.5M sold, ~700,000 games buried in Alamogordo NM 1983, dug up 26 Apr 2014 (~1,300 carts)
-- 2027-03-26: RESERVIERT (Vorrat Batch 5) Michael Jordan not on the varsity team as a sophomore (put on JV, told by himself he cried/practiced; later 6 titles)
-- 2027-03-27: RESERVIERT (Batch 5) Basketball began with peach baskets and a ladder (Naismith 1891, ball had to be fetched after every goal)
-- 2027-03-29: RESERVIERT (Batch 5) Nike's Swoosh logo cost $35 (student Carolyn Davidson 1971; Phil Knight: 'I don't love it, but maybe it will grow on me')
-- 2027-03-30: RESERVIERT (Batch 5) Pringles: are they potato chips? (US FDA 1975 / UK court case over 'made from potato')
-- 2027-04-01: RESERVIERT (Batch 5) Guinness World Records began as an argument about the fastest game bird (Hugh Beaver 1951)
-- 2027-04-02: RESERVIERT (Batch 5) Gatorade invented for the Florida Gators (1965), players hated the taste, then won the Orange Bowl
+- 2027-03-26: (Vorrat) Michael Jordan was not picked for the top team as a sophomore at Laney High (~50 tryouts, a taller boy ~6'7" got varsity, Jordan under 6 ft on junior team, says he cried; best on JV, later 6 NBA titles; some say it was no real cut)
+- 2027-03-27: (Vorrat) Basketball began with two peach baskets (winter 1891 Springfield, Naismith asked janitor for 2 square boxes, baskets ~10 ft up on the balcony, someone fetched the ball after each goal, bottoms cut out later, first game 21 Dec 1891)
+- 2027-03-29: (Vorrat) Nike Swoosh cost $35 (1971 Phil Knight / student Carolyn Davidson, 5 ideas on tissue paper, 'I don't love it, but it will grow on me', 1983 gold ring + shares)
+- 2027-03-30: (Vorrat) Are Pringles potato chips? UK chip tax (VAT), P&G argued ~40% potato, High Court 2008 agreed, Court of Appeal 20 May 2009: they are crisps, judge: a child could answer it
+- 2027-04-01: (Vorrat) Guinness World Records began with an argument about the fastest game bird (Nov 1951 Hugh Beaver, shooting party Ireland, McWhirter twins, first copies free in pubs with waterproof covers, bestseller by Christmas 1955, 100M+ sold)
+- 2027-04-02: (Vorrat) Gatorade: 1965 Univ. of Florida football players sick in heat, Dr Robert Cade's team, named after the Gators, first batch rather nasty -> lemon juice, tested on B squad, Gators' first Orange Bowl win that season
 - 2027-03-01: RESERVIERT (Vorrat Batch 2) Hula hoop: Wham-O 1958, Australian kids twirling bamboo rings, plastic hoop $1.98, tens of millions sold in months
 - 2027-03-02: RESERVIERT (Batch 2) Pong: Atari's first test machine in Andy Capp's Tavern 1972 broke because the coin box overflowed with quarters
 - 2027-03-04: RESERVIERT (Batch 2) Minecraft: Notch's first version built in about six days (May 2009), Microsoft bought Mojang for $2.5 billion (2014)
