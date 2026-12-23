@@ -1,0 +1,754 @@
+{
+ "style": "cine",
+ "slug": "dr_seuss_27_rejections",
+ "length": "medium",
+ "highlight": [
+  "first book",
+  "fire",
+  "Mulberry Street",
+  "twenty-seven",
+  "burn",
+  "old college friend",
+  "Vanguard Press",
+  "nineteen thirty-seven",
+  "Dr. Seuss"
+ ],
+ "caps": [
+  [
+   "nineteen thirty-seven",
+   "1937"
+  ],
+  [
+   "twenty-seven",
+   "27"
+  ]
+ ],
+ "cast": {
+  "ted": {
+   "preset": "artist1",
+   "shirt": "#ff4f7b",
+   "bowtie": "#6b4de6"
+  },
+  "editor": {
+   "preset": "clerk1",
+   "shirt": "#3a3356"
+  },
+  "friend": {
+   "preset": "reporter1",
+   "shirt": "#2fd6a3"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#7a4a2a",
+   "tie": "#ffd23f"
+  },
+  "teacher": {
+   "preset": "teacher2"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff8a3d"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "fireplace",
+      "at": [
+       -5.2,
+       -5.6
+      ],
+      "s": 1.5
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ted"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "ted",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "burn",
+     {
+      "shot": "close",
+      "on": [
+       "ted"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "ted"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -3.2,
+      -3.9
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "sad",
+      "burn"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "TO THE FIRE?!",
+    "sub": "HIS FIRST BOOK",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "Dr. Seuss almost threw his first book into a fire."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "BOOKS",
+    "board": [
+     "REJECTED",
+     "AGAIN"
+    ],
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ted",
+     "editor"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "ted",
+    "dist": 5.8
+   },
+   "cams": [
+    [
+     "Mulberry",
+     {
+      "shot": "mid",
+      "on": [
+       "editor",
+       "ted"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "book:#ff8a3d",
+     "then": [
+      "proud",
+      "Mulberry"
+     ],
+     "face": 1
+    },
+    {
+     "id": "editor",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "cross",
+     "prop": "paper",
+     "then": [
+      "suspicious",
+      "Mulberry"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "MULBERRY ST.",
+    "sub": "HIS FIRST CHILDREN'S BOOK",
+    "at": "Mulberry",
+    "color": "mint"
+   },
+   "say": "Theodor Geisel wrote a rhyming book called And to Think That I Saw It on Mulberry Street."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "PUBLISHER",
+    "board": [
+     "NO!",
+     "NO!"
+    ],
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "editor",
+     "ted"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "editor",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "twenty-seven",
+     {
+      "shot": "close",
+      "on": [
+       "editor"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "editor"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "editor",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "angry",
+     "prop": "paper",
+     "then": [
+      "smug",
+      "twenty-seven",
+      "point",
+      "no"
+     ],
+     "face": -1
+    },
+    {
+     "id": "ted",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "sad",
+     "prop": "book:#ff8a3d",
+     "then": [
+      "shock",
+      "twenty-seven"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NO. NO. NO.",
+    "sub": "27 PUBLISHERS SAID NO",
+    "at": "twenty-seven",
+    "color": "berry"
+   },
+   "say": "But publisher after publisher said no. By his own count, twenty-seven of them."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "town",
+    "sign": "MADISON AVE",
+    "props": [
+     {
+      "type": "mailbox",
+      "at": [
+       2.6,
+       -0.8
+      ]
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       -2.6,
+       -0.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ted"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "ted",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "home",
+     {
+      "shot": "close",
+      "on": [
+       "ted"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "ted"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -0.4,
+      -1.0
+     ],
+     "enter": [
+      -7,
+      0
+     ],
+     "pose": "sad",
+     "prop": "paper",
+     "then": [
+      "nervous",
+      "home",
+      "sad",
+      "burn"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "GOING HOME",
+    "sub": "TO BURN IT",
+    "at": "home",
+    "color": "#ff8a3d"
+   },
+   "say": "He said he was walking home on Madison Avenue to burn the pages."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "town",
+    "sign": "MADISON AVE",
+    "props": [
+     {
+      "type": "mailbox",
+      "at": [
+       2.6,
+       -0.8
+      ]
+     },
+     {
+      "type": "trashBag",
+      "at": [
+       -2.6,
+       -0.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ted",
+     "friend"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "friend",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "friend",
+     {
+      "shot": "close",
+      "on": [
+       "friend"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "friend"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -0.8,
+      -1.0
+     ],
+     "pose": "shock",
+     "prop": "paper",
+     "then": [
+      "surprised",
+      "friend"
+     ],
+     "face": 1
+    },
+    {
+     "id": "friend",
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "wave",
+     "prop": "briefcase",
+     "then": [
+      "excited",
+      "friend",
+      "point",
+      "book"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "LUCKY MEETING",
+    "sub": "AN OLD FRIEND!",
+    "at": "friend",
+    "color": "lemon"
+   },
+   "say": "Then he bumped into an old college friend, Mike McClintock."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "VANGUARD",
+    "board": [
+     "NEW BOOK",
+     "1937"
+    ],
+    "props": [
+     {
+      "type": "bookStack",
+      "at": [
+       2.4,
+       -3.2
+      ]
+     },
+     {
+      "type": "printer",
+      "at": [
+       -2.6,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "friend",
+     "boss",
+     "ted"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "yes",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "friend",
+     "at": [
+      -1.4,
+      -1.4
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "proud",
+      "yes"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.0,
+      -1.4
+     ],
+     "pose": "think",
+     "prop": "book:#ff8a3d",
+     "then": [
+      "smile",
+      "yes",
+      "thumbs",
+      "yes"
+     ],
+     "face": 1
+    },
+    {
+     "id": "ted",
+     "at": [
+      1.4,
+      -1.4
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "nervous",
+     "then": [
+      "cheer",
+      "yes"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "YES!",
+    "sub": "VANGUARD PRESS",
+    "at": "yes",
+    "color": "mint"
+   },
+   "say": "McClintock had just become a children's book editor, and his boss at Vanguard Press said yes."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "school",
+    "board": [
+     "READ!",
+     "FUN"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "teacher",
+     "kid"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "kid",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "read",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "teacher"
+      ],
+      "yaw": -10,
+      "move": "orbitL",
+      "focus": "teacher"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "teacher",
+     "at": [
+      0.6,
+      -2.6
+     ],
+     "pose": "present",
+     "prop": "book:#ff8a3d",
+     "then": [
+      "laugh",
+      "read"
+     ],
+     "face": -1
+    },
+    {
+     "id": "kid",
+     "at": [
+      -0.9,
+      -2.6
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "book",
+     "then": [
+      "cheer",
+      "read"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "1937",
+    "sub": "THE BOOK COMES OUT",
+    "at": "nineteen",
+    "color": "lemon"
+   },
+   "say": "The book came out in nineteen thirty-seven, and kids loved it."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "fireplace",
+      "at": [
+       -5.2,
+       -5.6
+      ],
+      "s": 1.5
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ted"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "ted",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "Cat",
+     {
+      "shot": "close",
+      "on": [
+       "ted"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "ted"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -3.2,
+      -3.9
+     ],
+     "pose": "present",
+     "prop": "book:#ff8a3d",
+     "then": [
+      "proud",
+      "Cat",
+      "wink",
+      "fire"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NOT BURNED",
+    "sub": "DR. SEUSS WAS BORN",
+    "at": "Cat",
+    "color": "lemon"
+   },
+   "say": "That book started the career of Dr. Seuss, who later wrote The Cat in the Hat. So no fire."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "living",
+    "tv": false,
+    "wall": "#f4efe2",
+    "props": [
+     {
+      "type": "fireplace",
+      "at": [
+       -5.2,
+       -5.6
+      ],
+      "s": 1.5
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "ted"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "ted",
+     "at": [
+      -3.2,
+      -3.9
+     ],
+     "pose": "wave",
+     "prop": "book:#ff8a3d",
+     "face": 1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
