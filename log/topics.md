@@ -86,12 +86,12 @@
 - 2027-01-16: (Vorrat) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
 - 2027-01-25: (Vorrat, produziert) Pepsi went bankrupt (1923, 1931) and offered itself to Coca-Cola three times (1922–1933), Coke said no; 12-ounce bottle for a nickel made it a giant
 - 2027-01-10: RESERVIERT (long, Vorrat, Thread "Adidas->neu") Hot Wheels vs Matchbox: Mattel/Elliot Handler 1968 vs Lesney Matchbox (Brand-Duell), Teaser t1/t2 10.01. + t3 11.01.
-- 2027-02-20: RESERVIERT (Vorrat Reserve-Shorts Batch 1) Donkey Kong: Universal sued Nintendo over King Kong (1982-84), Nintendo's lawyer won, thanked lawyer John Kirby with a boat
-- 2027-02-22: RESERVIERT (Batch 1) SpongeBob was almost named SpongeBoy (a mop company already used the name)
-- 2027-02-23: RESERVIERT (Batch 1) Big Mac name came from a young secretary; bosses first wanted other names
-- 2027-02-25: RESERVIERT (Batch 1) Pokemon: Game Freak nearly went bankrupt making the game
-- 2027-02-26: RESERVIERT (Batch 1) Fortnite Battle Royale built in ~2 months after the main game flopped
-- 2027-02-27: RESERVIERT (Batch 1) Sonic the Hedgehog: Sega's mascot contest (rabbit/armadillo/old man candidates)
+- 2027-02-20: (Vorrat Reserve) Donkey Kong: Universal sued Nintendo (June 1982) saying it copied King Kong, Nintendo's lawyer Howard Lincoln fought, Universal had argued in 1975 that King Kong was public domain, Judge Sweet ruled for Nintendo Dec 1983, Nintendo thanked lawyer John Kirby with a $30,000 sailboat named Donkey Kong
+- 2027-02-22: (Vorrat Reserve) SpongeBob was almost SpongeBoy: Hillenburg (marine biology teacher, sea-creature comic), pitched to Nickelodeon, SpongeBoy was already a mop name, Boy became Bob, show 1999
+- 2027-02-23: (Vorrat Reserve) Big Mac named by 21-year-old secretary Esther Glickstein Rose (1967; Aristocrat + Blue Ribbon Burger nixed, executives laughed), national 1968 at 45 cents, credited ~17 years later
+- 2027-02-25: (Vorrat Reserve) Pokemon nearly bankrupted Game Freak (Tajiri 'Dr. Bug' bug collector, ~6 years development, Game Boy seen as dying, Red/Green Japan 1996, sales grew steadily)
+- 2027-02-26: (Vorrat Reserve) Fortnite Battle Royale built in ~2 months (Save the World July 2017, BR reused its parts, became free/standalone only in last 2 weeks, launched 26 Sep 2017, 10M players in ~2 weeks)
+- 2027-02-27: (Vorrat Reserve) Sonic: Sega's internal mascot contest (~200 designs), Naoto Ohshima drew armadillo, rabbit, dog, grumpy old man (became Robotnik) and hedgehog; armadillo dropped, hedgehog won, 1991
 - 2027-01-24: RESERVIERT (long, Vorrat, Thread "neues langes Video") Atari E.T.: 1982 game made in ~5 weeks, millions of cartridges, buried in Alamogordo desert landfill, dug up 2014; Teaser t1/t2 24.01. + t3 25.01.
 - 2027-03-09: RESERVIERT (Vorrat Reserve-Batch 3) Universal sued Nintendo over Donkey Kong (King Kong) and lost
 - 2027-03-11: RESERVIERT (Vorrat Reserve-Batch 3) Sonic the Hedgehog movie: fans hated first look, studio redesigned him

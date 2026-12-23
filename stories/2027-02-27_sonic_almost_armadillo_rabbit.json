@@ -1,0 +1,569 @@
+{
+ "style": "cine",
+ "slug": "sonic_almost_armadillo_rabbit",
+ "length": "medium",
+ "highlight": [
+  "rabbit",
+  "armadillo",
+  "beat Mario",
+  "contest",
+  "two hundred",
+  "grumpy old man",
+  "dropped",
+  "blue hedgehog",
+  "Robotnik"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-one",
+   "1991"
+  ],
+  [
+   "two hundred",
+   "200"
+  ]
+ ],
+ "cast": {
+  "art": {
+   "preset": "artist1",
+   "glasses": true
+  },
+  "boss": {
+   "preset": "ceo1"
+  },
+  "dev1": {
+   "preset": "coder1"
+  },
+  "dev2": {
+   "preset": "gamer1"
+  },
+  "kid1": {
+   "preset": "student1"
+  },
+  "kid2": {
+   "preset": "student2"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "GAME COMPANY",
+    "board": [
+     "NEW HERO?"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "art",
+     "boss"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "art",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "armadillo",
+     {
+      "shot": "close",
+      "on": [
+       "art"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "art"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "art",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "sign:ARMADILLO",
+     "then": [
+      "proud",
+      "rabbit",
+      "wink",
+      "armadillo"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.9,
+      -0.8
+     ],
+     "pose": "confused",
+     "prop": "sign:RABBIT",
+     "then": [
+      "shock",
+      "armadillo",
+      "think"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "A RABBIT?!",
+    "sub": "OR AN ARMADILLO?",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Sonic was almost a rabbit. Or an armadillo."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "BEAT MARIO",
+    "screen": "200 IDEAS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "art"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "contest",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -12,
+      "move": "push",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "pitch",
+     "prop": "gamepad",
+     "then": [
+      "point",
+      "Mario",
+      "slam",
+      "contest"
+     ],
+     "face": 1
+    },
+    {
+     "id": "art",
+     "at": [
+      0.9,
+      -0.8
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "excited",
+     "prop": "paper",
+     "then": [
+      "cheer",
+      "contest"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "BEAT MARIO",
+    "sub": "SEGA NEEDS A HERO",
+    "at": "Mario",
+    "color": "mint"
+   },
+   "say": "Back then, Mario was winning everywhere. Sega needed a hero who could beat Mario. So the company held a contest."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "boardroom",
+    "sign": "BEAT MARIO",
+    "screen": "200 IDEAS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "art",
+     "dev1",
+     "dev2"
+    ],
+    "yaw": 10,
+    "move": "truckL",
+    "focus": "art",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "mid",
+      "on": [
+       "art"
+      ],
+      "yaw": -12,
+      "move": "in",
+      "focus": "art"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "art",
+     "at": [
+      -1.3,
+      -0.8
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "then": [
+      "type",
+      "designers",
+      "cheer",
+      "two"
+     ],
+     "face": 1
+    },
+    {
+     "id": "dev1",
+     "at": [
+      0.0,
+      -0.8
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "wave",
+      "designers"
+     ],
+     "face": -1
+    },
+    {
+     "id": "dev2",
+     "at": [
+      1.3,
+      -0.8
+     ],
+     "enter": [
+      8,
+      0
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "paper",
+     "then": [
+      "cheer",
+      "two"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "200 IDEAS",
+    "sub": "SENT IN BY DESIGNERS",
+    "at": "two",
+    "color": "mint"
+   },
+   "say": "Designers sent in about two hundred ideas for a new character. Everyone hoped theirs would win."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "GAME COMPANY",
+    "board": [
+     "NEW HERO?"
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "art",
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "art",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "grumpy",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 12,
+      "move": "push",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "art",
+     "at": [
+      -0.9,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "sign:DOG",
+     "then": [
+      "point",
+      "rabbit",
+      "laugh",
+      "grumpy",
+      "cheer",
+      "man"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.9,
+      -0.8
+     ],
+     "pose": "think",
+     "prop": "sign:ARMADILLO",
+     "then": [
+      "shrug",
+      "rabbit",
+      "smile",
+      "grumpy"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NAOTO OHSHIMA",
+    "sub": "THE ARTIST'S WILD DRAWINGS",
+    "at": "Naoto",
+    "color": "lemon"
+   },
+   "say": "But it got weirder. Artist Naoto Ohshima drew an armadillo, a rabbit, a dog, and even a grumpy old man."
+  },
+  {
+   "part": "mock",
+   "level": 3,
+   "loc": {
+    "type": "boardroom",
+    "sign": "BEAT MARIO",
+    "screen": "200 IDEAS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "art"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5
+   },
+   "fx": "shake",
+   "cams": [
+    [
+     "long",
+     {
+      "shot": "close",
+      "on": [
+       "art"
+      ],
+      "yaw": -12,
+      "move": "push",
+      "focus": "art"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "pose": "cross",
+     "prop": "sign:ARMADILLO",
+     "then": [
+      "disgust",
+      "armadillo",
+      "point",
+      "long"
+     ],
+     "face": 1
+    },
+    {
+     "id": "art",
+     "at": [
+      0.9,
+      -0.8
+     ],
+     "pose": "nervous",
+     "prop": "burr",
+     "then": [
+      "sad",
+      "armadillo",
+      "excited",
+      "long"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NOPE!",
+    "sub": "THE ARMADILLO WAS DROPPED",
+    "at": "armadillo",
+    "color": "berry"
+   },
+   "say": "The team looked at them all. The armadillo didn't last long."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "living",
+    "screen": "SONIC",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid1",
+     "kid2"
+    ],
+    "yaw": -28,
+    "move": "in",
+    "focus": "kid1",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "Robotnik",
+     {
+      "shot": "mid",
+      "on": [
+       "kid1",
+       "kid2"
+      ],
+      "yaw": -30,
+      "move": "truckR",
+      "focus": "kid2",
+      "dist": 4.8
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid1",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "cheer",
+     "prop": "gamepad",
+     "then": [
+      "dance",
+      "hedgehog",
+      "clap",
+      "Robotnik"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "excited",
+     "prop": "burr",
+     "then": [
+      "laugh",
+      "ninety",
+      "cheer",
+      "villain"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "A HEDGEHOG!",
+    "sub": "SONIC, 1991",
+    "at": "hedgehog",
+    "color": "mint"
+   },
+   "say": "The winner was a fast blue hedgehog with spikes on his back. In nineteen ninety-one, Sonic raced onto screens. And the grumpy old man? He became Sonic's enemy, Doctor Robotnik."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "living",
+    "screen": "SONIC",
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid1",
+     "kid2"
+    ],
+    "yaw": -28,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "kid1",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "wave",
+     "prop": "gamepad",
+     "face": 1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.7,
+      -3.7
+     ],
+     "pose": "cheer",
+     "prop": "burr",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+import sys; sys.path.insert(0,'/home/claude/build'); from common import C, save
+BEACH={"type":"beach"}
+BOARD={"type":"boardroom","sign":"NICKELODEON","screen":"NEW SHOWS"}
+SCHOOL={"type":"lab","board":["BOY","BOB"]}
+TV={"type":"living","screen":"SPONGEBOB","night":True}
+beats=[
+ dict(part="hook",loc=BOARD,cam=C("mid",["hill","boss"],15,"in",focus="hill",dist=4.6),
+  cams=[["mop",C("close","boss",-10,"push",focus="boss")]],
+  cast=[dict(id="hill",at=[-0.8,-0.8],pose="present",prop="sponge",then=["excited","name","shock","mop"],face=1),
+        dict(id="boss",at=[0.9,-0.8],pose="laugh",prop="mop",then=["point","mop","laugh","ruined"],face=-1)],
+  card=dict(big="SPONGEBOY?!",sub="THE FIRST NAME",at=0,color="lemon"),
+  say="SpongeBob's first name was SpongeBoy. A mop ruined it."),
+ dict(part="setup",loc=BEACH,cam=C("wide",["hill","kid1","kid2"],10,"truckL",focus="hill",dist=6.5),
+  cams=[["comic",C("mid","hill",-12,"in",focus="hill")]],
+  cast=[dict(id="hill",at=[-0.6,-0.8],pose="present",prop="book",then=["point","comic","proud","sponge"],face=1),
+        dict(id="kid1",at=[0.9,-0.8],enter=[7,0],pose="excited",then=["clap","comic"],face=-1),
+        dict(id="kid2",at=[1.9,-0.8],enter=[8,0],run=True,pose="cheer",then=["dance","sponge"],face=-1)],
+  card=dict(big="TEACHER",sub="STEPHEN HILLENBURG",at="Stephen",color="mint"),
+  say="Stephen Hillenburg taught kids about sea animals. He also drew a comic with talking sea animals, and a sponge."),
+ dict(part="esc1",level=1,loc=BOARD,cam=C("mid",["hill","boss"],-10,"in",focus="hill",dist=4.8),
+  cams=[["SpongeBoy",C("close","hill",12,"push",focus="hill")]],
+  cast=[dict(id="hill",at=[-0.8,-0.8],enter=[-7,0],pose="pitch",prop="sponge",then=["present","pitched","cheer","SpongeBoy"],face=1),
+        dict(id="boss",at=[0.9,-0.8],pose="think",prop="paper",then=["smile","pitched","thumbs","SpongeBoy"],face=-1)],
+  card=dict(big="THE PITCH",sub="A CARTOON ABOUT A SPONGE",at="pitched",color="mint"),
+  say="Later, he pitched a cartoon about that sponge. The hero was called SpongeBoy."),
+ dict(part="mock",level=2,loc=BOARD,cam=C("mid",["hill","boss"],10,"in",focus="boss",dist=4.6),fx="shake",
+  cams=[["mop",C("close","boss",-12,"push",focus="boss")]],
+  cast=[dict(id="hill",at=[-0.8,-0.8],pose="shock",prop="sponge",then=["scared","mop"],face=1),
+        dict(id="boss",at=[0.9,-0.8],pose="laugh",prop="mop",then=["point","already","slam","mop"],face=-1)],
+  card=dict(big="A MOP!",sub="SPONGEBOY WAS TAKEN",at="mop",color="berry"),
+  say="Then came the bad news. His big dream hit a wall. SpongeBoy was already the name of a mop!"),
+ dict(part="esc2",level=3,loc=SCHOOL,cam=C("mid","hill",12,"in",focus="hill",dist=4.4),
+  cams=[["Bob",C("close","hill",-10,"push",focus="hill")]],
+  cast=[dict(id="hill",at=[0.0,-1.0],pose="think",prop="sponge",then=["facepalm","sponge","wink","Boy","excited","Bob"],face=1)],
+  card=dict(big="BOY → BOB",sub="ONE WORD CHANGED",at="Boy",color="lemon"),
+  say="He couldn't use it. But he still wanted a name that sounded like a sponge. So he changed one word. Boy became Bob."),
+ dict(part="payoff",loc=TV,cam=C("mid",["kid1","kid2"],-28,"in",focus="kid1",dist=4.8),
+  cams=[["mop",C("mid",["kid1","kid2"],-30,"truckR",focus="kid2",dist=4.8)]],
+  cast=[dict(id="kid1",at=[-0.6,-2.8],pose="cheer",prop="sponge",then=["dance","ninety","laugh","famous"],face=1),
+        dict(id="kid2",at=[0.7,-3.7],pose="laugh",prop="mop",then=["point","famous","clap","mop"],face=-1)],
+  card=dict(big="1999",sub="THE SHOW HITS TV",at="ninety",color="mint"),
+  say="In nineteen ninety-nine, SpongeBob hit TV and became one of the most famous cartoons ever. Kids everywhere know him as Bob. All thanks to a mop."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=TV,cam=C("mid",["kid1","kid2"],-28,"out"),
+  cast=[dict(id="kid1",at=[-0.6,-2.8],pose="wave",prop="sponge",face=1),dict(id="kid2",at=[0.7,-3.7],pose="cheer",prop="mop",face=-1)],say="")
+]
+save('2027-02-22',{"style":"cine","slug":"spongebob_spongeboy_mop","length":"medium",
+ "highlight":["SpongeBoy","mop","sponge","sea animals","pitched","bad news","Bob","famous"],
+ "caps":[["nineteen ninety-nine","1999"]],
+ "cast":{"hill":{"preset":"teacher1","shirt":"#ff8a3d","glasses":True},"boss":{"preset":"ceo1"},"kid1":{"preset":"student1"},"kid2":{"preset":"student2"}},
+ "beats":beats})

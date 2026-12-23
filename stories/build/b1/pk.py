@@ -1,0 +1,51 @@
+import sys; sys.path.insert(0,'/home/claude/build'); from common import C, save
+PARK={"type":"park","props":[{"type":"log","at":[-2.0,-2.6]},{"type":"flowerBed","at":[2.0,-2.4]},{"type":"mushroom","at":[0.6,-3.4]}]}
+STU={"type":"startup","sign":"GAME STUDIO","board":["6 YEARS"]}
+BOARD={"type":"boardroom","sign":"NINTENDO","screen":"MAYBE?"}
+SHOP={"type":"videostore","sign":"GAMES","poster":"CATCH 'EM","poster2":"GAME BOY"}
+beats=[
+ dict(part="hook",loc=STU,cam=C("mid",["tajiri","dev"],15,"in",focus="tajiri",dist=4.8),
+  cams=[["bankrupt",C("close","tajiri",-10,"push",focus="tajiri")]],
+  cast=[dict(id="tajiri",at=[-0.8,-0.8],pose="nervous",prop="handheld",then=["scared","company","sad","bankrupt"],face=1),
+        dict(id="dev",at=[0.9,-0.8],pose="shock",prop="paper",then=["facepalm","bankrupt"],face=-1)],
+  card=dict(big="BROKE!",sub="A HIT GAME NEARLY ENDED IT",at=0,color="berry"),
+  say="Pokémon almost bankrupted the company that made it."),
+ dict(part="setup",loc=PARK,cam=C("wide",["tajiri","kid"],10,"truckL",focus="tajiri",dist=6.5),
+  cams=[["Bug",C("mid","tajiri",-12,"in",focus="tajiri")]],
+  cast=[dict(id="tajiri",at=[-0.8,-1.0],enter=[-7,-1],pose="excited",prop="book",then=["point","bugs","cheer","Bug"],face=1),
+        dict(id="kid",at=[0.9,-1.0],enter=[7,-1],run=True,pose="laugh",then=["point","called","laugh","Bug"],face=-1)],
+  card=dict(big="DR. BUG",sub="SATOSHI TAJIRI LOVED INSECTS",at="Bug",color="mint"),
+  say="Satoshi Tajiri loved collecting bugs as a kid. Other kids called him Dr. Bug."),
+ dict(part="esc1",level=1,loc=STU,cam=C("mid",["tajiri","dev"],-10,"in",focus="tajiri",dist=4.8),
+  cams=[["trade",C("mid",["tajiri","dev"],12,"truckR",focus="dev")]],
+  cast=[dict(id="tajiri",at=[-0.9,-0.8],pose="pitch",prop="handheld",then=["present","creatures","excited","trade"],face=1),
+        dict(id="dev",at=[0.9,-0.8],pose="type",prop="handheld",then=["cheer","trade"],face=-1)],
+  card=dict(big="THE IDEA",sub="COLLECT CREATURES + TRADE",at="creatures",color="mint"),
+  say="He dreamed of a game where you collect creatures and trade them with your friends. Nobody had made a game like that."),
+ dict(part="esc2",level=2,loc=STU,cam=C("mid",["tajiri","dev"],12,"in",focus="tajiri",dist=4.6),fx="shake",
+  cams=[["money",C("close","dev",-10,"push",focus="dev")]],
+  cast=[dict(id="tajiri",at=[-0.9,-0.8],pose="type",prop="laptop",then=["think","years","sleep","money"],face=1),
+        dict(id="dev",at=[0.9,-0.8],pose="count",prop="money",then=["sad","money","shrug","bankrupt"],face=-1)],
+  card=dict(big="6 YEARS",sub="THE STUDIO ALMOST WENT BROKE",at="almost",color="berry"),
+  say="Making it took almost six years. The studio ran so low on money that it nearly went bankrupt."),
+ dict(part="mock",level=3,loc=BOARD,cam=C("mid",["boss","tajiri"],10,"in",focus="boss",dist=5),
+  cams=[["dead",C("close","boss",-12,"push",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.8,-0.8],pose="think",prop="handheld",then=["cross","old","shrug","dead"],face=1),
+        dict(id="tajiri",at=[0.9,-0.8],enter=[7,0],pose="pitch",prop="handheld",then=["present","dead"],face=-1)],
+  card=dict(big="TOO OLD?",sub="MANY SAID THE GAME BOY WAS DEAD",at="dead",color="lemon"),
+  say="And Nintendo wasn't sure about it. The Game Boy was getting old, and many people thought it was dead."),
+ dict(part="payoff",loc=SHOP,cam=C("wide",["kid","kid2","tajiri"],10,"push",focus="kid",dist=6.5),
+  cams=[["biggest",C("mid","tajiri",-12,"in",focus="tajiri")]],
+  cast=[dict(id="kid",at=[-1.3,-0.8],enter=[-7,0],run=True,pose="cheer",prop="handheld",then=["dance","grew"],face=1),
+        dict(id="kid2",at=[0.0,-0.8],enter=[7,0],pose="excited",prop="handheld",then=["clap","grew"],face=-1),
+        dict(id="tajiri",at=[1.3,-0.8],enter=[8,0],pose="proud",prop="handheld",then=["cheer","biggest","wave","bugs"],face=-1)],
+  card=dict(big="1996",sub="THEN IT GREW AND GREW",at="nineteen",color="mint"),
+  say="Pokémon Red and Green came out in Japan in nineteen ninety-six. Sales grew and grew, and it became one of the biggest game series ever. All from a kid who loved bugs."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=SHOP,cam=C("mid",["kid","tajiri"],0,"out"),
+  cast=[dict(id="kid",at=[-1.0,-0.8],pose="wave",prop="handheld",face=1),dict(id="tajiri",at=[1.0,-0.8],pose="cheer",prop="handheld",face=-1)],say="")
+]
+save('2027-02-25',{"style":"cine","slug":"pokemon_game_freak_nearly_bankrupt","length":"medium",
+ "highlight":["bankrupted","bugs","Dr. Bug","collect creatures","six years","bankrupt","dead","grew and grew"],
+ "caps":[["nineteen ninety-six","1996"],["six years","6 years"]],
+ "cast":{"tajiri":{"preset":"coder1","glasses":False,"hat":{"type":"cap","color":"#2fd6a3"}},"dev":{"preset":"coder2"},"kid":{"preset":"student1"},"kid2":{"preset":"student2"},"boss":{"preset":"ceo1"}},
+ "beats":beats})

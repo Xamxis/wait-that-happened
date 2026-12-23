@@ -613,6 +613,17 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     for (const s of [-1, 1]) { x.save(); x.translate(s * 92, -12); x.fillStyle = '#f4f4f0'; ellipse(x, 0, 0, 18, 18); x.fill(); x.stroke(); x.rotate(t * 3 * s); x.lineWidth = 4; x.beginPath(); x.moveTo(0, -14); x.lineTo(0, 14); x.stroke(); x.restore(); }
     x.lineWidth = 7;
   }
+  else if (name === 'sponge') {   // 2026-12-23 (SpongeBob story, own drawing): yellow kitchen sponge with holes + green scrub side, squishes; arg = color
+    const sq = 1 + Math.sin(t * 5) * .04; x.scale(1 / sq, sq); const c = arg || '#ffd23f';
+    x.fillStyle = '#3fae5a'; rr(x, -62, -48, 124, 26, 8); x.fill(); x.stroke();
+    x.fillStyle = c; rr(x, -62, -128, 124, 84, 14); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(120,80,0,.55)'; for (const [hx, hy, r] of [[-34, -100, 9], [10, -112, 7], [38, -84, 10], [-12, -76, 8], [-44, -70, 5]]) { ellipse(x, hx, hy, r, r * .8); x.fill(); }
+  }
+  else if (name === 'mop') {   // 2026-12-23 (SpongeBob story, own drawing): mop with long handle and floppy grey strands
+    x.rotate(.08); x.fillStyle = '#c9a063'; rr(x, -7, -250, 14, 250, 5); x.fill(); x.stroke();
+    x.fillStyle = '#3a6fd8'; rr(x, -34, -2, 68, 20, 8); x.fill(); x.stroke();
+    x.strokeStyle = '#d8d8d2'; x.lineWidth = 9; x.lineCap = 'round'; for (let i = -4; i <= 4; i++) { x.beginPath(); x.moveTo(i * 7, 18); x.quadraticCurveTo(i * 10 + Math.sin(t * 4 + i) * 6, 50, i * 13 + Math.sin(t * 3 + i) * 8, 84); x.stroke(); }
+  }
   else if (name === 'vacuum') {   // 2026-12-10 (Dyson story): upright bagless cyclone vacuum, clear bin with spinning dust; arg = body color
     x.rotate(.12); const c = arg || '#ffd23f';
     x.fillStyle = '#7a7a86'; rr(x, -10, -230, 20, 120, 6); x.fill(); x.stroke();                  // handle tube
