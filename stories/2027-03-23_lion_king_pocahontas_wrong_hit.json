@@ -1,0 +1,813 @@
+{
+ "style": "cine",
+ "slug": "lion_king_pocahontas_wrong_hit",
+ "length": "medium",
+ "highlight": [
+  "wrong movie",
+  "Pocahontas",
+  "The Lion King",
+  "who is going to want to watch",
+  "shambles",
+  "audiences roared",
+  "seven hundred sixty-three million",
+  "far less"
+ ],
+ "caps": [
+  [
+   "nineteen ninety-four",
+   "1994"
+  ],
+  [
+   "seven hundred sixty-three million dollars",
+   "$763 MILLION"
+  ]
+ ],
+ "cast": {
+  "artist": {
+   "preset": "artist1",
+   "shirt": "#6b4de6"
+  },
+  "artist2": {
+   "preset": "coder1",
+   "shirt": "#ff8a3d"
+  },
+  "boss": {
+   "preset": "ceo2",
+   "jacket": "#3a3356",
+   "tie": "#ffd23f"
+  },
+  "newbie": {
+   "preset": "student1",
+   "shirt": "#2fd6a3"
+  },
+  "director": {
+   "preset": "inventor2",
+   "shirt": "#ff4f7b"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "kid2": {
+   "preset": "student1",
+   "shirt": "#ffd23f"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "ANIMATION",
+    "board": [
+     "POCAHONTAS",
+     "= HIT?"
+    ],
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "artist"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "artist",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "wrong",
+     {
+      "shot": "close",
+      "on": [
+       "artist"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "artist"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "artist",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "tablet",
+     "then": [
+      "smug",
+      "wrong"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "WRONG HIT!",
+    "sub": "DISNEY'S BIG MISTAKE",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "Disney's best artists picked the wrong movie."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "DISNEY",
+    "board": [
+     "2 NEW",
+     "MOVIES"
+    ],
+    "props": [
+     {
+      "type": "projectorScreen",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "artist"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "boss",
+    "dist": 5.8
+   },
+   "cams": [
+    [
+     "Pocahontas",
+     {
+      "shot": "mid",
+      "on": [
+       "artist",
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "artist"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "pitch",
+     "prop": "contract",
+     "then": [
+      "smug",
+      "Pocahontas"
+     ],
+     "face": 1
+    },
+    {
+     "id": "artist",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "clap",
+     "then": [
+      "excited",
+      "Pocahontas"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "TWO MOVIES",
+    "sub": "POCAHONTAS + THE LION KING",
+    "at": "Pocahontas",
+    "color": "mint"
+   },
+   "say": "In the early nineteen nineties, Disney made two movies at once: Pocahontas and The Lion King."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "ANIMATION",
+    "board": [
+     "LIONS??",
+     "NO THANKS"
+    ],
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "artist",
+     "artist2"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "artist2",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "watch",
+     {
+      "shot": "close",
+      "on": [
+       "artist2"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "artist2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "artist2",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "shrug",
+     "prop": "paper",
+     "then": [
+      "bored",
+      "watch",
+      "laugh",
+      "watch"
+     ],
+     "face": -1
+    },
+    {
+     "id": "artist",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "think",
+     "prop": "pen",
+     "then": [
+      "sad",
+      "watch"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "LIONS?!",
+    "sub": "'WHO WILL WATCH THAT?'",
+    "at": "watch",
+    "color": "berry"
+   },
+   "say": "One veteran animator said about the lion movie, I don't know who is going to want to watch that one."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "startup",
+    "sign": "ANIMATION",
+    "board": [
+     "POCAHONTAS",
+     "= HIT?"
+    ],
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "artist",
+     "artist2"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "artist",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "famous",
+     {
+      "shot": "close",
+      "on": [
+       "artist"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "artist"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "artist",
+     "at": [
+      -0.8,
+      -1.4
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "excited",
+      "famous"
+     ],
+     "face": 1
+    },
+    {
+     "id": "artist2",
+     "at": [
+      0.7,
+      -1.4
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "point",
+     "prop": "tablet",
+     "then": [
+      "cheer",
+      "famous"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "TOP TEAM",
+    "sub": "WENT TO POCAHONTAS",
+    "at": "famous",
+    "color": "#ff8a3d"
+   },
+   "say": "Most top animators chose Pocahontas, because everyone said that one would be the big hit."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "desert",
+    "props": [
+     {
+      "type": "rock",
+      "at": [
+       -3.0,
+       -4.2
+      ]
+     },
+     {
+      "type": "cactus",
+      "at": [
+       3.2,
+       -4.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "newbie"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "newbie",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "new",
+     {
+      "shot": "close",
+      "on": [
+       "newbie"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "newbie"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "newbie",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "cat:#d9a441",
+     "then": [
+      "determined",
+      "new",
+      "cheer",
+      "new"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "THE NEW KIDS",
+    "sub": "THE LION KING TEAM",
+    "at": "new",
+    "color": "mint"
+   },
+   "say": "That left many younger, less experienced artists to make The Lion King."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "startup",
+    "sign": "ANIMATION",
+    "board": [
+     "LIONS??",
+     "NO THANKS"
+    ],
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "newbie",
+     "director"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "director",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "shambles",
+     {
+      "shot": "close",
+      "on": [
+       "director"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "director"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "director",
+     "at": [
+      -0.8,
+      -1.6
+     ],
+     "pose": "facepalm",
+     "prop": "paper",
+     "then": [
+      "nervous",
+      "shambles"
+     ],
+     "face": 1
+    },
+    {
+     "id": "newbie",
+     "at": [
+      0.8,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "shrug",
+     "prop": "cat:#d9a441",
+     "then": [
+      "scared",
+      "shambles"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SHAMBLES",
+    "sub": "A YEAR BEFORE THE RELEASE",
+    "at": "shambles",
+    "color": "berry"
+   },
+   "say": "A year before the release, the film's producer said it was still in shambles."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "concert",
+    "screen": "JUNE 1994"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "kid2",
+     "newbie"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "June",
+     {
+      "shot": "mid",
+      "on": [
+       "kid2",
+       "newbie"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "kid2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.8,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "cheer",
+     "prop": "popcorn",
+     "then": [
+      "laugh",
+      "June"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "pose": "excited",
+     "prop": "popcorn",
+     "then": [
+      "cheer",
+      "June"
+     ],
+     "face": 1
+    },
+    {
+     "id": "newbie",
+     "at": [
+      1.8,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "clap",
+     "prop": "cat:#d9a441",
+     "then": [
+      "cheer",
+      "June"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "JUNE 1994",
+    "sub": "THE LION KING OPENS",
+    "at": "June",
+    "color": "lemon"
+   },
+   "say": "But when it opened in June nineteen ninety-four, audiences roared."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "DISNEY",
+    "board": [
+     "$763M",
+     "LION KING"
+    ],
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "goldBars",
+      "at": [
+       -2.6,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "newbie"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "Pocahontas",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "shock",
+      "Pocahontas",
+      "facepalm",
+      "Pocahontas"
+     ],
+     "face": 1
+    },
+    {
+     "id": "newbie",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "cheer",
+     "prop": "cat:#d9a441",
+     "then": [
+      "dance",
+      "Pocahontas"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$763 MILLION",
+    "sub": "THE LION KING",
+    "at": "Lion",
+    "color": "lemon"
+   },
+   "say": "The Lion King earned about seven hundred sixty-three million dollars. Pocahontas earned far less."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "startup",
+    "sign": "DISNEY",
+    "board": [
+     "$763M",
+     "LION KING"
+    ],
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "goldBars",
+      "at": [
+       -2.6,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "newbie"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "facepalm",
+     "prop": "money",
+     "face": 1
+    },
+    {
+     "id": "newbie",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "cat:#d9a441",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
