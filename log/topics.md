@@ -113,12 +113,12 @@
 - 2027-03-30: (Vorrat) Are Pringles potato chips? UK chip tax (VAT), P&G argued ~40% potato, High Court 2008 agreed, Court of Appeal 20 May 2009: they are crisps, judge: a child could answer it
 - 2027-04-01: (Vorrat) Guinness World Records began with an argument about the fastest game bird (Nov 1951 Hugh Beaver, shooting party Ireland, McWhirter twins, first copies free in pubs with waterproof covers, bestseller by Christmas 1955, 100M+ sold)
 - 2027-04-02: (Vorrat) Gatorade: 1965 Univ. of Florida football players sick in heat, Dr Robert Cade's team, named after the Gators, first batch rather nasty -> lemon juice, tested on B squad, Gators' first Orange Bowl win that season
-- 2027-03-01: RESERVIERT (Vorrat Batch 2) Hula hoop: Wham-O 1958, Australian kids twirling bamboo rings, plastic hoop $1.98, tens of millions sold in months
-- 2027-03-02: RESERVIERT (Batch 2) Pong: Atari's first test machine in Andy Capp's Tavern 1972 broke because the coin box overflowed with quarters
-- 2027-03-04: RESERVIERT (Batch 2) Minecraft: Notch's first version built in about six days (May 2009), Microsoft bought Mojang for $2.5 billion (2014)
-- 2027-03-05: RESERVIERT (Batch 2) Chupa Chups: Enric Bernat put candy on a stick (1958), Salvador Dali drew the logo in under an hour (1969)
-- 2027-03-06: RESERVIERT (Batch 2) Tony Hawk landed the first 900 skateboard trick at X Games 1999 after many failed tries
-- 2027-03-08: RESERVIERT (Batch 2) Trampoline: George Nissen built the first from scrap steel and inner tubes (1930s, circus safety net idea), name from Spanish trampolin
+- 2027-03-01: (Vorrat) Hula hoop: Wham-O 1958, Australian kids twirling bamboo rings, plastic hoop $1.98, tens of millions sold in months
+- 2027-03-02: (Vorrat) Pong: Atari's first test machine in Andy Capp's Tavern 1972 broke because the coin box overflowed with quarters
+- 2027-03-04: (Vorrat) Minecraft: Notch's first version built in about six days (May 2009), Microsoft bought Mojang for $2.5 billion (2014)
+- 2027-03-05: (Vorrat) Chupa Chups: Enric Bernat put candy on a stick (1958), Salvador Dali drew the logo in under an hour (1969)
+- 2027-03-06: (Vorrat) Tony Hawk landed the first 900 skateboard trick at X Games 1999 after many failed tries
+- 2027-03-08: (Vorrat) Trampoline: George Nissen built the first from scrap steel and inner tubes (1930s, circus safety net idea), name from Spanish trampolin
 - 2027-01-13: RESERVIERT (long, Vorrat, Thread "Angry Birds->neu") Mars vs Hershey: M&Ms (Forrest Mars + Bruce Murrie, 1941) und Reese's Pieces/E.T. (Mars sagte Nein, Hershey ja) – Marken-Duell, kindgerecht; Teaser t1/t2 13.01. + t3 14.01.
 - 2027-01-31: RESERVIERT (long, Vorrat, Thread "Produce new long video 2") The Simpsons: Matt Groening sketched the family in the lobby 1987 (Tracey Ullman shorts), Fox doubters, 1989 half-hour, Bart vs Cosby; Teaser t1/t2 31.01. + t3 01.02.
 - 2027-01-27: RESERVIERT (long, Vorrat, Thread "Produce new long video 3") Sony Walkman: 1979 no recording function, Sony staff doubted it would sell, first-month sales, different names in US/UK/Sweden (Soundabout, Stowaway, Freestyle) until Walkman everywhere; Teaser t1/t2 27.01. + t3 28.01.

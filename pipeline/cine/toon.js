@@ -744,6 +744,32 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = shade2(c, -.2); rr(x, -104, -14, 210, 24, 12); x.fill(); x.stroke();
     x.fillStyle = shade2(c, -.45); for (const [hx, hy] of [[-10, -70], [18, -66], [46, -56], [4, -48], [32, -40], [60, -34], [-22, -52]]) { ellipse(x, hx, hy, 6, 6); x.fill(); }
     x.strokeStyle = shade2(c, -.15); x.lineWidth = 12; x.beginPath(); x.arc(-70, -60, 32, Math.PI * .55, Math.PI * 1.35); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; ellipse(x, -40, -64, 8, 8); x.fillStyle = shade2(c, -.15); x.fill(); x.stroke(); }
+  else if (name === 'hoop') {   // 2027-03 Vorrat Batch 2 (hula hoop story, own drawing): big plastic ring with moving stripes, wobbles; arg = color
+    const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(Math.sin(t * 3) * .08);
+    x.strokeStyle = INK; x.lineWidth = 36; ellipse(x, 0, -118, 108, 108); x.stroke();
+    x.strokeStyle = c; x.lineWidth = 22; ellipse(x, 0, -118, 108, 108); x.stroke();
+    x.strokeStyle = '#fff'; x.lineWidth = 22; x.setLineDash([34, 66]); x.lineDashOffset = -t * 90; ellipse(x, 0, -118, 108, 108); x.stroke(); x.setLineDash([]);
+    x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'grassblock') {   // 2027-03 Vorrat Batch 2 (Minecraft story, own drawing): chunky grass-and-dirt cube, no logo; wobbles
+    x.rotate(Math.sin(t * 2.5) * .06); const top = '#5fbf4a', l = '#8a5a32', r = '#6e4626';
+    x.fillStyle = l; x.beginPath(); x.moveTo(-70, -125); x.lineTo(0, -90); x.lineTo(0, -10); x.lineTo(-70, -45); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = r; x.beginPath(); x.moveTo(0, -90); x.lineTo(70, -125); x.lineTo(70, -45); x.lineTo(0, -10); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#4aa63a'; x.beginPath(); x.moveTo(-70, -125); x.lineTo(0, -90); x.lineTo(0, -68); x.lineTo(-70, -103); x.closePath(); x.fill(); x.beginPath(); x.moveTo(0, -90); x.lineTo(70, -125); x.lineTo(70, -103); x.lineTo(0, -68); x.closePath(); x.fill();
+    x.fillStyle = 'rgba(0,0,0,.22)'; for (const [dx, dy] of [[-50, -70], [-30, -40], [-52, -48], [-18, -66], [20, -50], [44, -78], [30, -28], [52, -58]]) x.fillRect(dx, dy, 12, 12);
+    x.fillStyle = top; x.beginPath(); x.moveTo(0, -160); x.lineTo(70, -125); x.lineTo(0, -90); x.lineTo(-70, -125); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.28)'; x.beginPath(); x.moveTo(0, -150); x.lineTo(34, -133); x.lineTo(0, -116); x.lineTo(-34, -133); x.closePath(); x.fill(); }
+  else if (name === 'lollipop') {   // 2027-03 Vorrat Batch 2 (Chupa Chups story, own drawing, no logo): round swirl candy on a white stick; arg = candy color
+    const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(-.12 + Math.sin(t * 2.5) * .06);
+    x.fillStyle = '#fff'; rr(x, -6, -110, 12, 130, 5); x.fill(); x.stroke();
+    x.fillStyle = c; ellipse(x, 0, -160, 56, 56); x.fill(); x.stroke();
+    x.strokeStyle = '#fff'; x.lineWidth = 9; x.beginPath(); for (let a = 0; a < 15; a += .25) { const rad = 4 + a * 3.3; x.lineTo(Math.cos(a) * rad, -160 + Math.sin(a) * rad); } x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.55)'; ellipse(x, -22, -184, 10, 7); x.fill(); x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'deck') {   // 2027-03 Vorrat Batch 2 (Tony Hawk story, own drawing, no logo): skateboard held up, bottom graphic + wheels; arg = deck color
+    const c = (arg && arg[0] === '#') ? arg : '#ff8a3d'; x.rotate(-.18 + Math.sin(t * 3) * .05);
+    x.fillStyle = c; rr(x, -38, -230, 76, 230, 38); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; ellipse(x, 0, -135, 22, 22); x.fill(); x.fillStyle = INK; ellipse(x, 0, -135, 9, 9); x.fill();
+    x.fillStyle = '#ffd23f'; for (const dy of [-200, -30]) for (const dx of [-46, 46]) { rr(x, dx - 9, dy - 20, 18, 40, 6); x.fill(); x.stroke(); }
+    x.fillStyle = '#9aa0a8'; for (const dy of [-200, -30]) { rr(x, -30, dy - 5, 60, 10, 4); x.fill(); } }
   else if (name === 'doll') {   // 2026-12-10 (Barbie story, own drawing): grown-up fashion doll in a striped swimsuit, ponytail; arg = swimsuit color; sways
     const col = arg || '#222'; x.rotate(Math.sin(t * 3) * .07); x.lineWidth = 6;
     x.fillStyle = '#f6d2b8'; rr(x, -9, -20, 8, 70, 4); x.fill(); x.stroke(); rr(x, 3, -20, 8, 70, 4); x.fill(); x.stroke();

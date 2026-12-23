@@ -290,6 +290,17 @@ export const OBJ = {
   well(p, x, z, o = {}) { const g = G(); cyl(g, .8, .8, M('#fff', { tex: ['cobble', '#a8a29a', 15] }), 0, 0, 0, { seg: 16 }); for (const s of [-1, 1]) box(g, .1, 1.6, .1, wood('#6b4630', 99), s * .75, .8, 0); cone(g, 1.2, .7, M('#9c4a32', { rough: .8 }), 0, 2.3, 0, { seg: 4 }).rotation.y = Math.PI / 4; return put(p, g, x, z, o); },
   doghouse(p, x, z, o = {}) { const g = G(); box(g, 1.0, .8, 1.2, wood(o.col || '#d8a060', 100), 0, 0, 0); cone(g, .95, .6, M('#d8302a', { rough: .6 }), 0, .8, 0, { seg: 4 }).rotation.y = Math.PI / 4; box(g, .45, .55, .02, M('#1d1433'), 0, 0, .61, { cast: false }); return put(p, g, x, z, o); },
   // ---------------------------------------------------------------- kids' favourites
+  trampoline(p, x, z, o = {}) { const g = G(); const W = o.w || 2.6, D = o.d || 1.5, H = .6;   // 2027-03 Vorrat Batch 2 (trampoline story): steel frame, canvas bed, springs, 4 legs
+    box(g, W, .04, D, M(o.bed || '#2a2f3a', { rough: .85 }), 0, H, 0); const st = metal('#b9bec6');
+    for (const sz of [-1, 1]) box(g, W + .1, .06, .06, st, 0, H, sz * (D / 2 + .03)); for (const sx of [-1, 1]) box(g, .06, .06, D + .1, st, sx * (W / 2 + .03), H, 0);
+    for (let i = 0; i < 12; i++) { const fx = -W / 2 + .12 + i * (W - .24) / 11; for (const sz of [-1, 1]) cyl(g, .012, .1, metal('#8d939c'), fx, H - .01, sz * (D / 2 - .05)); }
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) cyl(g, .035, H, st, sx * (W / 2 - .05), 0, sz * (D / 2 - .05)); return put(p, g, x, z, o); },
+  halfpipe(p, x, z, o = {}) { const g = G(); const R = o.r || 1.9, L = o.len || 6;   // 2027-03 Vorrat Batch 2 (Tony Hawk story): wooden halfpipe ramp, open to +z/-z, rim at y = R
+    const mat = wood('#c8924f', 11); mat.side = THREE.DoubleSide;
+    const geo = new THREE.CylinderGeometry(R, R, L, 28, 1, true, Math.PI, Math.PI); const m = mesh(g, geo, mat, 0, R, 0); m.rotation.set(0, 0, Math.PI / 2);
+    for (const sx of [-1, 1]) box(g, .08, R, R * 2, wood('#a8743f', 5), sx * (L / 2), R / 2, 0);
+    for (const sz of [-1, 1]) cyl(g, .05, L, metal('#c9ced6'), 0, R - L / 2, sz * R, { rz: Math.PI / 2 });
+    box(g, L, .06, 1.0, wood('#a8743f', 6), 0, R - .03, -R - .5); return put(p, g, x, z, o); },
   skateboard(p, x, z, o = {}) { const g = G(); box(g, .8, .03, .22, M(o.col || '#ff4f7b', { rough: .5 }), 0, .07, 0, { r: .01 }); for (const sx of [-.28, .28]) { box(g, .04, .03, .16, metal(), sx, .045, 0); for (const sz of [-.09, .09]) cyl(g, .03, .03, M('#ffd23f', { rough: .4 }), sx, .015, sz, { rx: Math.PI / 2 }); } return put(p, g, x, z, o); },
   surfboard(p, x, z, o = {}) { const g = G(); const b = sph(g, 1, M(o.col || '#2fd6a3', { rough: .3 }), 0, 1.0, 0); b.scale.set(.28, 1.0, .05); box(g, .04, 1.9, .06, M('#ffffff'), 0, .05, .03, { cast: false }); return put(p, g, x, z, o); },
   piggyBank(p, x, z, o = {}) { const g = G(), pk = M(o.col || '#ff9ec0', { rough: .4 }); const b = sph(g, .2, pk, 0, .22, 0); b.scale.set(1.2, 1, 1); for (const [lx, lz] of [[-.12, -.08], [.12, -.08], [-.12, .08], [.12, .08]]) cyl(g, .04, .08, pk, lx, 0, lz); cyl(g, .07, .05, pk, .25, .22, 0, { rz: Math.PI / 2 }); for (const s of [-1, 1]) cone(g, .05, .08, pk, .14, .38, s * .08); box(g, .1, .01, .02, M('#1d1433'), 0, .42, 0, { cast: false }); return put(p, g, x, z, o); },

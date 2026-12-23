@@ -1,0 +1,62 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+FAC={"type":"factory","text":"CANDY","col":"#ff4f7b"}
+KIT={"type":"diner","sign":"CAFE","props":[{"type":"cookieJar","at":[2.4,-3.2]}]}
+CAFE={"type":"diner","sign":"CAFE","props":[{"type":"coffeeCup","at":[-2.4,-3.0]},{"type":"newspaperStack","at":[2.6,-3.2]}]}
+ART={"type":"museum","paintings":3,"props":[{"type":"easel","at":[2.6,-3.0]}]}
+TOWN={"type":"town","sign":"SWEETS","window":"LOLLIPOPS"}
+PARK={"type":"park","props":[{"type":"flowerBed","at":[2.6,-3.0]},{"type":"sunflower","at":[-2.8,-3.2]}]}
+beats=[
+ dict(part="hook",loc=ART,cam=C("mid",["dali","bernat"],12,"push",focus="dali",dist=4.8),
+  cams=[["Dali",C("close","dali",-10,"in",focus="dali")]],
+  cast=[dict(id="dali",at=[0.5,-1.4],pose="present",prop="lollipop:#ff4f7b",then=["proud","Dali"],face=-1),
+        dict(id="bernat",at=[-0.9,-1.4],pose="surprised",prop="lollipop:#ffd23f",then=["cheer","Dali"],face=1)],
+  card=dict(big="1 HOUR",sub="FAMOUS CANDY LOGO",at=0,color="lemon"),
+  say="This candy logo was drawn in one hour by Salvador Dalí."),
+ dict(part="setup",loc=FAC,cam=C("wide",["bernat","kid"],-10,"truckR",focus="bernat",dist=6),
+  cams=[["sticky",C("mid","kid",12,"in",focus="kid")]],
+  cast=[dict(id="bernat",at=[-0.8,-1.2],enter=[-6,0],pose="think",prop="candybar",then=["point","sticky"],face=1),
+        dict(id="kid",at=[1.2,-1.2],enter=[6,0],pose="disgust",then=["sad","sticky"],face=-1)],
+  card=dict(big="STICKY HANDS",sub="CANDY MAKER ENRIC BERNAT, SPAIN",at="Spanish",color="mint"),
+  say="Spanish candy maker Enric Bernat noticed that kids got sticky hands from sweets."),
+ dict(part="esc1",level=1,loc=FAC,cam=C("mid",["bernat","kid"],12,"in",focus="bernat",dist=4.6),
+  cams=[["stick",C("close","bernat",-12,"push",focus="bernat")]],
+  cast=[dict(id="bernat",at=[-0.7,-1.2],pose="present",prop="lollipop:#ff4f7b",then=["wink","stick"],face=1),
+        dict(id="kid",at=[1.0,-1.2],pose="cheer",prop="lollipop:#2fd6a3",then=["dance","stick"],face=-1)],
+  card=dict(big="CANDY ON A STICK",sub="CHUPA CHUPS = \"TO SUCK\"",at="stick",color="berry"),
+  say="So he put the candy on a stick. He called it Chupa Chups, from the Spanish word for sucking."),
+ dict(part="esc2",level=2,loc=CAFE,cam=C("mid",["bernat","dali"],-12,"in",focus="bernat",dist=4.8),
+  cams=[["Dalí",C("close","dali",12,"in",focus="dali")]],
+  cast=[dict(id="bernat",at=[-0.8,-1.2],enter=[-6,0],pose="nervous",prop="coffee",then=["point","friend","pitch","Dalí"],face=1),
+        dict(id="dali",at=[1.0,-1.2],enter=[6,0],pose="smug",prop="coffee",then=["think","Dalí"],face=-1)],
+  card=dict(big="1969",sub="A NEW LOGO WANTED",at="sixty-nine",color="lemon"),
+  say="In nineteen sixty-nine, Bernat needed a new logo. Over coffee, he asked his friend, the famous painter Salvador Dalí."),
+ dict(part="esc3",level=3,loc=CAFE,cam=C("mid",["dali"],10,"push",focus="dali",dist=4.2),
+  cams=[["daisy",C("close","dali",-14,"in",focus="dali")]],
+  cast=[dict(id="dali",at=[0.2,-1.2],pose="write",prop="paper",then=["proud","daisy","present","hour"],face=-1),
+        dict(id="bernat",at=[-1.3,-1.4],pose="shock",then=["cheer","daisy"],face=1)],
+  card=dict(big="A DAISY!",sub="DRAWN ON A NEWSPAPER",at="daisy",color="#ff8a3d"),
+  say="Dalí grabbed a newspaper and drew a daisy in about an hour."),
+ dict(part="yousee",loc=TOWN,cam=C("mid",["dali","kid"],12,"in",focus="dali",dist=4.8),
+  cams=[["top",C("close","kid",-12,"in",focus="kid")]],
+  cast=[dict(id="dali",at=[-0.8,-1.4],pose="point",prop="lollipop:#ff4f7b",then=["present","top"],face=1),
+        dict(id="kid",at=[1.0,-1.4],enter=[6,0],pose="excited",prop="lollipop:#ffd23f",then=["cheer","top"],face=-1)],
+  card=dict(big="ON TOP!",sub="SO YOU ALWAYS SEE IT",at="top",color="mint"),
+  say="You see, Dalí said: Put it on top of the lollipop, so you always see it."),
+ dict(part="payoff",loc=PARK,cam=C("wide",["kid","girl","bernat","dali"],8,"push",focus="kid",dist=7),
+  cams=[["art",C("mid",["kid","girl"],-12,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-2.0,-1.2],pose="cheer",prop="lollipop:#ffd23f",then=["dance","art"],face=1),
+        dict(id="girl",at=[-0.6,-1.2],pose="excited",prop="lollipop:#2fd6a3",then=["dance","art"],face=1),
+        dict(id="bernat",at=[0.8,-1.4],pose="proud",then=["wave","art"],face=-1),
+        dict(id="dali",at=[2.2,-1.4],pose="smug",then=["wink","art"],face=-1)],
+  card=dict(big="STILL THE SAME",sub="ALMOST 60 YEARS LATER",at="daisy",until="art",color="lemon"),
+  say="That daisy has hardly changed in almost sixty years, and kids still lick a famous piece of art."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PARK,cam=C("mid",["kid","girl","bernat","dali"],0,"out"),
+  cast=[dict(id="kid",at=[-2.0,-1.2],pose="wave",prop="lollipop:#ffd23f",face=1),dict(id="girl",at=[-0.6,-1.2],pose="wave",prop="lollipop:#2fd6a3",face=1),dict(id="bernat",at=[0.8,-1.4],pose="wave",face=-1),dict(id="dali",at=[2.2,-1.4],pose="wave",face=-1)],say="")
+]
+save('2027-03-05',{"style":"cine","slug":"chupa_chups_dali_logo_one_hour","length":"medium",
+ "highlight":["one hour","Salvador Dalí","sticky hands","stick","Chupa Chups","logo","daisy","on top","famous piece of art"],
+ "caps":[["nineteen sixty-nine","1969"]],
+ "cast":{"bernat":{"preset":"founder1","mustache":True,"shirt":"#fff4e0","jacket":"#ff4f7b"},
+  "dali":{"preset":"artist1","skin":"#f2c4a0","hat":{"type":"beret","color":"#2d3238"},"mustache":True,"hair":"#1e1612"},
+  "kid":{"preset":"student1","shirt":"#ff8a3d"},"girl":{"preset":"student2","shirt":"#6b4de6"}},
+ "beats":beats})

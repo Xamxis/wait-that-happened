@@ -1,0 +1,58 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+PARK={"type":"park","props":[{"type":"pond","at":[2.8,-3.6]},{"type":"mushroom","at":[-2.8,-3.2]}]}
+ROOM={"type":"living","tv":False,"props":[{"type":"laptop3d","at":[0.0,-4.4]},{"type":"lampFloor","at":[2.6,-4.2]}]}
+OFFICE={"type":"hq","sign":"MOJANG"}
+BOARD={"type":"boardroom","sign":"MICROSOFT","screen":"$2.5 BILLION"}
+SCH={"type":"school","board":["BUILD","MINE","CRAFT"],"props":[]}
+beats=[
+ dict(part="hook",loc=PARK,cam=C("mid",["kid","creeper"],14,"push",focus="kid",dist=4.8),
+  cams=[["mistake",C("close","creeper",-10,"in",focus="creeper")]],
+  cast=[dict(id="kid",at=[-0.9,-1.0],pose="scared",prop="grassblock",then=["shock","mistake"],face=1),
+        dict(id="creeper",at=[0.9,-1.0],pose="angry",then=["smug","mistake"],face=-1)],
+  card=dict(big="A MISTAKE?!",sub="THE CREEPER WAS A BUG",at=0,color="mint"),
+  say="The Minecraft creeper was a coding mistake."),
+ dict(part="setup",loc=ROOM,cam=C("mid",["notch"],-30,"push",focus="notch",dist=4.4),
+  cams=[["days",C("close","notch",-24,"in",focus="notch")]],
+  cast=[dict(id="notch",at=[-0.6,-2.8],enter=[-6,-2],pose="type",prop="laptop",then=["proud","days","present","Cave"],face=1)],
+  card=dict(big="MAY 2009",sub="MARKUS \"NOTCH\" PERSSON",at="May",color="lemon"),
+  say="In May two thousand nine, a Swedish programmer called Notch built the first Minecraft in just days."),
+ dict(part="esc1",level=1,loc=ROOM,cam=C("mid",["notch"],-28,"orbitR",focus="notch",dist=4.4),
+  cams=[["forum",C("close","notch",-22,"in",focus="notch")]],
+  cast=[dict(id="notch",at=[-0.6,-2.8],pose="type",prop="grassblock",then=["wink","forum","cheer","online"],face=1)],
+  card=dict(big="CAVE GAME",sub="THE FIRST NAME",at="Cave",color="#ff8a3d"),
+  say="He first called it Cave Game, and showed it to other players on an online forum."),
+ dict(part="esc2",level=2,loc=PARK,cam=C("wide",["notch","creeper","kid"],-14,"truckR",focus="creeper",dist=6.6),
+  cams=[["green",C("mid",["creeper"],10,"in",focus="creeper")]],
+  cast=[dict(id="notch",at=[-1.8,-1.2],enter=[-7,0],pose="shock",prop="pig",then=["confused","green"],face=1),
+        dict(id="creeper",at=[0.6,-1.2],enter=[7,0],pose="angry",then=["slam","green"],face=-1),
+        dict(id="kid",at=[2.0,-1.0],enter=[7,0],pose="scared",then=["run","green"],face=-1)],
+  card=dict(big="PIG? OOPS!",sub="CODE MISTAKE = GREEN MONSTER",at="pig",color="mint"),
+  say="He wanted to make a pig, but made a mistake in the code. Out came a tall, green monster."),
+ dict(part="yousee",loc=SCH,cam=C("mid",["kid","girl"],-12,"in",focus="kid",dist=4.8),
+  cams=[["loved",C("close","girl",10,"in",focus="girl")]],
+  cast=[dict(id="kid",at=[-0.8,-1.4],pose="excited",prop="grassblock",then=["cheer","loved"],face=1),
+        dict(id="girl",at=[0.9,-1.4],enter=[6,0],pose="excited",prop="grassblock",then=["dance","loved"],face=-1)],
+  say="Players loved the scary monster, and they wanted more. Soon, millions of people were playing."),
+ dict(part="esc3",level=3,loc=BOARD,cam=C("wide",["ceo","notch"],0,"push",focus="ceo",dist=6.2),
+  cams=[["billion",C("mid",["ceo","notch"],12,"in",focus="ceo")]],
+  cast=[dict(id="ceo",at=[-0.9,-1.4],pose="present",prop="cheque:$2.5 BILLION",then=["pitch","billion"],face=1),
+        dict(id="notch",at=[1.1,-1.4],enter=[7,0],pose="shock",prop="grassblock",then=["surprised","billion"],face=-1)],
+  card=dict(big="$2.5 BILLION",sub="MICROSOFT BUYS MOJANG",at="two",color="lemon"),
+  say="In two thousand fourteen, Microsoft bought Notch's company for two point five billion dollars."),
+ dict(part="payoff",loc=PARK,cam=C("wide",["kid","girl","creeper"],8,"push",focus="creeper",dist=6.8),
+  cams=[["run",C("mid",["kid","girl"],-12,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-1.8,-1.2],pose="scared",prop="grassblock",then=["run","run"],face=1),
+        dict(id="girl",at=[-0.4,-1.2],pose="scared",then=["run","run"],face=1),
+        dict(id="creeper",at=[1.8,-1.2],enter=[7,0],pose="angry",then=["smug","still"],face=-1)],
+  card=dict(big="STILL SCARY",sub="FROM ONE MISTAKE",at="mistake",until="run",color="mint"),
+  say="One coding mistake made a monster that kids all over the world still run from."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PARK,cam=C("mid",["kid","girl","creeper"],0,"out"),
+  cast=[dict(id="kid",at=[-1.8,-1.2],pose="wave",prop="grassblock",face=1),dict(id="girl",at=[-0.4,-1.2],pose="wave",face=1),dict(id="creeper",at=[1.8,-1.2],pose="laugh",face=-1)],say="")
+]
+save('2027-03-04',{"style":"cine","slug":"minecraft_creeper_coding_mistake","length":"medium",
+ "highlight":["creeper","coding mistake","Notch","Cave Game","pig","mistake","green monster","two point five billion","Microsoft","still run"],
+ "caps":[["two thousand nine","2009"],["two thousand fourteen","2014"],["two point five billion dollars","$2.5 BILLION"]],
+ "cast":{"notch":{"preset":"coder1","shirt":"#2d3238","hat":{"type":"cap","color":"#2d3238"}},"kid":{"preset":"student1","shirt":"#2fd6a3"},"girl":{"preset":"student2","shirt":"#6b4de6"},
+  "creeper":{"preset":"coder1","outfit":"hoodie","shirt":"#4caf50","skin":"#7ccf7a","hair":"#2e7d32","hairStyle":"bald","glasses":False},
+  "ceo":{"preset":"ceo1"}},
+ "beats":beats})
