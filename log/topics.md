@@ -85,7 +85,7 @@
 - 2027-01-15: (Vorrat) Jell-O: inventor Pearle Wait sold it for $450 (1899), new owner almost sold it for $35, a few years later sales passed $1 million
 - 2027-01-16: (Vorrat) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
 - 2027-01-25: (Vorrat, produziert) Pepsi went bankrupt (1923, 1931) and offered itself to Coca-Cola three times (1922–1933), Coke said no; 12-ounce bottle for a nickel made it a giant
-- 2027-01-10: RESERVIERT (long, Vorrat, Thread "Adidas->neu") Hot Wheels vs Matchbox: Mattel/Elliot Handler 1968 vs Lesney Matchbox (Brand-Duell), Teaser t1/t2 10.01. + t3 11.01.
+- 2027-01-10: (long, Vorrat) Hot Wheels vs Matchbox: Mattel's marketing team said too late for toy cars (Elliot Handler, 1968), Kmart-type buyer test (Matchbox tumbled, Hot Wheels nearly flew, ordered 50M vs 5M guessed), Lesney's Superfast scramble, bankrupt early 1980s, Mattel bought Matchbox 1997
 - 2027-02-20: (Vorrat Reserve) Donkey Kong: Universal sued Nintendo (June 1982) saying it copied King Kong, Nintendo's lawyer Howard Lincoln fought, Universal had argued in 1975 that King Kong was public domain, Judge Sweet ruled for Nintendo Dec 1983, Nintendo thanked lawyer John Kirby with a $30,000 sailboat named Donkey Kong
 - 2027-02-22: (Vorrat Reserve) SpongeBob was almost SpongeBoy: Hillenburg (marine biology teacher, sea-creature comic), pitched to Nickelodeon, SpongeBoy was already a mop name, Boy became Bob, show 1999
 - 2027-02-23: (Vorrat Reserve) Big Mac named by 21-year-old secretary Esther Glickstein Rose (1967; Aristocrat + Blue Ribbon Burger nixed, executives laughed), national 1968 at 45 cents, credited ~17 years later
@@ -124,3 +124,5 @@
 - 2027-01-27: RESERVIERT (long, Vorrat, Thread "Produce new long video 3") Sony Walkman: 1979 no recording function, Sony staff doubted it would sell, first-month sales, different names in US/UK/Sweden (Soundabout, Stowaway, Freestyle) until Walkman everywhere; Teaser t1/t2 27.01. + t3 28.01.
 - 2027-02-03: RESERVIERT (long, Vorrat, Thread "Produce new long video 6") Nerf: Reyn Guyer's foam-rock Caveman game flopped, Milton Bradley said no to the sports games, Parker Brothers kept only the foam ball (1969/70, 'first indoor ball'), buyers doubtful, 4M+ sold in year one; Nerf football 1972, foam dart blasters 1992; Teaser t1/t2 03.02. + t3 04.02. (t-Teaser macht ein anderer Thread)
 - 2027-01-10: (teaser, Vorrat Thread A) Hot Wheels vs Matchbox teasers t1/t2 10.01. + t3 11.01. for the long video (Mattel's team said forget it; 50 million order vs 5 million guessed; Matchbox spider story)
+
+- 2027-01-10: (teaser) Hot Wheels t1 (marketing said too late, 50M order), t2 (Matchbox bought by its rival), t3 (11.01., Matchbox named after spiders)
