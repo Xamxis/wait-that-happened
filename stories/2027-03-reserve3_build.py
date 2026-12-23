@@ -172,15 +172,15 @@ b(B, 'esc1', RECORD, "But the song they wrote, Let It Go, made Elsa sound scared
   [c('elsa', [-0.4, -1.2], 'sad', ['scared', 'wrote', 'proud', 'evil'], prop='mic', face=1, enter=[-7, 0])],
   cam('mid', 'elsa', 'push', 10, focus='elsa', dist=5), [['scared', cam('close', 'elsa', 'push', -12)]],
   card={'big': 'LET IT GO', 'sub': 'SCARED, NOT EVIL', 'at': 'Let', 'color': 'mint'}, level=1)
-b(B, 'esc2', STUDIO4, "Here's the crazy part: the director, Jennifer Lee, said she had to rewrite the whole movie.",
+b(B, 'esc2', STUDIO4, "Here's the crazy part: the director, Jennifer Lee, said she had to rewrite the whole movie. And so she did.",
   [c('dir', [-0.9, -1.6], 'shock', ['surprised', 'crazy', 'write', 'movie'], prop='paper', face=1),
    c('prod', [1.0, -1.6], 'surprised', ['shock', 'director', 'facepalm', 'movie'], face=-1, enter=[7, 0])],
   cam('mid', ['dir', 'prod'], 'in', -12, focus='dir', dist=5), [['rewrite', cam('close', 'dir', 'push', 10)]],
   card={'big': 'REWRITE IT ALL', 'at': 'rewrite', 'color': 'lemon'}, level=2, fx='shake')
-b(B, 'esc3', SNOWV, "Elsa became a hero instead, and the movie made over one point two billion dollars.",
-  [c('elsa', [-0.9, -1.0], 'cheer', ['present', 'hero', 'dance', 'dollars'], prop='snowflake', face=1, enter=[-7, 0]),
-   c('anna', [1.0, -1.0], 'excited', ['cheer', 'movie', 'dance', 'dollars'], face=-1, enter=[7, 0])],
-  cam('mid', ['elsa', 'anna'], 'in', 10, focus='elsa', dist=5.5), [['billion', cam('wide', ['elsa', 'anna'], 'crane', 0)]],
+b(B, 'esc3', SNOWV, "Elsa became a hero instead. Even Olaf the snowman switched sides, from Elsa's helper to Anna's best friend. The movie made over one point two billion dollars.",
+  [c('elsa', [-0.9, -1.0], 'cheer', ['present', 'hero', 'wave', 'Olaf', 'dance', 'dollars'], prop='snowflake', face=1, enter=[-7, 0]),
+   c('anna', [1.0, -1.0], 'excited', ['cheer', 'Olaf', 'point', 'friend', 'dance', 'dollars'], face=-1, enter=[7, 0])],
+  cam('mid', ['elsa', 'anna'], 'in', 10, focus='elsa', dist=5.5), [['Olaf', cam('close', 'anna', 'push', -10)], ['billion', cam('wide', ['elsa', 'anna'], 'crane', 0)]],
   card={'big': '$1.2 BILLION', 'sub': 'AT THE CINEMA', 'at': 'one', 'color': 'lemon'}, level=3, fx='flash')
 b(B, 'payoff', CINE3, "One song turned the villain into the hero.",
   [c('elsa', [-1.0, -1.2], 'proud', ['present', 'song', 'cheer', 'hero'], prop='snowflake', face=1),
