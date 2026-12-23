@@ -93,3 +93,9 @@
 - 2027-02-26: RESERVIERT (Batch 1) Fortnite Battle Royale built in ~2 months after the main game flopped
 - 2027-02-27: RESERVIERT (Batch 1) Sonic the Hedgehog: Sega's mascot contest (rabbit/armadillo/old man candidates)
 - 2027-01-24: RESERVIERT (long, Vorrat, Thread "neues langes Video") Atari E.T.: 1982 game made in ~5 weeks, millions of cartridges, buried in Alamogordo desert landfill, dug up 2014; Teaser t1/t2 24.01. + t3 25.01.
+- 2027-03-09: RESERVIERT (Vorrat Reserve-Batch 3) Universal sued Nintendo over Donkey Kong (King Kong) and lost
+- 2027-03-11: RESERVIERT (Vorrat Reserve-Batch 3) Sonic the Hedgehog movie: fans hated first look, studio redesigned him
+- 2027-03-12: RESERVIERT (Vorrat Reserve-Batch 3) Pokémon nearly bankrupted Game Freak (Tajiri, 6 years)
+- 2027-03-13: RESERVIERT (Vorrat Reserve-Batch 3) Mickey Mouse was almost named Mortimer
+- 2027-03-15: RESERVIERT (Vorrat Reserve-Batch 3) Super Smash Bros began as a secret prototype (Sakurai + Iwata)
+- 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Fortnite Battle Royale built in about two months after the main game flopped
