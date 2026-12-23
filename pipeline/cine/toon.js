@@ -339,6 +339,13 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     if (arg === 'drop') { const d = (t * .8) % 1; x.fillStyle = 'rgba(220,240,255,.95)'; ellipse(x, 0, -158 - d * 4, 6 + d * 6, 7 + d * 8); x.fill(); x.lineWidth = 4; x.stroke(); }
     else { x.fillStyle = '#e03a3a'; rr(x, -14, -178, 28, 30, 6); x.fill(); x.stroke(); }
   }
+  else if (name === 'cart') {   // 2026-12-23 (Atari story): game cartridge, dark grey case with colored label; arg = label text (default E.T.) or text|#color
+    const [lt, lc] = (arg || 'E.T.').split('|'); x.rotate(-.06); x.fillStyle = '#3a3a44'; rr(x, -70, -150, 140, 150, 10); x.fill(); x.stroke();
+    x.fillStyle = '#25252d'; for (let i = 0; i < 4; i++) x.fillRect(-52, -138 + i * 7, 104, 3);
+    x.fillStyle = lc || '#e8a33a'; rr(x, -54, -100, 108, 70, 6); x.fill(); x.stroke(); x.fillStyle = '#1d1d24'; x.fillRect(-46, -18, 92, 12);
+    if (facing < 0) x.scale(-1, 1); x.fillStyle = INK; x.font = '36px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(lt, 0, -65); }
+  else if (name === 'shovel') {   // 2026-12-23 (Atari story): digging shovel, swings with a dig motion
+    x.rotate(-.35 + Math.sin(t * 5) * .18); x.fillStyle = '#8a5a3c'; rr(x, -7, -175, 14, 150, 5); x.fill(); x.stroke(); x.fillStyle = '#b9bcc6'; x.beginPath(); x.moveTo(-34, -30); x.lineTo(34, -30); x.lineTo(24, 40); x.lineTo(0, 56); x.lineTo(-24, 40); x.closePath(); x.fill(); x.stroke(); }
   else if (name === 'tape') {   // 2026-12-10: roll of tape; arg 'masking' (beige paper tape, strip hangs down) | 'clear' (see-through) | color
     x.rotate(Math.sin(t * 2.5) * .12); const mask = !arg || arg === 'masking', clr = arg === 'clear', col = mask ? '#e6d29a' : clr ? 'rgba(210,235,255,.55)' : arg;
     const sw = Math.sin(t * 3) * 10; x.fillStyle = col; x.beginPath(); x.moveTo(40, -50); x.lineTo(56, -50); x.lineTo(60 + sw, 40); x.lineTo(44 + sw, 40); x.closePath(); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7;
