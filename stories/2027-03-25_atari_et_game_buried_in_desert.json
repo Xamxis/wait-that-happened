@@ -1,0 +1,835 @@
+{
+ "style": "cine",
+ "slug": "atari_et_game_buried_in_desert",
+ "length": "medium",
+ "highlight": [
+  "buried",
+  "seven hundred thousand",
+  "desert",
+  "five weeks",
+  "five million copies",
+  "one and a half million",
+  "landfill",
+  "New Mexico",
+  "thirteen hundred",
+  "sold online"
+ ],
+ "caps": [
+  [
+   "seven hundred thousand",
+   "700,000"
+  ],
+  [
+   "nineteen eighty-two",
+   "1982"
+  ],
+  [
+   "nineteen eighty-three",
+   "1983"
+  ],
+  [
+   "twenty fourteen",
+   "2014"
+  ],
+  [
+   "thirteen hundred",
+   "1,300"
+  ],
+  [
+   "five million",
+   "5 MILLION"
+  ]
+ ],
+ "cast": {
+  "worker": {
+   "preset": "builder1",
+   "shirt": "#ff8a3d"
+  },
+  "worker2": {
+   "preset": "mechanic2",
+   "shirt": "#2fd6a3"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#3a3356",
+   "tie": "#ff4f7b"
+  },
+  "coder": {
+   "preset": "coder1",
+   "shirt": "#6b4de6"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "clerk": {
+   "preset": "clerk2",
+   "shirt": "#ffd23f"
+  },
+  "dig": {
+   "preset": "explorer1",
+   "shirt": "#2fd6a3"
+  },
+  "dig2": {
+   "preset": "explorer2",
+   "shirt": "#ff8a3d"
+  },
+  "host": {
+   "preset": "reporter2",
+   "shirt": "#ff4f7b"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "desert",
+    "props": [
+     {
+      "type": "truck",
+      "at": [
+       -3.2,
+       -4.4
+      ],
+      "ry": 0.4
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cactus",
+      "at": [
+       3.6,
+       -5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "worker"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "worker",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "buried",
+     {
+      "shot": "close",
+      "on": [
+       "worker"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "worker"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "worker",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "gamebox",
+     "then": [
+      "shock",
+      "buried"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "BURIED!",
+    "sub": "700,000 VIDEO GAMES",
+    "at": 0,
+    "color": "berry"
+   },
+   "say": "A company buried seven hundred thousand video games in the desert."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "ATARI",
+    "board": [
+     "5 WEEKS",
+     "ONLY"
+    ],
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "boss",
+     "coder"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "boss",
+    "dist": 5.8
+   },
+   "cams": [
+    [
+     "five",
+     {
+      "shot": "mid",
+      "on": [
+       "coder",
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "coder"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "pitch",
+     "prop": "contract",
+     "then": [
+      "smug",
+      "five"
+     ],
+     "face": 1
+    },
+    {
+     "id": "coder",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "shock",
+     "prop": "laptop",
+     "then": [
+      "nervous",
+      "five"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "5 WEEKS",
+    "sub": "TO MAKE THE E.T. GAME",
+    "at": "five",
+    "color": "mint"
+   },
+   "say": "In nineteen eighty-two, Atari gave one programmer only five weeks to make a game of the movie E.T."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "startup",
+    "sign": "ATARI",
+    "board": [
+     "E.T. GAME",
+     "5 WEEKS"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "arcade",
+      "at": [
+       -2.8,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "coder",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "coder",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "five",
+     {
+      "shot": "close",
+      "on": [
+       "coder"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "coder"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "coder",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "determined",
+      "five",
+      "dizzy",
+      "five"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "cross",
+     "prop": "coffee",
+     "then": [
+      "smug",
+      "five"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "5 MILLION",
+    "sub": "COPIES MADE!",
+    "at": "five",
+    "color": "lemon"
+   },
+   "say": "Then Atari made five million copies, sure they would all sell."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "supermarket",
+    "props": [
+     {
+      "type": "gameBoxStack",
+      "at": [
+       2.0,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "clerk"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "kid",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "half",
+     {
+      "shot": "close",
+      "on": [
+       "clerk"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "clerk"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -2.2
+     ],
+     "pose": "shrug",
+     "prop": "gamebox",
+     "then": [
+      "bored",
+      "half",
+      "point",
+      "no"
+     ],
+     "face": 1
+    },
+    {
+     "id": "clerk",
+     "at": [
+      0.8,
+      -2.2
+     ],
+     "pose": "sad",
+     "prop": "gamebox",
+     "then": [
+      "facepalm",
+      "half"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "HALF LEFT",
+    "sub": "ONLY 1.5M SOLD",
+    "at": "half",
+    "color": "berry"
+   },
+   "say": "But only about one and a half million were sold. Half of the copies were left over."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "factory",
+    "sign": "ATARI",
+    "text": "E.T.",
+    "props": [
+     {
+      "type": "pallet",
+      "at": [
+       -2.6,
+       -3.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "worker"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "hide",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "push",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.6
+     ],
+     "pose": "point",
+     "prop": "paper",
+     "then": [
+      "angry",
+      "hide",
+      "slam",
+      "hide"
+     ],
+     "face": 1
+    },
+    {
+     "id": "worker",
+     "at": [
+      0.8,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "nervous",
+     "prop": "gamebox",
+     "then": [
+      "scared",
+      "hide"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "HIDE THEM",
+    "sub": "IN THE DESERT",
+    "at": "hide",
+    "color": "#ff8a3d"
+   },
+   "say": "So in nineteen eighty-three, Atari sent truckloads of games to a landfill in New Mexico."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "desert",
+    "props": [
+     {
+      "type": "truck",
+      "at": [
+       -3.2,
+       -4.4
+      ],
+      "ry": 0.4
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cactus",
+      "at": [
+       3.6,
+       -5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "worker",
+     "worker2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "worker",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "buried",
+     {
+      "shot": "mid",
+      "on": [
+       "worker2",
+       "worker"
+      ],
+      "yaw": -10,
+      "move": "orbitR",
+      "focus": "worker2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "worker",
+     "at": [
+      -1.0,
+      -2.0
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "present",
+     "prop": "gamebox",
+     "then": [
+      "sad",
+      "buried"
+     ],
+     "face": 1
+    },
+    {
+     "id": "worker2",
+     "at": [
+      1.0,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "slam",
+     "prop": "gamebox",
+     "then": [
+      "wave",
+      "buried"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NEW MEXICO",
+    "sub": "DUMPED + COVERED UP",
+    "at": "landfill",
+    "color": "berry"
+   },
+   "say": "They dumped them in the desert and covered them up."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "desert",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.4,
+       -1.4
+      ]
+     },
+     {
+      "type": "rock",
+      "at": [
+       3.8,
+       -4.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dig",
+     "dig2"
+    ],
+    "yaw": -10,
+    "move": "push",
+    "focus": "dig",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "twenty",
+     {
+      "shot": "mid",
+      "on": [
+       "dig2",
+       "dig"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "dig2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "dig",
+     "at": [
+      -1.0,
+      -2.0
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "pose": "slam",
+     "prop": "gamebox",
+     "then": [
+      "cheer",
+      "twenty"
+     ],
+     "face": 1
+    },
+    {
+     "id": "dig2",
+     "at": [
+      1.0,
+      -2.0
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "pose": "excited",
+     "prop": "gamebox",
+     "then": [
+      "jump",
+      "twenty"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2014",
+    "sub": "THEY DUG IT UP!",
+    "at": "twenty",
+    "color": "mint"
+   },
+   "say": "More than thirty years later, in twenty fourteen, diggers found about thirteen hundred of them."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "newsroom",
+    "screen": "2014",
+    "screenBg": "#1d1e21"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host",
+     "coder"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "host",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "sold",
+     {
+      "shot": "close",
+      "on": [
+       "host"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "host"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "gamebox",
+     "then": [
+      "laugh",
+      "sold",
+      "wink",
+      "sold"
+     ],
+     "face": 1
+    },
+    {
+     "id": "coder",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "cheer",
+     "prop": "gamebox",
+     "then": [
+      "dance",
+      "sold"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SOLD ONLINE",
+    "sub": "BURIED GAMES FOR CASH",
+    "at": "sold",
+    "color": "lemon"
+   },
+   "say": "Some of the buried games were sold online. A game nobody wanted became a treasure."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "newsroom",
+    "screen": "2014",
+    "screenBg": "#1d1e21"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "host",
+     "coder"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "host",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "gamebox",
+     "face": 1
+    },
+    {
+     "id": "coder",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "gamebox",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}

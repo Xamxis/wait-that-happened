@@ -106,7 +106,7 @@
 - 2027-03-20: (Vorrat) YouTube began as a video-dating idea ('Tune In, Hook Up' per founders Hurley/Chen), not enough dating clips, let everything in; first video 23 Apr 2005 (zoo, ~19 s); Google paid $1.65B (2006)
 - 2027-03-22: (Vorrat) Dr. Seuss' first book rejected by 27 publishers (his own count; others say more), walking home to burn it met old friend Mike McClintock on Madison Ave, Vanguard Press 1937
 - 2027-03-23: (Vorrat) Disney thought Pocahontas would be the hit and The Lion King just an experiment ('I don't know who is going to want to watch that one'); top animators chose Pocahontas; Lion King 1994 ~$763M first run
-- 2027-03-25: RESERVIERT (Vorrat Batch 4) Atari E.T. game made in 5 weeks, 5M cartridges, ~1.5M sold, ~700,000 games buried in Alamogordo NM 1983, dug up 26 Apr 2014 (~1,300 carts)
+- 2027-03-25: (Vorrat) Atari E.T. game made in 5 weeks, 5M cartridges, ~1.5M sold, ~700,000 games buried in Alamogordo NM 1983, dug up 26 Apr 2014 (~1,300 carts)
 - 2027-03-26: (Vorrat) Michael Jordan was not picked for the top team as a sophomore at Laney High (~50 tryouts, a taller boy ~6'7" got varsity, Jordan under 6 ft on junior team, says he cried; best on JV, later 6 NBA titles; some say it was no real cut)
 - 2027-03-27: (Vorrat) Basketball began with two peach baskets (winter 1891 Springfield, Naismith asked janitor for 2 square boxes, baskets ~10 ft up on the balcony, someone fetched the ball after each goal, bottoms cut out later, first game 21 Dec 1891)
 - 2027-03-29: (Vorrat) Nike Swoosh cost $35 (1971 Phil Knight / student Carolyn Davidson, 5 ideas on tissue paper, 'I don't love it, but it will grow on me', 1983 gold ring + shares)
