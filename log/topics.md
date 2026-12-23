@@ -86,3 +86,9 @@
 - 2027-01-16: (Vorrat) Cotton candy was co-invented by a dentist (William Morrison + John C. Wharton, 1897), "Fairy Floss" sold ~68,000 boxes at the 1904 World's Fair
 - 2027-01-25: (Vorrat, produziert) Pepsi went bankrupt (1923, 1931) and offered itself to Coca-Cola three times (1922–1933), Coke said no; 12-ounce bottle for a nickel made it a giant
 - 2027-01-10: RESERVIERT (long, Vorrat, Thread "Adidas->neu") Hot Wheels vs Matchbox: Mattel/Elliot Handler 1968 vs Lesney Matchbox (Brand-Duell), Teaser t1/t2 10.01. + t3 11.01.
+- 2027-02-20: RESERVIERT (Vorrat Reserve-Shorts Batch 1) Donkey Kong: Universal sued Nintendo over King Kong (1982-84), Nintendo's lawyer won, thanked lawyer John Kirby with a boat
+- 2027-02-22: RESERVIERT (Batch 1) SpongeBob was almost named SpongeBoy (a mop company already used the name)
+- 2027-02-23: RESERVIERT (Batch 1) Big Mac name came from a young secretary; bosses first wanted other names
+- 2027-02-25: RESERVIERT (Batch 1) Pokemon: Game Freak nearly went bankrupt making the game
+- 2027-02-26: RESERVIERT (Batch 1) Fortnite Battle Royale built in ~2 months after the main game flopped
+- 2027-02-27: RESERVIERT (Batch 1) Sonic the Hedgehog: Sega's mascot contest (rabbit/armadillo/old man candidates)
