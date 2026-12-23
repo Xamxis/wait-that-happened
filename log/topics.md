@@ -101,3 +101,9 @@
 - 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Fortnite Battle Royale built in about two months after the main game flopped
 - 2027-01-17: RESERVIERT (long, Vorrat, Thread "LEGO->neu") Shrek vs Disney: Katzenberg left Disney, founded DreamWorks 1994, Antz vs A Bug's Life 1998, Shrek 2001 as a jab at Disney, first Best Animated Feature Oscar 2002 (Marken-Duell DreamWorks vs Disney/Pixar), Teaser t1/t2 17.01. + t3 18.01.
 - 2027-01-20: RESERVIERT (long, Vorrat, Thread "Disney->neu") Nintendo vs Sega: Sonic vs Mario console war early 1990s (Genesis "does what Nintendon't", Sega ahead of Nintendo in US ~1991-94, then Saturn/Dreamcast), Teaser t1/t2 20.01. + t3 21.01.
+- 2027-03-18: RESERVIERT (Vorrat Batch 4) Pokémon: made by tiny Game Freak, ~6 years, nearly bankrupt, five employees quit, Tajiri took no salary and lived on his father's income, Nintendo/Miyamoto helped, Red/Green 27 Feb 1996 Japan
+- 2027-03-19: RESERVIERT (Vorrat Batch 4) Fortnite: Save the World (July 2017, paid early access) was slow, Epic built Battle Royale in ~2 months (Sept 2017, free), 10M+ players in 2 weeks
+- 2027-03-20: RESERVIERT (Vorrat Batch 4) YouTube began as a video-dating idea ('Tune In, Hook Up' per founders Hurley/Chen), not enough dating clips, let everything in; first video 23 Apr 2005 (zoo, ~19 s); Google paid $1.65B (2006)
+- 2027-03-22: RESERVIERT (Vorrat Batch 4) Dr. Seuss' first book rejected by 27 publishers (his own count; others say more), walking home to burn it met old friend Mike McClintock on Madison Ave, Vanguard Press 1937
+- 2027-03-23: RESERVIERT (Vorrat Batch 4) Disney thought Pocahontas would be the hit and The Lion King just an experiment ('I don't know who is going to want to watch that one'); top animators chose Pocahontas; Lion King 1994 ~$763M first run
+- 2027-03-25: RESERVIERT (Vorrat Batch 4) Atari E.T. game made in 5 weeks, 5M cartridges, ~1.5M sold, ~700,000 games buried in Alamogordo NM 1983, dug up 26 Apr 2014 (~1,300 carts)
