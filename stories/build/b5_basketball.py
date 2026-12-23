@@ -1,0 +1,62 @@
+from b5_common import *
+CL={"type":"school","board":["NEW GAME?","WINTER = BORED"],"props":[{"type":"basketball","at":[2.0,-3.4]}]}
+CLO={"type":"school","board":["NEED 2 BOXES"],"props":[{"type":"toolbox","at":[2.2,-3.2]}]}
+GYM={"type":"stadium","score":"SPRINGFIELD 1891","props":[{"type":"peachBasket","at":[-2.2,-4.2]},{"type":"peachBasket","at":[2.4,-4.2]},{"type":"ladder","at":[3.6,-3.4]}]}
+GYM2={"type":"stadium","score":"SPRINGFIELD 1891","props":[{"type":"peachBasket","at":[0.4,-3.6]},{"type":"bleachers","at":[7,-10]}]}
+GYM3={"type":"stadium","score":"BASKETBALL","props":[{"type":"basketHoop","at":[0.3,-3.8]},{"type":"scoreboard","at":[5,-9]}]}
+beats=[
+ dict(part="hook",loc=GYM2,cam=C("mid",["nai","kid"],10,"push",focus="nai",dist=5),
+  cams=[["baskets",C("close","nai",-10,"in",focus="nai")]],
+  cast=[dict(id="nai",at=[-0.8,-2.0],pose="present",prop="peachbasket",then=["proud","baskets"],face=1),
+        dict(id="kid",at=[0.9,-2.0],enter=[7,-1],pose="confused",prop="ball",then=["laugh","baskets"],face=-1)],
+  card=dict(big="PEACH BASKETS?!",sub="HOW BASKETBALL STARTED",at=0,color="tang"),
+  say="Basketball started with two peach baskets."),
+ dict(part="setup",loc=CL,cam=C("mid",["nai","kid"],-10,"truckR",focus="nai",dist=5),
+  cams=[["bored",C("mid",["nai","kid","kid2"],10,"in",focus="kid")]],
+  cast=[dict(id="nai",at=[-0.8,-4.5],enter=[-7,-1],pose="think",prop="book",then=["point","Naismith","idea","bored"],face=1),
+        dict(id="kid",at=[0.7,-3.2],pose="bored",then=["sleep","bored"],face=-1),
+        dict(id="kid2",at=[2.2,-3.0],pose="sad",then=["bored","bored"],face=-1)],
+  card=dict(big="WINTER 1891",sub="SPRINGFIELD, MASSACHUSETTS",at="Winter",color="sky"),
+  say="Winter, eighteen ninety-one. Teacher James Naismith needed a new game for bored students stuck inside a gym."),
+ dict(part="esc1",level=1,loc=CLO,cam=C("mid",["nai","jan"],10,"in",focus="nai",dist=4.8),
+  cams=[["baskets",C("close","jan",-10,"in",focus="jan")]],
+  cast=[dict(id="nai",at=[-0.8,-2.6],pose="pitch",prop="paper",then=["point","boxes","confused","baskets"],face=1),
+        dict(id="jan",at=[0.8,-2.6],enter=[7,-1],pose="present",prop="peachbasket",then=["proud","baskets"],face=-1)],
+  card=dict(big="2 BOXES?",sub="HE GOT 2 PEACH BASKETS",at="boxes",color="lemon"),
+  say="He asked the janitor for two square boxes. The janitor came back with two peach baskets."),
+ dict(part="esc2",level=2,loc=GYM,cam=C("wide",["nai","jan"],10,"in",focus="nai",dist=7),
+  cams=[["feet",C("mid",["nai","jan"],-10,"in",focus="jan")]],
+  cast=[dict(id="nai",at=[-0.8,-2.0],pose="point",then=["cheer","balcony"],face=1),
+        dict(id="jan",at=[1.2,-2.0],pose="slam",prop="toolbox",then=["excited","feet"],face=-1)],
+  card=dict(big="10 FEET UP",sub="NAILED TO THE BALCONY",at="ten",color="mint"),
+  say="Naismith nailed them to the balcony, about ten feet up. The bottoms were still closed."),
+ dict(part="mock",level=2,loc=GYM2,cam=C("mid",["kid","kid2"],10,"in",focus="kid",dist=5),
+  cams=[["fetch",C("mid",["kid","kid2","jan"],-10,"in",focus="jan",dist=6)]],
+  cast=[dict(id="kid",at=[-1.0,-2.2],pose="cheer",prop="ball",then=["laugh","stopped"],face=1),
+        dict(id="kid2",at=[0.5,-2.2],enter=[7,-1],run=True,pose="shock",then=["point","fetch"],face=-1),
+        dict(id="jan",at=[2.0,-3.0],enter=[8,-1],pose="sad",prop="ball",then=["think","fetch"],face=-1)],
+  card=dict(big="STOP!",sub="FETCH THE BALL EVERY TIME",at="stopped",color="berry"),
+  say="Every time someone scored, the game stopped, and somebody had to fetch the ball out of the basket."),
+ dict(part="yousee",loc=GYM2,cam=C("mid",["nai","jan"],10,"in",focus="nai",dist=5),
+  cams=[["hole",C("close","jan",-10,"in",focus="jan")]],
+  cast=[dict(id="nai",at=[-0.8,-2.0],pose="think",then=["shrug","You","idea","hole"],face=1),
+        dict(id="jan",at=[0.9,-2.0],pose="present",prop="peachbasket:empty",then=["confused","hole","proud"],face=-1)],
+  card=dict(big="NO HOLE YET",sub="NOBODY CUT THE BOTTOM",at="You",color="lemon"),
+  say="You see, nobody had cut a hole in the bottom yet. The first game was played on December twenty-first."),
+ dict(part="payoff",loc=GYM3,cam=C("mid",["nai","kid","kid2"],10,"in",focus="nai",dist=5.6),
+  cams=[["world",C("full",["nai","kid","kid2"],-10,"push",focus="kid",dist=7)]],
+  cast=[dict(id="nai",at=[-1.4,-2.0],pose="present",prop="peachbasket:empty",then=["proud","bottoms","cheer"],face=1),
+        dict(id="kid",at=[0.2,-2.0],pose="excited",prop="ball",then=["dance","world"],face=-1),
+        dict(id="kid2",at=[1.8,-2.2],enter=[8,-1],run=True,pose="cheer",prop="ball",then=["excited","world"],face=-1)],
+  card=dict(big="BASKETBALL",sub="PLAYED WORLDWIDE",at="world",color="tang"),
+  say="Soon the bottoms were cut out. And a game that began with fruit baskets became basketball, played all over the world."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=GYM3,cam=C("mid",["nai","kid","kid2"],0,"out",dist=6.4),
+  cast=[dict(id="nai",at=[-1.4,-2.0],pose="wave",prop="peachbasket:empty",face=1),dict(id="kid",at=[0.2,-2.0],pose="wave",prop="ball",face=-1),dict(id="kid2",at=[1.8,-2.2],pose="cheer",prop="ball",face=-1)],say="")
+]
+story={"style":"cine","slug":"basketball_peach_baskets","length":"medium",
+ "highlight":["peach baskets","Naismith","janitor","ten feet","fetch","bottom","basketball"],
+ "caps":[["eighteen ninety-one","1891"],["ten feet","10 FEET"],["December twenty-first","DEC 21"]],
+ "cast":{"nai":{"preset":"teacher1","mustache":True,"hair":"#3a2a1a","hairStyle":"slick","lashes":False,"earrings":False},
+  "jan":{"preset":"mechanic1","shirt":"#6b4de6","hat":None},"kid":{"preset":"student1","shirt":"#ff8a3d"},"kid2":{"preset":"student2","shirt":"#ffd23f","hairStyle":"afro","skin":"#8a5a3a"}},
+ "beats":beats}
+save('2027-03-27',story)

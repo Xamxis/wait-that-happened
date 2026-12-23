@@ -1,0 +1,60 @@
+from b5_common import *
+COURT={"type":"courtroom","props":[{"type":"bookStack","at":[2.6,-3.6]}]}
+SHOP={"type":"supermarket","sign":"SNACKS","props":[{"type":"cardboardBox","at":[2.4,-3.5]},{"type":"giftBox","at":[-2.2,-3.6]}]}
+HQ={"type":"boardroom","sign":"TAX OFFICE","screen":"CHIPS = TAX"}
+BOARD={"type":"hq","sign":"40% POTATO"}
+APP={"type":"courtroom","props":[{"type":"column","at":[-3.4,-5.2]},{"type":"column","at":[3.4,-5.2]}]}
+beats=[
+ dict(part="hook",loc=COURT,cam=C("mid",["judge","lawyer"],10,"push",focus="judge",dist=5.2),
+  cams=[["chips",C("close","lawyer",-10,"in",focus="lawyer")]],
+  cast=[dict(id="judge",at=[-0.7,-3.4],pose="think",prop="paper",then=["confused","chips"],face=1),
+        dict(id="lawyer",at=[0.9,-2.6],enter=[7,-1],pose="present",prop="tube:CHIPS",then=["pitch","chips"],face=-1)],
+  card=dict(big="REAL CHIPS?!",sub="A COURT HAD TO DECIDE",at=0,color="tang"),
+  say="Judges once argued whether Pringles are real potato chips."),
+ dict(part="setup",loc=SHOP,cam=C("mid",["clerk","ceo"],-10,"truckR",focus="clerk",dist=5.2),
+  cams=[["tax",C("mid",["clerk","ceo"],10,"in",focus="ceo")]],
+  cast=[dict(id="clerk",at=[-0.8,-2.6],pose="present",prop="chips:#2a5bd8",then=["point","Britain","shrug","tax"],face=1),
+        dict(id="ceo",at=[0.9,-2.6],enter=[7,-1],pose="cross",prop="tube:CHIPS",then=["angry","tax"],face=-1)],
+  card=dict(big="CHIP TAX",sub="BRITAIN, VAT",at="Britain",color="lemon"),
+  say="In Britain, potato chips get an extra tax. The company behind Pringles did not want to pay it."),
+ dict(part="mock",level=1,loc=BOARD,cam=C("mid",["lawyer","ceo"],10,"in",focus="lawyer",dist=4.8),
+  cams=[["forty",C("close","lawyer",-10,"in",focus="lawyer")]],
+  cast=[dict(id="lawyer",at=[-0.8,-2.6],pose="pitch",prop="tube:CHIPS",then=["point","Not","slam","forty"],face=1),
+        dict(id="ceo",at=[0.9,-2.6],pose="smug",prop="briefcase",then=["laugh","forty"],face=-1)],
+  card=dict(big="40% POTATO",sub="\"NOT A REAL CHIP!\"",at="forty",color="mint"),
+  say="So it argued: Pringles are not real potato chips! Each one has only about forty percent potato, it said, so how could that be a chip?"),
+ dict(part="esc1",level=1,loc=COURT,cam=C("mid",["judge","lawyer"],10,"in",focus="judge",dist=5.2),
+  cams=[["free",C("mid",["judge","lawyer"],-10,"in",focus="lawyer")]],
+  cast=[dict(id="judge",at=[-0.7,-3.4],pose="slam",prop="book:#3a3356",then=["cross","eight","think","free"],face=1),
+        dict(id="lawyer",at=[0.9,-2.6],pose="cheer",prop="tube:CHIPS",then=["dance","free"],face=-1)],
+  card=dict(big="NO TAX!",sub="2008: FIRST COURT AGREED",at="eight",color="mint"),
+  say="In two thousand eight, a court agreed. No chip tax for Pringles! The company cheered."),
+ dict(part="esc2",level=2,loc=HQ,cam=C("mid",["tax","kid"],10,"in",focus="tax",dist=5),
+  cams=[["scientist",C("mid",["tax","kid"],-10,"in",focus="kid")]],
+  cast=[dict(id="tax",at=[-0.8,-2.6],pose="angry",prop="paper",then=["slam","appealed","point","scientist"],face=1),
+        dict(id="kid",at=[0.9,-2.6],enter=[7,-1],pose="excited",prop="tube:CHIPS",then=["point","child","wink","scientist"],face=-1)],
+  card=dict(big="APPEAL!",sub="\"A CHILD COULD ANSWER IT\"",at="appealed",color="berry"),
+  say="But the tax office did not give up. It appealed, and one judge said a child could answer this better than a food scientist."),
+ dict(part="esc3",level=3,loc=APP,cam=C("mid",["judge","lawyer"],10,"push",focus="judge",dist=5.4),
+  cams=[["Pringles",C("close","judge",-10,"in",focus="judge")]],
+  cast=[dict(id="judge",at=[-0.7,-3.4],pose="point",prop="book:#2a5bd8",then=["slam","Pringles"],face=1),
+        dict(id="lawyer",at=[0.9,-2.6],pose="shock",prop="tube:CHIPS",then=["scared","Pringles","facepalm"],face=-1)],
+  card=dict(big="2009",sub="THE HIGHER COURT DECIDES",at="Then",color="lemon"),
+  say="Then, in two thousand nine, a higher court decided: Pringles are potato chips, so pay the tax!"),
+ dict(part="payoff",loc=SHOP,cam=C("mid",["clerk","ceo"],10,"in",focus="clerk",dist=5),
+  cams=[["law",C("full",["clerk","ceo","kid"],-10,"push",focus="ceo",dist=6.5)]],
+  cast=[dict(id="clerk",at=[-0.9,-2.6],pose="cheer",prop="tube:CHIPS",then=["laugh","law"],face=1),
+        dict(id="ceo",at=[0.4,-2.6],pose="facepalm",prop="briefcase",then=["cry","law"],face=-1),
+        dict(id="kid",at=[1.8,-2.6],enter=[8,-1],pose="excited",prop="tube:CHIPS",then=["cheer","law"],face=-1)],
+  card=dict(big="CHIPS!",sub="SAYS THE LAW",at="law",color="tang"),
+  say="So yes, Pringles are chips. A court said so, and a court should know."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=SHOP,cam=C("mid",["clerk","ceo","kid"],0,"out",dist=6.2),
+  cast=[dict(id="clerk",at=[-0.9,-2.6],pose="cheer",prop="tube:CHIPS",face=1),dict(id="ceo",at=[0.4,-2.6],pose="cry",face=-1),dict(id="kid",at=[1.8,-2.6],pose="wave",prop="tube:CHIPS",face=-1)],say="")
+]
+story={"style":"cine","slug":"pringles_are_they_chips","length":"medium",
+ "highlight":["Pringles","real potato chips","extra tax","forty percent","court","child","chips"],
+ "caps":[["forty percent","40%"],["two thousand eight","2008"],["two thousand nine","2009"]],
+ "cast":{"judge":{"preset":"judge1"},"lawyer":{"preset":"lawyer1"},"clerk":{"preset":"clerk1","shirt":"#ff8a3d"},
+  "ceo":{"preset":"ceo1","jacket":"#6b4de6"},"tax":{"preset":"banker1"},"kid":{"preset":"student2","shirt":"#2fd6a3"}},
+ "beats":beats}
+save('2027-03-30',story)

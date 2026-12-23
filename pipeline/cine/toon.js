@@ -543,6 +543,29 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 8; x.beginPath(); x.moveTo(-28, -138); x.lineTo(-28, -108); x.moveTo(-28, -50); x.lineTo(-28, -16); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.85)'; x.strokeStyle = INK; x.lineWidth = 3; for (let i = 0; i < 4; i++) { const ph = (t * 1.3 + i / 4) % 1; ellipse(x, -6 + (i % 2) * 14 + Math.sin(ph * 9) * 4, -172 - ph * 70, 6 - ph * 3, 6 - ph * 3); x.fill(); x.stroke(); }
   }
+  else if (name === 'peachbasket') {   // 2026-12-23 (Basketball story): wicker peach basket with fuzzy peaches, one peach pops up (arg 'empty' = no peaches)
+    x.rotate(-.06); const bob = Math.sin(t * 3) * 4;
+    if (arg !== 'empty') for (const [dx, dy, c] of [[-26, -92, '#ffb27a'], [8, -100 + bob, '#ff9a5c'], [30, -86, '#ffc08a']]) { x.fillStyle = c; ellipse(x, dx, dy, 24, 22); x.fill(); x.stroke(); x.strokeStyle = '#3f9a3a'; x.lineWidth = 5; x.beginPath(); x.moveTo(dx, dy - 20); x.lineTo(dx + 8, dy - 32); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; }
+    x.fillStyle = '#c99a5a'; x.beginPath(); x.moveTo(-62, -84); x.lineTo(62, -84); x.lineTo(46, 0); x.lineTo(-46, 0); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = '#8a6430'; x.lineWidth = 4; for (let i = 1; i < 4; i++) { x.beginPath(); x.moveTo(-60 + i * 4, -84 + i * 21); x.lineTo(60 - i * 4, -84 + i * 21); x.stroke(); } for (let i = -2; i <= 2; i++) { x.beginPath(); x.moveTo(i * 22, -84); x.lineTo(i * 16, 0); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = '#b4854a'; rr(x, -68, -92, 136, 14, 6); x.fill(); x.stroke();
+  }
+  else if (name === 'tube') {   // 2026-12-23 (Pringles story): tall snack tube (plain text label, no logo), a saddle-shaped chip sticks out; arg = label text
+    x.rotate(-.05 + Math.sin(t * 2) * .02); const txt = (arg || 'CRISPS').slice(0, 8);
+    x.fillStyle = '#d8302a'; rr(x, -38, -190, 76, 190, 10); x.fill(); x.stroke();
+    x.fillStyle = '#e6e6ee'; rr(x, -42, -204, 84, 18, 8); x.fill(); x.stroke();
+    x.fillStyle = '#f6d98a'; x.beginPath(); x.moveTo(-34, -206); x.quadraticCurveTo(0, -250 + Math.sin(t * 3) * 6, 34, -206); x.quadraticCurveTo(0, -222, -34, -206); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; rr(x, -38, -140, 76, 56, 4); x.fill(); x.stroke(); x.fillStyle = '#d8302a'; let f = 30; x.font = f + 'px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; while (x.measureText(txt).width > 70 && f > 12) { f -= 2; x.font = f + 'px Lucky'; }
+    x.save(); if (facing < 0) x.scale(-1, 1); x.fillText(txt, 0, -112); x.restore();
+    x.strokeStyle = 'rgba(255,255,255,.5)'; x.lineWidth = 7; x.beginPath(); x.moveTo(-26, -70); x.lineTo(-26, -14); x.stroke();
+  }
+  else if (name === 'jug') {   // 2026-12-23 (Gatorade story): plain sports-drink bottle with colored liquid (arg color), sloshes; label SPORT
+    x.rotate(-.08); const c = arg || '#ffd23f', sl = Math.sin(t * 4) * 4;
+    x.fillStyle = '#e9f2ff'; rr(x, -22, -208, 44, 24, 6); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(235,245,255,.9)'; x.beginPath(); x.moveTo(-20, -186); x.lineTo(20, -186); x.quadraticCurveTo(46, -160, 46, -120); x.lineTo(46, -14); x.quadraticCurveTo(46, 0, 30, 0); x.lineTo(-30, 0); x.quadraticCurveTo(-46, 0, -46, -14); x.lineTo(-46, -120); x.quadraticCurveTo(-46, -160, -20, -186); x.fill(); x.stroke();
+    x.fillStyle = c; x.beginPath(); x.moveTo(-42, -128 + sl); x.quadraticCurveTo(0, -140 - sl, 42, -128 + sl); x.lineTo(42, -14); x.quadraticCurveTo(42, -4, 30, -4); x.lineTo(-30, -4); x.quadraticCurveTo(-42, -4, -42, -14); x.closePath(); x.fill();
+    x.fillStyle = '#fff'; rr(x, -46, -96, 92, 46, 4); x.fill(); x.stroke(); x.fillStyle = '#2a5bd8'; x.font = '28px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('SPORT', 0, -72); x.restore();
+  }
   else if (name === 'soldier') {   // 2026-12-10 (G.I. Joe story): 12-inch toy soldier action figure, jointed arms/legs wiggle, helmet; arg = uniform color
     const c = arg || '#5f7a3a', w = Math.sin(t * 5) * .35; x.rotate(-.05); x.scale(1.45, 1.45);
     const limb = (ax, ay, len, ang, col) => { x.save(); x.translate(ax, ay); x.rotate(ang); x.fillStyle = col; rr(x, -9, 0, 18, len, 8); x.fill(); x.stroke(); x.restore(); };
