@@ -422,7 +422,6 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#ecd2a8'; ellipse(x, 0, -60, 26, 32); x.fill(); ellipse(x, 0, -126, 18, 13); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, 0, -132, 7, 5); x.fill(); ellipse(x, -15, -150, 5, 6); x.fill(); ellipse(x, 15, -150, 5, 6); x.fill();
     x.fillStyle = '#e03a3a'; x.beginPath(); x.moveTo(0, -104); x.lineTo(-22, -114); x.lineTo(-22, -94); x.closePath(); x.moveTo(0, -104); x.lineTo(22, -114); x.lineTo(22, -94); x.closePath(); x.fill(); x.stroke();
   }
-<<<<<<< HEAD
   else if (name === 'toycar') { // toy car (2027-01 Hot Wheels story): arg = body color (hot rod: flame stripe, wide wheels spin) or 'old[:#color]' (plain boxy 1950s car, thin slow wheels)
     const old = arg && arg.startsWith('old'), col = (old ? (arg.slice(3) || '#6b8fb8') : (arg || '#ff8a1c')), spin = t * (old ? 3 : 14);
     x.rotate(-.12); x.fillStyle = col; x.lineWidth = 7;
@@ -437,7 +436,7 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
   else if (name === 'matchbox') { // matchbox (2027-01 Hot Wheels story): little drawer box with a toy car peeking out; arg = car color
     x.rotate(-.1); x.fillStyle = '#e8c98a'; rr(x, -80, -70, 160, 62, 6); x.fill(); x.stroke(); x.fillStyle = '#d63a3a'; rr(x, -80, -70, 160, 20, 6); x.fill(); x.stroke();
     x.fillStyle = arg || '#6b8fb8'; rr(x, -50, -100, 90, 34, 8); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '24px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('MATCHES', 0, -28); x.restore();
-=======
+  }
   else if (name === 'hedgetoy') {   // 2026-12-23: held round blue spiky hedgehog toy (arg: 'ugly' = small eyes + big human teeth; else big cute eyes; or a color)
     const ugly = arg === 'ugly', f = (arg && arg[0] === '#') ? arg : '#2f6fd8'; x.rotate(Math.sin(t * 2.2) * .07);
     x.fillStyle = f; for (const [a, b, ang] of [[-40, -128, -.9], [-18, -150, -.3], [14, -152, .25], [38, -130, .8], [-52, -90, -1.3]]) { x.save(); x.translate(a, b); x.rotate(ang); x.beginPath(); x.moveTo(-14, 6); x.lineTo(0, -44); x.lineTo(14, 6); x.closePath(); x.fill(); x.stroke(); x.restore(); }
@@ -453,7 +452,17 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = sk ? '#fffaf0' : '#f4d3a8'; ellipse(x, 0, -96, 22, 20); x.fill(); x.fillStyle = INK; ellipse(x, 0, -104, 6, 5); x.fill(); ellipse(x, -11, -116, 4, 6); x.fill(); ellipse(x, 11, -116, 4, 6); x.fill();
     x.lineWidth = 3; x.beginPath(); x.arc(0, -96, 10, .2, Math.PI - .2); x.stroke(); x.lineWidth = 7;
     x.fillStyle = sk ? '#fffaf0' : '#e03a3a'; rr(x, -26, -38, 52, 26, 8); x.fill(); x.stroke(); ellipse(x, -22, -4, 14, 9); x.fillStyle = f; x.fill(); x.stroke(); ellipse(x, 22, -4, 14, 9); x.fill(); x.stroke();
->>>>>>> b604c5c (Reserve-Batch 3: 6 normal Shorts 09.-16.03.2027 (Donkey Kong, Sonic, Pokémon, Mickey, Smash Bros, Fortnite); new held props hedgetoy[:ugly|#color], mouse[:sketch|#color] (key objects))
+  }
+  else if (name === 'snowflake') {   // 2026-12-23: held glowing ice snowflake crystal (arg: ice color), slowly spins + sparkles
+    const f = arg || '#9fe3ff'; x.translate(0, -90); x.rotate(t * .6); x.fillStyle = f;
+    for (let i = 0; i < 6; i++) { x.save(); x.rotate(i * Math.PI / 3); x.beginPath(); x.moveTo(-9, 0); x.lineTo(0, -62); x.lineTo(9, 0); x.closePath(); x.fill(); x.stroke(); x.beginPath(); x.moveTo(0, -36); x.lineTo(-20, -52); x.lineTo(0, -46); x.lineTo(20, -52); x.closePath(); x.fill(); x.stroke(); x.restore(); }
+    x.fillStyle = '#fff'; ellipse(x, 0, 0, 12, 12); x.fill(); x.stroke();
+  }
+  else if (name === 'crewmate') {   // 2026-12-23: held bean-shaped astronaut toy with visor + backpack (arg: body color)
+    const f = arg || '#e03a3a'; x.rotate(Math.sin(t * 2.4) * .06); x.fillStyle = f;
+    rr(x, -62, -112, 22, 66, 8); x.fill(); x.stroke(); rr(x, -40, -164, 80, 116, 36); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { rr(x, s * 22 - 14, -50, 28, 42, 10); x.fill(); x.stroke(); }
+    x.fillStyle = '#9fe3ff'; rr(x, -8, -146, 56, 36, 16); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.7)'; rr(x, 12, -140, 26, 8, 4); x.fill();
   }
   else if (name === 'pez') {   // 2026-12-10: candy dispenser (arg: 'plain' = lighter-like adult dispenser, else head color); head tips back, candy pops out
     const op = (Math.sin(t * 2.5) * .5 + .5); x.rotate(-.1); const plain = arg === 'plain';

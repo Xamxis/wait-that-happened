@@ -145,53 +145,60 @@ save('2027-03-11', 'sonic_movie_redesign', B, CAST,
      [['twenty-nineteen', '2019'], ['three months', '3 MONTHS'], ['three hundred million dollars', '$300 MILLION']],
      ['Sonic', 'hated', 'delayed', 'promised', 'three months', 'loved', 'three hundred million', 'ran'])
 
-# =====================================================================  3) 12.03. Pokemon nearly bankrupt Game Freak
+# =====================================================================  3) 12.03. Frozen: Elsa was meant to be the villain
 B = mk()
-FOREST = {'type': 'park', 'props': [{'type': 'mushroom', 'at': [-3.2, -2.4]}, {'type': 'log', 'at': [3.2, -2.2]}, {'type': 'flowerBed', 'at': [0, -4]}]}
-GF = {'type': 'startup', 'sign': 'GAME FREAK', 'board': ['6 YEARS', '?!']}
-GFN = {'type': 'startup', 'sign': 'GAME FREAK', 'board': ['NO MONEY', ':(']}
-SHOP = {'type': 'supermarket', 'sign': 'GAME SHOP', 'props': [{'type': 'cardboardBox', 'at': [-2.8, -1.6]}, {'type': 'cardboardBox', 'at': [2.8, -1.6]}]}
-STAD = {'type': 'stadium', 'score': 'POKEMON'}
-b(B, 'hook', GFN, "This game almost bankrupted its makers. Now everyone plays it.",
-  [c('tajiri', [-0.9, -1.4], 'sad', ['present', 'bankrupted', 'cheer', 'plays'], prop='handheld', face=1),
-   c('kid', [1.0, -1.4], 'excited', ['cheer', 'bankrupted', 'dance', 'plays'], prop='handheld', face=-1, enter=[7, 0])],
-  cam('mid', ['tajiri', 'kid'], 'in', 12, focus='tajiri', dist=5), [['bankrupted', cam('close', 'tajiri', 'push', -10)], ['plays', cam('mid', ['tajiri', 'kid'], 'orbitL', 6)]],
-  card={'big': 'POKEMON', 'sub': 'ALMOST WENT BROKE', 'at': 0, 'color': 'lemon'}, fx='shake')
-b(B, 'setup', FOREST, "Satoshi Tajiri loved catching bugs as a kid. His friends even called him Dr. Bug.",
-  [c('tajiri', [-0.6, -1.0], 'excited', ['point', 'catching', 'laugh', 'Dr'], face=1, enter=[-7, 0]),
-   c('pal', [1.0, -1.0], 'laugh', ['wave', 'friends', 'clap', 'Dr'], face=-1)],
-  cam('mid', ['tajiri', 'pal'], 'push', 10, focus='tajiri', dist=5), [['bugs', cam('close', 'tajiri', 'push', -10)]],
-  card={'big': 'DR. BUG', 'at': 'Dr', 'color': 'mint'})
-b(B, 'esc1', GF, "He dreamed up a game about catching creatures. Making it took nearly six years, and the money almost ran out.",
-  [c('tajiri', [-0.8, -1.6], 'type', ['think', 'creatures', 'count', 'out'], prop='handheld', face=1),
-   c('pal', [0.9, -1.6], 'count', ['sad', 'six', 'shrug', 'out'], prop='money', face=-1, enter=[7, 0])],
-  cam('mid', ['tajiri', 'pal'], 'orbitR', 10, focus='tajiri', dist=5), [['six', cam('close', 'pal', 'push', -10)]],
-  card={'big': '6 YEARS', 'sub': 'MONEY RUNNING OUT', 'at': 'six', 'color': 'slate'}, level=1)
-b(B, 'esc2', GFN, "Pay came late, and five workers quit. Tajiri took no salary at all.",
-  [c('tajiri', [-0.8, -1.4], 'sad', ['facepalm', 'late', 'shrug', 'salary'], face=1),
-   c('pal', [0.9, -1.4], 'wave', ['angry', 'quit', 'run', 'salary'], face=-1, move=[['quit', [4.5, -1.4]]])],
-  cam('mid', ['tajiri', 'pal'], 'in', -10, focus='tajiri', dist=5), [['quit', cam('wide', ['tajiri', 'pal'], 'out', 0)]],
-  card={'big': 'NO SALARY', 'sub': '5 WORKERS QUIT', 'at': 'five', 'color': 'berry'}, level=2, fx='shake')
-b(B, 'esc3', SHOP, "In nineteen ninety-six it finally came out, but sold slowly. Then a contest for a secret creature, Mew, got over seventy-eight thousand entries.",
-  [c('kid', [-0.9, -1.4], 'excited', ['point', 'slowly', 'cheer', 'entries'], prop='handheld', face=1),
-   c('tajiri', [0.9, -1.4], 'surprised', ['shrug', 'slowly', 'jump', 'entries'], prop='paper', face=-1, enter=[7, 0])],
-  cam('mid', ['kid', 'tajiri'], 'in', 12, focus='kid', dist=5), [['Mew', cam('close', 'tajiri', 'push', -10)], ['entries', cam('mid', ['kid', 'tajiri'], 'orbitL', 6)]],
-  card={'big': '78,000+', 'sub': 'ENTRIES FOR MEW', 'at': 'seventy-eight', 'color': 'lemon'}, level=3)
-b(B, 'payoff', STAD, "Today hundreds of millions of games have sold. Not bad for Dr. Bug.",
-  [c('tajiri', [-1.0, -1.2], 'cheer', ['dance', 'millions', 'proud', 'Bug'], prop='handheld', face=1),
-   c('kid', [1.0, -1.2], 'dance', ['cheer', 'sold', 'clap', 'Bug'], prop='handheld', face=-1)],
-  cam('mid', ['tajiri', 'kid'], 'in', 10, focus='tajiri', dist=5.5), [['Bug', cam('wide', ['tajiri', 'kid'], 'crane', 0)]],
-  card={'big': 'HUNDREDS OF MILLIONS', 'at': 'hundreds', 'color': 'lemon'}, level=3, fx='flash')
-b(B, 'outro', GFN, "", [c('tajiri', [-0.9, -1.4], 'wave', prop='handheld', face=1), c('kid', [1.0, -1.4], 'cheer', prop='handheld', face=-1)],
-  cam('full', ['tajiri', 'kid'], 'out', 0, dist=7), endcard='NEW TRUE STORY TOMORROW')
+CASTLE = {'type': 'castle', 'flag': '#7fd3ff', 'props': [{'type': 'snowman', 'at': [-3.2, -2.2]}, {'type': 'snowman', 'at': [3.3, -2.4], 's': .8}]}
+SNOWV = {'type': 'snowvillage', 'props': [{'type': 'snowman', 'at': [3.2, -2.4]}]}
+STUDIO3 = {'type': 'startup', 'sign': 'ANIMATION STUDIO', 'board': ['EVIL', 'QUEEN?']}
+RECORD = {'type': 'concert', 'screen': 'LET IT GO'}
+STUDIO4 = {'type': 'startup', 'sign': 'ANIMATION STUDIO', 'board': ['REWRITE', 'EVERYTHING']}
+CINE3 = {'type': 'concert', 'screen': 'OSCAR WINNER'}
+b(B, 'hook', CASTLE, "Elsa was supposed to be the villain.",
+  [c('elsa', [-0.9, -1.0], 'angry', ['present', 'Elsa', 'smug', 'villain'], prop='snowflake', face=1),
+   c('anna', [1.0, -1.0], 'surprised', ['shock', 'Elsa', 'facepalm', 'villain'], face=-1)],
+  cam('mid', ['elsa', 'anna'], 'in', 12, focus='elsa', dist=5.5), [['villain', cam('close', 'elsa', 'push', -10)]],
+  card={'big': 'VILLAIN?!', 'sub': 'ELSA FROM FROZEN', 'at': 0, 'color': 'berry'}, fx='shake')
+b(B, 'setup', STUDIO3, "Early on, Disney's team planned an evil Snow Queen. She would freeze everything, and her sister Anna had to save her.",
+  [c('dir', [-0.8, -1.6], 'present', ['point', 'evil', 'think', 'save'], prop='paper', face=1, enter=[-7, 0]),
+   c('prod', [0.9, -1.6], 'think', ['nervous', 'evil', 'thumbs', 'save'], face=-1)],
+  cam('mid', ['dir', 'prod'], 'push', 10, focus='dir', dist=5), [['freeze', cam('close', 'dir', 'push', -10)]],
+  card={'big': 'EVIL QUEEN', 'sub': 'THE FIRST PLAN', 'at': 'evil', 'color': 'slate'})
+b(B, 'mock', STUDIO3, "So they asked the songwriters for a big, bad villain song.",
+  [c('dir', [-0.9, -1.6], 'point', ['pitch', 'asked', 'slam', 'song'], face=1),
+   c('writer', [1.0, -1.6], 'nervous', ['think', 'songwriters', 'shrug', 'song'], prop='guitar', face=-1, enter=[7, 0])],
+  cam('mid', ['dir', 'writer'], 'orbitR', 10, focus='dir', dist=5), [['villain', cam('close', 'writer', 'push', -10)]],
+  card={'big': 'BAD GUY SONG', 'at': 'villain', 'color': 'berry'}, level=1)
+b(B, 'esc1', RECORD, "But the song they wrote, Let It Go, made Elsa sound scared, not evil.",
+  [c('elsa', [-0.4, -1.2], 'sad', ['scared', 'wrote', 'proud', 'evil'], prop='mic', face=1, enter=[-7, 0])],
+  cam('mid', 'elsa', 'push', 10, focus='elsa', dist=5), [['scared', cam('close', 'elsa', 'push', -12)]],
+  card={'big': 'LET IT GO', 'sub': 'SCARED, NOT EVIL', 'at': 'Let', 'color': 'mint'}, level=1)
+b(B, 'esc2', STUDIO4, "Here's the crazy part: the director, Jennifer Lee, said she had to rewrite the whole movie.",
+  [c('dir', [-0.9, -1.6], 'shock', ['surprised', 'crazy', 'write', 'movie'], prop='paper', face=1),
+   c('prod', [1.0, -1.6], 'surprised', ['shock', 'director', 'facepalm', 'movie'], face=-1, enter=[7, 0])],
+  cam('mid', ['dir', 'prod'], 'in', -12, focus='dir', dist=5), [['rewrite', cam('close', 'dir', 'push', 10)]],
+  card={'big': 'REWRITE IT ALL', 'at': 'rewrite', 'color': 'lemon'}, level=2, fx='shake')
+b(B, 'esc3', SNOWV, "Elsa became a hero instead, and the movie made over one point two billion dollars.",
+  [c('elsa', [-0.9, -1.0], 'cheer', ['present', 'hero', 'dance', 'dollars'], prop='snowflake', face=1, enter=[-7, 0]),
+   c('anna', [1.0, -1.0], 'excited', ['cheer', 'movie', 'dance', 'dollars'], face=-1, enter=[7, 0])],
+  cam('mid', ['elsa', 'anna'], 'in', 10, focus='elsa', dist=5.5), [['billion', cam('wide', ['elsa', 'anna'], 'crane', 0)]],
+  card={'big': '$1.2 BILLION', 'sub': 'AT THE CINEMA', 'at': 'one', 'color': 'lemon'}, level=3, fx='flash')
+b(B, 'payoff', CINE3, "One song turned the villain into the hero.",
+  [c('elsa', [-1.0, -1.2], 'proud', ['present', 'song', 'cheer', 'hero'], prop='snowflake', face=1),
+   c('writer', [1.0, -1.2], 'cheer', ['dance', 'song', 'clap', 'hero'], prop='trophy', face=-1, enter=[7, 0])],
+  cam('mid', ['elsa', 'writer'], 'in', 10, focus='elsa', dist=5.5), [['hero', cam('close', 'elsa', 'push', -10)]],
+  card={'big': 'VILLAIN TO HERO', 'at': 'villain', 'color': 'lemon'}, level=3)
+b(B, 'outro', CASTLE, "", [c('elsa', [-0.9, -1.0], 'proud', prop='snowflake', face=1), c('anna', [1.0, -1.0], 'cheer', face=-1)],
+  cam('full', ['elsa', 'anna'], 'out', 0, dist=7), endcard='NEW TRUE STORY TOMORROW')
 CAST = {
- 'tajiri': {'preset': 'founder1', 'shirt': '#ff8a3d', 'hairStyle': 'spiky', 'glasses': False},
- 'pal': {'preset': 'coder2', 'shirt': '#6b4de6'},
- 'kid': {'preset': 'gamer1', 'shirt': '#ffd23f'},
+ 'elsa': {'preset': 'queen1', 'dress': '#7fd3ff', 'hair': '#f1e9c8', 'hairStyle': 'long', 'hat': {'type': 'crown', 'color': '#c9f0ff'}},
+ 'anna': {'preset': 'student2', 'shirt': '#2fd6a3', 'hairStyle': 'ponytail', 'hair': '#c8501f'},
+ 'dir': {'preset': 'founder2', 'shirt': '#6b4de6'},
+ 'prod': {'preset': 'ceo1', 'jacket': '#3a3356', 'tie': '#ffd23f'},
+ 'writer': {'preset': 'rockstar1', 'jacket': '#ff4f7b'},
 }
-save('2027-03-12', 'pokemon_almost_broke', B, CAST,
-     [['six years', '6 YEARS'], ['nineteen ninety-six', '1996'], ['seventy-eight thousand', '78,000']],
-     ['bankrupted', 'Dr. Bug', 'six years', 'quit', 'Mew', 'seventy-eight thousand', 'hundreds of millions'])
+save('2027-03-12', 'frozen_elsa_was_the_villain', B, CAST,
+     [['one point two billion dollars', '$1.2 BILLION']],
+     ['villain', 'Elsa', 'Snow Queen', 'scared', 'Let It Go', 'rewrite', 'hero', 'one point two billion'])
 
 # =====================================================================  4) 13.03. Mickey Mortimer
 B = mk()
@@ -300,51 +307,56 @@ save('2027-03-15', 'smash_bros_secret_prototype', B, CAST,
      [['nineteen ninety-seven', '1997'], ['nineteen ninety-nine', '1999'], ['five million', '5 MILLION']],
      ['secretly', 'prototype', 'weekends', 'Mario', 'Samus', 'yes', 'five million', 'secret'])
 
-# =====================================================================  6) 16.03. Fortnite Battle Royale free
+# =====================================================================  6) 16.03. Among Us: nobody played it for two years
 B = mk()
-EPIC = {'type': 'startup', 'sign': 'EPIC GAMES', 'board': ['SAVE THE', 'WORLD']}
-EPIC2 = {'type': 'startup', 'sign': 'EPIC GAMES', 'board': ['2', 'MONTHS']}
-EPIC3 = {'type': 'startup', 'sign': 'EPIC GAMES', 'board': ['FREE?', 'FREE!']}
-LAUNCH = {'type': 'concert', 'screen': 'BATTLE\nROYALE'}
-ARENA = {'type': 'stadium', 'score': '10 MILLION'}
-b(B, 'hook', EPIC2, "Fortnite's most famous mode was built in two months.",
-  [c('dev', [-0.9, -1.4], 'type', ['present', 'famous', 'cheer', 'months'], prop='laptop', face=1),
-   c('dev2', [1.0, -1.4], 'excited', ['point', 'famous', 'dance', 'months'], prop='gamepad', face=-1)],
-  cam('mid', ['dev', 'dev2'], 'in', 12, focus='dev', dist=5), [['built', cam('close', 'dev', 'push', -10)], ['months', cam('mid', ['dev', 'dev2'], 'orbitL', 6)]],
-  card={'big': '2 MONTHS', 'sub': 'THAT FAST?!', 'at': 0, 'color': 'lemon'}, fx='shake')
-b(B, 'setup', EPIC, "In July twenty-seventeen, Epic Games released Fortnite: Save the World. It was a forty-dollar game about fighting monsters.",
-  [c('dev', [-0.7, -1.6], 'present', ['point', 'released', 'proud', 'monsters'], prop='gamepad', face=1, enter=[-7, 0]),
-   c('boss', [1.0, -1.6], 'count', ['think', 'forty', 'smug', 'monsters'], prop='money', face=-1)],
-  cam('mid', ['dev', 'boss'], 'push', 10, focus='dev', dist=5), [['forty', cam('close', 'boss', 'push', -10)]],
-  card={'big': '$40', 'sub': 'SAVE THE WORLD', 'at': 'forty', 'color': 'mint'})
-b(B, 'esc1', EPIC2, "Then a team started a last-player-standing mode called Battle Royale. They finished it in about two months.",
-  [c('dev', [-0.9, -1.4], 'type', ['think', 'started', 'cheer', 'months'], prop='laptop', face=1),
-   c('dev2', [1.0, -1.4], 'type', ['point', 'mode', 'dance', 'months'], prop='laptop', face=-1, enter=[7, 0])],
-  cam('mid', ['dev', 'dev2'], 'orbitR', 10, focus='dev', dist=5), [['Battle', cam('close', 'dev2', 'push', -10)]],
-  card={'big': 'LAST ONE STANDING', 'at': 'last', 'color': 'slate'}, level=1)
-b(B, 'esc2', EPIC3, "At first, it was meant to stay inside the paid game. But two weeks before launch, Epic made it free for everyone.",
-  [c('boss', [-0.9, -1.6], 'slam', ['think', 'paid', 'point', 'everyone'], prop='money', face=1),
-   c('dev', [1.0, -1.6], 'cheer', ['surprised', 'paid', 'dance', 'everyone'], face=-1, enter=[7, 0])],
-  cam('mid', ['boss', 'dev'], 'in', 12, focus='boss', dist=5), [['free', cam('close', 'dev', 'push', -10)]],
-  card={'big': 'FREE!', 'sub': '2 WEEKS BEFORE LAUNCH', 'at': 'free', 'color': 'mint'}, level=2, fx='flash')
-b(B, 'esc3', LAUNCH, "It launched on September twenty-sixth, twenty-seventeen. Within two weeks, over ten million people had jumped in.",
-  [c('dev', [-0.9, -1.2], 'cheer', ['dance', 'launched', 'wave', 'jumped'], prop='gamepad', face=1),
-   c('player', [1.0, -1.2], 'jump', ['cheer', 'weeks', 'dance', 'jumped'], prop='gamepad', face=-1, enter=[7, 0], run=True)],
-  cam('mid', ['dev', 'player'], 'in', 10, focus='dev', dist=5.5), [['ten', cam('wide', ['dev', 'player'], 'crane', 0)]],
-  card={'big': '10 MILLION', 'sub': 'PLAYERS IN 2 WEEKS', 'at': 'ten', 'color': 'lemon'}, level=3)
-b(B, 'payoff', ARENA, "By June twenty-eighteen, over one hundred twenty-five million people had played. Two months of work, one giant crowd.",
-  [c('dev', [-1.0, -1.2], 'cheer', ['dance', 'hundred', 'proud', 'crowd'], prop='laptop', face=1),
-   c('dev2', [1.0, -1.2], 'dance', ['cheer', 'players', 'clap', 'crowd'], prop='gamepad', face=-1)],
-  cam('mid', ['dev', 'dev2'], 'in', 10, focus='dev', dist=5.5), [['crowd', cam('wide', ['dev', 'dev2'], 'crane', 0)]],
-  card={'big': '125 MILLION', 'sub': 'PLAYERS BY JUNE 2018', 'at': 'hundred', 'color': 'lemon'}, level=3, fx='flash')
-b(B, 'outro', ARENA, "", [c('dev', [-1.0, -1.2], 'wave', prop='laptop', face=1), c('dev2', [1.0, -1.2], 'cheer', face=-1)],
+INNER = {'type': 'startup', 'sign': 'INNERSLOTH', 'board': ['30-50', 'PLAYERS']}
+INNER2 = {'type': 'startup', 'sign': 'INNERSLOTH', 'board': ['GIVE UP?', '...NO']}
+STREAM = {'type': 'living', 'tv': False, 'wall': '#3a3356', 'night': True, 'props': [{'type': 'lampFloor', 'at': [2.4, -5.0]}]}
+STAGE = {'type': 'concert', 'screen': 'AMONG US\n100 MILLION'}
+ARENA = {'type': 'stadium', 'score': '3 MILLION'}
+b(B, 'hook', INNER, "Almost nobody played this game. Then everyone did.",
+  [c('dev', [-0.9, -1.4], 'sad', ['present', 'nobody', 'shock', 'did'], prop='crewmate', face=1),
+   c('dev2', [1.0, -1.4], 'surprised', ['shrug', 'nobody', 'cheer', 'did'], face=-1)],
+  cam('mid', ['dev', 'dev2'], 'in', 12, focus='dev', dist=5), [['everyone', cam('close', 'dev', 'push', -10)]],
+  card={'big': 'NOBODY?!', 'sub': 'AMONG US', 'at': 0, 'color': 'berry'}, fx='shake')
+b(B, 'setup', INNER, "In June twenty-eighteen, a tiny team called Innersloth released Among Us. Only thirty to fifty people played at a time.",
+  [c('dev', [-0.8, -1.6], 'present', ['point', 'released', 'nervous', 'time'], prop='crewmate', face=1, enter=[-7, 0]),
+   c('dev2', [0.9, -1.6], 'count', ['think', 'tiny', 'shrug', 'time'], prop='paper', face=-1)],
+  cam('mid', ['dev', 'dev2'], 'push', 10, focus='dev', dist=5), [['thirty', cam('close', 'dev2', 'push', -10)]],
+  card={'big': '30-50', 'sub': 'PLAYERS AT A TIME', 'at': 'thirty', 'color': 'slate'})
+b(B, 'mock', INNER2, "Nobody noticed. The team almost gave up several times.",
+  [c('dev', [-0.9, -1.4], 'sad', ['cry', 'noticed', 'facepalm', 'times'], face=1),
+   c('dev2', [1.0, -1.4], 'sad', ['shrug', 'team', 'sleep', 'times'], prop='laptop', face=-1)],
+  cam('mid', ['dev', 'dev2'], 'orbitR', 10, focus='dev', dist=5), [['gave', cam('close', 'dev', 'push', 10)]],
+  card={'big': 'ALMOST QUIT', 'at': 'gave', 'color': 'berry'}, level=1)
+b(B, 'esc1', STREAM, "Two years later, in twenty-twenty, streamers like Sodapoppin started playing it online with friends.",
+  [c('streamer', [-1.0, -3.2], 'type', ['laugh', 'streamers', 'point', 'friends'], prop='laptop', face=1, enter=[-6, -2]),
+   c('friend', [0.9, -3.2], 'laugh', ['phone', 'playing', 'dance', 'friends'], prop='phone', face=-1, enter=[6, -2])],
+  cam('mid', ['streamer', 'friend'], 'in', 15, focus='streamer', dist=5), [['online', cam('close', 'streamer', 'push', -12)]],
+  card={'big': '2020', 'sub': 'STREAMERS FIND IT', 'at': 'twenty-twenty', 'color': 'mint'}, level=1)
+b(B, 'esc2', STAGE, "Here's the crazy part: millions of people joined in. By September, it passed one hundred million downloads.",
+  [c('dev', [-0.9, -1.2], 'cheer', ['dance', 'crazy', 'wave', 'downloads'], prop='crewmate:#2f6fd8', face=1, enter=[-7, 0], run=True),
+   c('friend', [1.0, -1.2], 'dance', ['cheer', 'millions', 'clap', 'downloads'], prop='crewmate:#2fd6a3', face=-1, enter=[7, 0], run=True)],
+  cam('mid', ['dev', 'friend'], 'in', 10, focus='dev', dist=5.5), [['hundred', cam('wide', ['dev', 'friend'], 'crane', 0)]],
+  card={'big': '100 MILLION', 'sub': 'DOWNLOADS BY SEPT 2020', 'at': 'hundred', 'color': 'lemon'}, level=2, fx='flash')
+b(B, 'esc3', ARENA, "On one single day, over three million people played at the same time.",
+  [c('dev', [-1.0, -1.2], 'proud', ['cheer', 'single', 'dance', 'time'], prop='crewmate', face=1),
+   c('dev2', [1.0, -1.2], 'dance', ['cheer', 'million', 'clap', 'time'], prop='crewmate:#ffd23f', face=-1)],
+  cam('mid', ['dev', 'dev2'], 'in', 10, focus='dev', dist=5.5), [['three', cam('wide', ['dev', 'dev2'], 'crane', 0)]],
+  card={'big': '3 MILLION', 'sub': 'PLAYING AT ONCE', 'at': 'three', 'color': 'lemon'}, level=3)
+b(B, 'payoff', INNER, "A game almost nobody played became the game everybody played.",
+  [c('dev', [-0.9, -1.4], 'proud', ['present', 'almost', 'cheer', 'played'], prop='crewmate', face=1),
+   c('dev2', [1.0, -1.4], 'cheer', ['dance', 'nobody', 'wink', 'played'], face=-1)],
+  cam('mid', ['dev', 'dev2'], 'in', 10, focus='dev', dist=5.5), [['everybody', cam('close', 'dev2', 'push', -10)]],
+  card={'big': 'EVERYBODY!', 'at': 'everybody', 'color': 'lemon'}, level=3)
+b(B, 'outro', INNER, "", [c('dev', [-0.9, -1.4], 'proud', prop='crewmate', face=1), c('dev2', [1.0, -1.4], 'wave', face=-1)],
   cam('full', ['dev', 'dev2'], 'out', 0, dist=7), endcard='NEW TRUE STORY TOMORROW')
 CAST = {
  'dev': {'preset': 'coder1', 'shirt': '#6b4de6'},
  'dev2': {'preset': 'coder2', 'shirt': '#ff8a3d'},
- 'boss': {'preset': 'ceo1', 'jacket': '#2f6fd8', 'tie': '#ffd23f'},
- 'player': {'preset': 'gamer2', 'shirt': '#2fd6a3'},
+ 'streamer': {'preset': 'gamer1', 'shirt': '#e03a3a'},
+ 'friend': {'preset': 'gamer2', 'shirt': '#2fd6a3'},
 }
-save('2027-03-16', 'fortnite_battle_royale_free', B, CAST,
-     [['twenty-seventeen', '2017'], ['forty-dollar', '$40'], ['ten million', '10 MILLION'], ['one hundred twenty-five million', '125 MILLION']],
-     ['two months', 'Battle Royale', 'paid', 'free', 'ten million', 'hundred million', 'crowd'])
+save('2027-03-16', 'among_us_nobody_played', B, CAST,
+     [['twenty-eighteen', '2018'], ['twenty-twenty', '2020'], ['one hundred million', '100 MILLION'], ['three million', '3 MILLION']],
+     ['nobody', 'Among Us', 'gave up', 'streamers', 'crazy', 'one hundred million', 'three million', 'everybody'])
