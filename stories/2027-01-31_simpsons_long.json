@@ -1,0 +1,6482 @@
+{
+ "style": "cine",
+ "format": "landscape",
+ "slug": "simpsons_waiting_room_doodle",
+ "long": true,
+ "highlight": [
+  "Simpsons",
+  "Groening",
+  "Bart",
+  "Homer",
+  "Marge",
+  "Lisa",
+  "Maggie",
+  "Fox",
+  "family",
+  "cartoon",
+  "episode",
+  "episodes",
+  "million",
+  "billion",
+  "yellow",
+  "rights",
+  "comic",
+  "Brooks",
+  "waiting",
+  "doodle",
+  "Springfield",
+  "prime"
+ ],
+ "caps": [
+  [
+   "nineteen eighty-seven",
+   "1987"
+  ],
+  [
+   "nineteen eighty-nine",
+   "1989"
+  ],
+  [
+   "nineteen ninety-seven",
+   "1997"
+  ],
+  [
+   "nineteen ninety-two",
+   "1992"
+  ],
+  [
+   "nineteen ninety",
+   "1990"
+  ],
+  [
+   "nineteen eighty",
+   "1980"
+  ],
+  [
+   "two thousand nine",
+   "2009"
+  ],
+  [
+   "twenty twelve",
+   "2012"
+  ],
+  [
+   "April nineteenth",
+   "April 19"
+  ],
+  [
+   "October eleventh",
+   "October 11"
+  ],
+  [
+   "forty-eight",
+   "48"
+  ],
+  [
+   "thirteen million",
+   "13 million"
+  ],
+  [
+   "thirty-three million",
+   "33 million"
+  ],
+  [
+   "two billion dollars",
+   "$2 billion"
+  ],
+  [
+   "one million",
+   "1 million"
+  ],
+  [
+   "eight hundred",
+   "800"
+  ],
+  [
+   "ninety-nine to one",
+   "99 to 1"
+  ],
+  [
+   "thirty-five years",
+   "35 years"
+  ],
+  [
+   "thirty-eighth",
+   "38th"
+  ]
+ ],
+ "cast": {
+  "gro": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "artist1",
+   "skin": "#f2c4a0",
+   "hair": "#2a1d12",
+   "hairStyle": "curly",
+   "shirt": "#f5f5f0",
+   "glasses": true
+  },
+  "brooks": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "host1",
+   "skin": "#f0c8a8",
+   "hair": "#8a8a92",
+   "hairStyle": "slick",
+   "jacket": "#2e3a5a",
+   "tie": "#c8352b"
+  },
+  "diller": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "ceo1",
+   "skin": "#f0c8a8",
+   "hair": "#cfcfd6",
+   "hairStyle": "slick",
+   "jacket": "#3a3a4a",
+   "tie": "#2a5bd8"
+  },
+  "fox2": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "investor1",
+   "skin": "#c98f60",
+   "hair": "#1d1d24",
+   "hairStyle": "slick",
+   "vest": "#2e7d32",
+   "tie": "#ffd23f"
+  },
+  "anim": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "artist2",
+   "skin": "#e0a878",
+   "hair": "#3b2416",
+   "hairStyle": "ponytail",
+   "hoodie": "#2fd6a3"
+  },
+  "anim2": {
+   "preset": "coder2",
+   "shirt": "#ff8a3d"
+  },
+  "actor": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "host2",
+   "skin": "#f2c4a0",
+   "hair": "#6b4630",
+   "hairStyle": "swoop",
+   "shirt": "#ff4f7b"
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff4f7b"
+  },
+  "kid2": {
+   "preset": "student2",
+   "shirt": "#2fd6a3"
+  },
+  "mom": {
+   "preset": "grandma1",
+   "dress": "#3b6fd8",
+   "necklace": "#ffffff",
+   "skin": "#f5d0b0"
+  },
+  "pres": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "ceo2",
+   "skin": "#f2c4a0",
+   "hair": "#cfcfd6",
+   "hairStyle": "slick",
+   "jacket": "#1d2a4a",
+   "tie": "#c8352b"
+  },
+  "writer": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "coder1",
+   "skin": "#f5d0b0",
+   "hair": "#3b2416",
+   "hairStyle": "spiky",
+   "shirt": "#6b4de6",
+   "glasses": true
+  },
+  "writer2": {
+   "preset": "founder2",
+   "hoodie": "#d63a3a"
+  },
+  "teacher": {
+   "preset": "teacher1",
+   "shirt": "#3b6fd8"
+  },
+  "clerk": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "clerk1",
+   "shirt": "#ffd23f"
+  },
+  "reporter": {
+   "preset": "reporter1",
+   "jacket": "#2a5bd8"
+  },
+  "dad": {
+   "earrings": false,
+   "lashes": false,
+   "preset": "builder1",
+   "skin": "#f2c4a0",
+   "shirt": "#ffffff",
+   "hair": "#2a1d12",
+   "hairStyle": "bald",
+   "build": "round"
+  }
+ },
+ "thumb": {
+  "top": "DRAWN IN A WAITING ROOM",
+  "big": "THE SIMPSONS",
+  "pill": "THE BOSSES SAID IT WOULD FAIL",
+  "stamp": "TRUE STORY",
+  "tx": 780,
+  "tw": 900,
+  "cast": [
+   {
+    "id": "diller",
+    "pose": "laugh",
+    "face": 1,
+    "x": 190,
+    "h": 560,
+    "dy": 60
+   }
+  ]
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "gro",
+    "move": "truckR",
+    "yaw": -12
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "enter": [
+      -6,
+      0.8
+     ],
+     "then": [
+      "excited",
+      "family",
+      "point",
+      "room",
+      "cheer",
+      "hurry"
+     ]
+    }
+   ],
+   "say": "A man sketched a whole cartoon family in a waiting room. In a hurry. And it became TV's longest-running family.",
+   "cams": [
+    [
+     "family",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "became",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "WAITING-ROOM DOODLE",
+    "at": 0,
+    "color": "lemon"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "prop": "money",
+     "then": [
+      "laugh",
+      "They",
+      "shrug",
+      "even"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "smug",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "point",
+      "even"
+     ]
+    }
+   ],
+   "say": "But the TV bosses doubted it could last. They said it can't even fill one full episode.",
+   "cams": [
+    [
+     "last",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "fill",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"NOT A FULL EPISODE\"",
+    "at": "They",
+    "color": "berry"
+   }
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "kid2"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "prop": "popcorn",
+     "then": [
+      "dance",
+      "than",
+      "clap",
+      "years"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "cheer",
+      "years"
+     ]
+    }
+   ],
+   "say": "They were so wrong. It has now run for more than thirty-five years. This is the true story of The Simpsons.",
+   "cams": [
+    [
+     "than",
+     {
+      "shot": "close",
+      "on": "kid2",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "This",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "35+ YEARS",
+    "at": "five",
+    "color": "mint",
+    "sub": "AND STILL GOING"
+   }
+  },
+  {
+   "part": "hook",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "gro",
+    "move": "crane",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.0
+     ],
+     "pose": "proud",
+     "prop": "book",
+     "then": [
+      "think",
+      "just",
+      "shrug",
+      "trying"
+     ]
+    }
+   ],
+   "say": "It started with one cartoonist who was just trying to save his comic strip.",
+   "cams": [
+    [
+     "cartoonist",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "save",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "SAVE HIS COMIC",
+    "at": "trying",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "gro",
+    "move": "truckR",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "enter": [
+      -6,
+      -0.8
+     ],
+     "then": [
+      "point",
+      "strip",
+      "laugh",
+      "Hell",
+      "present",
+      "everyday"
+     ]
+    }
+   ],
+   "say": "His name is Matt Groening. He draws a comic strip called Life in Hell. It's about everyday troubles, like school, work, and being a bit sad.",
+   "cams": [
+    [
+     "strip",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "troubles",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "LIFE IN HELL",
+    "at": "Matt",
+    "color": "lemon",
+    "sub": "A COMIC STRIP"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "proud",
+     "prop": "book",
+     "then": [
+      "wave",
+      "nineteen",
+      "cheer",
+      "People"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "prop": "book",
+     "then": [
+      "point",
+      "eighty",
+      "clap",
+      "loved"
+     ]
+    }
+   ],
+   "say": "The strip started in a Los Angeles newspaper in nineteen eighty. People loved it. It was funny, and a little bit weird.",
+   "cams": [
+    [
+     "newspaper",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "loved",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "1980",
+    "at": "nineteen",
+    "color": "sky",
+    "sub": "LOS ANGELES"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "NEW TV\nNETWORK"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "pitch",
+     "prop": "tablet",
+     "then": [
+      "point",
+      "Murdoch",
+      "proud",
+      "channel",
+      "present",
+      "fourth"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "clap",
+      "called"
+     ]
+    }
+   ],
+   "say": "Meanwhile, in the nineteen eighties, a media boss named Rupert Murdoch is building a brand-new TV channel. It's called Fox. A fourth big network, next to the three that everyone already watches.",
+   "cams": [
+    [
+     "Murdoch",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "next",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "FOX",
+    "at": "called",
+    "color": "berry",
+    "sub": "A BRAND-NEW CHANNEL"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": "THE TRACEY\nULLMAN SHOW",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "actor",
+    "move": "in",
+    "yaw": 15
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "present",
+     "prop": "mic",
+     "then": [
+      "pitch",
+      "Tracey",
+      "point",
+      "Show",
+      "wave",
+      "sketches"
+     ]
+    }
+   ],
+   "say": "In nineteen eighty-seven, Fox has a new show. It's called The Tracey Ullman Show, with sketches and silly songs. And it needs something extra.",
+   "cams": [
+    [
+     "Tracey",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "silly",
+     {
+      "shot": "mid",
+      "on": "actor",
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "1987",
+    "at": "eighty",
+    "color": "sky",
+    "sub": "THE TRACEY ULLMAN SHOW"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "PRODUCER",
+    "board": "TV SHOW\n???",
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -2.4
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       -2.0,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "brooks",
+     "gro"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "brooks"
+   },
+   "cast": [
+    {
+     "id": "brooks",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "pitch",
+     "prop": "paper",
+     "enter": [
+      -6,
+      -0.8
+     ],
+     "then": [
+      "point",
+      "loved",
+      "think",
+      "comic",
+      "excited",
+      "idea"
+     ]
+    },
+    {
+     "id": "gro",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "surprised",
+     "face": -1,
+     "prop": "book",
+     "enter": [
+      6,
+      -0.6
+     ],
+     "then": [
+      "think",
+      "idea"
+     ]
+    }
+   ],
+   "say": "The producer is a man named James L. Brooks. He loved Groening's comic. So he has an idea: let's put tiny cartoons between the sketches.",
+   "cams": [
+    [
+     "loved",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "tiny",
+     {
+      "shot": "mid",
+      "on": [
+       "brooks",
+       "gro"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "TINY CARTOONS",
+    "at": "comic",
+    "color": "mint",
+    "sub": "BETWEEN THE SKETCHES"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "gro",
+    "move": "orbitL",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "nervous",
+     "prop": "book",
+     "enter": [
+      -6,
+      0.8
+     ],
+     "then": [
+      "think",
+      "meeting",
+      "shock",
+      "Then"
+     ]
+    }
+   ],
+   "say": "Groening comes to Brooks's office for a meeting. And he waits in the lobby. Then, so the story goes, he realizes a big problem.",
+   "cams": [
+    [
+     "meeting",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "story",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "WAITING . . .",
+    "at": "office",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "close",
+    "on": "gro",
+    "move": "in",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "shock",
+     "prop": "book",
+     "then": [
+      "scared",
+      "might",
+      "facepalm",
+      "them"
+     ]
+    }
+   ],
+   "say": "If he uses his Life in Hell characters, he might lose the rights to them. That means he'd no longer own his own drawings!",
+   "cams": [
+    [
+     "might",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "That",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "LOSE THE RIGHTS?",
+    "at": "characters",
+    "color": "berry"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "gro",
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "then": [
+      "excited",
+      "lobby",
+      "cheer",
+      "brand",
+      "point",
+      "family"
+     ]
+    }
+   ],
+   "say": "So he grabs a pen and thinks fast. In the lobby, he sketches a brand-new family. A dad, a mom, a boy, and two girls. Fast and messy.",
+   "cams": [
+    [
+     "lobby",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "girls",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A NEW FAMILY",
+    "at": "brand",
+    "color": "lemon",
+    "sub": "DRAWN IN A HURRY"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "gro",
+    "move": "truckR",
+    "yaw": -12
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "wink",
+     "prop": "paper",
+     "then": [
+      "shrug",
+      "this",
+      "laugh",
+      "differently"
+     ]
+    }
+   ],
+   "say": "Note: some people tell this story a little differently. But this is the version most people repeat. And it's a good one.",
+   "cams": [
+    [
+     "this",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "version",
+     {
+      "shot": "mid",
+      "on": "gro",
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "MOST-TOLD VERSION",
+    "at": "little",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "dad"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "point",
+      "Homer",
+      "proud",
+      "little"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "then": [
+      "wave",
+      "little"
+     ]
+    }
+   ],
+   "say": "He names them after his own family. His dad is Homer. His mom is Marge. His little sisters are Lisa and Maggie.",
+   "cams": [
+    [
+     "family",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "sisters",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOMER \u00b7 MARGE",
+    "at": "Homer",
+    "color": "mint",
+    "sub": "LISA \u00b7 MAGGIE"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "think",
+     "prop": "pen",
+     "then": [
+      "wink",
+      "obvious",
+      "laugh",
+      "scrambles",
+      "point",
+      "word"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "then": [
+      "dance",
+      "letters"
+     ]
+    }
+   ],
+   "say": "And the boy? Groening says it would be too obvious to use his own name. So he scrambles the letters of the word brat. And out comes Bart.",
+   "cams": [
+    [
+     "obvious",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "word",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "BRAT \u2192 BART",
+    "at": "letters",
+    "color": "lemon",
+    "sub": "SAME LETTERS!"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gro",
+     "kid2"
+    ],
+    "move": "orbitR",
+    "yaw": 20,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "sign:SPRINGFIELD",
+     "then": [
+      "point",
+      "picked",
+      "shrug",
+      "common"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "surprised",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "then": [
+      "think",
+      "common"
+     ]
+    }
+   ],
+   "say": "Even the town gets a name. Springfield. Groening picked it because it's one of the most common town names in America. Almost everybody lives near a Springfield.",
+   "cams": [
+    [
+     "Groening",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "America",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "SPRINGFIELD",
+    "at": "most",
+    "color": "sky",
+    "sub": "A VERY COMMON NAME"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": "THE TRACEY\nULLMAN SHOW",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "actor",
+    "move": "truckR",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "point",
+     "prop": "mic",
+     "then": [
+      "present",
+      "little",
+      "laugh",
+      "about"
+     ]
+    }
+   ],
+   "say": "On April nineteenth, nineteen eighty-seven, the first little cartoon airs. It's only about a minute long. The family sits and grumbles about bedtime.",
+   "cams": [
+    [
+     "first",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "long",
+     {
+      "shot": "mid",
+      "on": "actor",
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "APRIL 19, 1987",
+    "at": "nineteenth",
+    "color": "lemon",
+    "sub": "THE FIRST SHORT"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "kid2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "bored",
+     "prop": "popcorn",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "then": [
+      "think",
+      "They"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "shrug",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "wave",
+      "between"
+     ]
+    }
+   ],
+   "say": "Nobody expects much. The cartoons are tiny. They sit between the sketches. People get up for snacks.",
+   "cams": [
+    [
+     "cartoons",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "sketches",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "JUST A MINUTE",
+    "at": "tiny",
+    "color": "slate"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "anim",
+     "anim2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "anim"
+   },
+   "cast": [
+    {
+     "id": "anim",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "enter": [
+      -6,
+      0.4
+     ],
+     "then": [
+      "laugh",
+      "expecting",
+      "shrug",
+      "them",
+      "point",
+      "just"
+     ]
+    },
+    {
+     "id": "anim2",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "type",
+     "face": -1,
+     "prop": "paper",
+     "enter": [
+      6,
+      0.4
+     ],
+     "then": [
+      "laugh",
+      "Instead"
+     ]
+    }
+   ],
+   "say": "And the drawings? Rough. Groening sent simple sketches, expecting the animators to clean them up. Instead, they just traced them. So the first cartoons looked wobbly and crooked.",
+   "cams": [
+    [
+     "expecting",
+     {
+      "shot": "close",
+      "on": "anim2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "traced",
+     {
+      "shot": "mid",
+      "on": [
+       "anim",
+       "anim2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "TRACED!",
+    "at": "expecting",
+    "color": "berry",
+    "sub": "WOBBLY AND ROUGH"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anim",
+     "anim2"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "anim"
+   },
+   "cast": [
+    {
+     "id": "anim",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "proud",
+      "named",
+      "point",
+      "because"
+     ]
+    },
+    {
+     "id": "anim2",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "excited",
+     "face": -1,
+     "then": [
+      "think",
+      "Gyorgyi",
+      "cheer",
+      "kids"
+     ]
+    }
+   ],
+   "say": "Then there is the color. The family is bright yellow. A colorist named Gyorgyi Peluce picked it, because the kids have no hairline, and normal skin color looked strange.",
+   "cams": [
+    [
+     "colorist",
+     {
+      "shot": "close",
+      "on": "anim",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "have",
+     {
+      "shot": "mid",
+      "on": [
+       "anim",
+       "anim2"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "WHY YELLOW?",
+    "at": "Peluce",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "anim"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "laugh",
+     "prop": "book",
+     "enter": [
+      -6,
+      0.4
+     ],
+     "then": [
+      "cheer",
+      "blue",
+      "point",
+      "hilarious"
+     ]
+    },
+    {
+     "id": "anim",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "then": [
+      "proud",
+      "That"
+     ]
+    }
+   ],
+   "say": "Groening loved it. He said: Marge is yellow with blue hair? That's hilarious. Let's do it! And that's how they got their famous look.",
+   "cams": [
+    [
+     "with",
+     {
+      "shot": "close",
+      "on": "anim",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "that",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "anim"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"LET'S DO IT!\"",
+    "at": "yellow",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": "THE TRACEY\nULLMAN SHOW",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "actor",
+    "move": "orbitL",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "present",
+     "prop": "mic",
+     "then": [
+      "wave",
+      "show",
+      "point",
+      "plays"
+     ]
+    }
+   ],
+   "say": "And the voices? Two cast members from the show do them. Dan Castellaneta plays Homer. Julie Kavner plays Marge.",
+   "cams": [
+    [
+     "show",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "Homer",
+     {
+      "shot": "mid",
+      "on": "actor",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOMER + MARGE",
+    "at": "show",
+    "color": "mint",
+    "sub": "TWO VOICES"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": "THE TRACEY\nULLMAN SHOW",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "close",
+    "on": "actor",
+    "move": "in",
+    "yaw": -15
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "surprised",
+     "prop": "mic",
+     "then": [
+      "excited",
+      "Lisa",
+      "wink",
+      "part",
+      "cheer",
+      "better"
+     ]
+    }
+   ],
+   "say": "Nancy Cartwright came to try out for Lisa. But she liked the boy's part better. So she asked to read for Bart. And she got it.",
+   "cams": [
+    [
+     "Lisa",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "asked",
+     {
+      "shot": "mid",
+      "on": "actor",
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "TRIED FOR LISA",
+    "at": "Lisa",
+    "color": "sky",
+    "sub": "GOT BART"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "prop": "popcorn",
+     "then": [
+      "point",
+      "funniest",
+      "cheer",
+      "kids"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "coffee",
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "clap",
+      "kids"
+     ]
+    }
+   ],
+   "say": "Slowly, people start to notice. The little cartoons are the funniest part! Grown-ups and kids both laugh. And the family keeps coming back.",
+   "cams": [
+    [
+     "cartoons",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "laugh",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "FUNNIEST PART!",
+    "at": "funniest",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "newsroom",
+    "screen": "THE TRACEY\nULLMAN SHOW",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "actor",
+    "move": "truckR",
+    "yaw": -12
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "cheer",
+     "prop": "clapper",
+     "then": [
+      "clap",
+      "over"
+     ]
+    }
+   ],
+   "say": "In the end, there are forty-eight little shorts, spread over three seasons. And the viewers keep asking for more.",
+   "cams": [
+    [
+     "shorts",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "viewers",
+     {
+      "shot": "mid",
+      "on": "actor",
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "48 SHORTS",
+    "at": "spread",
+    "color": "mint",
+    "sub": "3 SEASONS"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "think",
+     "prop": "popcorn",
+     "then": [
+      "confused",
+      "short",
+      "shrug",
+      "half"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "burger",
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "laugh",
+      "sweet",
+      "point",
+      "hour"
+     ]
+    }
+   ],
+   "say": "Think of it like a snack between meals. A tiny cartoon is short and sweet. But a whole half-hour is a full dinner. Could this family carry a whole dinner?",
+   "cams": [
+    [
+     "cartoon",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "full",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "SNACK vs DINNER",
+    "at": "sweet",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "brooks"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "prop": "contract",
+     "then": [
+      "point",
+      "week",
+      "nervous",
+      "That"
+     ]
+    },
+    {
+     "id": "brooks",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "pitch",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "prop": "paper",
+     "then": [
+      "present",
+      "prime",
+      "proud",
+      "evening"
+     ]
+    }
+   ],
+   "say": "So Fox wants a real show. A half-hour, every week, in prime time. That's the time in the evening when the most people watch TV.",
+   "cams": [
+    [
+     "every",
+     {
+      "shot": "close",
+      "on": "brooks",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "evening",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "brooks"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "PRIME TIME",
+    "at": "That",
+    "color": "sky",
+    "sub": "THE BEST SLOT"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitR",
+    "yaw": 20,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cross",
+     "prop": "money",
+     "then": [
+      "shrug",
+      "prime",
+      "laugh",
+      "like"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "smug",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "laugh",
+      "like"
+     ]
+    }
+   ],
+   "say": "But the boss at Fox, Barry Diller, is nervous. A cartoon for grown-ups, in prime time? Nobody had a big hit like that since The Flintstones, back in the nineteen sixties.",
+   "cams": [
+    [
+     "grown",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "since",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "SINCE THE FLINTSTONES",
+    "at": "Nobody",
+    "color": "berry",
+    "sub": "1960s"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "think",
+     "prop": "money",
+     "then": [
+      "count",
+      "that",
+      "shock",
+      "fill"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "cross",
+     "face": -1,
+     "then": [
+      "shrug",
+      "fill"
+     ]
+    }
+   ],
+   "say": "And thirteen episodes cost millions of dollars. Fox worries that a one-minute cartoon can't fill a whole half-hour. Will people get bored?",
+   "cams": [
+    [
+     "worries",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "half",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "13 EPISODES",
+    "at": "episodes",
+    "color": "lemon",
+    "sub": "COST MILLIONS"
+   }
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "pitch",
+     "prop": "paper",
+     "then": [
+      "present",
+      "cartoons",
+      "point",
+      "each"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "smug",
+     "face": -1,
+     "then": [
+      "laugh",
+      "seven",
+      "clap",
+      "episode"
+     ]
+    }
+   ],
+   "say": "So Fox makes a different offer. How about three short cartoons, seven minutes each, in one episode? Plus four special shows.",
+   "cams": [
+    [
+     "short",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "episode",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "3 x 7 MINUTES",
+    "at": "seven",
+    "color": "sky",
+    "sub": "FOX'S OFFER"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "brooks",
+     "diller"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "brooks"
+   },
+   "cast": [
+    {
+     "id": "brooks",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "slam",
+     "prop": "contract",
+     "then": [
+      "angry",
+      "nothing",
+      "cross",
+      "even"
+     ]
+    },
+    {
+     "id": "diller",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shock",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "think",
+      "even"
+     ]
+    }
+   ],
+   "say": "Brooks says no. It's full episodes, or nothing. And Fox does not even get a test show first.",
+   "cams": [
+    [
+     "episodes",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "test",
+     {
+      "shot": "mid",
+      "on": [
+       "brooks",
+       "diller"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"FULL EPISODES\"",
+    "at": "episodes",
+    "color": "berry",
+    "sub": "JAMES L. BROOKS"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "brooks"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "write",
+     "prop": "contract",
+     "then": [
+      "shrug",
+      "Brooks",
+      "sad",
+      "thirteen"
+     ]
+    },
+    {
+     "id": "brooks",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "proud",
+      "order"
+     ]
+    }
+   ],
+   "say": "In the end, Diller gives in. Partly because he wants to keep Brooks happy. The order is thirteen half-hour episodes. No pilot. No test run.",
+   "cams": [
+    [
+     "keep",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "half",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "brooks"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "NO PILOT",
+    "at": "thirteen",
+    "color": "lemon",
+    "sub": "JUST GO!"
+   }
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "anim",
+     "anim2"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "anim"
+   },
+   "cast": [
+    {
+     "id": "anim",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "type",
+     "prop": "paper",
+     "then": [
+      "nervous",
+      "episodes",
+      "shock",
+      "slow"
+     ]
+    },
+    {
+     "id": "anim2",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "write",
+     "face": -1,
+     "prop": "pen",
+     "then": [
+      "facepalm",
+      "slow"
+     ]
+    }
+   ],
+   "say": "Now the animators have a big job. Whole half-hour episodes! And the work is slow. Every drawing has to be sent far away to be finished.",
+   "cams": [
+    [
+     "hour",
+     {
+      "shot": "close",
+      "on": "anim2",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "drawing",
+     {
+      "shot": "mid",
+      "on": [
+       "anim",
+       "anim2"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "HALF-HOUR EPISODES",
+    "at": "half",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "anim",
+     "brooks"
+    ],
+    "move": "orbitR",
+    "yaw": 20,
+    "focus": "anim"
+   },
+   "cast": [
+    {
+     "id": "anim",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "sad",
+     "prop": "paper",
+     "then": [
+      "cry",
+      "first",
+      "facepalm",
+      "back"
+     ]
+    },
+    {
+     "id": "brooks",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "angry",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "then": [
+      "point",
+      "episode",
+      "slam",
+      "looking"
+     ]
+    }
+   ],
+   "say": "The plan is to start in the fall of nineteen eighty-nine. But the first episode comes back looking bad. Much of the animation has to be done again.",
+   "cams": [
+    [
+     "nine",
+     {
+      "shot": "close",
+      "on": "anim",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "looking",
+     {
+      "shot": "mid",
+      "on": [
+       "anim",
+       "brooks"
+      ],
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "DO IT AGAIN!",
+    "at": "comes",
+    "color": "berry"
+   },
+   "level": 1,
+   "fx": "shake"
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "13 EPISODES\n???"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "facepalm",
+     "prop": "tablet",
+     "then": [
+      "nervous",
+      "scary",
+      "cry",
+      "brand"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shock",
+     "face": -1,
+     "then": [
+      "sad",
+      "brand"
+     ]
+    }
+   ],
+   "say": "So the big start is pushed back. That was a scary delay for a brand-new channel that needed a hit.",
+   "cams": [
+    [
+     "That",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "channel",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "DELAYED",
+    "at": "brand",
+    "color": "slate"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "snowman",
+      "at": [
+       3.4,
+       -3.8
+      ],
+      "s": 0.8
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -3.0,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dad",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "dad"
+   },
+   "cast": [
+    {
+     "id": "dad",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "present",
+     "prop": "sign:XMAS",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "then": [
+      "proud",
+      "episode",
+      "wave",
+      "called"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "dance",
+      "called"
+     ]
+    }
+   ],
+   "say": "Instead, they pick a different episode. A Christmas one. It's called Simpsons Roasting on an Open Fire.",
+   "cams": [
+    [
+     "different",
+     {
+      "shot": "close",
+      "on": "dad",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Simpsons",
+     {
+      "shot": "mid",
+      "on": [
+       "dad",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "DEC. 17, 1989",
+    "at": "Christmas",
+    "color": "mint",
+    "sub": "CHRISTMAS SPECIAL"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "supermarket",
+    "sign": "MALL SANTA",
+    "props": [
+     {
+      "type": "giftBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       3.0,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dad",
+     "kid2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "dad"
+   },
+   "cast": [
+    {
+     "id": "dad",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "money",
+     "enter": [
+      -6,
+      0.4
+     ],
+     "then": [
+      "sad",
+      "Christmas",
+      "cheer",
+      "takes"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "surprised",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "then": [
+      "point",
+      "bonus",
+      "laugh",
+      "secret"
+     ]
+    }
+   ],
+   "say": "Here's the story. Dad Homer loses his Christmas bonus. So he takes a secret job as a mall Santa, to pay for presents.",
+   "cams": [
+    [
+     "loses",
+     {
+      "shot": "close",
+      "on": "kid2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "secret",
+     {
+      "shot": "mid",
+      "on": [
+       "dad",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "MALL SANTA",
+    "at": "bonus",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "stadium",
+    "score": "GREYHOUND\nRACE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dad",
+     "clerk"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "dad"
+   },
+   "cast": [
+    {
+     "id": "dad",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "cheer",
+     "prop": "cheque:$99 TO 1",
+     "then": [
+      "shock",
+      "racing",
+      "facepalm",
+      "shot",
+      "cry",
+      "ninety"
+     ]
+    },
+    {
+     "id": "clerk",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "then": [
+      "shrug",
+      "ninety"
+     ]
+    }
+   ],
+   "say": "Then he bets all of his money on a racing dog. A long shot, ninety-nine to one. And the dog finishes last.",
+   "cams": [
+    [
+     "racing",
+     {
+      "shot": "close",
+      "on": "dad",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "nine",
+     {
+      "shot": "mid",
+      "on": [
+       "dad",
+       "clerk"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "99 TO 1",
+    "at": "shot",
+    "color": "berry",
+    "sub": "LAST PLACE"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "snowman",
+      "at": [
+       3.4,
+       -3.8
+      ],
+      "s": 0.8
+     },
+     {
+      "type": "giftBox",
+      "at": [
+       -3.0,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "prop": "ball",
+     "then": [
+      "point",
+      "have",
+      "dance",
+      "adopts"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "proud",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "laugh",
+      "adopts"
+     ]
+    }
+   ],
+   "say": "But the dog's owner throws him away. And Bart says: Dad, we have to keep him! So the family adopts the loser. His name is Santa's Little Helper.",
+   "cams": [
+    [
+     "says",
+     {
+      "shot": "close",
+      "on": "dad",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "name",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "SANTA'S LITTLE HELPER",
+    "at": "adopts",
+    "color": "mint"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "newsroom",
+    "screen": "SIMPSONS\nROASTING",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "reporter",
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "cheer",
+     "prop": "paper",
+     "then": [
+      "clap",
+      "night",
+      "point",
+      "first"
+     ]
+    }
+   ],
+   "say": "About thirteen million homes tune in that night. It's Fox's second-biggest hit up to then. The first episode wasn't perfect. But people loved the family.",
+   "cams": [
+    [
+     "that",
+     {
+      "shot": "close",
+      "on": "reporter",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "wasn",
+     {
+      "shot": "mid",
+      "on": "reporter",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "13 MILLION HOMES",
+    "at": "thirteen",
+    "color": "lemon"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc1",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "prop": "popcorn",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "then": [
+      "dance",
+      "starts",
+      "clap",
+      "within"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "coffee",
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "cheer",
+      "within"
+     ]
+    }
+   ],
+   "say": "Then, in January nineteen ninety, the show starts its weekly run. And within two months, it's one of the top fifteen shows in the whole country.",
+   "cams": [
+    [
+     "show",
+     {
+      "shot": "close",
+      "on": "dad",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "fifteen",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "TOP 15",
+    "at": "weekly",
+    "color": "mint",
+    "sub": "IN TWO MONTHS"
+   },
+   "level": 1
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "T-SHIRTS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       3.0,
+       -2.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.8,
+       -1.6
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "clerk",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "clerk"
+   },
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "sign:BART",
+     "enter": [
+      -6,
+      0.4
+     ],
+     "then": [
+      "excited",
+      "Bart",
+      "cheer",
+      "some"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "prop": "bag",
+     "then": [
+      "dance",
+      "their",
+      "point",
+      "days"
+     ]
+    }
+   ],
+   "say": "And then comes Bartmania. Kids everywhere want Bart on their T-shirts. On some days, shops sell as many as one million shirts. In a single day!",
+   "cams": [
+    [
+     "want",
+     {
+      "shot": "close",
+      "on": "clerk",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "shops",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "1 MILLION",
+    "at": "shirts",
+    "color": "lemon",
+    "sub": "SHIRTS IN A DAY"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "supermarket",
+    "sign": "T-SHIRTS",
+    "props": [
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.6,
+       -1.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       3.0,
+       -2.2
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       2.8,
+       -1.6
+      ],
+      "s": 1.2
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "clerk",
+     "kid2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "clerk"
+   },
+   "cast": [
+    {
+     "id": "clerk",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "cheer",
+      "dolls",
+      "proud",
+      "months"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "excited",
+     "face": -1,
+     "enter": [
+      6,
+      0.4
+     ],
+     "prop": "bag",
+     "then": [
+      "point",
+      "first",
+      "clap",
+      "this"
+     ]
+    }
+   ],
+   "say": "Mugs, posters, lunch boxes, and talking Bart dolls. In the first fourteen months, all this stuff brings in about two billion dollars.",
+   "cams": [
+    [
+     "Bart",
+     {
+      "shot": "close",
+      "on": "kid2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "stuff",
+     {
+      "shot": "mid",
+      "on": [
+       "clerk",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "$2 BILLION",
+    "at": "first",
+    "color": "mint",
+    "sub": "IN 14 MONTHS"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "school",
+    "board": "NO T-SHIRTS!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "teacher",
+     "kid"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "teacher",
+     "at": [
+      -0.6,
+      -3.6
+     ],
+     "pose": "angry",
+     "prop": "sign:UNDERACHIEVER",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "then": [
+      "point",
+      "things",
+      "slam",
+      "Underachiever"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.0,
+      -3.6
+     ],
+     "pose": "smug",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "laugh",
+      "Underachiever"
+     ]
+    }
+   ],
+   "say": "But not everybody is happy. Bart's shirts say things like: Underachiever, and proud of it, man! Some schools ban them.",
+   "cams": [
+    [
+     "shirts",
+     {
+      "shot": "close",
+      "on": "teacher",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "proud",
+     {
+      "shot": "mid",
+      "on": [
+       "teacher",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "BANNED!",
+    "at": "like",
+    "color": "berry",
+    "sub": "AT SOME SCHOOLS"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "school",
+    "board": "NO T-SHIRTS!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "teacher",
+     "kid2"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "teacher"
+   },
+   "cast": [
+    {
+     "id": "teacher",
+     "at": [
+      -0.6,
+      -3.6
+     ],
+     "pose": "shrug",
+     "prop": "book",
+     "then": [
+      "angry",
+      "means",
+      "think",
+      "hard"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.0,
+      -3.6
+     ],
+     "pose": "confused",
+     "face": -1,
+     "then": [
+      "shrug",
+      "hard"
+     ]
+    }
+   ],
+   "say": "Some parents say Bart is a bad role model. Underachiever means somebody who doesn't try hard. And that's not what teachers want kids to learn.",
+   "cams": [
+    [
+     "Underachiever",
+     {
+      "shot": "close",
+      "on": "kid2",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "what",
+     {
+      "shot": "mid",
+      "on": [
+       "teacher",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"BAD ROLE MODEL\"",
+    "at": "doesn",
+    "color": "slate"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "DUMBEST\nTHING?",
+    "sign": "NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "mom",
+    "move": "orbitL",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "mom",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "smug",
+     "prop": "paper",
+     "enter": [
+      5,
+      -0.5
+     ],
+     "then": [
+      "point",
+      "Barbara",
+      "shrug",
+      "show"
+     ]
+    }
+   ],
+   "say": "Then, in October nineteen ninety, the First Lady of the United States, Barbara Bush, is asked about the show. In a magazine interview, she says it was the dumbest thing she had ever seen.",
+   "cams": [
+    [
+     "States",
+     {
+      "shot": "close",
+      "on": "mom",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "interview",
+     {
+      "shot": "mid",
+      "on": "mom",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"DUMBEST THING\"",
+    "at": "asked",
+    "color": "berry",
+    "sub": "THE FIRST LADY, 1990"
+   },
+   "level": 2,
+   "fx": "shake"
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "newsroom",
+    "screen": "DUMBEST\nTHING?",
+    "sign": "NEWS"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mom",
+     "reporter"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "mom"
+   },
+   "cast": [
+    {
+     "id": "mom",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "think",
+     "prop": "paper",
+     "then": [
+      "shrug",
+      "anyone",
+      "wave",
+      "second"
+     ]
+    },
+    {
+     "id": "reporter",
+     "at": [
+      -0.6,
+      -0.4
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "mic",
+     "then": [
+      "point",
+      "that"
+     ]
+    }
+   ],
+   "say": "But she added: it's a family thing, and I guess it's clean. Hardly anyone repeated that second part. Headlines only said dumbest.",
+   "cams": [
+    [
+     "Hardly",
+     {
+      "shot": "close",
+      "on": "reporter",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "part",
+     {
+      "shot": "mid",
+      "on": [
+       "mom",
+       "reporter"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"IT'S CLEAN\"",
+    "at": "clean",
+    "color": "sky"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "startup",
+    "sign": "WRITERS",
+    "board": "SIMPSONS\nREPLY",
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -2.4
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.0,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "writer",
+     "writer2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "writer"
+   },
+   "cast": [
+    {
+     "id": "writer",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "enter": [
+      -6,
+      -0.8
+     ],
+     "then": [
+      "laugh",
+      "They",
+      "point",
+      "letter"
+     ]
+    },
+    {
+     "id": "writer2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "paper",
+     "enter": [
+      6,
+      -0.6
+     ],
+     "then": [
+      "clap",
+      "letter"
+     ]
+    }
+   ],
+   "say": "The Simpsons writers do not stay quiet. They write a letter. And they sign it: Marge Simpson.",
+   "cams": [
+    [
+     "quiet",
+     {
+      "shot": "close",
+      "on": "writer",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "they",
+     {
+      "shot": "mid",
+      "on": [
+       "writer",
+       "writer2"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "A LETTER FROM MARGE",
+    "at": "write",
+    "color": "lemon"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "startup",
+    "sign": "WRITERS",
+    "board": "SIMPSONS\nREPLY",
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -2.4
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.0,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "writer",
+     "writer2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "writer"
+   },
+   "cast": [
+    {
+     "id": "writer",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "laugh",
+      "Washington",
+      "point",
+      "good"
+     ]
+    },
+    {
+     "id": "writer2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "then": [
+      "cheer",
+      "good"
+     ]
+    }
+   ],
+   "say": "It says: ma'am, if we're the dumbest thing you ever saw, Washington must be a good deal different. Ouch!",
+   "cams": [
+    [
+     "ever",
+     {
+      "shot": "close",
+      "on": "writer2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "deal",
+     {
+      "shot": "mid",
+      "on": [
+       "writer",
+       "writer2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"WASHINGTON MUST BE DIFFERENT\"",
+    "at": "Washington",
+    "color": "berry"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc2",
+   "loc": {
+    "type": "hq",
+    "sign": "WHITE HOUSE"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "mom",
+     "pres"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "mom"
+   },
+   "cast": [
+    {
+     "id": "mom",
+     "at": [
+      -1.6,
+      1.0
+     ],
+     "pose": "write",
+     "prop": "pen",
+     "enter": [
+      -6,
+      1.0
+     ],
+     "then": [
+      "proud",
+      "glad",
+      "wave",
+      "foolishly"
+     ]
+    },
+    {
+     "id": "pres",
+     "at": [
+      1.6,
+      0.9
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      0.9
+     ],
+     "then": [
+      "point",
+      "mind"
+     ]
+    }
+   ],
+   "say": "And what does the First Lady do? She writes back. She says: I'm glad you spoke your mind. I foolishly didn't know you had one. And she asks them to forgive a loose tongue.",
+   "cams": [
+    [
+     "says",
+     {
+      "shot": "close",
+      "on": "mom",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "know",
+     {
+      "shot": "mid",
+      "on": [
+       "mom",
+       "pres"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"FORGIVE A LOOSE TONGUE\"",
+    "at": "foolishly",
+    "color": "mint"
+   },
+   "level": 2
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "NEW TV\nNETWORK"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "pitch",
+     "prop": "tablet",
+     "then": [
+      "point",
+      "puts",
+      "proud",
+      "night"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "shock",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "nervous",
+      "Thursday"
+     ]
+    }
+   ],
+   "say": "Now Fox makes a bold move. Its channel is still small and new. So it puts The Simpsons on Thursday night, at eight o'clock. Right against the biggest show on TV, on NBC.",
+   "cams": [
+    [
+     "small",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "eight",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "NBC'S #1 SHOW",
+    "at": "night",
+    "color": "berry",
+    "sub": "SAME TIME SLOT"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "SIMPSONS\nROASTING",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": "reporter",
+    "move": "in",
+    "yaw": 20
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "present",
+     "prop": "paper",
+     "then": [
+      "point",
+      "Gets",
+      "talk",
+      "nineteen"
+     ]
+    }
+   ],
+   "say": "The first episode in that slot is called Bart Gets an F. On October eleventh, nineteen ninety. Bart fails his tests and has to repeat the grade.",
+   "cams": [
+    [
+     "Bart",
+     {
+      "shot": "close",
+      "on": "reporter",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "ninety",
+     {
+      "shot": "mid",
+      "on": "reporter",
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "BART GETS AN \"F\"",
+    "at": "episode",
+    "color": "lemon",
+    "sub": "OCT. 11, 1990"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "school",
+    "board": "NO T-SHIRTS!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "teacher"
+    ],
+    "move": "in",
+    "yaw": 10
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -3.6
+     ],
+     "pose": "cheer",
+     "prop": "paper",
+     "enter": [
+      -6,
+      -3.6
+     ],
+     "then": [
+      "dance",
+      "gets",
+      "proud",
+      "good"
+     ]
+    },
+    {
+     "id": "teacher",
+     "at": [
+      1.0,
+      -3.6
+     ],
+     "pose": "shrug",
+     "face": -1,
+     "prop": "book",
+     "then": [
+      "think",
+      "good"
+     ]
+    }
+   ],
+   "say": "He studies like crazy for a big exam. He gets a D-minus. That's not good. But for Bart, it's a victory. And the audience cheers.",
+   "cams": [
+    [
+     "gets",
+     {
+      "shot": "close",
+      "on": "teacher",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "Bart",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "teacher"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "D-MINUS!",
+    "at": "gets",
+    "color": "mint",
+    "sub": "A VICTORY"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ],
+    "night": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "prop": "popcorn",
+     "then": [
+      "dance",
+      "people",
+      "clap",
+      "show"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "coffee",
+     "then": [
+      "laugh",
+      "most"
+     ]
+    }
+   ],
+   "say": "The numbers come in. About thirty-three million people watched. It was the most-watched show Fox had ever aired. And it almost tied the giant NBC show.",
+   "cams": [
+    [
+     "million",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "ever",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "33.6 MILLION",
+    "at": "come",
+    "color": "lemon",
+    "sub": "FOX'S BIGGEST EVER"
+   },
+   "level": 3,
+   "fx": "shake"
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "IT WORKS!"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "diller",
+     "fox2"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "cheer",
+     "prop": "money",
+     "then": [
+      "dance",
+      "believed",
+      "clap",
+      "network"
+     ]
+    },
+    {
+     "id": "fox2",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "cheer",
+      "biggest"
+     ]
+    }
+   ],
+   "say": "At Fox, bosses are jumping for joy. The tiny channel that nobody believed in was now fighting the biggest network shows. And the reason was a yellow cartoon family.",
+   "cams": [
+    [
+     "nobody",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "shows",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "fox2"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "FOX IS BACK!",
+    "at": "fighting",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "boardroom",
+    "sign": "FOX",
+    "screen": "IT WORKS!"
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "fox2",
+     "diller"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "fox2"
+   },
+   "cast": [
+    {
+     "id": "fox2",
+     "at": [
+      -5.0,
+      -3.4
+     ],
+     "pose": "sad",
+     "prop": "paper",
+     "then": [
+      "shrug",
+      "show",
+      "sad",
+      "fight"
+     ]
+    },
+    {
+     "id": "diller",
+     "at": [
+      -3.6,
+      -2.6
+     ],
+     "pose": "think",
+     "face": -1,
+     "enter": [
+      0,
+      -0.8
+     ],
+     "then": [
+      "nervous",
+      "Thursday"
+     ]
+    }
+   ],
+   "say": "Not everything went smoothly, though. For the whole next season, the NBC show kept winning the Thursday fight. It finished the year in fifth place. The Simpsons was thirty-eighth.",
+   "cams": [
+    [
+     "season",
+     {
+      "shot": "close",
+      "on": "fox2",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "year",
+     {
+      "shot": "mid",
+      "on": [
+       "fox2",
+       "diller"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "5TH vs 38TH",
+    "at": "winning",
+    "color": "slate",
+    "sub": "SEASON TWO"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "newsroom",
+    "screen": "SIMPSONS\nROASTING",
+    "sign": "TV"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": "reporter",
+    "move": "truckR",
+    "yaw": -8
+   },
+   "cast": [
+    {
+     "id": "reporter",
+     "at": [
+      0.7,
+      -0.5
+     ],
+     "pose": "cheer",
+     "prop": "clapper",
+     "then": [
+      "clap",
+      "season",
+      "point",
+      "called"
+     ]
+    }
+   ],
+   "say": "But the show did not give up. In the third season, an episode called Homer at the Bat finally beat the big NBC show.",
+   "cams": [
+    [
+     "season",
+     {
+      "shot": "close",
+      "on": "reporter",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "Homer",
+     {
+      "shot": "mid",
+      "on": "reporter",
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "HOMER AT THE BAT",
+    "at": "episode",
+    "color": "lemon",
+    "sub": "THEY WIN!"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "streetSign",
+      "at": [
+       -3.8,
+       -2.0
+      ]
+     },
+     {
+      "type": "flowerBed",
+      "at": [
+       3.4,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pres",
+     "reporter"
+    ],
+    "move": "orbitR",
+    "yaw": 20,
+    "focus": "pres"
+   },
+   "cast": [
+    {
+     "id": "pres",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "point",
+     "prop": "mic",
+     "enter": [
+      -6,
+      0.6
+     ],
+     "then": [
+      "think",
+      "famous",
+      "angry",
+      "President"
+     ]
+    },
+    {
+     "id": "reporter",
+     "at": [
+      1.6,
+      0.6
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "paper",
+     "enter": [
+      6,
+      0.6
+     ],
+     "then": [
+      "point",
+      "President"
+     ]
+    }
+   ],
+   "say": "In nineteen ninety-two, The Simpsons got a new, very famous critic. The President of the United States, George Bush.",
+   "cams": [
+    [
+     "very",
+     {
+      "shot": "close",
+      "on": "pres",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "United",
+     {
+      "shot": "mid",
+      "on": [
+       "pres",
+       "reporter"
+      ],
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "THE PRESIDENT",
+    "at": "President",
+    "color": "sky",
+    "sub": "JANUARY 1992"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "hq",
+    "sign": "WHITE HOUSE",
+    "golden": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "pres",
+     "mom"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "pres"
+   },
+   "cast": [
+    {
+     "id": "pres",
+     "at": [
+      -1.6,
+      1.0
+     ],
+     "pose": "pitch",
+     "prop": "mic",
+     "then": [
+      "point",
+      "should",
+      "present",
+      "less"
+     ]
+    },
+    {
+     "id": "mom",
+     "at": [
+      1.6,
+      0.9
+     ],
+     "pose": "clap",
+     "face": -1,
+     "enter": [
+      6,
+      0.9
+     ],
+     "then": [
+      "proud",
+      "Waltons"
+     ]
+    }
+   ],
+   "say": "In a speech about families, he said that America should be more like the Waltons, and less like the Simpsons. The Waltons was an old, sweet TV family from the nineteen seventies.",
+   "cams": [
+    [
+     "America",
+     {
+      "shot": "close",
+      "on": "mom",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "sweet",
+     {
+      "shot": "mid",
+      "on": [
+       "pres",
+       "mom"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "\"MORE LIKE THE WALTONS\"",
+    "at": "America",
+    "color": "berry"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "startup",
+    "sign": "WRITERS",
+    "board": "SIMPSONS\nREPLY",
+    "props": [
+     {
+      "type": "filingCabinet",
+      "at": [
+       2.6,
+       -2.4
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.0,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "writer",
+     "writer2"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "writer"
+   },
+   "cast": [
+    {
+     "id": "writer",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "laugh",
+     "prop": "pen",
+     "then": [
+      "cheer",
+      "Bart",
+      "point",
+      "said"
+     ]
+    },
+    {
+     "id": "writer2",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "clap",
+      "said"
+     ]
+    }
+   ],
+   "say": "Three days later, the writers answered. Bart looked at the camera and said: hey, we're just like the Waltons. We're praying for an end to the Depression, too.",
+   "cams": [
+    [
+     "answered",
+     {
+      "shot": "close",
+      "on": "writer",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "like",
+     {
+      "shot": "mid",
+      "on": [
+       "writer",
+       "writer2"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "THREE DAYS LATER",
+    "at": "days",
+    "color": "lemon"
+   },
+   "level": 3
+  },
+  {
+   "part": "esc3",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "dad"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "prop": "popcorn",
+     "then": [
+      "point",
+      "Depression",
+      "clap",
+      "thirties"
+     ]
+    },
+    {
+     "id": "dad",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "prop": "coffee",
+     "then": [
+      "cheer",
+      "thirties"
+     ]
+    }
+   ],
+   "say": "That joke was famous right away. The Depression was a time in the nineteen thirties when many families had no money. It was the Waltons' time, too. Get it?",
+   "cams": [
+    [
+     "away",
+     {
+      "shot": "close",
+      "on": "dad",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "many",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "dad"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "BEST COMEBACK",
+    "at": "nineteen",
+    "color": "mint"
+   },
+   "level": 3
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "writer"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "present",
+     "prop": "book",
+     "then": [
+      "point",
+      "said",
+      "laugh",
+      "made",
+      "proud",
+      "time"
+     ]
+    },
+    {
+     "id": "writer",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "prop": "pen",
+     "enter": [
+      6,
+      0.4
+     ],
+     "then": [
+      "laugh",
+      "joke"
+     ]
+    }
+   ],
+   "say": "You see, the people behind The Simpsons never just said sorry. They made a joke. Every time someone said the show was dumb, it only got bigger.",
+   "cams": [
+    [
+     "said",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "someone",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "writer"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "JOKES, NOT SORRY",
+    "at": "sorry",
+    "color": "sky"
+   }
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "lab",
+    "board": "DRAW!\nDRAW!",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -3.0,
+       -1.6
+      ]
+     },
+     {
+      "type": "easel",
+      "at": [
+       3.0,
+       -1.8
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       0.2,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "diller",
+     "brooks"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "diller"
+   },
+   "cast": [
+    {
+     "id": "diller",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "pose": "shrug",
+     "prop": "money",
+     "enter": [
+      -6,
+      0.4
+     ],
+     "then": [
+      "facepalm",
+      "could",
+      "laugh",
+      "episode"
+     ]
+    },
+    {
+     "id": "brooks",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "pose": "smug",
+     "face": -1,
+     "prop": "paper",
+     "then": [
+      "laugh",
+      "episode"
+     ]
+    }
+   ],
+   "say": "And remember the nervous bosses? The ones who said a cartoon could not fill a full episode? The show made them look wrong, again and again.",
+   "cams": [
+    [
+     "cartoon",
+     {
+      "shot": "close",
+      "on": "brooks",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "made",
+     {
+      "shot": "mid",
+      "on": [
+       "diller",
+       "brooks"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "NERVOUS BOSSES",
+    "at": "cartoon",
+    "color": "berry",
+    "sub": "WRONG AGAIN"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "concert",
+    "screen": "SIMPSONS"
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "actor",
+     "reporter"
+    ],
+    "move": "orbitR",
+    "yaw": 20,
+    "focus": "actor"
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      -1.6,
+      1.0
+     ],
+     "pose": "cheer",
+     "prop": "mic",
+     "enter": [
+      -6,
+      1.0
+     ],
+     "then": [
+      "dance",
+      "animated",
+      "clap",
+      "time"
+     ]
+    },
+    {
+     "id": "reporter",
+     "at": [
+      1.6,
+      0.9
+     ],
+     "pose": "present",
+     "face": -1,
+     "prop": "paper",
+     "enter": [
+      6,
+      0.9
+     ],
+     "then": [
+      "point",
+      "prime"
+     ]
+    }
+   ],
+   "say": "In nineteen ninety-seven, it passed The Flintstones as the longest-running animated show in American prime time. Then, in two thousand nine, it passed a cowboy show called Gunsmoke, as the longest-running scripted show in prime time.",
+   "cams": [
+    [
+     "running",
+     {
+      "shot": "close",
+      "on": "actor",
+      "move": "push",
+      "yaw": -20
+     }
+    ],
+    [
+     "thousand",
+     {
+      "shot": "mid",
+      "on": [
+       "actor",
+       "reporter"
+      ],
+      "move": "out",
+      "yaw": 20
+     }
+    ]
+   ],
+   "card": {
+    "big": "LONGEST-RUNNING",
+    "at": "ninety",
+    "color": "lemon"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "museum",
+    "sign": "AWARDS",
+    "props": [
+     {
+      "type": "podium",
+      "at": [
+       2.2,
+       -1.2
+      ]
+     },
+     {
+      "type": "trophy3d",
+      "at": [
+       2.2,
+       -1.2
+      ],
+      "y": 1.0
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "actor",
+     "gro"
+    ],
+    "move": "orbitL",
+    "yaw": -15,
+    "focus": "actor"
+   },
+   "cast": [
+    {
+     "id": "actor",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "present",
+     "prop": "trophy",
+     "enter": [
+      -6,
+      0.6
+     ],
+     "then": [
+      "proud",
+      "dozens",
+      "point",
+      "holds"
+     ]
+    },
+    {
+     "id": "gro",
+     "at": [
+      1.6,
+      0.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "enter": [
+      6,
+      0.6
+     ],
+     "then": [
+      "clap",
+      "Emmy",
+      "cheer",
+      "world"
+     ]
+    }
+   ],
+   "say": "Today, it has aired more than eight hundred episodes. It has won dozens of Emmy awards. And it holds a world record for the most famous guest stars in one TV show.",
+   "cams": [
+    [
+     "episodes",
+     {
+      "shot": "close",
+      "on": "gro",
+      "move": "push",
+      "yaw": 15
+     }
+    ],
+    [
+     "record",
+     {
+      "shot": "mid",
+      "on": [
+       "actor",
+       "gro"
+      ],
+      "move": "out",
+      "yaw": -15
+     }
+    ]
+   ],
+   "card": {
+    "big": "800+ EPISODES",
+    "at": "than",
+    "color": "mint",
+    "sub": "DOZENS OF EMMYS"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "living",
+    "wall": "#d9a066",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -4.6,
+       -5.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       2.4,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "mom"
+    ],
+    "move": "in",
+    "yaw": 10,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.8,
+      -3.6
+     ],
+     "pose": "cheer",
+     "prop": "popcorn",
+     "then": [
+      "dance",
+      "parents",
+      "clap",
+      "watch"
+     ]
+    },
+    {
+     "id": "mom",
+     "at": [
+      0.8,
+      -3.6
+     ],
+     "pose": "laugh",
+     "face": -1,
+     "enter": [
+      6,
+      -3.6
+     ],
+     "then": [
+      "wave",
+      "watch"
+     ]
+    }
+   ],
+   "say": "Kids who first watched Bart are now parents. And their kids watch Bart, too. Same yellow family. Same couch.",
+   "cams": [
+    [
+     "parents",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -10
+     }
+    ],
+    [
+     "Same",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "mom"
+      ],
+      "move": "out",
+      "yaw": 10
+     }
+    ]
+   ],
+   "card": {
+    "big": "SAME COUCH",
+    "at": "kids",
+    "color": "sky",
+    "sub": "NEW GENERATIONS"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "COMIC STRIP",
+    "board": "LIFE IN\nHELL",
+    "props": [
+     {
+      "type": "easel",
+      "at": [
+       -2.8,
+       -1.6
+      ]
+     },
+     {
+      "type": "bookStack",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.8,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gro",
+     "kid"
+    ],
+    "move": "orbitR",
+    "yaw": -12,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.4,
+      -0.8
+     ],
+     "pose": "proud",
+     "prop": "book",
+     "then": [
+      "cheer",
+      "wanted",
+      "thumbs",
+      "more"
+     ]
+    },
+    {
+     "id": "kid",
+     "at": [
+      1.6,
+      -0.6
+     ],
+     "pose": "cheer",
+     "face": -1,
+     "enter": [
+      6,
+      -0.6
+     ],
+     "prop": "book",
+     "then": [
+      "clap",
+      "more"
+     ]
+    }
+   ],
+   "say": "And Groening's old comic? He kept the rights, just like he wanted. Life in Hell ran for more than thirty years, until twenty twelve.",
+   "cams": [
+    [
+     "like",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": 12
+     }
+    ],
+    [
+     "thirty",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "kid"
+      ],
+      "move": "out",
+      "yaw": -12
+     }
+    ]
+   ],
+   "card": {
+    "big": "HE KEPT IT",
+    "at": "just",
+    "color": "lemon",
+    "sub": "LIFE IN HELL, 1980-2012"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "streetSign",
+      "at": [
+       -3.8,
+       -2.0
+      ]
+     },
+     {
+      "type": "flowerBed",
+      "at": [
+       3.4,
+       -1.6
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid",
+     "kid2"
+    ],
+    "move": "orbitL",
+    "yaw": 15,
+    "focus": "kid"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "pose": "cheer",
+     "prop": "bag",
+     "enter": [
+      -6,
+      0.6
+     ],
+     "then": [
+      "dance",
+      "began",
+      "point",
+      "cartoonist"
+     ]
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.6,
+      0.6
+     ],
+     "pose": "excited",
+     "face": -1,
+     "prop": "sign:BART",
+     "enter": [
+      6,
+      0.6
+     ],
+     "then": [
+      "clap",
+      "quick",
+      "cheer",
+      "bosses"
+     ]
+    }
+   ],
+   "say": "Think about that. The yellow family on your screen began as a quick sketch by a worried cartoonist. And the bosses who doubted it can still see it everywhere, on shirts, mugs, and toys.",
+   "cams": [
+    [
+     "screen",
+     {
+      "shot": "close",
+      "on": "kid",
+      "move": "push",
+      "yaw": -15
+     }
+    ],
+    [
+     "doubted",
+     {
+      "shot": "mid",
+      "on": [
+       "kid",
+       "kid2"
+      ],
+      "move": "out",
+      "yaw": 15
+     }
+    ]
+   ],
+   "card": {
+    "big": "EVERYWHERE",
+    "at": "sketch",
+    "color": "mint"
+   }
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "WAITING ROOM",
+    "board": "PLEASE\nWAIT",
+    "props": [
+     {
+      "type": "armchair",
+      "at": [
+       -3.4,
+       -1.6
+      ]
+     },
+     {
+      "type": "armchair",
+      "at": [
+       3.4,
+       -1.8
+      ],
+      "ry": -0.4
+     },
+     {
+      "type": "lampFloor",
+      "at": [
+       3.6,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "gro",
+     "diller"
+    ],
+    "move": "in",
+    "yaw": -8,
+    "focus": "gro"
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "pose": "proud",
+     "prop": "paper",
+     "then": [
+      "cheer",
+      "strip",
+      "dance",
+      "running"
+     ]
+    },
+    {
+     "id": "diller",
+     "at": [
+      1.6,
+      0.9
+     ],
+     "pose": "facepalm",
+     "face": -1,
+     "prop": "money",
+     "enter": [
+      6,
+      0.9
+     ],
+     "then": [
+      "cry",
+      "longest"
+     ]
+    }
+   ],
+   "say": "So that waiting-room doodle, drawn in a hurry to protect a comic strip, turned into the longest-running family on American TV. All because one cartoonist was worried about his rights.",
+   "cams": [
+    [
+     "comic",
+     {
+      "shot": "close",
+      "on": "diller",
+      "move": "push",
+      "yaw": 8
+     }
+    ],
+    [
+     "American",
+     {
+      "shot": "mid",
+      "on": [
+       "gro",
+       "diller"
+      ],
+      "move": "out",
+      "yaw": -8
+     }
+    ]
+   ],
+   "card": {
+    "big": "A WAITING-ROOM DOODLE",
+    "at": "into",
+    "color": "lemon",
+    "sub": "NOW A TV LEGEND"
+   },
+   "fx": "shake"
+  },
+  {
+   "part": "outro",
+   "loc": {
+    "type": "lot",
+    "props": [
+     {
+      "type": "balloons",
+      "at": [
+       2.8,
+       -1.4
+      ]
+     },
+     {
+      "type": "cardboardBox",
+      "at": [
+       -2.8,
+       -1.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gro",
+     "kid",
+     "diller"
+    ],
+    "move": "out",
+    "yaw": 0
+   },
+   "cast": [
+    {
+     "id": "gro",
+     "at": [
+      -1.6,
+      0.0
+     ],
+     "pose": "wave",
+     "prop": "paper"
+    },
+    {
+     "id": "kid",
+     "at": [
+      0.0,
+      0.1
+     ],
+     "pose": "wave"
+    },
+    {
+     "id": "diller",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "pose": "facepalm",
+     "prop": "money",
+     "face": -1
+    }
+   ],
+   "say": "Follow for more true stories like this.",
+   "endcard": "NEW TRUE STORY TOMORROW"
+  }
+ ]
+}
