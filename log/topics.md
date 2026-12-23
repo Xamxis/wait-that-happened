@@ -99,3 +99,4 @@
 - 2027-03-13: RESERVIERT (Vorrat Reserve-Batch 3) Mickey Mouse was almost named Mortimer
 - 2027-03-15: RESERVIERT (Vorrat Reserve-Batch 3) Super Smash Bros began as a secret prototype (Sakurai + Iwata)
 - 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Fortnite Battle Royale built in about two months after the main game flopped
+- 2027-01-17: RESERVIERT (long, Vorrat, Thread "LEGO->neu") Shrek vs Disney: Katzenberg left Disney, founded DreamWorks 1994, Antz vs A Bug's Life 1998, Shrek 2001 as a jab at Disney, first Best Animated Feature Oscar 2002 (Marken-Duell DreamWorks vs Disney/Pixar), Teaser t1/t2 17.01. + t3 18.01.
