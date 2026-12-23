@@ -1,0 +1,833 @@
+{
+ "style": "cine",
+ "slug": "fortnite_built_in_two_months",
+ "length": "medium",
+ "highlight": [
+  "two months",
+  "biggest games",
+  "free to play",
+  "Battle Royale",
+  "only one winner",
+  "ten million",
+  "two weeks",
+  "free"
+ ],
+ "caps": [
+  [
+   "twenty seventeen",
+   "2017"
+  ],
+  [
+   "ten million",
+   "10 MILLION"
+  ]
+ ],
+ "cast": {
+  "dev": {
+   "preset": "coder1",
+   "shirt": "#6b4de6"
+  },
+  "boss": {
+   "preset": "founder1",
+   "shirt": "#ff8a3d"
+  },
+  "dev2": {
+   "preset": "gamer2",
+   "shirt": "#2fd6a3"
+  },
+  "kid": {
+   "preset": "student2",
+   "shirt": "#ff4f7b"
+  },
+  "kid2": {
+   "preset": "student1",
+   "shirt": "#ffd23f"
+  },
+  "kid3": {
+   "preset": "gamer1",
+   "shirt": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "EPIC GAMES",
+    "board": [
+     "BUILD IT",
+     "FAST"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dev"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "dev",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "two",
+     {
+      "shot": "close",
+      "on": [
+       "dev"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "dev"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "dev",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "gamepad",
+     "then": [
+      "shock",
+      "two"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "2 MONTHS",
+    "sub": "TO BUILD A HIT",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "One of the biggest games ever was built in two months."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "EPIC GAMES",
+    "board": [
+     "BUILD IT",
+     "FAST"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "boss"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "dev",
+    "dist": 5.8
+   },
+   "cams": [
+    [
+     "July",
+     {
+      "shot": "mid",
+      "on": [
+       "boss",
+       "dev"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "dev",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "proud",
+      "July"
+     ],
+     "face": 1
+    },
+    {
+     "id": "boss",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "present",
+     "prop": "gamebox",
+     "then": [
+      "excited",
+      "July"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "JULY 2017",
+    "sub": "FORTNITE: SAVE THE WORLD",
+    "at": "July",
+    "color": "mint"
+   },
+   "say": "In July twenty seventeen, Epic Games released Fortnite. You had to pay to play it."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "living",
+    "screen": "PLAY",
+    "tv": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "kid",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "bored",
+     {
+      "shot": "close",
+      "on": [
+       "kid"
+      ],
+      "yaw": 15,
+      "move": "push",
+      "focus": "kid"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "sit",
+     "prop": "gamepad",
+     "then": [
+      "bored",
+      "bored",
+      "shrug",
+      "game"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "$40?!",
+    "sub": "TO PLAY EARLY",
+    "at": "pay",
+    "color": "berry"
+   },
+   "say": "But a lot of players wanted a different kind of game: one big fight where only one winner is left."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "startup",
+    "sign": "EPIC GAMES",
+    "board": [
+     "BUILD IT",
+     "FAST"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "dev",
+     "boss"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "Here's",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.4
+     ],
+     "pose": "point",
+     "then": [
+      "think",
+      "Here's",
+      "excited",
+      "idea"
+     ],
+     "face": 1
+    },
+    {
+     "id": "dev",
+     "at": [
+      0.7,
+      -1.4
+     ],
+     "pose": "shock",
+     "prop": "laptop",
+     "then": [
+      "nervous",
+      "Here's"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "LAST ONE WINS",
+    "sub": "BATTLE ROYALE",
+    "at": "Here's",
+    "color": "#ff8a3d"
+   },
+   "say": "Here's the crazy part: Epic built that kind of game on top of Fortnite."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "startup",
+    "sign": "2 MONTHS",
+    "board": [
+     "BATTLE",
+     "ROYALE"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "coffeeCup",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "dev2"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "dev",
+    "dist": 6
+   },
+   "cams": [
+    [
+     "fast",
+     {
+      "shot": "mid",
+      "on": [
+       "dev2",
+       "dev"
+      ],
+      "yaw": -10,
+      "move": "orbitR",
+      "focus": "dev2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "dev",
+     "at": [
+      -0.8,
+      -1.6
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "determined",
+      "fast"
+     ],
+     "face": 1
+    },
+    {
+     "id": "dev2",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "run": true,
+     "pose": "point",
+     "prop": "pizza",
+     "then": [
+      "excited",
+      "fast",
+      "dance",
+      "fast"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 MONTHS",
+    "sub": "NOT 2 YEARS",
+    "at": "two",
+    "color": "lemon"
+   },
+   "say": "The team made it in only two months, and made it free to play."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "palm",
+      "at": [
+       -3.6,
+       -5
+      ]
+     },
+     {
+      "type": "treasureChest",
+      "at": [
+       2.8,
+       -3.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       3.6,
+       -5.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kid",
+     "kid2"
+    ],
+    "yaw": -10,
+    "move": "push",
+    "focus": "kid",
+    "dist": 6.5
+   },
+   "cams": [
+    [
+     "jump",
+     {
+      "shot": "mid",
+      "on": [
+       "kid2",
+       "kid"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "kid2"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.0,
+      -2.4
+     ],
+     "enter": [
+      -7,
+      -1
+     ],
+     "run": true,
+     "pose": "run",
+     "prop": "gamepad",
+     "then": [
+      "cheer",
+      "jump"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      1.0,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "gamepad",
+     "then": [
+      "jump",
+      "jump"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "SEPT 2017",
+    "sub": "BATTLE ROYALE IS FREE",
+    "at": "September",
+    "color": "mint"
+   },
+   "say": "Battle Royale arrived that September, and everyone jumped in."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "beach",
+    "props": [
+     {
+      "type": "palm",
+      "at": [
+       -3.6,
+       -5
+      ]
+     },
+     {
+      "type": "treasureChest",
+      "at": [
+       2.8,
+       -3.4
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       3.6,
+       -5.5
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "full",
+    "on": [
+     "kid",
+     "kid2",
+     "kid3"
+    ],
+    "yaw": 10,
+    "move": "push",
+    "focus": "kid2",
+    "dist": 7
+   },
+   "cams": [
+    [
+     "ten",
+     {
+      "shot": "mid",
+      "on": [
+       "kid3",
+       "kid2"
+      ],
+      "yaw": -10,
+      "move": "orbitL",
+      "focus": "kid3"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -1.8,
+      -2.4
+     ],
+     "pose": "cheer",
+     "prop": "gamepad",
+     "then": [
+      "dance",
+      "ten"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid2",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "pose": "dance",
+     "prop": "gamepad",
+     "then": [
+      "cheer",
+      "ten"
+     ],
+     "face": 1
+    },
+    {
+     "id": "kid3",
+     "at": [
+      1.8,
+      -2.4
+     ],
+     "enter": [
+      7,
+      -1
+     ],
+     "run": true,
+     "pose": "excited",
+     "prop": "gamepad",
+     "then": [
+      "jump",
+      "ten"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "10 MILLION",
+    "sub": "PLAYERS IN 2 WEEKS",
+    "at": "ten",
+    "color": "lemon"
+   },
+   "say": "More than ten million people played in the first two weeks!"
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "EPIC GAMES",
+    "board": [
+     "BUILD IT",
+     "FAST"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "dev"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "free",
+     {
+      "shot": "close",
+      "on": [
+       "dev"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "dev"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "count",
+     "prop": "money",
+     "then": [
+      "proud",
+      "free",
+      "wink",
+      "two"
+     ],
+     "face": 1
+    },
+    {
+     "id": "dev",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "cheer",
+     "prop": "gamepad",
+     "then": [
+      "dance",
+      "two"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2 MONTHS",
+    "sub": "BUILT ONE OF THE BIGGEST",
+    "at": "free",
+    "color": "lemon"
+   },
+   "say": "The paid game was fine. But the free game they built in two months took over the world."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "startup",
+    "sign": "EPIC GAMES",
+    "board": [
+     "BUILD IT",
+     "FAST"
+    ],
+    "props": [
+     {
+      "type": "arcade",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "dev"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "money",
+     "face": 1
+    },
+    {
+     "id": "dev",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "gamepad",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
