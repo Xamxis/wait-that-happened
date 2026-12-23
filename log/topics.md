@@ -92,3 +92,4 @@
 - 2027-02-25: RESERVIERT (Batch 1) Pokemon: Game Freak nearly went bankrupt making the game
 - 2027-02-26: RESERVIERT (Batch 1) Fortnite Battle Royale built in ~2 months after the main game flopped
 - 2027-02-27: RESERVIERT (Batch 1) Sonic the Hedgehog: Sega's mascot contest (rabbit/armadillo/old man candidates)
+- 2027-01-24: RESERVIERT (long, Vorrat, Thread "neues langes Video") Atari E.T.: 1982 game made in ~5 weeks, millions of cartridges, buried in Alamogordo desert landfill, dug up 2014; Teaser t1/t2 24.01. + t3 25.01.
