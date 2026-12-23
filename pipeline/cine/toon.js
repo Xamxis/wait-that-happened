@@ -356,6 +356,12 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     else { x.rotate(-.06); x.fillStyle = arg || '#7fb8ff'; rr(x, -90, -90, 180, 90, 8); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 3; i++) { ellipse(x, -50 + i * 50, -40, 16, 16); x.fill(); } x.fillStyle = 'rgba(0,0,0,.2)'; rr(x, -40, -94, 80, 14, 7); x.fill();
       const f = Math.sin(t * 5) * 14; x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-26, -90); x.quadraticCurveTo(-40 + f, -140, -10 + f, -180); x.quadraticCurveTo(10, -150, 30 + f * .6, -175); x.quadraticCurveTo(30, -130, 26, -90); x.closePath(); x.fill(); x.stroke(); }
   }
+  else if (name === 'candies') {   // 2026-12-23 (Mars vs Hershey story): small paper bag full of round button candies (arg 'reese' = orange/yellow/brown peanut-butter pieces, default = rainbow chocolate buttons); candies bounce a little
+    const cols = arg === 'reese' ? ['#f08a1c', '#f2c230', '#8a4a1f'] : ['#e03a3a', '#2f6fd8', '#3fae5a', '#f2c230', '#f08a1c', '#7a4a2a'];
+    x.fillStyle = '#d8b88a'; x.beginPath(); x.moveTo(-62, 0); x.lineTo(-50, -118); x.lineTo(50, -118); x.lineTo(62, 0); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; x.save(); if (facing < 0) x.scale(-1, 1); x.font = '26px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = arg === 'reese' ? '#f08a1c' : '#e03a3a'; x.fillText(arg === 'reese' ? 'PIECES' : 'CANDY', 0, -48); x.restore();
+    x.lineWidth = 5; for (let i = 0; i < 9; i++) { const cx = -40 + (i % 5) * 20 + (i > 4 ? 10 : 0), cy = -128 - (i > 4 ? 18 : 0) - Math.abs(Math.sin(t * 4 + i)) * 4; x.fillStyle = cols[i % cols.length]; ellipse(x, cx, cy, 13, 13); x.fill(); x.stroke(); }
+  }
   else if (name === 'jelly') {   // 2026-12-10: wobbly gelatin dessert on a plate (wobbles); arg = color (default red)
     const c = arg || '#e8283c', w = Math.sin(t * 9) * .08; x.fillStyle = '#fff'; ellipse(x, 0, -14, 100, 26); x.fill(); x.stroke();
     x.save(); x.translate(0, -24); x.transform(1, 0, w, 1, 0, 0); x.scale(1 - w * .5, 1 + w * .5);
