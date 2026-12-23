@@ -409,6 +409,21 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#ecd2a8'; ellipse(x, 0, -60, 26, 32); x.fill(); ellipse(x, 0, -126, 18, 13); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, 0, -132, 7, 5); x.fill(); ellipse(x, -15, -150, 5, 6); x.fill(); ellipse(x, 15, -150, 5, 6); x.fill();
     x.fillStyle = '#e03a3a'; x.beginPath(); x.moveTo(0, -104); x.lineTo(-22, -114); x.lineTo(-22, -94); x.closePath(); x.moveTo(0, -104); x.lineTo(22, -114); x.lineTo(22, -94); x.closePath(); x.fill(); x.stroke();
   }
+  else if (name === 'toycar') { // toy car (2027-01 Hot Wheels story): arg = body color (hot rod: flame stripe, wide wheels spin) or 'old[:#color]' (plain boxy 1950s car, thin slow wheels)
+    const old = arg && arg.startsWith('old'), col = (old ? (arg.slice(3) || '#6b8fb8') : (arg || '#ff8a1c')), spin = t * (old ? 3 : 14);
+    x.rotate(-.12); x.fillStyle = col; x.lineWidth = 7;
+    x.beginPath(); if (old) { x.moveTo(-84, -34); x.lineTo(-84, -64); x.lineTo(-50, -68); x.lineTo(-34, -102); x.lineTo(34, -102); x.lineTo(52, -68); x.lineTo(84, -62); x.lineTo(84, -34); }
+    else { x.moveTo(-90, -34); x.lineTo(-92, -58); x.lineTo(-30, -66); x.lineTo(-6, -92); x.lineTo(40, -92); x.lineTo(62, -64); x.lineTo(92, -58); x.lineTo(90, -34); }
+    x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#cfe9ff'; x.beginPath(); if (old) { x.moveTo(-28, -70); x.lineTo(-14, -94); x.lineTo(28, -94); x.lineTo(42, -70); } else { x.moveTo(-20, -68); x.lineTo(-2, -86); x.lineTo(34, -86); x.lineTo(50, -68); } x.closePath(); x.fill(); x.stroke();
+    if (!old) { x.fillStyle = '#ffd23f'; x.beginPath(); x.moveTo(-88, -44); x.quadraticCurveTo(-40, -52, -10, -44); x.quadraticCurveTo(-40, -38, -88, -38); x.closePath(); x.fill(); }
+    for (const wx of [-50, 52]) { const R = old ? 15 : 24; x.fillStyle = INK; ellipse(x, wx, -30, R, R); x.fill(); x.fillStyle = old ? '#8a8a96' : '#e8e8ee'; ellipse(x, wx, -30, R * .5, R * .5); x.fill();
+      x.strokeStyle = old ? '#555' : '#e03a3a'; x.lineWidth = 4; ellipse(x, wx, -30, R * .78, R * .78); x.stroke(); x.beginPath(); x.moveTo(wx, -30); x.lineTo(wx + Math.cos(spin) * R * .5, -30 + Math.sin(spin) * R * .5); x.strokeStyle = INK; x.stroke(); }
+  }
+  else if (name === 'matchbox') { // matchbox (2027-01 Hot Wheels story): little drawer box with a toy car peeking out; arg = car color
+    x.rotate(-.1); x.fillStyle = '#e8c98a'; rr(x, -80, -70, 160, 62, 6); x.fill(); x.stroke(); x.fillStyle = '#d63a3a'; rr(x, -80, -70, 160, 20, 6); x.fill(); x.stroke();
+    x.fillStyle = arg || '#6b8fb8'; rr(x, -50, -100, 90, 34, 8); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '24px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('MATCHES', 0, -28); x.restore();
+  }
   else if (name === 'pez') {   // 2026-12-10: candy dispenser (arg: 'plain' = lighter-like adult dispenser, else head color); head tips back, candy pops out
     const op = (Math.sin(t * 2.5) * .5 + .5); x.rotate(-.1); const plain = arg === 'plain';
     x.fillStyle = plain ? '#9aa0a8' : '#2fd6a3'; rr(x, -20, -150, 40, 150, 6); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '16px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.save(); x.translate(0, -70); x.rotate(-Math.PI / 2); x.fillText('CANDY', 0, 0); x.restore(); x.restore();
