@@ -8,7 +8,7 @@ Schon vorhanden (nichts zu tun): 13.12., 16.12., 20.12./21.12. (t2/t3 in pending
 | Langes Video | t1 | t2 | t3 |
 |---|---|---|---|
 | 10.01. Hot Wheels vs Matchbox | 10.01. | 10.01. | 11.01. |
-| 13.01. Mars vs Hershey (E.T./Reese's) | 13.01. | 13.01. | 14.01. |
+| 13.01. Mars vs Hershey (E.T./Reese's) – FERTIG (hat der lange-Video-Thread selbst gerendert, 23.12. 22:55) | ✓ | ✓ | ✓ |
 | 17.01. Shrek vs Disney | 17.01. | 17.01. | 18.01. |
 | 20.01. Nintendo vs Sega | 20.01. | 20.01. | 21.01. |
 
@@ -27,4 +27,4 @@ Neue lange Videos (Mi/So nach 31.01.), die später in topics.md auftauchen: nimm
 - Fortschritt Thread A: siehe unten.
 
 ## Fortschritt A
-(noch nichts fertig)
+- 13.01. t1/t2/t3 schon fertig (vom Mars-Thread), nichts zu tun.
