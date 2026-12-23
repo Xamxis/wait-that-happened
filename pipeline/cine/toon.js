@@ -592,6 +592,19 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = INK; ellipse(x, -18, -82, 6, 7); x.fill(); ellipse(x, 18, -82, 6, 7); x.fill();
     x.lineWidth = 14; x.beginPath(); x.moveTo(-46, -112); x.lineTo(-6, -96); x.moveTo(46, -112); x.lineTo(6, -96); x.stroke(); x.lineWidth = 7;
     x.fillStyle = '#f2b230'; x.beginPath(); x.moveTo(-16, -66); x.lineTo(16, -66); x.lineTo(0, -44); x.closePath(); x.fill(); x.stroke(); }
+  else if (name === 'hedgehog') {   // 2026-12-23 (Sega vs Nintendo story): round blue hedgehog mascot (own drawing, not a copy): spiky back quills, peach face, big eyes, red shoes; bobs
+    const col = arg || '#2f6fd8'; x.translate(0, Math.sin(t * 6) * 4); x.rotate(Math.sin(t * 4) * .06); x.fillStyle = shade2(col, -.2);
+    for (let i = 0; i < 5; i++) { const a = -2.9 + i * .42; x.beginPath(); x.moveTo(Math.cos(a) * 55, -78 + Math.sin(a) * 55); x.lineTo(Math.cos(a + .1) * 112, -78 + Math.sin(a + .1) * 112); x.lineTo(Math.cos(a + .36) * 55, -78 + Math.sin(a + .36) * 55); x.closePath(); x.fill(); x.stroke(); }
+    x.fillStyle = col; ellipse(x, 0, -78, 62, 60); x.fill(); x.stroke();
+    x.fillStyle = '#f4d3a8'; ellipse(x, 12, -56, 40, 32); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; ellipse(x, -4, -96, 18, 22); x.fill(); x.stroke(); ellipse(x, 28, -96, 18, 22); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, 0, -94, 6, 9); x.fill(); ellipse(x, 32, -94, 6, 9); x.fill();
+    x.beginPath(); x.arc(14, -58, 14, .2, Math.PI - .2); x.stroke();
+    x.fillStyle = '#e53935'; rr(x, -40, -22, 46, 22, 9); x.fill(); x.stroke(); rr(x, 14, -22, 46, 22, 9); x.fill(); x.stroke(); }
+  else if (name === 'redcap') {   // 2026-12-23 (Sega vs Nintendo story): plain red plumber-style cap with a white circle (no logo)
+    const col = arg || '#e53935'; x.rotate(Math.sin(t * 3) * .05); x.fillStyle = col; x.beginPath(); x.arc(0, -50, 62, Math.PI, 0); x.closePath(); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(-8, -50); x.quadraticCurveTo(70, -52, 100, -34); x.quadraticCurveTo(50, -26, -8, -30); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; ellipse(x, 0, -86, 20, 20); x.fill(); x.stroke(); }
   else if (name === 'pig') {   // 2026-12-10: round green pig (Angry Birds story; own drawing): snout, small ears, grin; wobbles
     const col = arg || '#7fc94a'; x.rotate(Math.sin(t * 4) * .08); x.fillStyle = col; ellipse(x, 0, -70, 70, 64); x.fill(); x.stroke();
     for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * 46, -124, 14, 12, 0, 0, Math.PI * 2); x.fill(); x.stroke(); }
