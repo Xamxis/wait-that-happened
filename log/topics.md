@@ -100,3 +100,4 @@
 - 2027-03-15: RESERVIERT (Vorrat Reserve-Batch 3) Super Smash Bros began as a secret prototype (Sakurai + Iwata)
 - 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Fortnite Battle Royale built in about two months after the main game flopped
 - 2027-01-17: RESERVIERT (long, Vorrat, Thread "LEGO->neu") Shrek vs Disney: Katzenberg left Disney, founded DreamWorks 1994, Antz vs A Bug's Life 1998, Shrek 2001 as a jab at Disney, first Best Animated Feature Oscar 2002 (Marken-Duell DreamWorks vs Disney/Pixar), Teaser t1/t2 17.01. + t3 18.01.
+- 2027-01-20: RESERVIERT (long, Vorrat, Thread "Disney->neu") Nintendo vs Sega: Sonic vs Mario console war early 1990s (Genesis "does what Nintendon't", Sega ahead of Nintendo in US ~1991-94, then Saturn/Dreamcast), Teaser t1/t2 20.01. + t3 21.01.
