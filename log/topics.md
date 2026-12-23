@@ -107,3 +107,9 @@
 - 2027-03-22: RESERVIERT (Vorrat Batch 4) Dr. Seuss' first book rejected by 27 publishers (his own count; others say more), walking home to burn it met old friend Mike McClintock on Madison Ave, Vanguard Press 1937
 - 2027-03-23: RESERVIERT (Vorrat Batch 4) Disney thought Pocahontas would be the hit and The Lion King just an experiment ('I don't know who is going to want to watch that one'); top animators chose Pocahontas; Lion King 1994 ~$763M first run
 - 2027-03-25: RESERVIERT (Vorrat Batch 4) Atari E.T. game made in 5 weeks, 5M cartridges, ~1.5M sold, ~700,000 games buried in Alamogordo NM 1983, dug up 26 Apr 2014 (~1,300 carts)
+- 2027-03-26: RESERVIERT (Vorrat Batch 5) Michael Jordan not on the varsity team as a sophomore (put on JV, told by himself he cried/practiced; later 6 titles)
+- 2027-03-27: RESERVIERT (Batch 5) Basketball began with peach baskets and a ladder (Naismith 1891, ball had to be fetched after every goal)
+- 2027-03-29: RESERVIERT (Batch 5) Nike's Swoosh logo cost $35 (student Carolyn Davidson 1971; Phil Knight: 'I don't love it, but maybe it will grow on me')
+- 2027-03-30: RESERVIERT (Batch 5) Pringles: are they potato chips? (US FDA 1975 / UK court case over 'made from potato')
+- 2027-04-01: RESERVIERT (Batch 5) Guinness World Records began as an argument about the fastest game bird (Hugh Beaver 1951)
+- 2027-04-02: RESERVIERT (Batch 5) Gatorade invented for the Florida Gators (1965), players hated the taste, then won the Orange Bowl
