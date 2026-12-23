@@ -422,6 +422,7 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#ecd2a8'; ellipse(x, 0, -60, 26, 32); x.fill(); ellipse(x, 0, -126, 18, 13); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, 0, -132, 7, 5); x.fill(); ellipse(x, -15, -150, 5, 6); x.fill(); ellipse(x, 15, -150, 5, 6); x.fill();
     x.fillStyle = '#e03a3a'; x.beginPath(); x.moveTo(0, -104); x.lineTo(-22, -114); x.lineTo(-22, -94); x.closePath(); x.moveTo(0, -104); x.lineTo(22, -114); x.lineTo(22, -94); x.closePath(); x.fill(); x.stroke();
   }
+<<<<<<< HEAD
   else if (name === 'toycar') { // toy car (2027-01 Hot Wheels story): arg = body color (hot rod: flame stripe, wide wheels spin) or 'old[:#color]' (plain boxy 1950s car, thin slow wheels)
     const old = arg && arg.startsWith('old'), col = (old ? (arg.slice(3) || '#6b8fb8') : (arg || '#ff8a1c')), spin = t * (old ? 3 : 14);
     x.rotate(-.12); x.fillStyle = col; x.lineWidth = 7;
@@ -436,6 +437,23 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
   else if (name === 'matchbox') { // matchbox (2027-01 Hot Wheels story): little drawer box with a toy car peeking out; arg = car color
     x.rotate(-.1); x.fillStyle = '#e8c98a'; rr(x, -80, -70, 160, 62, 6); x.fill(); x.stroke(); x.fillStyle = '#d63a3a'; rr(x, -80, -70, 160, 20, 6); x.fill(); x.stroke();
     x.fillStyle = arg || '#6b8fb8'; rr(x, -50, -100, 90, 34, 8); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.font = '24px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('MATCHES', 0, -28); x.restore();
+=======
+  else if (name === 'hedgetoy') {   // 2026-12-23: held round blue spiky hedgehog toy (arg: 'ugly' = small eyes + big human teeth; else big cute eyes; or a color)
+    const ugly = arg === 'ugly', f = (arg && arg[0] === '#') ? arg : '#2f6fd8'; x.rotate(Math.sin(t * 2.2) * .07);
+    x.fillStyle = f; for (const [a, b, ang] of [[-40, -128, -.9], [-18, -150, -.3], [14, -152, .25], [38, -130, .8], [-52, -90, -1.3]]) { x.save(); x.translate(a, b); x.rotate(ang); x.beginPath(); x.moveTo(-14, 6); x.lineTo(0, -44); x.lineTo(14, 6); x.closePath(); x.fill(); x.stroke(); x.restore(); }
+    ellipse(x, 0, -96, 46, 50); x.fill(); x.stroke(); x.fillStyle = '#f4d3a8'; ellipse(x, 6, -78, 28, 30); x.fill(); x.stroke();
+    x.fillStyle = f; for (const s of [-1, 1]) { ellipse(x, s * 22, -4, 14, 10); x.fill(); x.stroke(); }
+    if (ugly) { x.fillStyle = '#fff'; ellipse(x, -12, -110, 8, 10); x.fill(); x.stroke(); ellipse(x, 12, -110, 8, 10); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, -12, -108, 3, 4); x.fill(); ellipse(x, 12, -108, 3, 4); x.fill(); x.fillStyle = '#fff'; rr(x, -18, -84, 36, 14, 3); x.fill(); x.stroke(); x.lineWidth = 2; for (let i = -2; i <= 2; i++) { x.beginPath(); x.moveTo(i * 7, -84); x.lineTo(i * 7, -70); x.stroke(); } x.lineWidth = 7; }
+    else { x.fillStyle = '#fff'; for (const s of [-1, 1]) { ellipse(x, s * 16, -112, 15, 19); x.fill(); x.stroke(); } x.fillStyle = '#1d6a3a'; for (const s of [-1, 1]) { ellipse(x, s * 16 + 2, -110, 7, 10); x.fill(); } x.fillStyle = INK; ellipse(x, 4, -92, 8, 6); x.fill(); x.lineWidth = 3; x.beginPath(); x.arc(4, -84, 10, .3, Math.PI - .3); x.stroke(); x.lineWidth = 7; }
+  }
+  else if (name === 'mouse') {   // 2026-12-23: held cartoon mouse toy/drawing (arg 'sketch' = pencil-sketch paper look; else color), round ears, tail, waves
+    const sk = arg === 'sketch', f = sk ? '#fffaf0' : (arg || '#3a3356'); x.rotate(Math.sin(t * 2) * .06); x.fillStyle = f;
+    x.beginPath(); x.moveTo(30, -16); x.quadraticCurveTo(70, -30, 64, -70); x.stroke(); ellipse(x, 0, -58, 34, 44); x.fill(); x.stroke();
+    for (const s of [-1, 1]) { ellipse(x, s * 34, -128, 22, 22); x.fill(); x.stroke(); } ellipse(x, 0, -104, 34, 32); x.fill(); x.stroke();
+    x.fillStyle = sk ? '#fffaf0' : '#f4d3a8'; ellipse(x, 0, -96, 22, 20); x.fill(); x.fillStyle = INK; ellipse(x, 0, -104, 6, 5); x.fill(); ellipse(x, -11, -116, 4, 6); x.fill(); ellipse(x, 11, -116, 4, 6); x.fill();
+    x.lineWidth = 3; x.beginPath(); x.arc(0, -96, 10, .2, Math.PI - .2); x.stroke(); x.lineWidth = 7;
+    x.fillStyle = sk ? '#fffaf0' : '#e03a3a'; rr(x, -26, -38, 52, 26, 8); x.fill(); x.stroke(); ellipse(x, -22, -4, 14, 9); x.fillStyle = f; x.fill(); x.stroke(); ellipse(x, 22, -4, 14, 9); x.fill(); x.stroke();
+>>>>>>> b604c5c (Reserve-Batch 3: 6 normal Shorts 09.-16.03.2027 (Donkey Kong, Sonic, Pokémon, Mickey, Smash Bros, Fortnite); new held props hedgetoy[:ugly|#color], mouse[:sketch|#color] (key objects))
   }
   else if (name === 'pez') {   // 2026-12-10: candy dispenser (arg: 'plain' = lighter-like adult dispenser, else head color); head tips back, candy pops out
     const op = (Math.sin(t * 2.5) * .5 + .5); x.rotate(-.1); const plain = arg === 'plain';

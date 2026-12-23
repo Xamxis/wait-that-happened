@@ -93,12 +93,12 @@
 - 2027-02-26: (Vorrat Reserve) Fortnite Battle Royale built in ~2 months (Save the World July 2017, BR reused its parts, became free/standalone only in last 2 weeks, launched 26 Sep 2017, 10M players in ~2 weeks)
 - 2027-02-27: (Vorrat Reserve) Sonic: Sega's internal mascot contest (~200 designs), Naoto Ohshima drew armadillo, rabbit, dog, grumpy old man (became Robotnik) and hedgehog; armadillo dropped, hedgehog won, 1991
 - 2027-01-24: RESERVIERT (long, Vorrat, Thread "neues langes Video") Atari E.T.: 1982 game made in ~5 weeks, millions of cartridges, buried in Alamogordo desert landfill, dug up 2014; Teaser t1/t2 24.01. + t3 25.01.
-- 2027-03-09: RESERVIERT (Vorrat Reserve-Batch 3) Universal sued Nintendo over Donkey Kong (King Kong) and lost
-- 2027-03-11: RESERVIERT (Vorrat Reserve-Batch 3) Sonic the Hedgehog movie: fans hated first look, studio redesigned him
-- 2027-03-12: RESERVIERT (Vorrat Reserve-Batch 3) Pokémon nearly bankrupted Game Freak (Tajiri, 6 years)
-- 2027-03-13: RESERVIERT (Vorrat Reserve-Batch 3) Mickey Mouse was almost named Mortimer
-- 2027-03-15: RESERVIERT (Vorrat Reserve-Batch 3) Super Smash Bros began as a secret prototype (Sakurai + Iwata)
-- 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Fortnite Battle Royale built in about two months after the main game flopped
+- 2027-03-09: (Vorrat) Universal sued Nintendo over Donkey Kong (June 1982) claiming it copied King Kong; Nintendo's lawyers found Universal said in a 1975 case that King Kong's story was public domain; Judge Sweet ruled for Nintendo Dec 1983, Universal paid ~$1.8M
+- 2027-03-11: (Vorrat) Sonic movie: first trailer 30 Apr 2019, fans hated humanlike Sonic, director Jeff Fowler promised redesign (May 2019), release moved 8 Nov 2019 -> 14 Feb 2020, film made ~$320M
+- 2027-03-12: RESERVIERT (Vorrat Reserve-Batch 3) Frozen: Elsa was planned as an evil Snow Queen until the song 'Let It Go' made Jennifer Lee rewrite the movie (Pokémon/Fortnite were already taken by Batch 4)
+- 2027-03-13: (Vorrat) Mickey Mouse almost named Mortimer (legend: train ride 1928 after losing Oswald; per Lillian's 1955 account she hated it, Walt suggested Mickey); Steamboat Willie 18 Nov 1928; Mortimer became Minnie's uncle (1930)
+- 2027-03-15: (Vorrat) Super Smash Bros began as secret prototype 'Dragon King: The Fighting Game' (Sakurai, Sept 1997, no permission asked; Iwata programmed on weekends), shown to Nintendo end 1997, Japan release 21 Jan 1999, 5M+ sold by 2001
+- 2027-03-16: RESERVIERT (Vorrat Reserve-Batch 3) Among Us: released June 2018, only ~30-50 players at a time, team nearly quit, streamers in 2020, 100M+ downloads by Sept 2020
 - 2027-01-17: RESERVIERT (long, Vorrat, Thread "LEGO->neu") Shrek vs Disney: Katzenberg left Disney, founded DreamWorks 1994, Antz vs A Bug's Life 1998, Shrek 2001 as a jab at Disney, first Best Animated Feature Oscar 2002 (Marken-Duell DreamWorks vs Disney/Pixar), Teaser t1/t2 17.01. + t3 18.01.
 - 2027-01-20: RESERVIERT (long, Vorrat, Thread "Disney->neu") Nintendo vs Sega: Sonic vs Mario console war early 1990s (Genesis "does what Nintendon't", Sega ahead of Nintendo in US ~1991-94, then Saturn/Dreamcast), Teaser t1/t2 20.01. + t3 21.01.
 - 2027-03-18: (Vorrat) Pokémon: made by tiny Game Freak, ~6 years, nearly bankrupt, five employees quit, Tajiri took no salary and lived on his father's income, Nintendo/Miyamoto helped, Red/Green 27 Feb 1996 Japan
