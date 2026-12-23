@@ -1,0 +1,768 @@
+{
+ "style": "cine",
+ "slug": "youtube_started_as_dating_site",
+ "length": "medium",
+ "highlight": [
+  "dating site",
+  "Tune In, Hook Up",
+  "nobody",
+  "any video",
+  "nineteen seconds",
+  "zoo",
+  "one point six five billion",
+  "Google"
+ ],
+ "caps": [
+  [
+   "two thousand five",
+   "2005"
+  ],
+  [
+   "one point six five billion dollars",
+   "$1.65 BILLION"
+  ],
+  [
+   "nineteen seconds",
+   "19 SECONDS"
+  ]
+ ],
+ "cast": {
+  "chad": {
+   "preset": "founder1",
+   "shirt": "#ff4f7b"
+  },
+  "steve": {
+   "preset": "coder1",
+   "shirt": "#6b4de6"
+  },
+  "woman": {
+   "preset": "student2",
+   "shirt": "#ffd23f"
+  },
+  "jawed": {
+   "preset": "coder2",
+   "shirt": "#2fd6a3"
+  },
+  "kid": {
+   "preset": "student1",
+   "shirt": "#ff8a3d"
+  },
+  "boss": {
+   "preset": "ceo1",
+   "jacket": "#3a3356",
+   "tie": "#2fd6a3"
+  }
+ },
+ "beats": [
+  {
+   "part": "hook",
+   "loc": {
+    "type": "startup",
+    "sign": "TUNE IN",
+    "board": [
+     "HOOK UP",
+     "VIDEO DATING"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chad"
+    ],
+    "yaw": 20,
+    "move": "push",
+    "focus": "chad",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "dating",
+     {
+      "shot": "close",
+      "on": [
+       "chad"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "chad"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chad",
+     "at": [
+      -0.4,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "laptop",
+     "then": [
+      "wink",
+      "dating"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "DATING SITE?!",
+    "sub": "THE START OF YOUTUBE",
+    "at": 0,
+    "color": "lemon"
+   },
+   "say": "YouTube was supposed to be a dating site."
+  },
+  {
+   "part": "setup",
+   "loc": {
+    "type": "startup",
+    "sign": "TUNE IN",
+    "board": [
+     "HOOK UP",
+     "VIDEO DATING"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "chad",
+     "steve"
+    ],
+    "yaw": -10,
+    "move": "truckR",
+    "focus": "chad",
+    "dist": 5.8
+   },
+   "cams": [
+    [
+     "Hook",
+     {
+      "shot": "mid",
+      "on": [
+       "steve",
+       "chad"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "steve"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chad",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "type",
+     "prop": "laptop",
+     "then": [
+      "proud",
+      "Hook"
+     ],
+     "face": 1
+    },
+    {
+     "id": "steve",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "present",
+     "prop": "phone",
+     "then": [
+      "excited",
+      "Hook"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "2005",
+    "sub": "TUNE IN, HOOK UP",
+    "at": "two",
+    "color": "mint"
+   },
+   "say": "In two thousand five, its founders said they planned a video version of online dating. They called it Tune In, Hook Up."
+  },
+  {
+   "part": "mock",
+   "loc": {
+    "type": "diner",
+    "props": [
+     {
+      "type": "coffeeCup",
+      "at": [
+       1.4,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "woman",
+     "chad"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "woman",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "nobody",
+     {
+      "shot": "close",
+      "on": [
+       "woman"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "woman"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "woman",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "enter": [
+      6,
+      0
+     ],
+     "pose": "shrug",
+     "prop": "phone",
+     "then": [
+      "bored",
+      "nobody",
+      "wave",
+      "nobody"
+     ],
+     "face": -1
+    },
+    {
+     "id": "chad",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "present",
+     "prop": "money",
+     "then": [
+      "sad",
+      "nobody"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "NO TAKERS",
+    "sub": "EVEN WITH MONEY",
+    "at": "nobody",
+    "color": "berry"
+   },
+   "say": "They even paid people to upload dating videos. Almost nobody did."
+  },
+  {
+   "part": "yousee",
+   "loc": {
+    "type": "startup",
+    "sign": "TUNE IN",
+    "board": [
+     "HOOK UP",
+     "VIDEO DATING"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chad",
+     "steve"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "chad",
+    "dist": 4.6
+   },
+   "cams": [
+    [
+     "anything",
+     {
+      "shot": "close",
+      "on": [
+       "steve"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "steve"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chad",
+     "at": [
+      -0.8,
+      -1.4
+     ],
+     "pose": "shrug",
+     "prop": "laptop",
+     "then": [
+      "think",
+      "anything",
+      "excited",
+      "anything"
+     ],
+     "face": 1
+    },
+    {
+     "id": "steve",
+     "at": [
+      0.7,
+      -1.4
+     ],
+     "pose": "point",
+     "prop": "phone",
+     "then": [
+      "wink",
+      "anything"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "ANY VIDEO!",
+    "sub": "NEW PLAN",
+    "at": "anything",
+    "color": "#ff8a3d"
+   },
+   "say": "So they changed the plan: upload any video you like."
+  },
+  {
+   "part": "esc1",
+   "level": 1,
+   "loc": {
+    "type": "park",
+    "props": [
+     {
+      "type": "flagPole",
+      "at": [
+       -3.4,
+       -6
+      ]
+     },
+     {
+      "type": "balloons",
+      "at": [
+       2.4,
+       -3.8
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "jawed"
+    ],
+    "yaw": 15,
+    "move": "in",
+    "focus": "jawed",
+    "dist": 4.4
+   },
+   "cams": [
+    [
+     "zoo",
+     {
+      "shot": "close",
+      "on": [
+       "jawed"
+      ],
+      "yaw": -10,
+      "move": "push",
+      "focus": "jawed"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "jawed",
+     "at": [
+      -0.4,
+      -2.2
+     ],
+     "pose": "present",
+     "prop": "phone",
+     "then": [
+      "wave",
+      "zoo",
+      "point",
+      "elephants"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "APRIL 2005",
+    "sub": "'ME AT THE ZOO'",
+    "at": "zoo",
+    "color": "mint"
+   },
+   "say": "The first video, about nineteen seconds long, showed a co-founder at a zoo, talking about elephants."
+  },
+  {
+   "part": "esc2",
+   "level": 2,
+   "loc": {
+    "type": "living",
+    "screen": "VIDEOS",
+    "tv": true
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "kid"
+    ],
+    "yaw": -25,
+    "move": "in",
+    "focus": "kid",
+    "dist": 4.2
+   },
+   "cams": [
+    [
+     "watch",
+     {
+      "shot": "close",
+      "on": [
+       "kid"
+      ],
+      "yaw": 15,
+      "move": "push",
+      "focus": "kid"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "kid",
+     "at": [
+      -0.6,
+      -2.8
+     ],
+     "pose": "sit",
+     "prop": "popcorn",
+     "then": [
+      "laugh",
+      "watch",
+      "cheer",
+      "watch"
+     ],
+     "face": 1
+    }
+   ],
+   "card": {
+    "big": "BILLIONS",
+    "sub": "OF VIDEOS WATCHED",
+    "at": "Soon",
+    "color": "lemon"
+   },
+   "say": "Soon, everybody was watching videos about everything."
+  },
+  {
+   "part": "esc3",
+   "level": 3,
+   "loc": {
+    "type": "startup",
+    "sign": "GOOGLE",
+    "board": [
+     "BUY",
+     "YOUTUBE"
+    ],
+    "props": [
+     {
+      "type": "moneyStack",
+      "at": [
+       2.8,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "boss",
+     "chad"
+    ],
+    "yaw": -10,
+    "move": "in",
+    "focus": "boss",
+    "dist": 4.8
+   },
+   "cams": [
+    [
+     "billion",
+     {
+      "shot": "close",
+      "on": [
+       "boss"
+      ],
+      "yaw": 10,
+      "move": "in",
+      "focus": "boss"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "boss",
+     "at": [
+      -0.8,
+      -1.2
+     ],
+     "pose": "pitch",
+     "prop": "cheque:$1.65 BILLION",
+     "then": [
+      "smug",
+      "billion",
+      "present",
+      "billion"
+     ],
+     "face": 1
+    },
+    {
+     "id": "chad",
+     "at": [
+      0.8,
+      -1.2
+     ],
+     "enter": [
+      7,
+      0
+     ],
+     "pose": "shock",
+     "prop": "laptop",
+     "then": [
+      "cheer",
+      "billion"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "$1.65 BILLION",
+    "sub": "GOOGLE PAYS IN 2006",
+    "at": "billion",
+    "color": "lemon"
+   },
+   "say": "Just one year later, Google paid one point six five billion dollars for it."
+  },
+  {
+   "part": "payoff",
+   "loc": {
+    "type": "startup",
+    "sign": "TUNE IN",
+    "board": [
+     "HOOK UP",
+     "VIDEO DATING"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chad",
+     "steve"
+    ],
+    "yaw": 10,
+    "move": "in",
+    "focus": "chad",
+    "dist": 5
+   },
+   "cams": [
+    [
+     "date",
+     {
+      "shot": "close",
+      "on": [
+       "chad"
+      ],
+      "yaw": -10,
+      "move": "in",
+      "focus": "chad"
+     }
+    ]
+   ],
+   "cast": [
+    {
+     "id": "chad",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "laugh",
+     "prop": "laptop",
+     "then": [
+      "wink",
+      "date"
+     ],
+     "face": 1
+    },
+    {
+     "id": "steve",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "cheer",
+     "prop": "phone",
+     "then": [
+      "dance",
+      "date"
+     ],
+     "face": -1
+    }
+   ],
+   "card": {
+    "big": "NO DATE",
+    "sub": "A BILLION-DOLLAR SITE",
+    "at": "date",
+    "color": "lemon"
+   },
+   "say": "Nobody wanted the dating site. So they got a billion-dollar video site instead."
+  },
+  {
+   "part": "outro",
+   "endcard": "NEW TRUE STORY TOMORROW",
+   "loc": {
+    "type": "startup",
+    "sign": "TUNE IN",
+    "board": [
+     "HOOK UP",
+     "VIDEO DATING"
+    ],
+    "props": [
+     {
+      "type": "oldComputer",
+      "at": [
+       2.6,
+       -3.0
+      ]
+     },
+     {
+      "type": "pizza",
+      "at": [
+       -2.4,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "shot": "mid",
+    "on": [
+     "chad",
+     "steve"
+    ],
+    "yaw": 0,
+    "move": "out"
+   },
+   "cast": [
+    {
+     "id": "chad",
+     "at": [
+      -0.7,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "laptop",
+     "face": 1
+    },
+    {
+     "id": "steve",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "pose": "wave",
+     "prop": "phone",
+     "face": -1
+    }
+   ],
+   "say": ""
+  }
+ ]
+}
