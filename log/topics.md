@@ -119,3 +119,4 @@
 - 2027-03-05: RESERVIERT (Batch 2) Chupa Chups: Enric Bernat put candy on a stick (1958), Salvador Dali drew the logo in under an hour (1969)
 - 2027-03-06: RESERVIERT (Batch 2) Tony Hawk landed the first 900 skateboard trick at X Games 1999 after many failed tries
 - 2027-03-08: RESERVIERT (Batch 2) Trampoline: George Nissen built the first from scrap steel and inner tubes (1930s, circus safety net idea), name from Spanish trampolin
+- 2027-01-13: RESERVIERT (long, Vorrat, Thread "Angry Birds->neu") Mars vs Hershey: M&Ms (Forrest Mars + Bruce Murrie, 1941) und Reese's Pieces/E.T. (Mars sagte Nein, Hershey ja) – Marken-Duell, kindgerecht; Teaser t1/t2 13.01. + t3 14.01.
