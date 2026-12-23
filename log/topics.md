@@ -113,3 +113,9 @@
 - 2027-03-30: RESERVIERT (Batch 5) Pringles: are they potato chips? (US FDA 1975 / UK court case over 'made from potato')
 - 2027-04-01: RESERVIERT (Batch 5) Guinness World Records began as an argument about the fastest game bird (Hugh Beaver 1951)
 - 2027-04-02: RESERVIERT (Batch 5) Gatorade invented for the Florida Gators (1965), players hated the taste, then won the Orange Bowl
+- 2027-03-01: RESERVIERT (Vorrat Batch 2) Hula hoop: Wham-O 1958, Australian kids twirling bamboo rings, plastic hoop $1.98, tens of millions sold in months
+- 2027-03-02: RESERVIERT (Batch 2) Pong: Atari's first test machine in Andy Capp's Tavern 1972 broke because the coin box overflowed with quarters
+- 2027-03-04: RESERVIERT (Batch 2) Minecraft: Notch's first version built in about six days (May 2009), Microsoft bought Mojang for $2.5 billion (2014)
+- 2027-03-05: RESERVIERT (Batch 2) Chupa Chups: Enric Bernat put candy on a stick (1958), Salvador Dali drew the logo in under an hour (1969)
+- 2027-03-06: RESERVIERT (Batch 2) Tony Hawk landed the first 900 skateboard trick at X Games 1999 after many failed tries
+- 2027-03-08: RESERVIERT (Batch 2) Trampoline: George Nissen built the first from scrap steel and inner tubes (1930s, circus safety net idea), name from Spanish trampolin
