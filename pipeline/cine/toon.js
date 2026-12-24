@@ -473,6 +473,28 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#8a5a3c'; x.save(); x.translate(18, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
     x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -95); x.quadraticCurveTo(-24 + w, -120, -12, -145); x.moveTo(6, -95); x.quadraticCurveTo(-4 - w, -120, 8, -145); x.stroke();
   }
+  else if (name === 'sstring') {   // 2026-12-24 (Silly String story): spray can shooting wavy colorful strings forward; arg = can color
+    x.rotate(-.05); const c = arg || '#2f8fe0'; x.fillStyle = c; rr(x, -34, -140, 68, 130, 12); x.fill(); x.stroke();
+    x.fillStyle = '#e8e8ee'; rr(x, -26, -166, 52, 30, 8); x.fill(); x.stroke(); x.fillStyle = '#ff4f7b'; rr(x, 8, -180, 30, 14, 5); x.fill(); x.stroke();
+    x.fillStyle = '#ffffff'; rr(x, -28, -108, 56, 56, 6); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7;
+    x.save(); if (facing < 0) x.scale(-1, 1); x.fillStyle = INK; x.font = '18px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('SILLY', 0, -88); x.fillText('STRING', 0, -68); x.restore();
+    const cols = ['#ff4f7b', '#ffd23f', '#2fd6a3', '#6b4de6', '#ff8a3d']; x.lineCap = 'round'; x.lineWidth = 9;
+    for (let i = 0; i < 5; i++) { x.strokeStyle = cols[i]; x.beginPath(); for (let k = 0; k <= 16; k++) { const px = 30 + k * 17 + i * 4, py = -176 - k * 2.5 + Math.sin(k * .9 + t * 9 + i * 1.3) * (6 + k * 1.3) + (i - 2) * 9; k ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); }
+    x.lineWidth = 7; x.strokeStyle = INK; }
+  else if (name === 'crystal') {   // 2026-12-24 (Magic 8 Ball story): glass crystal ball on a wooden stand
+    x.rotate(Math.sin(t * 2) * .04); x.fillStyle = '#7a5a3c'; x.beginPath(); x.moveTo(-40, 0); x.lineTo(40, 0); x.lineTo(26, -26); x.lineTo(-26, -26); x.closePath(); x.fill(); x.stroke(); x.fillStyle = 'rgba(170,215,255,.75)'; ellipse(x, 0, -100, 70, 70); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.7)'; ellipse(x, -24, -126, 18, 11); x.fill(); const sp = (t * 2) % 1; x.fillStyle = '#fff'; ellipse(x, 20, -90, 6 * sp, 6 * sp); x.fill(); }
+  else if (name === 'eightball') {   // 2026-12-24 (Magic 8 Ball story): black 8 ball, wobbles; arg = answer text (shows the blue window with a white triangle instead of the 8)
+    x.rotate(Math.sin(t * 7) * .12); x.fillStyle = '#17171d'; ellipse(x, 0, -80, 78, 78); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.28)'; ellipse(x, -28, -112, 22, 14); x.fill();
+    if (arg) { x.fillStyle = '#2a4fd8'; ellipse(x, 0, -80, 38, 38); x.fill(); x.lineWidth = 4; x.stroke(); x.fillStyle = '#dfe9ff'; x.beginPath(); x.moveTo(-26, -92); x.lineTo(26, -92); x.lineTo(0, -52); x.closePath(); x.fill(); x.lineWidth = 7;
+      x.save(); if (facing < 0) x.scale(-1, 1); x.fillStyle = '#1d3fa8'; x.font = '15px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(arg.slice(0, 7).toUpperCase(), 0, -80); x.restore(); }
+    else { x.fillStyle = '#ffffff'; ellipse(x, 0, -88, 32, 32); x.fill(); x.lineWidth = 4; x.stroke(); x.lineWidth = 7; x.save(); if (facing < 0) x.scale(-1, 1); x.fillStyle = INK; x.font = '46px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('8', 0, -86); x.restore(); } }
+  else if (name === 'tots') {   // 2026-12-24 (Tater Tots story): red paper tray of golden potato barrels with steam; arg 'one' = a single big tot
+    x.rotate(-.04); const f = (cx, cy, r) => { x.fillStyle = '#e0a23c'; rr(x, cx - 16 * r, cy - 22 * r, 32 * r, 44 * r, 14 * r); x.fill(); x.stroke(); x.fillStyle = '#9a5f1e'; for (const [dx, dy] of [[-5, -8], [6, 2], [-4, 10]]) { ellipse(x, cx + dx * r, cy + dy * r, 3 * r, 3 * r); x.fill(); } };
+    if (arg === 'one') { x.rotate(.25); f(0, -80, 2.2); }
+    else { for (const [cx, cy, rot] of [[-40, -78, -.3], [-10, -92, .1], [24, -80, .35], [44, -64, -.15], [-24, -58, .25], [8, -62, -.4]]) { x.save(); x.translate(cx, cy); x.rotate(rot); f(0, 0, 1); x.restore(); }
+      x.fillStyle = '#e8402f'; x.beginPath(); x.moveTo(-70, -60); x.lineTo(70, -60); x.lineTo(54, 0); x.lineTo(-54, 0); x.closePath(); x.fill(); x.stroke(); x.fillStyle = '#fff'; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(-40 + i * 38, -58); x.lineTo(-28 + i * 38, -58); x.lineTo(-24 + i * 33, -4); x.lineTo(-34 + i * 33, -4); x.closePath(); x.fill(); } }
+    x.strokeStyle = 'rgba(255,255,255,.85)'; x.lineWidth = 6; x.lineCap = 'round'; for (const sx of [-30, 5, 38]) { x.beginPath(); x.moveTo(sx, -130); x.quadraticCurveTo(sx + 12 + Math.sin(t * 3 + sx) * 6, -150, sx - 4, -172 - ((t * 20 + sx) % 14)); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; }
   else if (name === 'moth') {   // 2026-12-24 (first computer bug story): logbook page with a big moth taped on it, wings flutter; arg 'live' = just the fluttering moth
     const live = arg === 'live', fl = Math.sin(t * 14) * .35; x.rotate(-.05);
     if (!live) { x.fillStyle = '#f4efe2'; rr(x, -85, -185, 170, 190, 6); x.fill(); x.stroke(); x.lineWidth = 3; x.strokeStyle = 'rgba(60,70,120,.6)'; for (let y = -165; y < -10; y += 22) { x.beginPath(); x.moveTo(-70, y); x.lineTo(70, y); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = 'rgba(255,240,170,.9)'; x.fillRect(-26, -128, 52, 16); x.strokeRect(-26, -128, 52, 16); }

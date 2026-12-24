@@ -1,0 +1,57 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+LAB={"type":"lab","board":"BROKEN BONES","props":[{"type":"microscope","at":[2.6,-3.4]}]}
+LAB2={"type":"lab","board":"500 NOZZLES","props":[{"type":"testTubes","at":[-2.8,-3.4]}]}
+OFFICE={"type":"hq","sign":"TOY COMPANY"}
+TOWN={"type":"town","sign":"TELEGRAM"}
+PARTY={"type":"living","tv":False,"wall":"#f4efe2","props":[{"type":"balloons","at":[-3.2,-4.6]},{"type":"giftBox","at":[3.0,-4.0]}]}
+beats=[
+ dict(part="hook",loc=LAB,cam=C("mid",["leo","pat"],10,"push",focus="leo",dist=5.9),
+  cams=[["bones",C("close","leo",-10,"in",focus="leo")]],
+  cast=[dict(id="leo",at=[-0.9,-2.6],pose="point",prop="sstring:#2f8fe0",then=["excited","bones"],face=1),
+        dict(id="pat",at=[1.0,-2.6],pose="scared",then=["shock","bones"],face=-1)],
+  card=dict(big="FIX BONES",sub="WITH A SPRAY CAN",at=0,color="lemon"),
+  say="This party toy was meant to fix broken bones."),
+ dict(part="setup",loc=LAB,cam=C("mid",["leo","pat"],-12,"in",focus="leo",dist=5.9),
+  cams=[["cast",C("close","pat",12,"in",focus="pat")]],
+  cast=[dict(id="leo",at=[-0.9,-2.6],pose="present",prop="sstring:#2f8fe0",then=["pitch","cast"],face=1),
+        dict(id="pat",at=[1.0,-2.6],pose="sad",then=["think","cast"],face=-1)],
+  card=dict(big="INSTANT CAST",sub="SPRAY ON, DONE",at="instant",color="mint"),
+  say="Inventor Leonard Fish dreamed of a spray that makes an instant cast for a broken arm. So he tested hundreds of different nozzles."),
+ dict(part="mock",loc=LAB2,cam=C("mid",["leo"],12,"push",focus="leo",dist=5),
+  cams=[["wiggly",C("close","leo",-12,"in",focus="leo")]],
+  cast=[dict(id="leo",at=[-0.2,-2.6],pose="slam",prop="sstring:#ff4f7b",then=["shock","wiggly"],face=1)],
+  card=dict(big="NOT A CAST",sub="A WIGGLY STRING",at="wiggly",color="berry"),
+  say="Then one nozzle shot out a long, wiggly string that flew across the room. It was a terrible cast. But it was so much fun!"),
+ dict(part="esc1",level=1,loc=OFFICE,cam=C("mid",["leo","boss"],10,"in",focus="boss",dist=5.9),
+  cams=[["leave",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[1.0,-2.4],pose="cross",then=["angry","leave"],face=-1),
+        dict(id="leo",at=[-0.9,-2.4],enter=[-6,0],pose="pitch",prop="sstring:#2fd6a3",then=["point","leave"],face=1)],
+  card=dict(big="WHAM-O",sub="TOY COMPANY",at="Wham-O",color="lemon"),
+  say="He took it to the toy company Wham-O. As the story goes, he sprayed the whole meeting, and they asked him to leave."),
+ dict(part="esc2",level=2,loc=TOWN,cam=C("mid",["leo","clerk"],-10,"in",focus="clerk",dist=6),
+  cams=[["cans",C("close","leo",12,"in",focus="leo")]],
+  cast=[dict(id="clerk",at=[1.0,-1.2],enter=[5,0],pose="present",prop="envelope",then=["point","cans"],face=-1),
+        dict(id="leo",at=[-0.9,-1.2],pose="sad",prop="sstring:#2f8fe0",then=["surprised","cans"],face=1)],
+  card=dict(big="24 CANS",sub="TEST ORDER",at="twenty-four",color="mint"),
+  say="But a day later, a telegram arrived. Wham-O wanted twenty-four cans for a test."),
+ dict(part="esc3",level=3,loc=OFFICE,cam=C("mid",["leo","boss"],-10,"in",focus="boss",dist=5.9),
+  cams=[["deal",C("close","boss",10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[1.0,-2.2],pose="write",prop="contract",then=["proud","deal"],face=-1),
+        dict(id="leo",at=[-0.9,-2.2],pose="cheer",prop="sstring:#ffd23f",then=["dance","deal"],face=1)],
+  card=dict(big="DEAL SIGNED",sub="WITHIN WEEKS",at="deal",color="lemon"),
+  say="Within weeks they signed a deal, and the stuff went on sale as Silly String."),
+ dict(part="payoff",loc=PARTY,cam=C("mid",["kid","leo","boss"],-20,"in",focus="leo",dist=7),
+  cams=[["birthday",C("close","kid",-12,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-1.5,-3.0],pose="cheer",prop="sstring:#ff4f7b",then=["dance","birthday"],face=1),
+        dict(id="leo",at=[0.2,-3.0],pose="proud",prop="sstring:#2fd6a3",then=["wave","birthday"],face=1),
+        dict(id="boss",at=[1.8,-3.0],enter=[6,-1],pose="laugh",then=["clap","birthday"],face=-1)],
+  card=dict(big="PARTY IN A CAN",sub="NOT A CAST",at="birthday",color="berry"),
+  say="A spray that could never fix a bone ended up at every birthday party."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PARTY,cam=C("mid",["kid","leo","boss"],0,"out",dist=7.5),
+  cast=[dict(id="kid",at=[-1.5,-3.0],pose="cheer",prop="sstring:#ff4f7b",face=1),dict(id="leo",at=[0.2,-3.0],pose="wave",face=1),dict(id="boss",at=[1.8,-3.0],pose="cheer",face=-1)],say="")
+]
+save('2027-07-05',{"style":"cine","slug":"silly_string_was_a_broken_bone_spray","length":"medium",
+ "highlight":["broken bones","instant cast","wiggly string","Wham-O","twenty-four cans","Silly String"],
+ "caps":[["twenty-four cans","24 CANS"]],
+ "cast":{"leo":{"preset":"inventor2"},"pat":{"preset":"student1"},"boss":{"preset":"ceo1"},"clerk":{"preset":"mail1"},"kid":{"preset":"student2"}},
+ "beats":beats})
