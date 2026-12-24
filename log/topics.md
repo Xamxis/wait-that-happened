@@ -212,3 +212,9 @@
 - 2027-07-17: RESERVIERT (Vorrat Reserve Batch M) Jamaican bobsled team Calgary 1988 (Cool Runnings): started from pushcart derby, crashed, carried sled across the line
 - 2027-07-19: RESERVIERT (Vorrat Reserve Batch M) Eddie the Eagle: Michael Edwards, British ski jumper Calgary 1988, last place, Eddie the Eagle rule
 - 2027-07-20: RESERVIERT (Vorrat Reserve Batch M) Charles Goodyear: rubber + sulfur dropped on hot stove, vulcanization 1839, laughed at
+- 2027-06-26: RESERVIERT (Vorrat Reserve Batch K) Jurassic Park dinosaur sounds: T. rex roar = baby elephant + tiger + alligator, raptors = tortoises mating (Gary Rydstrom)
+- 2027-06-28: RESERVIERT (Vorrat Reserve Batch K) Saran Wrap discovered by accident (Dow Chemical lab 1933, goo on glassware)
+- 2027-06-29: RESERVIERT (Vorrat Reserve Batch K) Kinder Surprise egg banned in the USA (1938 law, border fines)
+- 2027-07-01: RESERVIERT (Vorrat Reserve Batch K) Emoji: Shigetaka Kurita 1999, 176 emoji in 12x12 pixels
+- 2027-07-02: RESERVIERT (Vorrat Reserve Batch K) Whoopee cushion invention (check facts)
+- 2027-07-03: RESERVIERT (Vorrat Reserve Batch K) Sandwich named after Earl of Sandwich (disputed, 'according to')
