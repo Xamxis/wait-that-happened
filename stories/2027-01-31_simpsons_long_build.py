@@ -341,7 +341,7 @@ story = {
            ['two thousand nine', '2009'], ['twenty twelve', '2012'], ['April nineteenth', 'April 19'], ['October eleventh', 'October 11'], ['forty-eight', '48'], ['thirteen million', '13 million'],
            ['thirty-three million', '33 million'], ['two billion dollars', '$2 billion'], ['one million', '1 million'], ['eight hundred', '800'], ['ninety-nine to one', '99 to 1'], ['thirty-five years', '35 years'], ['thirty-eighth', '38th']],
   'cast': CAST,
-  'thumb': {'top': 'DRAWN IN A WAITING ROOM', 'big': 'THE SIMPSONS', 'pill': 'THE BOSSES SAID IT WOULD FAIL', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
+  'thumb': {'top': 'DOODLED IN A HURRY', 'big': 'THE SIMPSONS', 'pill': 'THE BOSSES SAID IT WOULD FAIL', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
             'cast': [{'id': 'diller', 'pose': 'laugh', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
   'beats': B,
 }
