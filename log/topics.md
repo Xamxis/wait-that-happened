@@ -146,12 +146,12 @@
 - 2027-04-26: (Vorrat Batch C) Computer mouse: Douglas Engelbart (SRI), engineer Bill English built wooden prototype (1964) with two metal wheels, cord = tail -> 'mouse', 9 Dec 1968 90-minute demo in San Francisco (video conferencing, text editing), patent filed 1967, granted 17 Nov 1970
 - 2027-04-27: (Vorrat Batch C) Wordle: Josh Wardle made it for his partner (Palak Shah), public Oct 2021, ~90 players on 1 Nov, ~300,000 by end of Dec, no ads, ~$100/month to run, New York Times bought it 31 Jan 2022 for a price reported in the low seven figures
 - 2027-03-07: RESERVIERT (long, Vorrat, Thread "Produce new long video E") Star Wars: Lucas gave up a $500K extra directing fee for merchandising + sequel rights, Fox agreed (thought toys worthless), Mego turned toys down, Kenner empty-box Christmas 1977, Lucasfilm sold to Disney $4.05B (2012); Teaser t1/t2 07.03. + t3 08.03.
-- 2027-04-29: RESERVIERT (Vorrat Batch D) Hawaiian pizza was invented in Canada (Sam Panopoulos, 1962)
-- 2027-04-30: RESERVIERT (Vorrat Batch D) Lava lamp began as a pub egg timer (Edward Craven Walker, 1963)
-- 2027-05-01: RESERVIERT (Vorrat Batch D) Windows Solitaire was made to teach people to use a mouse
-- 2027-05-03: RESERVIERT (Vorrat Batch D) First webcam watched a coffee pot (Cambridge, 1991)
-- 2027-05-04: RESERVIERT (Vorrat Batch D) Uno: barber Merle Robbins sold it (1972)
-- 2027-05-06: RESERVIERT (Vorrat Batch D) Jenga: Leslie Scott, name means "build" in Swahili
+- 2027-04-29: (Vorrat Reserve Batch D) Hawaiian pizza was invented in Canada: Sam Panopoulos, Satellite restaurant in Chatham, Ontario, 1962, pineapple + ham, people called it crazy, named after the canned pineapple brand (Canadian Encyclopedia, CBC)
+- 2027-04-30: (Vorrat Reserve Batch D) Lava lamp began as a pub egg timer: Edward Craven Walker saw a glass shaker with floating blobs used to time boiled eggs, years of work, Astro Lamp 1963, millions sold per year (Smithsonian, History.com)
+- 2027-05-01: (Vorrat Reserve Batch D) Windows Solitaire was added to teach mouse drag and drop; written by summer intern Wes Cherry (1988); ~35M monthly players by 2020 per Microsoft (Wikipedia, The Register)
+- 2027-05-03: (Vorrat Reserve Batch D) First webcam watched the Trojan Room coffee pot at Cambridge (1991, to avoid walking to an empty pot), on the web Nov 1993, switched off Aug 2001, coffee machine sold for GBP 3,350 (Cambridge, Wikipedia)
+- 2027-05-04: (Vorrat Reserve Batch D) UNO: barber Merle Robbins (Reading, Ohio) made it after arguing with his son about Crazy Eights rules (1971), first decks sold in his barbershop, sold 1972 for $50,000 + 10 cents per game (Wikipedia, Museum of Play)
+- 2027-05-06: (Vorrat Reserve Batch D) Jenga: Leslie Scott's block game (grew up in Africa, family stacked wooden blocks), name is Swahili for 'to build', Hasbro wanted a new name, she refused (Museum of Play, Kotaku)
 - 2027-02-28: RESERVIERT (long, Vorrat, Thread "Produce new long video C") Airbnb: air mattresses on the floor, investors said no, founders sold collectible cereal boxes (Obama O's / Cap'n McCain's) to stay afloat; Teaser t1/t2 28.02. + t3 01.03. (Teaser-Threads)
 
 - 2027-02-24: RESERVIERT (long, Vorrat, Thread "Produce new long video B") Pokemon Go: Google Maps April Fools 2014 Pokemon Challenge -> Niantic (Hanke) -> Ingress -> Pokemon Go July 2016 (servers crashed, 500M downloads), Nintendo stock jump then fall; Teaser t1/t2 24.02. + t3 25.02.- 2027-02-21: RESERVIERT (long, Vorrat, Thread "Produce new long video A") KFC / Colonel Sanders: 65-year-old with a pressure-cooker chicken recipe, told no by (company says) 1,009 restaurants, first franchise 1952, sold 1964; Teaser t1/t2 21.02. + t3 22.02.

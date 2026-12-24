@@ -420,9 +420,9 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     for (let i = 0; i < 3; i++) { const ph = (t * 1.6 + i / 3) % 1; x.fillStyle = '#e8e0f0'; ellipse(x, -10 + i * 10 + ph * 20 * (i - 1), -165 - Math.sin(ph * Math.PI) * 50, 9, 6); x.fill(); x.stroke(); }
   }
   else if (name === 'cards') {   // 2026-12-10: fan of small flower playing cards (red/black/white), fan opens and closes a bit
-    const sp = .22 + Math.sin(t * 2) * .05; x.rotate(-.1); const C = ['#e03a3a', '#fbfbf6', '#1d1d24', '#fbfbf6', '#e03a3a'];
+    const sp = .22 + Math.sin(t * 2) * .05; x.rotate(-.1); const UNO = arg === 'uno'; const C = UNO ? ['#e03a3a', '#ffd23f', '#2f9a3a', '#2f6ad6', '#e03a3a'] : ['#e03a3a', '#fbfbf6', '#1d1d24', '#fbfbf6', '#e03a3a'];
     for (let i = 0; i < 5; i++) { x.save(); x.rotate((i - 2) * sp); x.fillStyle = C[i]; rr(x, -26, -120, 52, 84, 6); x.fill(); x.stroke();
-      x.fillStyle = i % 2 ? '#e03a3a' : '#ffd23f'; ellipse(x, 0, -90, 11, 11); x.fill(); x.fillStyle = '#2f9a3a'; x.fillRect(-3, -78, 6, 22); x.restore(); }
+      if (UNO) { x.fillStyle = '#fbfbf6'; ellipse(x, 0, -78, 17, 24); x.fill(); x.stroke(); x.fillStyle = INK; x.font = '26px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(i + 1), 0, -76); x.restore(); continue; } x.fillStyle = i % 2 ? '#e03a3a' : '#ffd23f'; ellipse(x, 0, -90, 11, 11); x.fill(); x.fillStyle = '#2f9a3a'; x.fillRect(-3, -78, 6, 22); x.restore(); }
   }
   else if (name === 'ricebowl') {   // 2026-12-10: bowl of instant rice with steam + chopsticks
     x.rotate(-.06); x.fillStyle = '#fbfbf6'; x.beginPath(); x.ellipse(0, -60, 54, 34, 0, Math.PI, 0); x.closePath(); x.fill(); x.stroke();
@@ -763,10 +763,10 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
       x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 6; for (let i = 0; i < 3; i++) { const ph = (t * .9 + i / 3) % 1; x.globalAlpha = 1 - ph; ellipse(x, Math.sin(ph * 6 + i) * 10, -130 - ph * 70, 8 + ph * 8, 8 + ph * 8); x.stroke(); } x.globalAlpha = 1; x.strokeStyle = INK; x.lineWidth = 7; }
     else leg(0, -100, -.2, 1.2); }
   else if (name === 'pizza') {   // 2027-02 Vorrat (Pac-Man story): round pizza held up flat-on, one slice missing (arg 'full' = whole pizza); the gap 'chomps'
-    x.rotate(Math.sin(t * 3) * .05); const gap = arg === 'full' ? 0 : .42 + Math.sin(t * 7) * .08; const cy = -90;
+    x.rotate(Math.sin(t * 3) * .05); const gap = (arg === 'full' || arg === 'hawaii') ? 0 : .42 + Math.sin(t * 7) * .08; const cy = -90;
     x.fillStyle = '#e0a050'; x.beginPath(); x.moveTo(0, cy); x.arc(0, cy, 86, gap, Math.PI * 2 - gap); x.closePath(); x.fill(); x.stroke();
     x.fillStyle = '#ffd23f'; x.beginPath(); x.moveTo(0, cy); x.arc(0, cy, 70, gap + .04, Math.PI * 2 - gap - .04); x.closePath(); x.fill();
-    x.fillStyle = '#d8302a'; for (const [a, r] of [[1, 40], [2.2, 50], [3.1, 30], [3.9, 52], [4.9, 42], [5.6, 24], [1.8, 16]]) { if (gap && (a < gap + .2 || a > Math.PI * 2 - gap - .2)) continue; ellipse(x, Math.cos(a) * r, cy + Math.sin(a) * r, 11, 11); x.fill(); x.lineWidth = 3; x.stroke(); x.lineWidth = 7; } }
+    let hi = 0; x.fillStyle = '#d8302a'; for (const [a, r] of [[1, 40], [2.2, 50], [3.1, 30], [3.9, 52], [4.9, 42], [5.6, 24], [1.8, 16]]) { if (gap && (a < gap + .2 || a > Math.PI * 2 - gap - .2)) continue; if (arg === 'hawaii') { x.fillStyle = (hi++ % 2) ? '#f58a9e' : '#ffc61a'; ellipse(x, Math.cos(a) * r, cy + Math.sin(a) * r, 13, 13); } else ellipse(x, Math.cos(a) * r, cy + Math.sin(a) * r, 11, 11); x.fill(); x.lineWidth = 3; x.stroke(); x.lineWidth = 7; } }
   else if (name === 'earmuffs') {   // 2027-02 Vorrat (earmuffs story): wire band with two fur pads, held up; arg = fur color
     x.rotate(Math.sin(t * 3) * .1); x.strokeStyle = INK; x.lineWidth = 12; x.beginPath(); x.arc(0, -60, 62, Math.PI * 1.05, Math.PI * 1.95); x.stroke(); x.strokeStyle = '#9aa0a8'; x.lineWidth = 6; x.beginPath(); x.arc(0, -60, 62, Math.PI * 1.05, Math.PI * 1.95); x.stroke();
     x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = arg || '#8a5a32'; for (const s of [-1, 1]) { ellipse(x, s * 62, -52, 30, 36); x.fill(); x.stroke(); } }
@@ -807,6 +807,7 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = 'rgba(0,0,0,.22)'; for (const [dx, dy] of [[-50, -70], [-30, -40], [-52, -48], [-18, -66], [20, -50], [44, -78], [30, -28], [52, -58]]) x.fillRect(dx, dy, 12, 12);
     x.fillStyle = top; x.beginPath(); x.moveTo(0, -160); x.lineTo(70, -125); x.lineTo(0, -90); x.lineTo(-70, -125); x.closePath(); x.fill(); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.28)'; x.beginPath(); x.moveTo(0, -150); x.lineTo(34, -133); x.lineTo(0, -116); x.lineTo(-34, -133); x.closePath(); x.fill(); }
+<<<<<<< HEAD
   else if (name === 'crayon') {   // 2027-03 Vorrat (Crayola story, own drawing, no logo): wax crayon with paper wrapper + pointed tip; arg = color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(-.35 + Math.sin(t * 3) * .06);
     x.fillStyle = c; rr(x, -22, -140, 44, 150, 6); x.fill(); x.stroke();
@@ -821,6 +822,27 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     const c = (arg && arg[0] === '#') ? arg : '#2fd6a3'; const b = Math.abs(Math.sin(t * 4)) * 40;
     x.fillStyle = c; ellipse(x, 0, -55 - b, 52, 52); x.fill(); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.65)'; ellipse(x, -18, -78 - b, 14, 9); x.fill(); x.fillStyle = 'rgba(0,0,0,.14)'; ellipse(x, 14, -38 - b, 30, 20); x.fill(); }
+=======
+  else if (name === 'lavalamp') {   // 2027-04 Vorrat Batch D (lava lamp story, own drawing): rocket-shaped lamp, glowing liquid, wax blobs rise and sink; arg = wax/glow color
+    const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(Math.sin(t * 2) * .03);
+    x.fillStyle = '#c9a23a'; x.beginPath(); x.moveTo(-34, 10); x.lineTo(34, 10); x.lineTo(24, -26); x.lineTo(-24, -26); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#8fd8ff'; x.beginPath(); x.moveTo(-24, -26); x.lineTo(24, -26); x.quadraticCurveTo(34, -110, 8, -190); x.lineTo(-8, -190); x.quadraticCurveTo(-34, -110, -24, -26); x.closePath(); x.fill(); x.stroke();
+    x.save(); x.clip(); for (let i = 0; i < 4; i++) { const ph = (t * .5 + i / 4) % 1, yy = -34 - ph * 140, r = 11 + Math.sin(ph * Math.PI) * 9; x.fillStyle = c; ellipse(x, Math.sin(ph * 6 + i) * 6, yy, r, r * 1.25); x.fill(); } x.fillStyle = c; ellipse(x, 0, -34, 22, 12); x.fill(); x.restore();
+    x.fillStyle = '#c9a23a'; x.beginPath(); x.moveTo(-9, -190); x.lineTo(9, -190); x.lineTo(0, -214); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.55)'; ellipse(x, -13, -110, 4, 28); x.fill(); x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'coffeepot') {   // 2027-04 Vorrat Batch D (coffee-cam story, own drawing): glass coffee pot with black handle, coffee level, steam; arg 'empty' = empty pot
+    const emp = arg === 'empty'; x.rotate(Math.sin(t * 2.5) * .03);
+    x.fillStyle = INK; rr(x, 34, -92, 22, 70, 9); x.fill(); x.fillStyle = '#cfeaf5'; x.beginPath(); x.moveTo(-40, 0); x.lineTo(40, 0); x.lineTo(46, -120); x.lineTo(-46, -120); x.closePath(); x.fill(); x.stroke();
+    if (!emp) { x.fillStyle = '#4a2a14'; x.beginPath(); x.moveTo(-40, 0); x.lineTo(40, 0); x.lineTo(43, -78); x.lineTo(-43, -78); x.closePath(); x.fill(); }
+    x.fillStyle = INK; rr(x, -52, -134, 104, 18, 8); x.fill();
+    x.fillStyle = 'rgba(255,255,255,.6)'; rr(x, -30, -108, 8, 70, 4); x.fill();
+    if (!emp) { x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 6; for (let i = 0; i < 2; i++) { const ph = (t * .8 + i * .5) % 1; x.beginPath(); x.moveTo(-14 + i * 28, -140 - ph * 30); x.quadraticCurveTo(-4 + i * 28, -160 - ph * 30, -14 + i * 28, -180 - ph * 30); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; } }
+  else if (name === 'jenga') {   // 2027-04 Vorrat Batch D (Jenga story, own drawing): wobbly tower of wooden blocks, layers cross; arg 'fall' = lopsided tower with loose block
+    const fall = arg === 'fall'; x.rotate(Math.sin(t * 5) * (fall ? .06 : .02)); const W = 100, Hh = 22;
+    for (let i = 0; i < 9; i++) { const y = -i * Hh - Hh; x.fillStyle = i % 2 ? '#d9a05a' : '#c58a3e'; const off = fall ? Math.sin(i * 2.1) * 10 : 0;
+      if (i % 2) { rr(x, -W / 2 + off, y, W, Hh, 3); x.fill(); x.stroke(); } else { for (let k = -1; k <= 1; k++) { rr(x, -W / 2 + off + (k + 1) * (W / 3) , y, W / 3 - 3, Hh, 3); x.fill(); x.stroke(); } } }
+    if (fall) { x.fillStyle = '#c58a3e'; x.save(); x.translate(70, -40 - Math.abs(Math.sin(t * 4)) * 30); x.rotate(.5); rr(x, -26, -8, 52, 16, 3); x.fill(); x.stroke(); x.restore(); } }
+>>>>>>> 419badd (wip)
   else if (name === 'lollipop') {   // 2027-03 Vorrat Batch 2 (Chupa Chups story, own drawing, no logo): round swirl candy on a white stick; arg = candy color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(-.12 + Math.sin(t * 2.5) * .06);
     x.fillStyle = '#fff'; rr(x, -6, -110, 12, 130, 5); x.fill(); x.stroke();
