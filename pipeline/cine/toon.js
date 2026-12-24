@@ -1007,6 +1007,45 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = c; ellipse(x, 0, -160, 56, 56); x.fill(); x.stroke();
     x.strokeStyle = '#fff'; x.lineWidth = 9; x.beginPath(); for (let a = 0; a < 15; a += .25) { const rad = 4 + a * 3.3; x.lineTo(Math.cos(a) * rad, -160 + Math.sin(a) * rad); } x.stroke();
     x.fillStyle = 'rgba(255,255,255,.55)'; ellipse(x, -22, -184, 10, 7); x.fill(); x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'gummy') {   // 2027-06 Batch K (Haribo story, own drawing): translucent gummy bear, bobs; arg = color
+    const c = (arg && arg[0] === '#') ? arg : '#ff4f3d'; x.rotate(Math.sin(t * 3) * .08); x.lineWidth = 6; x.translate(0, Math.abs(Math.sin(t * 3)) * -6); x.scale(1.5, 1.5);
+    x.fillStyle = c; ellipse(x, -22, -112, 11, 11); x.fill(); x.stroke(); ellipse(x, 22, -112, 11, 11); x.fill(); x.stroke();
+    rr(x, -30, -36, 18, 30, 8); x.fill(); x.stroke(); rr(x, 12, -36, 18, 30, 8); x.fill(); x.stroke();
+    rr(x, -36, -96, 72, 66, 26); x.fill(); x.stroke(); ellipse(x, 0, -104, 30, 26); x.fill(); x.stroke();
+    rr(x, -48, -92, 14, 34, 7); x.fill(); x.stroke(); rr(x, 34, -92, 14, 34, 7); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.55)'; ellipse(x, -14, -112, 8, 5); x.fill(); ellipse(x, -18, -78, 6, 10); x.fill();
+    x.fillStyle = INK; ellipse(x, -10, -106, 3, 4); x.fill(); ellipse(x, 10, -106, 3, 4); x.fill(); ellipse(x, 0, -96, 5, 3.5); x.fill(); }
+  else if (name === 'whoopee') {   // 2027-06 Batch K (whoopee cushion story, own drawing): round tan rubber cushion with small mouthpiece; arg 'big' = puffed up and wobbling
+    const big = arg === 'big', k = big ? 1 + Math.sin(t * 9) * .06 : 1; x.rotate(-.1); x.lineWidth = 6; x.scale(1.3, 1.3);
+    x.fillStyle = '#d9a35c'; ellipse(x, 0, -40, 62 * k, (big ? 40 : 22) * k); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.4)'; ellipse(x, -20, -(big ? 52 : 46), 20, 6); x.fill();
+    x.fillStyle = '#b87a35'; rr(x, 56, -46, 30, 14, 5); x.fill(); x.stroke();
+    x.strokeStyle = '#8a5a22'; x.lineWidth = 3; for (const a of [-.9, 0, .9]) { x.beginPath(); x.moveTo(a * 38, -40 - (big ? 30 : 14)); x.lineTo(a * 30, -40 + (big ? 30 : 14)); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'wrap') {   // 2027-06 Batch K (Saran story, own drawing): roll of clingy film on a cardboard tube; arg 'green' = dark green goo-film, default clear; a sheet flutters
+    const g = arg === 'green'; x.rotate(-.1 + Math.sin(t * 2) * .03); x.lineWidth = 6;
+    x.fillStyle = '#d8b88a'; rr(x, -70, -62, 140, 44, 8); x.fill(); x.stroke();
+    x.fillStyle = g ? 'rgba(38,120,60,.85)' : 'rgba(200,235,255,.65)'; ellipse(x, 70, -40, 22, 30); x.fill(); x.stroke(); x.fillStyle = '#d8b88a'; ellipse(x, 70, -40, 8, 12); x.fill();
+    x.fillStyle = g ? 'rgba(38,120,60,.8)' : 'rgba(200,235,255,.6)'; x.beginPath(); x.moveTo(-70, -60); x.quadraticCurveTo(-110, -90 + Math.sin(t * 4) * 12, -130, -40 + Math.sin(t * 5) * 10); x.lineTo(-120, -10); x.quadraticCurveTo(-90, -30, -70, -20); x.closePath(); x.fill(); x.stroke(); }
+  else if (name === 'kindeg') {   // 2027-06 Batch K (Kinder Surprise story, own drawing, no logo): red+white chocolate egg in foil; arg 'open' = yellow toy figure pops out
+    const o = arg === 'open'; x.rotate(Math.sin(t * 4) * .08); x.lineWidth = 6;
+    x.fillStyle = '#fff'; ellipse(x, 0, -70, 44, 58); x.fill(); x.stroke();
+    x.fillStyle = '#e03a3a'; x.beginPath(); x.ellipse(0, -70, 44, 58, 0, 0, Math.PI); x.lineTo(44, -62); x.fill(); x.stroke();
+    x.fillStyle = '#e03a3a'; x.beginPath(); x.ellipse(0, -70, 44, 58, 0, .2, Math.PI - .2); x.fill();
+    x.fillStyle = '#ffd23f'; ellipse(x, 0, -92, 16, 12); x.fill(); x.stroke();
+    if (o) { x.fillStyle = '#2fd6a3'; rr(x, -12, -150, 24, 34, 8); x.fill(); x.stroke(); x.fillStyle = '#ffd23f'; ellipse(x, 0, -160, 12, 12); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, -4, -162, 2, 3); x.fill(); ellipse(x, 4, -162, 2, 3); x.fill(); } }
+  else if (name === 'pixmoji') {   // 2027-06 Batch K (Emoji story, own drawing): big 12x12-pixel smiley face on a grid; arg = face color
+    const c = (arg && arg[0] === '#') ? arg : '#ffd23f'; x.rotate(-.06); x.scale(1.2, 1.2); const P = 14, ox = -6 * P, oy = -12 * P - 10;
+    const M = ['....####....', '..########..', '.##########.', '.##########.', '############', '############', '############', '############', '.##########.', '.##########.', '..########..', '....####....'];
+    const eyes = new Set(['3,3', '4,3', '3,4', '4,4', '7,3', '8,3', '7,4', '8,4']), mouth = new Set(['2,7', '3,8', '4,9', '5,9', '6,9', '7,9', '8,8', '9,7']);
+    x.fillStyle = '#f4f1e8'; rr(x, ox - 8, oy - 8, 12 * P + 16, 12 * P + 16, 8); x.fill(); x.strokeStyle = INK; x.lineWidth = 6; x.stroke();
+    for (let r = 0; r < 12; r++) for (let q = 0; q < 12; q++) { if (M[r][q] !== '#') continue; x.fillStyle = (eyes.has(q + ',' + r) || mouth.has(q + ',' + r)) ? INK : c; x.fillRect(ox + q * P, oy + r * P, P - 1, P - 1); }
+    x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'critter') {   // 2027-06 Batch K (Jurassic Park sounds story, own drawing): plush-style animal head; arg = elephant | tiger | gator
+    const a = arg || 'elephant'; x.rotate(Math.sin(t * 3) * .07); x.lineWidth = 6; x.scale(1.3, 1.3);
+    if (a === 'elephant') { x.fillStyle = '#9aa6b8'; ellipse(x, -52, -76, 30, 36); x.fill(); x.stroke(); ellipse(x, 52, -76, 30, 36); x.fill(); x.stroke(); ellipse(x, 0, -76, 42, 44); x.fill(); x.stroke(); x.beginPath(); x.moveTo(-10, -62); x.quadraticCurveTo(-8 + Math.sin(t * 5) * 8, -10, 14, -6); x.lineTo(24, -14); x.quadraticCurveTo(10, -30, 10, -62); x.closePath(); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, -16, -86, 4, 5); x.fill(); ellipse(x, 16, -86, 4, 5); x.fill(); }
+    else if (a === 'tiger') { x.fillStyle = '#ff8a3d'; ellipse(x, -34, -112, 12, 12); x.fill(); x.stroke(); ellipse(x, 34, -112, 12, 12); x.fill(); x.stroke(); ellipse(x, 0, -76, 46, 40); x.fill(); x.stroke(); x.fillStyle = INK; for (const sx of [-26, 26]) { x.save(); x.translate(sx, -90); x.rotate(sx * .02); x.fillRect(-3, -4, 6, 18); x.restore(); } ellipse(x, -16, -82, 4, 5); x.fill(); ellipse(x, 16, -82, 4, 5); x.fill(); x.fillStyle = '#fff'; ellipse(x, 0, -58, 22, 14); x.fill(); x.stroke(); x.fillStyle = '#ff4f7b'; ellipse(x, 0, -66, 6, 4); x.fill(); }
+    else { x.fillStyle = '#4fa05a'; rr(x, -70, -62, 140, 38, 16); x.fill(); x.stroke(); const m = Math.abs(Math.sin(t * 4)) * 14; x.fillStyle = '#3d8548'; rr(x, -70, -62 - m, 140, 20, 10); x.fill(); x.stroke(); x.fillStyle = '#fff'; for (let i = -3; i <= 3; i++) { x.beginPath(); x.moveTo(i * 18 - 5, -42); x.lineTo(i * 18, -32); x.lineTo(i * 18 + 5, -42); x.fill(); } x.fillStyle = INK; ellipse(x, -24, -70 - m, 5, 5); x.fill(); ellipse(x, 24, -70 - m, 5, 5); x.fill(); }
+  }
   else if (name === 'deck') {   // 2027-03 Vorrat Batch 2 (Tony Hawk story, own drawing, no logo): skateboard held up, bottom graphic + wheels; arg = deck color
     const c = (arg && arg[0] === '#') ? arg : '#ff8a3d'; x.rotate(-.18 + Math.sin(t * 3) * .05);
     x.fillStyle = c; rr(x, -38, -230, 76, 230, 38); x.fill(); x.stroke();
