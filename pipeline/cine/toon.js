@@ -1004,6 +1004,27 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#7fd3ff'; ellipse(x, 0, -125, 11, 11); x.fill(); x.stroke();
     const f = 40 + Math.sin(t * 30) * 12; x.fillStyle = '#ffd23f'; x.beginPath(); x.moveTo(-14, -20); x.quadraticCurveTo(0, -20 + f * 1.6, 14, -20); x.closePath(); x.fill(); x.fillStyle = '#ff8a3d'; x.beginPath(); x.moveTo(-8, -20); x.quadraticCurveTo(0, -20 + f, 8, -20); x.closePath(); x.fill(); }
   else if (name === 'burger') { x.fillStyle = '#e0a050'; x.beginPath(); x.ellipse(0, -40, 60, 34, 0, Math.PI, 0); x.fill(); x.stroke(); x.fillStyle = '#6b3a1f'; rr(x, -62, -42, 124, 22, 8); x.fill(); x.stroke(); x.fillStyle = '#e0a050'; rr(x, -58, -20, 116, 22, 8); x.fill(); x.stroke(); }
+  else if (name === 'duck') {   // 2027-06 (Batch H, rubber duck story, own drawing): yellow bath duck held up, bobs; arg 'big' = bigger
+    const k = arg === 'big' ? 1.5 : 1; x.scale(k, k); x.rotate(Math.sin(t * 3) * .08); x.lineWidth = 6;
+    x.fillStyle = '#ffd23f'; x.beginPath(); x.ellipse(0, -44, 56, 38, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(-52, -52); x.quadraticCurveTo(-84, -86, -64, -92); x.quadraticCurveTo(-52, -82, -40, -66); x.closePath(); x.fill(); x.stroke();
+    ellipse(x, 24, -102, 30, 30); x.fill(); x.stroke();
+    x.fillStyle = '#ff8a3d'; x.beginPath(); x.moveTo(48, -108); x.quadraticCurveTo(84, -108, 82, -94); x.quadraticCurveTo(66, -86, 48, -92); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = INK; ellipse(x, 28, -114, 5, 6); x.fill();
+    x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 5; x.beginPath(); x.ellipse(0, -50, 28, 18, 0, Math.PI * 1.1, Math.PI * 1.7); x.stroke(); }
+  else if (name === 'shark') {   // 2027-06 (Batch H, Jaws story, own drawing): grey cartoon shark held up, snaps its jaws; arg 'fin' = just a dorsal fin cutting through a zigzag wave
+    if (arg === 'fin') { const w = Math.sin(t * 4) * 6; x.lineWidth = 6; x.fillStyle = '#7d8b99'; x.beginPath(); x.moveTo(-34, -20); x.quadraticCurveTo(-10, -100 + w, 4, -150); x.quadraticCurveTo(24, -80, 44, -20); x.closePath(); x.fill(); x.stroke();
+      x.strokeStyle = '#7fd3ff'; x.lineWidth = 7; x.beginPath(); x.moveTo(-90, -14); for (let i = 0; i < 6; i++) x.lineTo(-90 + i * 36, -14 - (i % 2 ? 0 : 12)); x.stroke(); }
+    else { x.rotate(-.1 + Math.sin(t * 3) * .05); x.lineWidth = 6; const o = 10 + Math.abs(Math.sin(t * 5)) * 22;
+      x.fillStyle = '#7d8b99'; x.beginPath(); x.moveTo(-110, -50); x.quadraticCurveTo(-30, -130, 70, -66); x.lineTo(70, -40 - o * .2); x.quadraticCurveTo(-20, -20 + o * .2, -110, -50); x.closePath(); x.fill(); x.stroke();
+      x.beginPath(); x.moveTo(-18, -92); x.lineTo(-4, -138); x.lineTo(22, -80); x.closePath(); x.fill(); x.stroke();
+      x.beginPath(); x.moveTo(-110, -50); x.lineTo(-146, -86); x.lineTo(-138, -50); x.lineTo(-146, -16); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = '#fff'; x.beginPath(); x.moveTo(70, -52); x.lineTo(20, -34 + o * .4); for (let i = 0; i < 4; i++) { x.lineTo(20 + i * 14 + 7, -34 + o * .4 + 12); x.lineTo(20 + i * 14 + 14, -34 + o * .4); } x.lineTo(70, -40); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = INK; ellipse(x, 30, -76, 5, 6); x.fill(); } }
+  else if (name === 'coin') {   // 2027-06 (Batch H, Wright coin toss story, own drawing): big gold coin, spins like a flip
+    const f = Math.cos(t * 7); x.translate(0, -70 + Math.sin(t * 3.5) * 18); x.scale(Math.max(.12, Math.abs(f)), 1); x.lineWidth = 7;
+    x.fillStyle = '#ffd23f'; ellipse(x, 0, 0, 48, 48); x.fill(); x.stroke(); x.strokeStyle = '#c9961f'; x.lineWidth = 4; ellipse(x, 0, 0, 36, 36); x.stroke();
+    x.fillStyle = '#c9961f'; x.font = '44px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(f > 0 ? '1' : 'W', 0, 2); }
   x.restore();
 }
 function shade2(hex, f) { const n = parseInt(hex.slice(1), 16); const c = [n >> 16, (n >> 8) & 255, n & 255].map(v => Math.max(0, Math.min(255, Math.round(v * (1 + f))))); return '#' + c.map(v => v.toString(16).padStart(2, '0')).join(''); }

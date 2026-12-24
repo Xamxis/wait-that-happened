@@ -1,0 +1,55 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+HAR={"type":"harbour","shipCol":"#2f6fd8","props":[]}
+BEA={"type":"beach","props":[]}
+GAR={"type":"garage","carCol":"#5b6b7a","props":[{"type":"workbench","at":[-2.4,-3.8]},{"type":"toolbox","at":[2.4,-3.2]}]}
+TOWN={"type":"town","sign":"JAWS"}
+LAB={"type":"lab","props":[]}
+beats=[
+ dict(part="hook",loc=HAR,cam=C("mid",["steven"],10,"push",focus="steven",dist=4.6),
+  cams=[["never",C("close","steven",-10,"in",focus="steven")]],
+  cast=[dict(id="steven",at=[-0.4,-3.0],pose="present",prop="shark",then=["shock","never"],face=1)],
+  card=dict(big="IT BROKE",sub="THE SHARK",at=0,color="berry"),
+  say="The scariest movie shark ever almost never worked."),
+ dict(part="setup",loc=GAR,cam=C("mid",["steven","crew"],-12,"in",focus="steven",dist=5.6),
+  cams=[["Bruce",C("close","crew",12,"in",focus="crew")]],
+  cast=[dict(id="steven",at=[-0.9,-3.0],enter=[-7,0],pose="pitch",prop="clapper",then=["proud","three"],face=1),
+        dict(id="crew",at=[1.0,-3.0],pose="write",prop="shark",then=["present","Bruce"],face=-1)],
+  card=dict(big="3 SHARKS",sub="ALL NAMED BRUCE",at="three",color="mint"),
+  say="In nineteen seventy-four, director Steven Spielberg filmed Jaws with three mechanical sharks, all nicknamed Bruce, after his lawyer."),
+ dict(part="mock",loc=HAR,cam=C("wide",["steven","crew"],10,"truckR",focus="steven",dist=7.5),
+  cams=[["sank",C("mid","crew",-10,"in",focus="crew",dist=4.6)]],
+  cast=[dict(id="steven",at=[-0.9,-2.8],pose="cheer",prop="clapper",then=["shock","sank"],face=1),
+        dict(id="crew",at=[1.0,-2.8],pose="present",prop="shark",then=["scared","sank","fall","bottom"],face=-1)],
+  card=dict(big="DAY ONE",sub="BRUCE SANK",at="day",color="berry"),
+  say="On day one, Bruce sank to the bottom of the sea."),
+ dict(part="esc1",level=1,loc=GAR,cam=C("mid",["steven","crew"],-10,"in",focus="crew",dist=5.4),
+  cams=[["repaint",C("close","crew",12,"in",focus="crew")]],
+  cast=[dict(id="crew",at=[0.8,-3.0],pose="angry",prop="sponge",then=["slam","scrub","cry","repaint"],face=-1),
+        dict(id="steven",at=[-0.9,-3.0],pose="facepalm",then=["nervous","motor"],face=1)],
+  card=dict(big="SALT WATER",sub="ATE THE MOTOR",at="Salt",color="tang"),
+  say="And it got worse. Salt water ate the motor. Every night, the crew had to drain, scrub, and repaint him."),
+ dict(part="esc2",level=2,loc=BEA,cam=C("mid",["steven","crew"],12,"in",focus="steven",dist=5.8),
+  cams=[["fifty-five",C("wide",["steven","crew"],-12,"truckL",focus="steven",dist=7.8)]],
+  cast=[dict(id="steven",at=[-0.8,-2.8],pose="angry",prop="clapper",then=["slam","one"],face=1),
+        dict(id="crew",at=[1.0,-2.8],pose="count",prop="paper",then=["shock","fifty-five"],face=-1)],
+  card=dict(big="55 DAYS",sub="BECAME 159",at="fifty-five",color="lemon"),
+  say="The shoot was planned for fifty-five days. It took one hundred fifty-nine. The budget nearly doubled too."),
+ dict(part="esc3",level=3,loc=BEA,cam=C("mid",["steven"],-10,"in",focus="steven",dist=4.8),
+  cams=[["fin",C("close","steven",10,"push",focus="steven")]],
+  cast=[dict(id="steven",at=[-0.2,-3.0],pose="think",prop="shark:fin",then=["excited","hid","present","fin"],face=1)],
+  card=dict(big="HIDE IT",sub="A FIN AND A SONG",at="hid",color="mint"),
+  say="So Spielberg had an idea. He hid the shark. Just a fin, a scary song, and your imagination."),
+ dict(part="payoff",loc=TOWN,cam=C("mid",["steven","crew"],10,"in",focus="steven",dist=5.4),
+  cams=[["godsend",C("close","steven",-10,"in",focus="steven")]],
+  cast=[dict(id="steven",at=[-0.9,-2.0],pose="proud",prop="shark:fin",then=["cheer","godsend"],face=1),
+        dict(id="crew",at=[1.0,-2.0],enter=[7,-1],pose="clap",then=["dance","godsend"],face=-1)],
+  card=dict(big="A GODSEND",sub="THE BROKEN SHARK",at="godsend",color="lemon"),
+  say="Spielberg later called the broken shark a godsend. The scariest shark was the one you never saw."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=TOWN,cam=C("mid",["steven","crew"],0,"out",dist=6),
+  cast=[dict(id="steven",at=[-0.9,-2.0],pose="cheer",prop="shark:fin",face=1),dict(id="crew",at=[1.0,-2.0],pose="wave",face=-1)],say="")
+]
+save('2027-06-03',{"style":"cine","slug":"jaws_shark_broke_so_he_hid_it","length":"medium",
+ "highlight":["Bruce","fifty-five days","hid the shark","godsend"],
+ "caps":[["nineteen seventy-four","1974"],["fifty-five days","55 DAYS"],["one hundred fifty-nine","159"]],
+ "cast":{"steven":{"preset":"founder1","hat":{"type":"beret","color":"#ff4f7b"},"beard":True,"glasses":True},"crew":{"preset":"mechanic1"}},
+ "beats":beats})

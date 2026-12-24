@@ -1,0 +1,51 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+LAB={"type":"startup","sign":"VODAFONE","props":[{"type":"oldComputer","at":[-2.6,-4]}]}
+PAR={"type":"hq","sign":"CHRISTMAS PARTY","props":[{"type":"balloons","at":[2.8,-4]},{"type":"giftBox","at":[-2.8,-3.6]}]}
+LIV={"type":"living","tv":False,"props":[]}
+TOWN={"type":"town","sign":"MERRY XMAS"}
+beats=[
+ dict(part="hook",loc=LAB,cam=C("mid",["neil"],10,"push",focus="neil",dist=4.6),
+  cams=[["reply",C("close","neil",-10,"in",focus="neil")]],
+  cast=[dict(id="neil",at=[-0.4,-3.0],pose="type",prop="laptop",then=["present","reply"],face=1)],
+  card=dict(big="1ST TEXT EVER",sub="NO REPLY",at=0,color="lemon"),
+  say="The very first text message ever sent got no reply."),
+ dict(part="setup",loc=LAB,cam=C("mid",["neil"],-12,"in",focus="neil",dist=5.2),
+  cams=[["merry",C("close","neil",12,"in",focus="neil")]],
+  cast=[dict(id="neil",at=[-0.6,-3.0],enter=[-7,0],pose="type",prop="laptop",then=["excited","merry"],face=1)],
+  card=dict(big="DEC 3, 1992",sub="MERRY CHRISTMAS",at="December",color="mint"),
+  say="On December third, nineteen ninety-two, a young engineer named Neil Papworth typed two words on a computer: Merry Christmas."),
+ dict(part="mock",loc=PAR,cam=C("mid",["neil","boss"],10,"in",focus="boss",dist=5.8),
+  cams=[["Jarvis",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[1.0,-2.8],enter=[7,-1],pose="phone",prop="phone",then=["surprised","Jarvis"],face=-1),
+        dict(id="neil",at=[-0.9,-2.8],pose="wave",then=["excited","Jarvis"],face=1)],
+  card=dict(big="RICHARD JARVIS",sub="AT A PARTY",at="Jarvis",color="tang"),
+  say="He sent it to Richard Jarvis, a Vodafone boss, at a Christmas party."),
+ dict(part="esc1",level=1,loc=PAR,cam=C("mid",["boss"],-10,"in",focus="boss",dist=5),
+  cams=[["heavy",C("close","boss",12,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[0.0,-3.0],pose="present",prop="phone",then=["shock","heavy","angry","pounds"],face=1)],
+  card=dict(big="4.5 POUNDS",sub="HEAVIER THAN A BRICK PHONE",at="pounds",color="berry"),
+  say="His phone was a giant Orbitel nine-oh-one. It weighed more than four and a half pounds."),
+ dict(part="esc2",level=2,loc=PAR,cam=C("mid",["boss"],12,"in",focus="boss",dist=5.2),
+  cams=[["type",C("close","boss",-10,"push",focus="boss")]],
+  cast=[dict(id="boss",at=[0.0,-3.0],pose="confused",prop="phone",then=["think","type","shrug","nobody"],face=1)],
+  card=dict(big="CAN'T TEXT BACK",sub="PHONES COULD ONLY RECEIVE",at="type",color="lemon"),
+  say="And here was the problem. Phones back then could not type a text back. Nobody could, not even Richard."),
+ dict(part="esc3",level=3,loc=LAB,cam=C("mid",["neil"],-10,"in",focus="neil",dist=5),
+  cams=[["call",C("close","neil",10,"in",focus="neil")]],
+  cast=[dict(id="neil",at=[-0.4,-3.0],pose="phone",prop="phone",then=["laugh","call","cheer","party"],face=1)],
+  card=dict(big="HE GOT A CALL",sub="INSTEAD OF A TEXT",at="call",color="mint"),
+  say="So Neil only found out it worked from a phone call from the party."),
+ dict(part="payoff",loc=TOWN,cam=C("mid",["neil","boss"],10,"in",focus="neil",dist=5.4),
+  cams=[["nobody",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="neil",at=[-0.9,-2.0],pose="cheer",prop="phone",then=["proud","words"],face=1),
+        dict(id="boss",at=[1.0,-2.0],enter=[7,-1],pose="shrug",prop="phone",then=["facepalm","nobody"],face=-1)],
+  card=dict(big="2 WORDS",sub="NO ONE TEXTED BACK",at="words",color="lemon"),
+  say="The first text in history was two words long, and nobody could text back."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=TOWN,cam=C("mid",["neil","boss"],0,"out",dist=6),
+  cast=[dict(id="neil",at=[-0.9,-2.0],pose="cheer",prop="phone",face=1),dict(id="boss",at=[1.0,-2.0],pose="facepalm",face=-1)],say="")
+]
+save('2027-06-07',{"style":"cine","slug":"first_text_message_no_reply","length":"medium",
+ "highlight":["first text message","Merry Christmas","four and a half pounds","nobody"],
+ "caps":[["nineteen ninety-two","1992"],["four and a half pounds","4.5 POUNDS"],["nine-oh-one","901"]],
+ "cast":{"neil":{"preset":"coder1"},"boss":{"preset":"ceo1","hat":{"type":"party","color":"#ff4f7b"}}},
+ "beats":beats})
