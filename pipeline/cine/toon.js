@@ -807,7 +807,6 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = 'rgba(0,0,0,.22)'; for (const [dx, dy] of [[-50, -70], [-30, -40], [-52, -48], [-18, -66], [20, -50], [44, -78], [30, -28], [52, -58]]) x.fillRect(dx, dy, 12, 12);
     x.fillStyle = top; x.beginPath(); x.moveTo(0, -160); x.lineTo(70, -125); x.lineTo(0, -90); x.lineTo(-70, -125); x.closePath(); x.fill(); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.28)'; x.beginPath(); x.moveTo(0, -150); x.lineTo(34, -133); x.lineTo(0, -116); x.lineTo(-34, -133); x.closePath(); x.fill(); }
-<<<<<<< HEAD
   else if (name === 'crayon') {   // 2027-03 Vorrat (Crayola story, own drawing, no logo): wax crayon with paper wrapper + pointed tip; arg = color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(-.35 + Math.sin(t * 3) * .06);
     x.fillStyle = c; rr(x, -22, -140, 44, 150, 6); x.fill(); x.stroke();
@@ -822,7 +821,6 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     const c = (arg && arg[0] === '#') ? arg : '#2fd6a3'; const b = Math.abs(Math.sin(t * 4)) * 40;
     x.fillStyle = c; ellipse(x, 0, -55 - b, 52, 52); x.fill(); x.stroke();
     x.fillStyle = 'rgba(255,255,255,.65)'; ellipse(x, -18, -78 - b, 14, 9); x.fill(); x.fillStyle = 'rgba(0,0,0,.14)'; ellipse(x, 14, -38 - b, 30, 20); x.fill(); }
-=======
   else if (name === 'lavalamp') {   // 2027-04 Vorrat Batch D (lava lamp story, own drawing): rocket-shaped lamp, glowing liquid, wax blobs rise and sink; arg = wax/glow color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(Math.sin(t * 2) * .03);
     x.fillStyle = '#c9a23a'; x.beginPath(); x.moveTo(-34, 10); x.lineTo(34, 10); x.lineTo(24, -26); x.lineTo(-24, -26); x.closePath(); x.fill(); x.stroke();
@@ -842,7 +840,6 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     for (let i = 0; i < 9; i++) { const y = -i * Hh - Hh; x.fillStyle = i % 2 ? '#d9a05a' : '#c58a3e'; const off = fall ? Math.sin(i * 2.1) * 10 : 0;
       if (i % 2) { rr(x, -W / 2 + off, y, W, Hh, 3); x.fill(); x.stroke(); } else { for (let k = -1; k <= 1; k++) { rr(x, -W / 2 + off + (k + 1) * (W / 3) , y, W / 3 - 3, Hh, 3); x.fill(); x.stroke(); } } }
     if (fall) { x.fillStyle = '#c58a3e'; x.save(); x.translate(70, -40 - Math.abs(Math.sin(t * 4)) * 30); x.rotate(.5); rr(x, -26, -8, 52, 16, 3); x.fill(); x.stroke(); x.restore(); } }
->>>>>>> 419badd (wip)
   else if (name === 'lollipop') {   // 2027-03 Vorrat Batch 2 (Chupa Chups story, own drawing, no logo): round swirl candy on a white stick; arg = candy color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(-.12 + Math.sin(t * 2.5) * .06);
     x.fillStyle = '#fff'; rr(x, -6, -110, 12, 130, 5); x.fill(); x.stroke();
