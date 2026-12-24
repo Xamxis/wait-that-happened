@@ -177,7 +177,7 @@
 - 2027-06-07: RESERVIERT (Vorrat Reserve Batch H) First text message 'Merry Christmas' 3 Dec 1992 Neil Papworth, nobody could reply
 - 2027-06-08: RESERVIERT (Vorrat Reserve Batch H) Starbucks name from Moby-Dick (first mate Starbuck), nearly 'Pequod'
 - 2027-05-15: RESERVIERT (Vorrat Reserve Batch F) Twinkies: first filled with banana cream, WWII banana shortage -> vanilla
-- 2027-05-17: RESERVIERT (Vorrat Reserve Batch F) 7 Up: first sold as 'Bib-Label Lithiated Lemon-Lime Soda' (Charles Grigg, 1929)
+- 2027-05-17: RESERVIERT (Vorrat Reserve Batch F) ICEE frozen soda: Omar Knedlik, Dairy Queen Coffeyville Kansas, no soda fountain -> froze bottles, customers loved it
 - 2027-05-18: RESERVIERT (Vorrat Reserve Batch F) Reese's Pieces / E.T.: Mars said no to the movie, Hershey said yes, sales jumped
 - 2027-05-20: RESERVIERT (Vorrat Reserve Batch F) Oreo vs Hydrox: the copycat became the famous cookie
 - 2027-05-21: RESERVIERT (Vorrat Reserve Batch F) Cheerios were first called Cheerioats, Quaker complained, renamed 1945
