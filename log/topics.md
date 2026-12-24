@@ -218,3 +218,4 @@
 - 2027-07-01: RESERVIERT (Vorrat Reserve Batch K) Emoji: Shigetaka Kurita 1999, 176 emoji in 12x12 pixels
 - 2027-07-02: RESERVIERT (Vorrat Reserve Batch K) Whoopee cushion invention (check facts)
 - 2027-07-03: RESERVIERT (Vorrat Reserve Batch K) Sandwich named after Earl of Sandwich (disputed, 'according to')
+- 2027-03-24: RESERVIERT (long, Vorrat, Thread "Produce new long video J") Deep Blue vs Kasparov: champion said no computer would beat him, 1996 he won 4-2, 1997 rematch lost 3.5-2.5 (move-44 bug spooked him, game 2 resignation), accused IBM of cheating; Teaser t1/t2 24.03. + t3 25.03.
