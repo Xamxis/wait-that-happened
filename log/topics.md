@@ -206,12 +206,6 @@
 
 - 2027-03-03: (teaser, Vorrat Thread D) Xbox t1 (Nintendo laughed an hour), t2 (lost money on every Xbox), t3 (04.03., Xbox was the bad-name example)
 - 2027-03-21: RESERVIERT (long, Vorrat, Thread "Produce new long video I") Super Mario Bros movie 1993 flop vs 2023 hit (topic in progress, facts being checked)
-- 2027-07-13: RESERVIERT (Vorrat Reserve Batch M) Eric the Eel (Eric Moussambani, 2000 Sydney Olympics): swam 100 m freestyle heat alone after rivals false-started, had never swum in a 50 m pool
-- 2027-07-15: RESERVIERT (Vorrat Reserve Batch M) Fosbury Flop: Dick Fosbury high jump backwards, 1968 Mexico City Olympics gold, laughed at
-- 2027-07-16: RESERVIERT (Vorrat Reserve Batch M) Isner vs Mahut Wimbledon 2010: 11 h 5 min match, scoreboard stopped at 47-47
-- 2027-07-17: RESERVIERT (Vorrat Reserve Batch M) Jamaican bobsled team Calgary 1988 (Cool Runnings): started from pushcart derby, crashed, carried sled across the line
-- 2027-07-19: RESERVIERT (Vorrat Reserve Batch M) Eddie the Eagle: Michael Edwards, British ski jumper Calgary 1988, last place, Eddie the Eagle rule
-- 2027-07-20: RESERVIERT (Vorrat Reserve Batch M) Charles Goodyear: rubber + sulfur dropped on hot stove, vulcanization 1839, laughed at
 - 2027-06-26: RESERVIERT (Vorrat Reserve Batch K) Jurassic Park dinosaur sounds: T. rex roar = baby elephant + tiger + alligator, raptors = tortoises mating (Gary Rydstrom)
 - 2027-06-28: RESERVIERT (Vorrat Reserve Batch K) Saran Wrap discovered by accident (Dow Chemical lab 1933, goo on glassware)
 - 2027-06-29: RESERVIERT (Vorrat Reserve Batch K) Kinder Surprise egg banned in the USA (1938 law, border fines)
@@ -226,3 +220,9 @@
 - 2027-07-10: RESERVIERT (Vorrat Reserve Batch L) Stubbs the cat: honorary mayor of Talkeetna, Alaska for ~20 years (1997-2017), legend: write-in vote, truth: town has no mayor (NPR/Atlas Obscura/Wikipedia), store Nagley's, catnip water in a wine glass, 30-40 tourists a day
 - 2027-07-12: RESERVIERT (Vorrat Reserve Batch L) Stanley Cup left on a roadside in 1924 (Canadiens, car trouble, Cup found an hour later) + 1905 Ottawa player kicked it toward the Rideau Canal; (PopSci, NHL.com; 'according to')
 - 2027-03-28: RESERVIERT (long, Vorrat, Thread "Produce new long video K") Minecraft: Microsoft "thought it was rubbish" (Molyneux 2014: no character/story/tutorial, 1980s graphics) vs Persson (Cave Game May 2009, 1M accounts Jan 2011, Xbox 360 edition 2012), June 2014 tweet, $2.5B sale 15 Sep 2014; Teaser t1/t2 28.03. + t3 29.03. (Short 04.03. Creeper-Bug ist anderer Winkel)
+- 2027-07-13: (Vorrat Reserve Batch M) Eric the Eel (Moussambani, Sydney 2000): rivals false-started, swam 100 m heat alone, trained in small hotel pool, gasping, 1:52.72 slowest Olympic time, won his heat (Mental Floss, NBC Sports)
+- 2027-07-15: (Vorrat Reserve Batch M) Fosbury Flop: Dick Fosbury high jump backwards, 1968 Mexico City Olympics gold, laughed at
+- 2027-07-16: (Vorrat Reserve Batch M) Isner vs Mahut Wimbledon 2010: 11 h 5 min match, scoreboard stopped at 47-47
+- 2027-07-17: (Vorrat Reserve Batch M) Jamaican bobsled team Calgary 1988 (Cool Runnings): started from pushcart derby, crashed, carried sled across the line
+- 2027-07-19: (Vorrat Reserve Batch M) Eddie the Eagle: Michael Edwards, British ski jumper Calgary 1988, last place, Eddie the Eagle rule
+- 2027-07-20: (Vorrat Reserve Batch M) Charles Goodyear: rubber + sulfur dropped on hot stove, vulcanization 1839, laughed at

@@ -1,0 +1,53 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+STORE={"type":"diner","sign":"GENERAL STORE","props":[{"type":"stove","at":[1.8,-3.9],"s":1.2}]}
+LAB={"type":"garage","carCol":"#ffd23f"}
+JAIL={"type":"courtroom"}
+PLANT={"type":"factory","text":"RUBBER","col":"#6b4de6"}
+beats=[
+ dict(part="hook",loc=STORE,cam=C("mid",["chuck"],10,"push",focus="chuck",dist=4.8),
+  cams=[["stove",C("close","chuck",-10,"in",focus="chuck")]],
+  cast=[dict(id="chuck",at=[-0.4,-3.0],pose="present",prop="putty",then=["surprised","stove"],face=1)],
+  card=dict(big="HOT STOVE",sub="CHANGED THE WORLD",at=0,color="lemon"),
+  say="Some rubber on a hot stove changed the world."),
+ dict(part="setup",loc=LAB,cam=C("mid",["chuck"],-12,"in",focus="chuck",dist=5.2),
+  cams=[["melted",C("close","chuck",12,"in",focus="chuck")]],
+  cast=[dict(id="chuck",at=[-0.6,-3.0],enter=[-7,0],pose="angry",prop="putty",then=["sad","melted"],face=1)],
+  card=dict(big="STICKY GOO",sub="RUBBER MELTED",at="melted",color="mint"),
+  say="Charles Goodyear wanted to make rubber useful. But in summer heat, rubber goods melted into sticky goo."),
+ dict(part="mock",loc=JAIL,cam=C("mid",["chuck","judge"],10,"in",focus="judge",dist=5.8),
+  cams=[["lunatic",C("close","judge",-10,"in",focus="judge")]],
+  cast=[dict(id="judge",at=[-0.9,-2.6],pose="laugh",prop="paper",then=["smug","lunatic"],face=1),
+        dict(id="chuck",at=[1.0,-2.6],pose="sad",prop="putty",then=["cry","lunatic"],face=-1)],
+  card=dict(big="IN DEBT",sub="NEIGHBORS LAUGHED",at="debt",color="berry"),
+  say="He ran out of money, even landed in a debtors' prison, and neighbors called him a lunatic dressed in rubber."),
+ dict(part="esc1",level=1,loc=STORE,cam=C("mid",["chuck","shop","kid"],-10,"in",focus="chuck",dist=6.2),
+  cams=[["laughed",C("close","chuck",12,"in",focus="chuck")]],
+  cast=[dict(id="chuck",at=[-1.4,-2.8],pose="pitch",prop="putty",then=["point","laughed"],face=1),
+        dict(id="shop",at=[0.2,-2.8],pose="laugh",then=["point","laughed"],face=-1),
+        dict(id="kid",at=[1.6,-2.8],pose="laugh",then=["clap","laughed"],face=-1)],
+  card=dict(big="1839",sub="GENERAL STORE",at="eighteen",color="tang"),
+  say="In eighteen thirty-nine, he stood in a general store waving a lump of rubber and sulfur, while people laughed."),
+ dict(part="esc2",level=2,loc=STORE,cam=C("mid",["chuck"],10,"in",focus="chuck",dist=5.0),
+  cams=[["tough",C("mid","chuck",-14,"push",focus="chuck",dist=4.2)]],
+  cast=[dict(id="chuck",at=[0.0,-3.0],pose="shock",prop="putty",then=["surprised","tough"],face=1)],
+  card=dict(big="NOT MELTED",sub="IT TURNED TOUGH",at="tough",color="lemon"),
+  say="A lump flew onto the hot stove. It did not melt, it charred and turned tough."),
+ dict(part="esc3",level=3,loc=LAB,cam=C("mid",["chuck"],-10,"in",focus="chuck",dist=5.2),
+  cams=[["patent",C("close","chuck",14,"in",focus="chuck")]],
+  cast=[dict(id="chuck",at=[-0.3,-3.0],pose="write",prop="contract",then=["proud","patent"],face=1)],
+  card=dict(big="PATENT 1844",sub="VULCANIZATION",at="patent",color="mint"),
+  say="He kept testing, and in eighteen forty-four he won a patent for his method, called vulcanization."),
+ dict(part="payoff",loc=PLANT,cam=C("mid",["chuck","judge"],10,"in",focus="chuck",dist=6.0),
+  cams=[["stove",C("wide",["chuck","judge"],-12,"rise",focus="chuck",dist=8.4)]],
+  cast=[dict(id="chuck",at=[-0.9,-2.0],pose="cheer",prop="putty",then=["dance","stove"],face=1),
+        dict(id="judge",at=[1.0,-2.0],pose="facepalm",then=["sad","stove"],face=-1)],
+  card=dict(big="EVERY TIRE",sub="ROLLS ON HIS IDEA",at="tire",color="lemon"),
+  say="Today, every rubber tire rolls on his idea. And it all began with a hot stove."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PLANT,cam=C("mid",["chuck","judge"],0,"out",dist=6.2),
+  cast=[dict(id="chuck",at=[-0.9,-2.0],pose="cheer",prop="putty",face=1),dict(id="judge",at=[1.0,-2.0],pose="cry",face=-1)],say="")
+]
+save('2027-07-20',{"style":"cine","slug":"goodyear_rubber_hot_stove","length":"medium",
+ "highlight":["hot stove","melted","lunatic","tough","vulcanization"],
+ "caps":[["eighteen thirty-nine","1839"],["eighteen forty-four","1844"]],
+ "cast":{"chuck":{"preset":"inventor1"},"judge":{"preset":"judge1"},"shop":{"preset":"clerk1"},"kid":{"preset":"farmer2"}},
+ "beats":beats})
