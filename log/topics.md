@@ -194,10 +194,11 @@
 - 2027-06-14: RESERVIERT (Vorrat Reserve Batch I) Winnie-the-Pooh was a real bear named Winnipeg (Canadian vet Harry Colebourn bought her for $20, 1914, London Zoo, Christopher Robin Milne)
 - 2027-06-15: RESERVIERT (Vorrat Reserve Batch I) Sir Nils Olav: Edinburgh Zoo penguin made colonel-in-chief/knighted by the Norwegian King's Guard (2008)
 - 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Pepsi traded syrup for Soviet warships/submarines (1989 deal, 'seventh largest navy')
-- 2027-03-14: RESERVIERT (long, Vorrat, Thread "Produce new long video G") Google for sale for $1M: Page/Brin shopped the search engine around 1996-99 (Excite, Yahoo, AltaVista said no / not interested), Excite CEO George Bell + Khosla meeting, Lego-brick server case, garage; later Google worth hundreds of billions, Excite gone; Teaser t1/t2 14.03. + t3 15.03.
 - 2027-06-18: RESERVIERT (Vorrat Reserve Batch J) Duct tape: Vesta Stoudt (factory worker, WWII ammo boxes) wrote to President Roosevelt after bosses ignored her idea of waterproof tape
 - 2027-06-19: RESERVIERT (Vorrat Reserve Batch J) BBC 1957 April Fools spaghetti harvest (viewers asked how to grow spaghetti trees)
 - 2027-06-21: RESERVIERT (Vorrat Reserve Batch J) Alan Shepard hit golf balls on the Moon (Apollo 14, 1971)
 - 2027-06-22: RESERVIERT (Vorrat Reserve Batch J) Pencil with eraser: Hymen Lipman patent 1858 later declared invalid (combination of two old things, 1875)
 - 2027-06-24: RESERVIERT (Vorrat Reserve Batch J) Monkey selfie: macaque took photo with David Slater's camera, copyright dispute (a monkey cannot own copyright)
 - 2027-06-25: RESERVIERT (Vorrat Reserve Batch J) Nachos invented by Ignacio 'Nacho' Anaya (Piedras Negras, 1940s) from leftovers for hungry guests
+
+- 2027-03-14: RESERVIERT (long, Vorrat, Thread "Produce new long video G") Disneyland: Walt Disney's "cheap amusement park" idea, banks/investors/Roy doubtful, ABC TV deal, opening day 17 July 1955 "Black Sunday" (counterfeit tickets, soft asphalt, dry fountains, ride closures), then 1 million visitors in weeks; Teaser t1/t2 14.03. + t3 15.03.
