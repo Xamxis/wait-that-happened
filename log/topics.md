@@ -152,3 +152,4 @@
 - 2027-05-03: RESERVIERT (Vorrat Batch D) First webcam watched a coffee pot (Cambridge, 1991)
 - 2027-05-04: RESERVIERT (Vorrat Batch D) Uno: barber Merle Robbins sold it (1972)
 - 2027-05-06: RESERVIERT (Vorrat Batch D) Jenga: Leslie Scott, name means "build" in Swahili
+- 2027-02-28: RESERVIERT (long, Vorrat, Thread "Produce new long video C") Airbnb: air mattresses on the floor, investors said no, founders sold collectible cereal boxes (Obama O's / Cap'n McCain's) to stay afloat; Teaser t1/t2 28.02. + t3 01.03. (Teaser-Threads)
