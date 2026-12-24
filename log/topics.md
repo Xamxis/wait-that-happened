@@ -146,3 +146,9 @@
 - 2027-04-26: RESERVIERT (Vorrat Batch C) Computer mouse: Engelbart's wooden mouse, named for its tail
 - 2027-04-27: RESERVIERT (Vorrat Batch C) Wordle: made as a gift for partner, NYT bought it
 - 2027-03-07: RESERVIERT (long, Vorrat, Thread "Produce new long video E") Star Wars: Lucas gave up a $500K extra directing fee for merchandising + sequel rights, Fox agreed (thought toys worthless), Mego turned toys down, Kenner empty-box Christmas 1977, Lucasfilm sold to Disney $4.05B (2012); Teaser t1/t2 07.03. + t3 08.03.
+- 2027-04-29: RESERVIERT (Vorrat Batch D) Hawaiian pizza was invented in Canada (Sam Panopoulos, 1962)
+- 2027-04-30: RESERVIERT (Vorrat Batch D) Lava lamp began as a pub egg timer (Edward Craven Walker, 1963)
+- 2027-05-01: RESERVIERT (Vorrat Batch D) Windows Solitaire was made to teach people to use a mouse
+- 2027-05-03: RESERVIERT (Vorrat Batch D) First webcam watched a coffee pot (Cambridge, 1991)
+- 2027-05-04: RESERVIERT (Vorrat Batch D) Uno: barber Merle Robbins sold it (1972)
+- 2027-05-06: RESERVIERT (Vorrat Batch D) Jenga: Leslie Scott, name means "build" in Swahili
