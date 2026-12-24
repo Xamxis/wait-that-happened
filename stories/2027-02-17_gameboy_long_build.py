@@ -320,8 +320,8 @@ story = {
            ['one hundred twenty million', '120 million'], ['thirty-five million', '35 million'], ['fourteen million', '14 million'], ['sixteen million', '16 million'], ['two million', '2 million'], ['seven million', '7 million'],
            ['one hundred eighty dollars', '$180'], ['one hundred fifty dollars', '$150'], ['ninety dollars', '$90'], ['two billion dollars', '$2 billion'], ['one thousand', '1,000'], ['four shades', '4 shades'], ['ten hours', '10 hours']],
   'cast': CAST,
-  'thumb': {'top': 'GRAY BRICK, GREEN SCREEN', 'big': '120 MILLION', 'pill': 'BEAT EVERY COLOR RIVAL', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
-            'cast': [{'id': 'kid', 'pose': 'cheer', 'prop': 'handheld', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
+  'thumb': {'top': 'A GRAY BRICK SOLD', 'big': '120 MILLION', 'pill': 'GREEN SCREEN BEAT COLOR', 'stamp': 'TRUE STORY', 'tx': 780, 'tw': 900,
+            'cast': [{'id': 'yokoi', 'pose': 'present', 'prop': 'handheld', 'face': 1, 'x': 190, 'h': 560, 'dy': 60}]},
   'beats': B,
 }
 FIX = {'nod': 'think', 'shake': 'cross', 'shout': 'angry', 'smile': 'idle', 'walk': 'idle', 'jump': 'cheer', 'money': 'count', 'stops': 'idle', 'no': 'cross', 'yes': 'thumbs'}
