@@ -1,0 +1,57 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+FACT={"type":"factory","col":"#6b4de6","text":"COOKIES","props":[]}
+FACT2={"type":"factory","col":"#2f6ad6","text":"BISCUITS","props":[]}
+LAB={"type":"lab","board":["H2O"],"props":[]}
+SHOP={"type":"diner","props":[{"type":"toaster","at":[-2.4,-3.6]}]}
+LIV={"type":"living","tv":False,"props":[{"type":"armchair","at":[-2.8,-3.4]},{"type":"lampFloor","at":[2.6,-4.2]}]}
+beats=[
+ dict(part="hook",loc=SHOP,cam=C("mid",["kid","mom"],10,"push",focus="kid",dist=6.3),
+  cams=[["first",C("close","kid",-10,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.8,-3.0],pose="present",prop="sandwich:OREO",then=["think","first"],face=1),
+        dict(id="mom",at=[1.0,-3.0],pose="point",prop="sandwich:HYDROX",then=["smug","first"],face=-1)],
+  card=dict(big="NOT THE FIRST",sub="THE FAMOUS COOKIE",at=0,color="lemon"),
+  say="The famous Oreo cookie was not the first one of its kind."),
+ dict(part="setup",loc=FACT,cam=C("mid",["baker","boss"],-12,"in",focus="baker",dist=7.3),
+  cams=[["Hydrox",C("close","baker",12,"in",focus="baker")]],
+  cast=[dict(id="baker",at=[-0.9,-2.6],pose="present",prop="sandwich:HYDROX",then=["proud","Hydrox"],face=1),
+        dict(id="boss",at=[1.0,-2.6],enter=[7,-1],pose="clap",then=["cheer","Hydrox"],face=-1)],
+  card=dict(big="1908",sub="HYDROX COOKIES",at="nineteen",color="mint"),
+  say="In nineteen oh-eight, a biscuit company launched Hydrox: two chocolate wafers with white cream in the middle."),
+ dict(part="esc1",level=1,loc=LAB,cam=C("mid",["baker","nerd"],10,"in",focus="baker",dist=7.1),
+  cams=[["water",C("close","nerd",-10,"in",focus="nerd")]],
+  cast=[dict(id="baker",at=[-0.9,-3.0],pose="point",prop="sandwich:HYDROX",then=["think","water"],face=1),
+        dict(id="nerd",at=[1.0,-3.0],enter=[7,-2],pose="confused",prop="paper",then=["laugh","water"],face=-1)],
+  card=dict(big="H + O",sub="HYDROGEN + OXYGEN",at="water",color="berry"),
+  say="The name comes from hydrogen and oxygen, the two things in water."),
+ dict(part="esc2",level=2,loc=FACT2,cam=C("mid",["rival","spy"],-12,"push",focus="rival",dist=7.1),
+  cams=[["twelve",C("close","rival",12,"in",focus="rival")]],
+  cast=[dict(id="rival",at=[-0.9,-2.6],pose="present",prop="sandwich:OREO",then=["smug","twelve"],face=1),
+        dict(id="spy",at=[1.0,-2.6],enter=[7,-1],pose="shock",prop="sandwich:HYDROX",then=["suspicious","twelve"],face=-1)],
+  card=dict(big="1912",sub="ENTER OREO",at="twelve",color="tang"),
+  say="Four years later, in nineteen twelve, Nabisco brought out the Oreo, a cookie that looked a whole lot like it."),
+ dict(part="esc3",level=3,loc=SHOP,cam=C("mid",["kid","mom"],8,"in",focus="kid",dist=6.7),
+  cams=[["Oreo",C("close","kid",-10,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="cheer",prop="sandwich:OREO",then=["excited","Oreo"],face=1),
+        dict(id="mom",at=[1.0,-3.0],enter=[7,-2],pose="shrug",prop="sandwich:HYDROX",then=["sad","Oreo"],face=-1)],
+  card=dict(big="OREO WINS",sub="BEST-SELLING COOKIE",at="Oreo",color="lemon"),
+  say="Over the years, the Oreo pulled far ahead and became the best-selling cookie in the world."),
+ dict(part="yousee",loc=LIV,cam=C("mid",["kid","dad"],-22,"in",focus="kid",dist=6.5),
+  cams=[["copy",C("close","dad",16,"in",focus="dad")]],
+  cast=[dict(id="kid",at=[-0.7,-2.8],pose="present",prop="sandwich:OREO",then=["proud","copy"],face=1),
+        dict(id="dad",at=[0.8,-3.6],enter=[6,-3],pose="point",prop="sandwich:HYDROX",then=["laugh","copy"],face=-1)],
+  card=dict(big="THE COPY?",sub="MANY PEOPLE THINK SO",at="copy",color="berry"),
+  say="You see, Hydrox is less sweet and crunchier, but fewer people knew it."),
+ dict(part="payoff",loc=SHOP,cam=C("mid",["kid","mom"],10,"in",focus="mom",dist=6.7),
+  cams=[["knockoff",C("close","mom",-10,"in",focus="mom")]],
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="laugh",prop="sandwich:OREO",then=["smug","knockoff"],face=1),
+        dict(id="mom",at=[1.0,-3.0],pose="facepalm",prop="sandwich:HYDROX",then=["sad","knockoff","cry"],face=-1)],
+  card=dict(big="THE REAL ORIGINAL",sub="HYDROX CAME FIRST",at="knockoff",color="lemon"),
+  say="Today, lots of people think Hydrox is the knockoff. But it is the other way around. Hydrox was first."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=SHOP,cam=C("mid",["kid","mom"],0,"out",dist=7.5),
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="laugh",prop="sandwich:OREO",face=1),dict(id="mom",at=[1.0,-3.0],pose="facepalm",prop="sandwich:HYDROX",face=-1)],say="")
+]
+save('2027-05-20',{"style":"cine","slug":"oreo_hydrox_came_first","length":"medium",
+ "highlight":["not the first","Hydrox","hydrogen and oxygen","Oreo","best-selling","knockoff"],
+ "caps":[["nineteen oh-eight","1908"],["nineteen twelve","1912"]],
+ "cast":{"kid":{"preset":"student1","shirt":"#2f6ad6"},"mom":{"preset":"teacher2"},"baker":{"preset":"chef1"},"boss":{"preset":"ceo1"},"nerd":{"preset":"scientist1"},"rival":{"preset":"ceo2"},"spy":{"preset":"detective1"},"dad":{"preset":"farmer1"}},
+ "beats":beats})

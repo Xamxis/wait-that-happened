@@ -1,0 +1,56 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+KIT={"type":"diner","props":[{"type":"fridge","at":[-2.6,-3.8]}]}
+LAB={"type":"lab","board":["OAT CEREAL"],"props":[]}
+HQ={"type":"hq","sign":"OAT CO","props":[]}
+FACT={"type":"factory","col":"#ffd23f","text":"CEREAL","props":[]}
+LIV={"type":"living","tv":False,"props":[{"type":"armchair","at":[-2.8,-3.4]},{"type":"lampFloor","at":[2.6,-4.2]}]}
+beats=[
+ dict(part="hook",loc=KIT,cam=C("mid",["kid"],10,"push",focus="kid",dist=4.6),
+  cams=[["called",C("close","kid",-10,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.2,-3.0],pose="present",prop="cbox:#ffd23f:CHEERIOATS",then=["confused","called"],face=1)],
+  card=dict(big="CHEERIOATS",sub="THE FIRST NAME",at=0,color="lemon"),
+  say="Cheerios were first called Cheerioats."),
+ dict(part="setup",loc=LAB,cam=C("mid",["sci","boss"],-12,"in",focus="sci",dist=7.3),
+  cams=[["rings",C("close","sci",12,"in",focus="sci")]],
+  cast=[dict(id="sci",at=[-0.9,-3.0],pose="present",prop="cbox:#ffd23f:CHEERIOATS",then=["proud","rings"],face=1),
+        dict(id="boss",at=[1.0,-3.0],enter=[7,-2],pose="clap",then=["cheer","rings"],face=-1)],
+  card=dict(big="1941",sub="A CEREAL MADE OF OATS",at="nineteen",color="mint"),
+  say="In nineteen forty-one, General Mills launched a cereal of little oat rings. They named it Cheerioats, so everyone knew it was made of oats."),
+ dict(part="mock",loc=HQ,cam=C("mid",["rival","boss"],10,"in",focus="rival",dist=7.1),
+  cams=[["Quaker",C("close","rival",-10,"in",focus="rival")]],
+  cast=[dict(id="rival",at=[-0.9,-2.8],pose="angry",prop="cbox:#2f6ad6:OATIES",then=["point","Quaker"],face=1),
+        dict(id="boss",at=[1.0,-2.8],enter=[7,-1],pose="shock",then=["nervous","Quaker"],face=-1)],
+  card=dict(big="QUAKER OATS",sub="THE RIVAL",at="Quaker",color="berry"),
+  say="But a rival, Quaker Oats, had its own oat cereal on the shelves that very same month."),
+ dict(part="esc1",level=1,loc=HQ,cam=C("mid",["rival","boss"],-10,"push",focus="rival",dist=7.1),
+  cams=[["oats",C("close","rival",12,"in",focus="rival")]],
+  cast=[dict(id="rival",at=[-0.9,-2.8],pose="slam",prop="paper",then=["angry","oats"],face=1),
+        dict(id="boss",at=[1.0,-2.8],pose="scared",then=["shrug","oats"],face=-1)],
+  card=dict(big="TOO CLOSE!",sub="THE WORD OATS",at="oats",color="tang"),
+  say="Quaker complained. It did not like the word oats in the name."),
+ dict(part="esc2",level=2,loc=FACT,cam=C("mid",["boss","sci"],10,"in",focus="boss",dist=7.3),
+  cams=[["forty",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.9,-2.6],pose="write",prop="pen",then=["think","forty","cheer"],face=1),
+        dict(id="sci",at=[1.0,-2.6],enter=[7,-1],pose="point",prop="cbox:#ffd23f:CHEERIOS",then=["proud","forty"],face=-1)],
+  card=dict(big="1945",sub="BYE, OATS",at="forty",color="lemon"),
+  say="So in nineteen forty-five, General Mills dropped the oats. The cereal became Cheerios."),
+ dict(part="yousee",loc=LIV,cam=C("mid",["kid","dad"],-22,"in",focus="kid",dist=6.5),
+  cams=[["shape",C("close","kid",16,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.7,-2.8],pose="cheer",prop="cbox:#ffd23f:CHEERIOS",then=["excited","shape"],face=1),
+        dict(id="dad",at=[0.8,-3.6],enter=[6,-3],pose="laugh",then=["clap","shape"],face=-1)],
+  card=dict(big="O SHAPE",sub="THE NEW NAME FIT",at="shape",color="mint"),
+  say="You see, the new name matched the round shape, and it did not hurt sales."),
+ dict(part="payoff",loc=KIT,cam=C("mid",["kid","rival"],10,"in",focus="kid",dist=6.7),
+  cams=[["mind",C("close","rival",-10,"in",focus="rival")]],
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="cheer",prop="cbox:#ffd23f:CHEERIOATS",then=["dance","mind"],face=1),
+        dict(id="rival",at=[1.0,-3.0],enter=[7,-2],pose="shrug",then=["bored","mind"],face=-1)],
+  card=dict(big="2021",sub="CHEERIOATS RETURN",at="twenty",color="lemon"),
+  say="In twenty twenty-one, for the cereal's eightieth birthday, the old name came back on special boxes. Quaker did not seem to mind."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=KIT,cam=C("mid",["kid","rival"],0,"out",dist=7.5),
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="cheer",prop="cbox:#ffd23f:CHEERIOATS",face=1),dict(id="rival",at=[1.0,-3.0],pose="shrug",face=-1)],say="")
+]
+save('2027-05-21',{"style":"cine","slug":"cheerios_were_cheerioats","length":"medium",
+ "highlight":["Cheerioats","oats","Quaker","complained","Cheerios"],
+ "caps":[["nineteen forty-one","1941"],["nineteen forty-five","1945"],["twenty twenty-one","2021"]],
+ "cast":{"kid":{"preset":"student2"},"sci":{"preset":"scientist1"},"boss":{"preset":"ceo1"},"rival":{"preset":"ceo2","jacket":"#2f6ad6"},"dad":{"preset":"farmer1"}},
+ "beats":beats})

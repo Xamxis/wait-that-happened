@@ -507,6 +507,26 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#d6d6de'; x.lineWidth = 2; for (let y = -144; y < 0; y += 10) { x.fillRect(-9, y, 8, 6); x.strokeRect(-9, y, 8, 6); x.fillRect(1, y + 5, 8, 6); x.strokeRect(1, y + 5, 8, 6); }
     x.lineWidth = 4; x.fillStyle = '#c9c9d6'; rr(x, -14, -112, 28, 30, 6); x.fill(); x.stroke(); x.fillStyle = '#f4d35e'; rr(x, -8, -78, 16, 36, 6); x.fill(); x.stroke();
   }
+  else if (name === 'twinkie') {   // 2026-12-24 (Twinkies story, Batch F): golden sponge cake log with 3 filling holes; arg 'banana' = yellow banana-cream peek + banana slice, default white cream
+    x.rotate(-.06 + Math.sin(t * 2) * .03); x.fillStyle = '#f2c46a'; rr(x, -78, -70, 156, 62, 30); x.fill(); x.stroke();
+    x.fillStyle = '#d99a3c'; rr(x, -70, -26, 140, 14, 7); x.fill(); x.fillStyle = arg === 'banana' ? '#ffe45c' : '#fff6e0';
+    for (const dx of [-38, 0, 38]) { ellipse(x, dx, -38, 10, 6); x.fill(); x.stroke(); }
+    if (arg === 'banana') { x.fillStyle = '#ffe45c'; ellipse(x, 90, -30, 18, 18); x.fill(); x.stroke(); x.fillStyle = '#e8b830'; ellipse(x, 90, -30, 7, 7); x.fill(); } }
+  else if (name === 'sandwich') {   // 2026-12-24 (Oreo vs Hydrox story, Batch F): round cream-sandwich cookie, two dark wafers with white cream; arg = label text on top wafer (default none)
+    x.rotate(-.1 + Math.sin(t * 2) * .03); x.fillStyle = '#3b2a24'; ellipse(x, 0, -78, 62, 26); x.fill(); x.stroke(); x.fillStyle = '#fff8ea'; rr(x, -58, -66, 116, 18, 6); x.fill(); x.stroke();
+    x.fillStyle = '#3b2a24'; ellipse(x, 0, -34, 62, 26); x.fill(); x.stroke(); x.strokeStyle = 'rgba(255,255,255,.35)'; x.lineWidth = 3; x.beginPath(); x.ellipse(0, -80, 40, 14, 0, 0, Math.PI * 2); x.stroke();
+    if (arg) { x.save(); if (facing < 0) x.scale(-1, 1); x.fillStyle = '#fff8ea'; x.font = '20px Lucky'; x.textAlign = 'center'; x.fillText(arg, 0, -73); x.restore(); } }
+  else if (name === 'tomato') {   // 2026-12-24 (tomato legal case story, Batch F): red tomato with green star-leaf top; arg 'slice' = cut half with seeds
+    x.rotate(-.06 + Math.sin(t * 2) * .03); const cut = arg === 'slice'; x.fillStyle = '#e53935'; ellipse(x, 0, -58, 62, 54); x.fill(); x.stroke();
+    if (cut) { x.fillStyle = '#ff8a80'; ellipse(x, 0, -58, 48, 40); x.fill(); x.fillStyle = '#ffe082'; for (const [dx, dy] of [[-18, -66], [0, -50], [16, -68], [-6, -76], [20, -48]]) { ellipse(x, dx, dy, 5, 7); x.fill(); } }
+    else { x.fillStyle = 'rgba(255,255,255,.4)'; ellipse(x, -22, -80, 12, 7); x.fill(); }
+    x.fillStyle = '#43a047'; x.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2, r = i % 2 ? 10 : 26; x.lineTo(Math.cos(a) * r, -108 + Math.sin(a) * r * .5); } x.closePath(); x.fill(); x.stroke(); }
+  else if (name === 'icee') {   // 2026-12-24 (ICEE story, Batch F): tall clear cup with swirly frozen slush dome, straw and sparkles; arg = slush color
+    x.rotate(-.05 + Math.sin(t * 2.5) * .03); const c = arg || '#ff4f7b'; x.fillStyle = 'rgba(210,235,255,.85)'; x.beginPath(); x.moveTo(-44, -118); x.lineTo(44, -118); x.lineTo(34, 0); x.lineTo(-34, 0); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = c; x.beginPath(); x.moveTo(-41, -96); x.lineTo(41, -96); x.lineTo(33, -6); x.lineTo(-33, -6); x.closePath(); x.fill(); ellipse(x, 0, -126, 48, 28); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.6)'; for (const [dx, dy] of [[-18, -60], [8, -40], [20, -78], [-8, -90]]) { ellipse(x, dx, dy, 5, 5); x.fill(); }
+    x.strokeStyle = '#fff'; x.lineWidth = 9; x.beginPath(); x.moveTo(14, -130); x.lineTo(30, -200); x.stroke(); x.strokeStyle = INK; x.lineWidth = 3; x.beginPath(); x.moveTo(14, -130); x.lineTo(30, -200); x.stroke(); x.lineWidth = 7;
+    const s = Math.floor(t * 6) % 3; x.fillStyle = '#fff'; ellipse(x, -50 + s * 20, -150 + s * 8, 4, 4); x.fill(); }
   else if (name === 'popsicle') {   // 2026-12-10: ice pop on a wooden stick (arg color; 'twin' = double stick; 'glass' = frozen glass of soda with the stick in it)
     x.rotate(-.12 + Math.sin(t * 2.5) * .08); const c = (arg && arg[0] === '#') ? arg : '#ff4f7b';
     if (arg === 'glass') { x.fillStyle = 'rgba(200,230,255,.55)'; rr(x, -38, -120, 76, 120, 8); x.fill(); x.stroke(); x.fillStyle = '#c05a2a'; rr(x, -32, -90, 64, 84, 6); x.fill(); x.fillStyle = 'rgba(255,255,255,.7)'; for (const [dx, dy] of [[-18, -80], [10, -60], [-6, -30], [16, -24]]) { ellipse(x, dx, dy, 5, 3); x.fill(); } x.fillStyle = '#e0b878'; rr(x, -6, -190, 12, 110, 4); x.fill(); x.stroke(); }

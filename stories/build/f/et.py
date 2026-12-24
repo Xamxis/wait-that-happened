@@ -1,0 +1,57 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+HQ={"type":"hq","sign":"MOVIE STUDIO","props":[]}
+OFF={"type":"startup","sign":"CANDY CO","props":[]}
+HOME={"type":"living","tv":False,"props":[{"type":"armchair","at":[-2.8,-3.4]},{"type":"lampFloor","at":[2.6,-4.2]}]}
+THEA={"type":"lot","props":[{"type":"billboard","at":[3.2,-5.0]}]}
+FACT={"type":"factory","col":"#f08a1c","text":"CANDY","props":[]}
+beats=[
+ dict(part="hook",loc=HQ,cam=C("mid",["mars","maker"],10,"push",focus="mars",dist=6.7),
+  cams=[["No",C("close","mars",-10,"in",focus="mars")]],
+  cast=[dict(id="mars",at=[-0.8,-2.8],pose="cross",prop="candies",then=["angry","No"],face=1),
+        dict(id="maker",at=[1.0,-2.8],pose="pitch",then=["shock","No"],face=-1)],
+  card=dict(big="SAID NO",sub="TO E.T.",at=0,color="berry"),
+  say="One candy company said no to E.T."),
+ dict(part="setup",loc=HQ,cam=C("mid",["maker","mars"],-12,"in",focus="maker",dist=7.3),
+  cams=[["trail",C("close","maker",12,"in",focus="maker")]],
+  cast=[dict(id="maker",at=[-0.9,-2.8],pose="pitch",prop="paper",then=["point","trail"],face=1),
+        dict(id="mars",at=[1.0,-2.8],enter=[7,-1],pose="think",prop="candies",then=["shrug","trail"],face=-1)],
+  card=dict(big="1982",sub="A CANDY TRAIL FOR E.T.",at="nineteen",color="mint"),
+  say="In nineteen eighty-two, the makers of the movie E.T. wanted a candy trail to lead the alien into a house. They asked the company behind M and M's."),
+ dict(part="mock",loc=OFF,cam=C("mid",["mars"],10,"in",focus="mars",dist=5.0),
+  cams=[["Said",C("close","mars",-12,"in",focus="mars")]],
+  cast=[dict(id="mars",at=[-0.4,-2.8],pose="slam",prop="candies",then=["cross","Said","smug"],face=1)],
+  card=dict(big="NO THANKS",sub="THE ANSWER",at="Said",color="tang"),
+  say="The answer was no."),
+ dict(part="esc1",level=1,loc=HQ,cam=C("mid",["maker","hersh"],-10,"push",focus="maker",dist=7.1),
+  cams=[["Reese",C("close","hersh",10,"in",focus="hersh")]],
+  cast=[dict(id="maker",at=[-0.9,-2.8],pose="present",prop="candies:reese",then=["cheer","Reese"],face=1),
+        dict(id="hersh",at=[1.0,-2.8],enter=[7,-1],pose="confused",prop="paper",then=["think","Reese"],face=-1)],
+  card=dict(big="PLAN B",sub="REESE'S PIECES",at="Reese",color="lemon"),
+  say="So the filmmakers used Reese's Pieces, a peanut butter candy made by Hershey. They used it first and asked later."),
+ dict(part="esc2",level=2,loc=FACT,cam=C("mid",["hersh","maker"],10,"in",focus="hersh",dist=7.3),
+  cams=[["promotion",C("close","hersh",-10,"in",focus="hersh")]],
+  cast=[dict(id="hersh",at=[-0.9,-2.6],pose="write",prop="contract",then=["proud","promotion"],face=1),
+        dict(id="maker",at=[1.0,-2.6],pose="clap",prop="candies:reese",then=["cheer","promotion"],face=-1)],
+  card=dict(big="HERSHEY SAID YES",sub="AFTER SEEING THE FILM",at="Hershey",color="mint"),
+  say="Hershey watched the film and said yes, and joined in with a big promotion."),
+ dict(part="yousee",loc=HOME,cam=C("mid",["boy","alien"],-20,"in",focus="boy",dist=6.5),
+  cams=[["trail",C("close","boy",16,"push",focus="boy")]],
+  cast=[dict(id="boy",at=[-0.8,-2.8],pose="present",prop="candies:reese",then=["excited","trail"],face=1),
+        dict(id="alien",at=[1.0,-3.0],enter=[7,-2],pose="surprised",then=["cheer","trail"],face=-1)],
+  card=dict(big="A TRAIL OF CANDY",sub="INTO THE HOUSE",at="trail",color="berry"),
+  say="You see, in the movie a boy lures E.T. out with a trail of those little candies."),
+ dict(part="payoff",loc=THEA,cam=C("wide",["mars","kid","kid2"],10,"push",focus="kid",dist=8.5),
+  cams=[["jumped",C("mid","mars",-10,"in",focus="mars")]],
+  cast=[dict(id="kid",at=[-1.4,-2.0],pose="cheer",prop="candies:reese",then=["dance","jumped"],face=1),
+        dict(id="kid2",at=[0.2,-2.0],pose="excited",prop="candies:reese",then=["cheer","jumped"],face=1),
+        dict(id="mars",at=[1.8,-2.0],enter=[8,-1],pose="shock",prop="candies",then=["facepalm","jumped","cry"],face=-1)],
+  card=dict(big="SALES JUMPED",sub="REESE'S PIECES",at="jumped",color="lemon"),
+  say="When the movie came out, sales of Reese's Pieces jumped. Everyone wanted the candy that said yes to E.T."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=THEA,cam=C("wide",["mars","kid","kid2"],0,"out",dist=8.7),
+  cast=[dict(id="kid",at=[-1.4,-2.0],pose="cheer",prop="candies:reese",face=1),dict(id="kid2",at=[0.2,-2.0],pose="cheer",prop="candies:reese",face=1),dict(id="mars",at=[1.8,-2.0],pose="facepalm",face=-1)],say="")
+]
+save('2027-05-18',{"style":"cine","slug":"reeses_pieces_et_said_no","length":"medium",
+ "highlight":["said no","E.T.","Reese's Pieces","Hershey","jumped"],
+ "caps":[["nineteen eighty-two","1982"]],
+ "cast":{"mars":{"preset":"ceo1"},"maker":{"preset":"founder1","outfit":"hoodie"},"hersh":{"preset":"banker1"},"boy":{"preset":"student1","shirt":"#2f6ad6"},"alien":{"preset":"artist1","skin":"#8fbf8f"},"kid":{"preset":"student2"},"kid2":{"preset":"student1","shirt":"#ff8a3d"}},
+ "beats":beats})

@@ -1,0 +1,55 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+DQ={"type":"town","sign":"ICE CREAM","window":"SOFT SERVE"}
+KIT={"type":"diner","props":[{"type":"fridge","at":[-2.6,-3.8]}]}
+GAR={"type":"garage","props":[]}
+FACT={"type":"factory","col":"#5fc4e8","text":"MACHINES","props":[]}
+PARK={"type":"park","props":[{"type":"flowerBed","at":[2.6,-3.0]},{"type":"sunflower","at":[-2.8,-3.2]}]}
+beats=[
+ dict(part="hook",loc=DQ,cam=C("mid",["omar"],10,"push",focus="omar",dist=4.6),
+  cams=[["loved",C("close","omar",-10,"in",focus="omar")]],
+  cast=[dict(id="omar",at=[-0.2,-1.4],pose="present",prop="icee",then=["excited","loved"],face=1)],
+  card=dict(big="FROZEN SODA",sub="BOTTLES IN THE FREEZER",at=0,color="lemon"),
+  say="He froze soda bottles, and customers loved it."),
+ dict(part="setup",loc=DQ,cam=C("mid",["omar","kid"],-12,"in",focus="omar",dist=7.1),
+  cams=[["fountain",C("close","omar",12,"in",focus="omar")]],
+  cast=[dict(id="omar",at=[-0.9,-1.4],pose="shrug",prop="sodabottle",then=["think","fountain"],face=1),
+        dict(id="kid",at=[1.0,-1.4],enter=[7,0],pose="point",then=["confused","fountain"],face=-1)],
+  card=dict(big="KANSAS",sub="LATE 1950s",at="Kansas",color="mint"),
+  say="Omar Knedlik ran a Dairy Queen in Coffeyville, Kansas, in the late nineteen fifties. He had no soda fountain."),
+ dict(part="esc1",level=1,loc=KIT,cam=C("mid",["omar"],10,"in",focus="omar",dist=4.8),
+  cams=[["freezer",C("close","omar",-10,"in",focus="omar")]],
+  cast=[dict(id="omar",at=[-0.5,-3.0],enter=[-6,-2],pose="present",prop="sodabottle",then=["wink","freezer","excited"],face=1)],
+  card=dict(big="INTO THE FREEZER",sub="SLUSHY SODA",at="freezer",color="berry"),
+  say="So he served bottles of soda that were half frozen, straight from the freezer."),
+ dict(part="esc2",level=2,loc=DQ,cam=C("mid",["kid","omar"],-12,"in",focus="kid",dist=6.9),
+  cams=[["more",C("close","kid",12,"in",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.9,-1.4],pose="cheer",prop="icee:#2f6ad6",then=["dance","more"],face=1),
+        dict(id="omar",at=[1.0,-1.4],pose="proud",prop="sodabottle",then=["laugh","more"],face=-1)],
+  card=dict(big="BETTER THAN SODA",sub="CUSTOMERS LOVED IT",at="loved",color="lemon"),
+  say="Customers loved the icy drink even more than a normal soda."),
+ dict(part="esc3",level=3,loc=GAR,cam=C("mid",["omar","tech"],10,"push",focus="omar",dist=6.9),
+  cams=[["years",C("close","omar",-12,"in",focus="omar")]],
+  cast=[dict(id="omar",at=[-0.8,-3.0],pose="write",prop="paper",then=["think","years","facepalm"],face=1),
+        dict(id="tech",at=[1.0,-3.0],enter=[7,-2],pose="type",prop="tablet",then=["shrug","years"],face=-1)],
+  card=dict(big="5 YEARS",sub="TO BUILD THE MACHINE",at="five",color="tang"),
+  say="So he turned an old ice cream machine into a slush maker. With a company in Dallas, it took about five years to get the icy texture right."),
+ dict(part="yousee",loc=FACT,cam=C("mid",["omar","tech"],-8,"in",focus="omar",dist=7.3),
+  cams=[["sold",C("close","tech",10,"in",focus="tech")]],
+  cast=[dict(id="omar",at=[-0.9,-2.6],pose="present",prop="icee",then=["cheer","sold"],face=1),
+        dict(id="tech",at=[1.0,-2.6],pose="clap",prop="icee:#ffd23f",then=["cheer","sold"],face=-1)],
+  card=dict(big="MID 1960s",sub="THE FIRST ICEE MACHINES",at="sold",color="mint"),
+  say="You see, the first ICEE machines were sold in the mid nineteen sixties, and they spread across the country."),
+ dict(part="payoff",loc=PARK,cam=C("mid",["kid","omar"],10,"in",focus="kid",dist=6.7),
+  cams=[["fountain",C("close","omar",-10,"in",focus="omar")]],
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="cheer",prop="icee",then=["excited","fountain"],face=1),
+        dict(id="omar",at=[1.0,-3.0],enter=[7,-2],pose="smug",prop="icee:#2f6ad6",then=["laugh","fountain"],face=-1)],
+  card=dict(big="NO FOUNTAIN",sub="NO PROBLEM",at="fountain",color="lemon"),
+  say="All because a man with no soda fountain stuck some bottles in a freezer."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PARK,cam=C("mid",["kid","omar"],0,"out",dist=7.5),
+  cast=[dict(id="kid",at=[-0.9,-3.0],pose="cheer",prop="icee",face=1),dict(id="omar",at=[1.0,-3.0],pose="wave",prop="icee:#2f6ad6",face=-1)],say="")
+]
+save('2027-05-17',{"style":"cine","slug":"icee_frozen_soda_bottles","length":"medium",
+ "highlight":["froze soda bottles","no soda fountain","half frozen","five years","ICEE"],
+ "caps":[["nineteen fifties","1950s"],["nineteen sixties","1960s"]],
+ "cast":{"omar":{"preset":"clerk2","outfit":"apron"},"kid":{"preset":"student1","shirt":"#ff4f7b"},"tech":{"preset":"mechanic1"}},
+ "beats":beats})
