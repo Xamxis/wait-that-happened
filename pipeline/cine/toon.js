@@ -617,6 +617,16 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = c; x.beginPath(); x.moveTo(-42, -128 + sl); x.quadraticCurveTo(0, -140 - sl, 42, -128 + sl); x.lineTo(42, -14); x.quadraticCurveTo(42, -4, 30, -4); x.lineTo(-30, -4); x.quadraticCurveTo(-42, -4, -42, -14); x.closePath(); x.fill();
     x.fillStyle = '#fff'; rr(x, -46, -96, 92, 46, 4); x.fill(); x.stroke(); x.fillStyle = '#2a5bd8'; x.font = '28px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.save(); if (facing < 0) x.scale(-1, 1); x.fillText('SPORT', 0, -72); x.restore();
   }
+  else if (name === 'jar') {   // 2027-04 (Nutella story): glass jar of brown hazelnut spread, red lid, label text (arg, default SPREAD), spoon dip wobbles
+    x.rotate(-.05); x.scale(1.3, 1.3); const txt = (arg || 'SPREAD').toUpperCase(), wb = Math.sin(t * 3) * 3;
+    x.fillStyle = '#d8302a'; rr(x, -44, -128, 88, 26, 7); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(235,245,255,.92)'; rr(x, -52, -104, 104, 104, 16); x.fill(); x.stroke();
+    x.fillStyle = '#6b3a1e'; rr(x, -48, -92 + wb * .3, 96, 88, 14); x.fill();
+    x.fillStyle = '#8a5230'; ellipse(x, 14, -90 + wb * .3, 26, 5); x.fill();
+    x.fillStyle = '#fff'; rr(x, -46, -78, 92, 50, 5); x.fill(); x.stroke(); x.fillStyle = '#d8302a'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.save(); if (facing < 0) x.scale(-1, 1); let f = 24; x.font = f + 'px Lucky'; while (x.measureText(txt).width > 82 && f > 12) { f -= 2; x.font = f + 'px Lucky'; } x.fillText(txt, 0, -52); x.restore();
+    x.fillStyle = '#c89a5a'; for (const hx of [-30, 0, 30]) { ellipse(x, hx, -20, 6, 5); x.fill(); }
+  }
   else if (name === 'soldier') {   // 2026-12-10 (G.I. Joe story): 12-inch toy soldier action figure, jointed arms/legs wiggle, helmet; arg = uniform color
     const c = arg || '#5f7a3a', w = Math.sin(t * 5) * .35; x.rotate(-.05); x.scale(1.45, 1.45);
     const limb = (ax, ay, len, ang, col) => { x.save(); x.translate(ax, ay); x.rotate(ang); x.fillStyle = col; rr(x, -9, 0, 18, len, 8); x.fill(); x.stroke(); x.restore(); };
