@@ -189,11 +189,11 @@
 - 2027-05-29: RESERVIERT (Vorrat Reserve Batch G) Easy-Bake Oven heated by a light bulb
 - 2027-05-31: RESERVIERT (Vorrat Reserve Batch G) Jelly Belly blueberry jelly bean made for Reagan
 - 2027-06-10: RESERVIERT (Vorrat Reserve Batch I) Apollo 11 customs form: Armstrong/Collins/Aldrin filled in a US customs declaration on return (Jul 1969), 'Moon rock and moon dust samples'
-- 2027-06-11: RESERVIERT (Vorrat Reserve Batch I) Marathon is 26.2 miles because of the 1908 London Olympics (start at Windsor Castle so royal children could watch, finish in front of royal box)
+- 2027-06-11: RESERVIERT (Vorrat Reserve Batch I) Mount Everest is named after George Everest, who never saw it and objected (Waugh proposed 1856, Peak XV, RGS 1865; he feared Indians could not pronounce his name)
 - 2027-06-12: RESERVIERT (Vorrat Reserve Batch I) First computer 'bug' was a real moth (Harvard Mark II, 9 Sep 1947, Grace Hopper's team taped it into the logbook)
 - 2027-06-14: RESERVIERT (Vorrat Reserve Batch I) Winnie-the-Pooh was a real bear named Winnipeg (Canadian vet Harry Colebourn bought her for $20, 1914, London Zoo, Christopher Robin Milne)
 - 2027-06-15: RESERVIERT (Vorrat Reserve Batch I) Sir Nils Olav: Edinburgh Zoo penguin made colonel-in-chief/knighted by the Norwegian King's Guard (2008)
-- 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Pepsi traded syrup for Soviet warships/submarines (1989 deal, 'seventh largest navy')
+- 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Heinz 57: Henry Heinz saw a shoe-store ad '21 styles' on a New York train (1896), picked 57 (5 his lucky number, 7 his wife's) though he already sold 60+ products
 - 2027-06-18: RESERVIERT (Vorrat Reserve Batch J) Duct tape: Vesta Stoudt (factory worker, WWII ammo boxes) wrote to President Roosevelt after bosses ignored her idea of waterproof tape
 - 2027-06-19: RESERVIERT (Vorrat Reserve Batch J) BBC 1957 April Fools spaghetti harvest (viewers asked how to grow spaghetti trees)
 - 2027-06-21: RESERVIERT (Vorrat Reserve Batch J) Alan Shepard hit golf balls on the Moon (Apollo 14, 1971)
