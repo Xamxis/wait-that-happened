@@ -194,12 +194,12 @@
 - 2027-06-14: RESERVIERT (Vorrat Reserve Batch I) Winnie-the-Pooh was a real bear named Winnipeg (Canadian vet Harry Colebourn bought her for $20, 1914, London Zoo, Christopher Robin Milne)
 - 2027-06-15: RESERVIERT (Vorrat Reserve Batch I) Sir Nils Olav: Edinburgh Zoo penguin made colonel-in-chief/knighted by the Norwegian King's Guard (2008)
 - 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Heinz 57: Henry Heinz saw a shoe-store ad '21 styles' on a New York train (1896), picked 57 (5 his lucky number, 7 his wife's) though he already sold 60+ products
-- 2027-06-18: RESERVIERT (Vorrat Reserve Batch J) Duct tape: Vesta Stoudt (factory worker, WWII ammo boxes) wrote to President Roosevelt after bosses ignored her idea of waterproof tape
-- 2027-06-19: RESERVIERT (Vorrat Reserve Batch J) BBC 1957 April Fools spaghetti harvest (viewers asked how to grow spaghetti trees)
-- 2027-06-21: RESERVIERT (Vorrat Reserve Batch J) Alan Shepard hit golf balls on the Moon (Apollo 14, 1971)
-- 2027-06-22: RESERVIERT (Vorrat Reserve Batch J) Pencil with eraser: Hymen Lipman patent 1858 later declared invalid (combination of two old things, 1875)
-- 2027-06-24: RESERVIERT (Vorrat Reserve Batch J) Monkey selfie: macaque took photo with David Slater's camera, copyright dispute (a monkey cannot own copyright)
-- 2027-06-25: RESERVIERT (Vorrat Reserve Batch J) Nachos invented by Ignacio 'Nacho' Anaya (Piedras Negras, 1940s) from leftovers for hungry guests
+- 2027-06-18: (Vorrat Reserve Batch J) Duct tape: Vesta Stoudt (Green River Ordnance Plant, Illinois, 1943) packed grenade-cartridge boxes sealed with thin waxed paper tape (tabs tore off), bosses ignored her cloth-tape idea, she wrote to Roosevelt 10 Feb 1943 with drawings, Ordnance Dept called it of exceptional merit (26 Mar 1943), name later from heating ducts (Wikipedia, Nautilus)
+- 2027-06-19: (Vorrat Reserve Batch J) BBC Panorama 1 Apr 1957 spaghetti harvest hoax (Ticino family, ~8 million viewers, hundreds called to ask how to grow a spaghetti tree, BBC: put a sprig in tomato sauce and hope for the best) (Wikipedia, swissinfo)
+- 2027-06-21: (Vorrat Reserve Batch J) Alan Shepard golf on the Moon, Apollo 14, 6 Feb 1971: 6-iron head in a sock, Gilruth first said no way, one-handed swing, first swing more dirt than ball, claimed miles and miles, later photo check ~40 yards (Smithsonian, USGA Museum)
+- 2027-06-22: (Vorrat Reserve Batch J) Lipman pencil+eraser patent 30 Mar 1858, sold 1862 to Reckendorfer for $100,000, Reckendorfer v. Faber 1875 Supreme Court: two old things combined, patent invalid (Wikipedia, CBS News)
+- 2027-06-24: (Vorrat Reserve Batch J) Monkey selfie 2011 (Slater, crested macaques, Indonesia), Wikimedia refused removal 2014, PETA sued for Naruto 2015, Ninth Circuit 23 Apr 2018 animals cannot sue for copyright, Slater said ~GBP 10,000 income lost (Wikipedia, NBC News)
+- 2027-06-25: (Vorrat Reserve Batch J) Nachos: maitre d' Ignacio Nacho Anaya, Victory Club Piedras Negras 1943, hungry army wives, chips + cheese + jalapenos in oven, Nachos Especiales (Smithsonian, Time)
 
 - 2027-03-14: RESERVIERT (long, Vorrat, Thread "Produce new long video G") Disneyland: Walt Disney's "cheap amusement park" idea, banks/investors/Roy doubtful, ABC TV deal, opening day 17 July 1955 "Black Sunday" (counterfeit tickets, soft asphalt, dry fountains, ride closures), then 1 million visitors in weeks; Teaser t1/t2 14.03. + t3 15.03.
 - 2027-03-10: RESERVIERT (long, Vorrat, Thread "Produce new long video F") Google for sale: Stanford students Page+Brin (BackRub, Lego server 1996), Excite said no to $1M/$750K (1999, per Khosla), Yahoo talks 2002 no deal, Bechtolsheim $100,000 cheque 1998, IPO 19 Aug 2004 $85; Teaser t1/t2 10.03. + t3 11.03.
