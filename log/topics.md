@@ -176,12 +176,12 @@
 - 2027-06-05: (Vorrat Reserve Batch H) Friendly Floatees: 10 Jan 1992 storm, 28,800 bath toys (ducks, turtles, beavers, frogs) off the Ever Laurel, first ones in Alaska ~10 months later (~2,000 mi), oceanographers Ebbesmeyer + Ingraham tracked currents, some drifted through Arctic ice (Wikipedia, Scientific American)
 - 2027-06-07: (Vorrat Reserve Batch H) First SMS 3 Dec 1992: Neil Papworth sent 'Merry Christmas' from a PC to Vodafone's Richard Jarvis at a party, Orbitel 901 (>4.5 lb) could not send texts back, Papworth got a call instead (NPR, History.com)
 - 2027-06-08: (Vorrat Reserve Batch H) Starbucks: 1971 Seattle, Bowker wanted Pequod, Heckler objected ('Pee-kwod'), Cargo House rejected, mining town 'Starbo' on a map -> Starbuck, first mate in Moby-Dick (Starbucks history, Yahoo Lifestyle)
-- 2027-05-15: RESERVIERT (Vorrat Reserve Batch F) Twinkies: first filled with banana cream, WWII banana shortage -> vanilla
-- 2027-05-17: RESERVIERT (Vorrat Reserve Batch F) ICEE frozen soda: Omar Knedlik, Dairy Queen Coffeyville Kansas, no soda fountain -> froze bottles, customers loved it
-- 2027-05-18: RESERVIERT (Vorrat Reserve Batch F) Reese's Pieces / E.T.: Mars said no to the movie, Hershey said yes, sales jumped
-- 2027-05-20: RESERVIERT (Vorrat Reserve Batch F) Oreo vs Hydrox: the copycat became the famous cookie
-- 2027-05-21: RESERVIERT (Vorrat Reserve Batch F) Cheerios were first called Cheerioats, Quaker complained, renamed 1945
-- 2027-05-22: RESERVIERT (Vorrat Reserve Batch F) Tomato legally a vegetable: Nix v. Hedden, US Supreme Court 1893, tariff
+- 2027-05-15: (Vorrat Reserve Batch F) Twinkies: Jimmy Dewar 1930, banana cream sponge cake, name from a Twinkle Toe Shoes billboard in St. Louis, WWII banana shortage (bananas hard to ship) -> vanilla cream, people liked it, banana version only briefly back in 2007 (Wikipedia, Military Times)
+- 2027-05-17: (Vorrat Reserve Batch F) ICEE: Omar Knedlik, Dairy Queen in Coffeyville Kansas (late 1950s), no soda fountain so he served half-frozen bottled soda, customers loved it, old ice cream machine + Dallas company ~5 years, first ICEE machines sold mid 1960s (Wikipedia, Kansapedia)
+- 2027-05-18: (Vorrat Reserve Batch F) Reese's Pieces / E.T. (1982): Mars (M&M's) refused, filmmakers used Reese's Pieces, Hershey joined with a promotion after seeing the film, sales jumped (Wikipedia, CulinaryLore; no exact % used)
+- 2027-05-20: (Vorrat Reserve Batch F) Oreo vs Hydrox: Hydrox 1908 (name from hydrogen + oxygen), Oreo 1912 (Nabisco), Oreo became best-selling cookie in the world, many now think Hydrox is the copy though it came first (Wikipedia, NPR/KCUR)
+- 2027-05-21: (Vorrat Reserve Batch F) Cheerios were Cheerioats: General Mills 1941, Quaker Oats (own oat cereal that month) objected to 'oats', renamed Cheerios 1945, old name on special boxes 2021 for 80th birthday (Wikipedia, The Daily Meal)
+- 2027-05-22: (Vorrat Reserve Batch F) Tomato legally a vegetable: Tariff Act 1883 (10% on vegetables, not fruit), Nix family vs port collector Edward Hedden, dictionaries + produce merchants as witnesses, ~6 years, Supreme Court 10 May 1893 unanimous (Justice Gray): botanically fruit but eaten at dinner not dessert (Wikipedia, Smithsonian)
 - 2027-05-24: RESERVIERT (Vorrat Reserve Batch G) NASA space pen myth: NASA did not spend millions, Fisher built it himself
 - 2027-05-25: RESERVIERT (Vorrat Reserve Batch G) Froot Loops: all colors same flavor
 - 2027-05-27: RESERVIERT (Vorrat Reserve Batch G) Teflon discovered by accident (Plunkett 1938)
