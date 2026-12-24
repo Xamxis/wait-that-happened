@@ -162,3 +162,9 @@
 - 2027-04-17: RESERVIERT (Vorrat Reserve Batch B) Yo-yo: Pedro Flores' toy bought by Donald Duncan (1929)
 - 2027-04-19: RESERVIERT (Vorrat Reserve Batch B) Wi-Fi does not stand for anything (name made up by Interbrand, 1999)
 - 2027-03-03: RESERVIERT (long, Vorrat, Thread "Produce new long video D") Xbox: Microsoft tried to buy Nintendo (~2000) and got laughed out of the room, Sony PS2 dominance, DirectX Box, Halo launch Nov 2001; Teaser t1/t2 03.03. + t3 04.03.
+- 2027-05-07: RESERVIERT (Vorrat Reserve Batch E) Instant ramen: Momofuku Ando, a year in a backyard shed, tempura idea, Chicken Ramen 25 Aug 1958, 35 yen vs ~6 yen fresh noodles, wholesalers reluctant then trucks lined up
+- 2027-05-08: RESERVIERT (Vorrat Reserve Batch E) Snapchat said no to Facebook's $3 billion cash offer (Nov 2013, Evan Spiegel 23, no revenue, people joked how it would make money)
+- 2027-05-10: RESERVIERT (Vorrat Reserve Batch E) Hubble launched 1990 with a mirror ground wrong by ~2 microns (fraction of a hair), blurry, late-night jokes, 1993 shuttle repair added 'glasses' (COSTAR, phone-booth size)
+- 2027-05-11: RESERVIERT (Vorrat Reserve Batch E) Pop-Tarts: Post announced Country Squares early, Kellogg's rushed a copy in months (Fruit Scones -> Pop-Tarts, pop art), 1964, first shipment sold out, apology ads
+- 2027-05-13: RESERVIERT (Vorrat Reserve Batch E) Zipper: Judson's clasp locker shown at 1893 World's Fair, little success, jammed/popped open, Sundback redesign, 1923 Goodrich boots named 'Zippers'
+- 2027-05-14: RESERVIERT (Vorrat Reserve Batch E) US banned sliced bread (18 Jan 1943, Wickard), mocked and ignored, repealed 8 Mar 1943; Rohwedder jeweler, 1917 fire, first sliced loaves Chillicothe July 1928
