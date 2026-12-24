@@ -155,3 +155,9 @@
 - 2027-02-28: RESERVIERT (long, Vorrat, Thread "Produce new long video C") Airbnb: air mattresses on the floor, investors said no, founders sold collectible cereal boxes (Obama O's / Cap'n McCain's) to stay afloat; Teaser t1/t2 28.02. + t3 01.03. (Teaser-Threads)
 
 - 2027-02-24: RESERVIERT (long, Vorrat, Thread "Produce new long video B") Pokemon Go: Google Maps April Fools 2014 Pokemon Challenge -> Niantic (Hanke) -> Ingress -> Pokemon Go July 2016 (servers crashed, 500M downloads), Nintendo stock jump then fall; Teaser t1/t2 24.02. + t3 25.02.- 2027-02-21: RESERVIERT (long, Vorrat, Thread "Produce new long video A") KFC / Colonel Sanders: 65-year-old with a pressure-cooker chicken recipe, told no by (company says) 1,009 restaurants, first franchise 1952, sold 1964; Teaser t1/t2 21.02. + t3 22.02.
+- 2027-04-12: RESERVIERT (Vorrat Reserve Batch B) Bluetooth is named after a Viking king (Harald Bluetooth, Jim Kardach 1997 placeholder name)
+- 2027-04-13: RESERVIERT (Vorrat Reserve Batch B) Band-Aid: Earle Dickson made the first one for his clumsy wife (1920)
+- 2027-04-15: RESERVIERT (Vorrat Reserve Batch B) Scooby-Doo named after a Sinatra scat line (Fred Silverman, 1969)
+- 2027-04-16: RESERVIERT (Vorrat Reserve Batch B) Safety pin: Walter Hunt invented it to pay a $15 debt, sold patent for $400 (1849)
+- 2027-04-17: RESERVIERT (Vorrat Reserve Batch B) Yo-yo: Pedro Flores' toy bought by Donald Duncan (1929)
+- 2027-04-19: RESERVIERT (Vorrat Reserve Batch B) Wi-Fi does not stand for anything (name made up by Interbrand, 1999)
