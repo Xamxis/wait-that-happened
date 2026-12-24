@@ -205,4 +205,4 @@
 - 2027-03-10: RESERVIERT (long, Vorrat, Thread "Produce new long video F") Google for sale: Stanford students Page+Brin (BackRub, Lego server 1996), Excite said no to $1M/$750K (1999, per Khosla), Yahoo talks 2002 no deal, Bechtolsheim $100,000 cheque 1998, IPO 19 Aug 2004 $85; Teaser t1/t2 10.03. + t3 11.03.
 
 - 2027-03-03: (teaser, Vorrat Thread D) Xbox t1 (Nintendo laughed an hour), t2 (lost money on every Xbox), t3 (04.03., Xbox was the bad-name example)
-- 2027-03-21: RESERVIERT (long, Vorrat, Thread "Produce new long video I") Sonic movie redesign: first live-action trailer 30 Apr 2019 (humanlike teeth, fans furious, 'Uh... meow?'), Fowler tweet 'you want changes. It's going to happen', delay Nov 2019 -> 14 Feb 2020, ~$5M redesign (Hesse blueprint), new trailer Nov 2019 loved, opening $57-58M record for game movie, ~$320M, franchise >$1B, Ugly Sonic cameo in Chip 'n Dale 2022; Teaser t1/t2 21.03. + t3 22.03.
+- 2027-03-21: RESERVIERT (long, Vorrat, Thread "Produce new long video I") Super Mario Bros movie 1993 flop vs 2023 hit (topic in progress, facts being checked)
