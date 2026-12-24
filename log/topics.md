@@ -194,3 +194,4 @@
 - 2027-06-14: RESERVIERT (Vorrat Reserve Batch I) Winnie-the-Pooh was a real bear named Winnipeg (Canadian vet Harry Colebourn bought her for $20, 1914, London Zoo, Christopher Robin Milne)
 - 2027-06-15: RESERVIERT (Vorrat Reserve Batch I) Sir Nils Olav: Edinburgh Zoo penguin made colonel-in-chief/knighted by the Norwegian King's Guard (2008)
 - 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Pepsi traded syrup for Soviet warships/submarines (1989 deal, 'seventh largest navy')
+- 2027-03-14: RESERVIERT (long, Vorrat, Thread "Produce new long video G") Google for sale for $1M: Page/Brin shopped the search engine around 1996-99 (Excite, Yahoo, AltaVista said no / not interested), Excite CEO George Bell + Khosla meeting, Lego-brick server case, garage; later Google worth hundreds of billions, Excite gone; Teaser t1/t2 14.03. + t3 15.03.
