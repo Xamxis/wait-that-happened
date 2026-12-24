@@ -161,3 +161,4 @@
 - 2027-04-16: RESERVIERT (Vorrat Reserve Batch B) Safety pin: Walter Hunt invented it to pay a $15 debt, sold patent for $400 (1849)
 - 2027-04-17: RESERVIERT (Vorrat Reserve Batch B) Yo-yo: Pedro Flores' toy bought by Donald Duncan (1929)
 - 2027-04-19: RESERVIERT (Vorrat Reserve Batch B) Wi-Fi does not stand for anything (name made up by Interbrand, 1999)
+- 2027-03-03: RESERVIERT (long, Vorrat, Thread "Produce new long video D") Xbox: Microsoft tried to buy Nintendo (~2000) and got laughed out of the room, Sony PS2 dominance, DirectX Box, Halo launch Nov 2001; Teaser t1/t2 03.03. + t3 04.03.
