@@ -141,9 +141,9 @@
 - 2027-04-10: RESERVIERT (Vorrat Reserve Batch A) Instagram began as Burbn, a whiskey check-in app
 - 2027-04-20: (Vorrat Batch C) WD-40: Rocket Chemical Co. San Diego 1953, 40th try at a water-displacement formula (WD = Water Displacement), first used to protect Atlas missile skin from rust, aerosol cans, San Diego stores 1958
 - 2027-04-22: (Vorrat Batch C) Flappy Bird: Dong Nguyen (Vietnam), released May 2013, most downloaded app end of Jan 2014, ~$50,000/day from ads, tweeted 8 Feb 2014 'I cannot take this anymore' / ruins my simple life, removed ~9-10 Feb 2014, phones with the game listed for $1,499+ on eBay
-- 2027-04-23: RESERVIERT (Vorrat Batch C) Fidget spinner inventor Catherine Hettinger lost the patent (couldn't pay renewal fee)
-- 2027-04-24: RESERVIERT (Vorrat Batch C) Toy Story 2 almost deleted by a command, backup at home
-- 2027-04-26: RESERVIERT (Vorrat Batch C) Computer mouse: Engelbart's wooden mouse, named for its tail
+- 2027-04-23: (Vorrat Batch C) Fidget spinner: Catherine Hettinger (chemical engineer, Florida) made a spinning toy in the 1990s for her young daughter (patent 1997, her design differs from modern ball-bearing spinners), Hasbro tested then shelved it, patent lapsed 2005 (couldn't pay $400 renewal fee), 2017 craze, she says she earned nothing
+- 2027-04-24: (Vorrat Batch C) Toy Story 2 almost deleted: late 1990s, a typed command (rm -r -f *) deleted whole sequences, backup was broken/incomplete, Galyn Susman had a copy at home (worked from home with a newborn), computer carried into Pixar, film made its release date, almost $500M worldwide (Catmull, Creativity Inc.)
+- 2027-04-26: (Vorrat Batch C) Computer mouse: Douglas Engelbart (SRI), engineer Bill English built wooden prototype (1964) with two metal wheels, cord = tail -> 'mouse', 9 Dec 1968 90-minute demo in San Francisco (video conferencing, text editing), patent filed 1967, granted 17 Nov 1970
 - 2027-04-27: RESERVIERT (Vorrat Batch C) Wordle: made as a gift for partner, NYT bought it
 - 2027-03-07: RESERVIERT (long, Vorrat, Thread "Produce new long video E") Star Wars: Lucas gave up a $500K extra directing fee for merchandising + sequel rights, Fox agreed (thought toys worthless), Mego turned toys down, Kenner empty-box Christmas 1977, Lucasfilm sold to Disney $4.05B (2012); Teaser t1/t2 07.03. + t3 08.03.
 - 2027-04-29: RESERVIERT (Vorrat Batch D) Hawaiian pizza was invented in Canada (Sam Panopoulos, 1962)
