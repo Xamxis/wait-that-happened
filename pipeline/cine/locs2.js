@@ -370,4 +370,22 @@ function wallshop(o) {
   if (o.roll !== false) OBJ.bubbleRoll(g, -2.2, -2.6, { r: .3, len: 1.0, sheet: 1.0 });
   return { group: g, light, sky: { ...SKY_DAY, clouds: 0 }, grade: { ...GRADE_IN }, marks: { wall: [0, -4.6], counter: [5.6, -1], roll: [-2.2, -2] }, center: [0, -1.5] };
 }
-export const LOCS2 = { lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom, bathroom, wallshop };
+
+// ---------------------------------------------------------------- moon surface (2027-06 Reserve Batch J, Shepard golf story, own design)
+function moon(o) {
+  const g = new THREE.Group();
+  const light = { sun: '#fffbf0', sunI: 4.2, sky: '#222233', ground: '#444450', hemiI: .45, dirArr: [-.5, .55, .6], toon: 1 };
+  const sky = { top: '#000004', mid: '#04040e', bottom: '#0a0a1a', sunGlow: '#ffffff', glow: .05, clouds: 0, stars: true };
+  const grade = { exposure: 1.05, sat: .9, contrast: 1.12, split: .08, shadowTint: '#222244', highTint: '#fff4e0', vig: .4, bloom: .3 };
+  tbox(g, 500, .2, 500, M('#fff', { tex: ['dirt', '#8c8c92'] }), 0, -.3, 0, { tile: 8, cast: false });
+  const r = rnd(9);
+  for (let i = 0; i < 14; i++) { const x = -40 + r() * 80, z = -6 - r() * 50, rr = 1.5 + r() * 4; tbox(g, rr * 2, .02, rr * 2, M('#fff', { tex: ['dirt', '#6a6a72'] }), x, -.19, z, { tile: 2, cast: false }); }
+  for (let i = 0; i < 26; i++) O('rock', g, -45 + r() * 90, -3 - r() * 60, { r: .3 + r() * 1.2, col: '#8a8a90' });
+  O('rock', g, 3.4, -2.6, { r: .5, col: '#8a8a90' }); O('flagPole', g, -9, -9, { col: '#2f6fd8' });
+  O('rocket', g, 18, -26, { col: '#d8d8e0', s: 1.2 });
+  for (let i = 0; i < 6; i++) O('mountain', g, -200 + i * 80, -200 - r() * 30, { h: 18 + r() * 14, col: '#7a7a82' });
+  sph(g, 5, glow('#6fa8ff', 1.1), -40, 70, -180, { cast: false });
+  return { group: g, light, sky, grade, fogSpec: ['#05050c', 120, 520], marks: { ball: [3, -2], flag: [-9, -8], lander: [18, -24] }, center: [0, 0] };
+}
+
+export const LOCS2 = { moon, lot, airport, stadium, newsroom, lab, factory, school, diner, park, beach, harbour, station, desert, snowvillage, castle, museum, concert, supermarket, garage, launchpad, courtroom, bathroom, wallshop };

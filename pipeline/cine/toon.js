@@ -249,6 +249,33 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
   else if (name === 'book') { x.rotate(-.15); x.fillStyle = arg || PAL.grape; rr(x, -60, -80, 120, 150, 8); x.fill(); x.stroke(); x.fillStyle = '#fff'; x.fillRect(-50, 62, 106, 8); }
   else if (name === 'bag') { x.fillStyle = '#c9a27a'; x.beginPath(); x.ellipse(0, 70, 75, 70, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#2e7d32'; x.font = '70px Lucky'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('$', 0, 78); }
   else if (name === 'clapper') { x.rotate(-.2); x.fillStyle = INK; rr(x, -80, -40, 160, 100, 8); x.fill(); x.save(); x.translate(-80, -40); x.rotate(-.25 - Math.abs(Math.sin(t * 6)) * .3); x.fillStyle = '#fff'; x.fillRect(0, -24, 160, 24); x.fillStyle = INK; for (let i = 0; i < 4; i++) x.fillRect(10 + i * 40, -24, 20, 24); x.restore(); }
+  else if (name === 'golfclub') {   // 2027-06 Reserve Batch J (Shepard moon golf story, own drawing): 6-iron on a stick, grip in hand, head swings; arg 'swing' = swings back and forth
+    const a = arg === 'swing' ? Math.sin(t * 5) * .7 : Math.sin(t * 2) * .05; x.rotate(a);
+    x.lineCap = 'round'; x.strokeStyle = INK; x.lineWidth = 15; x.beginPath(); x.moveTo(-6, -40); x.lineTo(34, 150); x.stroke();
+    x.strokeStyle = '#c9ced6'; x.lineWidth = 7; x.beginPath(); x.moveTo(-6, -40); x.lineTo(34, 150); x.stroke();
+    x.strokeStyle = INK; x.lineWidth = 20; x.beginPath(); x.moveTo(-6, -40); x.lineTo(2, -2); x.stroke(); x.strokeStyle = '#2a2a2e'; x.lineWidth = 12; x.beginPath(); x.moveTo(-6, -40); x.lineTo(2, -2); x.stroke();
+    x.fillStyle = '#c9ced6'; x.strokeStyle = INK; x.lineWidth = 6; x.beginPath(); x.moveTo(26, 142); x.lineTo(84, 160); x.lineTo(80, 188); x.lineTo(24, 176); x.closePath(); x.fill(); x.stroke(); x.lineCap = 'butt'; }
+  else if (name === 'camera') {   // 2027-06 Reserve Batch J (monkey selfie story, own drawing): chunky black camera with big lens, flash blinks
+    x.rotate(-.05); x.fillStyle = '#2a2a30'; rr(x, -78, -105, 156, 92, 14); x.fill(); x.stroke(); x.fillStyle = '#44444c'; rr(x, -42, -128, 52, 26, 8); x.fill(); x.stroke();
+    x.fillStyle = '#1d1433'; ellipse(x, 0, -58, 42, 42); x.fill(); x.stroke(); x.fillStyle = '#4a6fb0'; ellipse(x, 0, -58, 30, 30); x.fill(); x.fillStyle = 'rgba(255,255,255,.7)'; ellipse(x, -10, -68, 8, 8); x.fill();
+    x.fillStyle = (t * 2 % 1) < .15 ? '#ffffff' : '#ffd23f'; ellipse(x, 56, -88, 9, 9); x.fill(); x.stroke(); }
+  else if (name === 'monkey') {   // 2027-06 Reserve Batch J (monkey selfie story, own drawing): crested black macaque held up, big toothy grin, blinks, crest bobs
+    const bl = (t % 3.2) < .12, bob = Math.sin(t * 4) * 4; x.rotate(Math.sin(t * 2.2) * .06);
+    x.fillStyle = '#2b2222'; ellipse(x, 0, -66, 52, 62); x.fill(); x.stroke();
+    x.fillStyle = '#4a3a34'; ellipse(x, 0, -52, 32, 40); x.fill();
+    for (const s of [-1, 1]) { x.fillStyle = '#2b2222'; ellipse(x, s * 52, -138, 17, 17); x.fill(); x.stroke(); x.fillStyle = '#d9a07a'; ellipse(x, s * 52, -138, 9, 9); x.fill(); }
+    x.fillStyle = '#2b2222'; ellipse(x, 0, -134, 44, 40); x.fill(); x.stroke();
+    x.fillStyle = '#1b1414'; x.beginPath(); x.moveTo(-18, -166); x.lineTo(-8, -196 + bob); x.lineTo(0, -168); x.lineTo(10, -200 - bob); x.lineTo(20, -166); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#d9a07a'; ellipse(x, 0, -124, 29, 26); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; if (bl) { x.fillStyle = INK; x.fillRect(-22, -140, 14, 3); x.fillRect(8, -140, 14, 3); } else { for (const s of [-1, 1]) { x.fillStyle = '#fff'; ellipse(x, s * 14, -140, 9, 10); x.fill(); x.stroke(); x.fillStyle = INK; ellipse(x, s * 14 + 1, -139, 4, 5); x.fill(); } }
+    x.fillStyle = '#7a4a3a'; ellipse(x, 0, -128, 6, 4); x.fill(); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-22, -116); x.quadraticCurveTo(0, -92, 22, -116); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = INK; x.lineWidth = 3; for (const d of [-9, 0, 9]) { x.beginPath(); x.moveTo(d, -113); x.lineTo(d, -103); x.stroke(); } x.lineWidth = 7;
+    x.fillStyle = '#2b2222'; for (const s of [-1, 1]) { ellipse(x, s * 44, -76, 12, 22); x.fill(); x.stroke(); } }
+  else if (name === 'pencil') {   // 2027-06 Reserve Batch J (eraser story, own drawing): yellow pencil with pink eraser in a metal band; arg 'loose' = separate eraser lying beside it
+    x.rotate(.35 + Math.sin(t * 2.4) * .06);
+    x.fillStyle = '#ffd23f'; rr(x, -13, -150, 26, 140, 3); x.fill(); x.stroke(); x.fillStyle = '#e8b800'; x.fillRect(-4, -146, 8, 132);
+    x.fillStyle = '#f2d8b0'; x.beginPath(); x.moveTo(-13, -10); x.lineTo(13, -10); x.lineTo(0, 24); x.closePath(); x.fill(); x.stroke(); x.fillStyle = INK; x.beginPath(); x.moveTo(-4, 8); x.lineTo(4, 8); x.lineTo(0, 24); x.closePath(); x.fill();
+    if (arg !== 'noeraser') { x.fillStyle = '#c9ced6'; rr(x, -14, -172, 28, 24, 3); x.fill(); x.stroke(); x.fillStyle = '#ff7fa0'; rr(x, -13, -200, 26, 30, 8); x.fill(); x.stroke(); } }
   else if (name === 'pen') { x.rotate(.5); x.fillStyle = PAL.grape; rr(x, -8, -60, 16, 80, 5); x.fill(); x.stroke(); }
   else if (name === 'tablet') { x.fillStyle = INK; rr(x, -70, -100, 140, 190, 14); x.fill(); x.fillStyle = PAL.sky; rr(x, -58, -86, 116, 162, 6); x.fill(); }
   else if (name === 'laptop') { x.fillStyle = '#c9c9d6'; x.beginPath(); x.moveTo(-150, 0); x.lineTo(150, 0); x.lineTo(170, 30); x.lineTo(-170, 30); x.closePath(); x.fill(); x.stroke(); x.fillStyle = '#9a9ab0'; rr(x, -140, -170, 280, 172, 12); x.fill(); x.stroke(); x.fillStyle = '#fff'; ellipse(x, 0, -85, 18, 18); x.fill(); }
