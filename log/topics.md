@@ -182,3 +182,9 @@
 - 2027-05-20: RESERVIERT (Vorrat Reserve Batch F) Oreo vs Hydrox: the copycat became the famous cookie
 - 2027-05-21: RESERVIERT (Vorrat Reserve Batch F) Cheerios were first called Cheerioats, Quaker complained, renamed 1945
 - 2027-05-22: RESERVIERT (Vorrat Reserve Batch F) Tomato legally a vegetable: Nix v. Hedden, US Supreme Court 1893, tariff
+- 2027-05-24: RESERVIERT (Vorrat Reserve Batch G) NASA space pen myth: NASA did not spend millions, Fisher built it himself
+- 2027-05-25: RESERVIERT (Vorrat Reserve Batch G) Froot Loops: all colors same flavor
+- 2027-05-27: RESERVIERT (Vorrat Reserve Batch G) Teflon discovered by accident (Plunkett 1938)
+- 2027-05-28: RESERVIERT (Vorrat Reserve Batch G) Segway hype ('as big as the PC') vs real sales
+- 2027-05-29: RESERVIERT (Vorrat Reserve Batch G) Easy-Bake Oven heated by a light bulb
+- 2027-05-31: RESERVIERT (Vorrat Reserve Batch G) Jelly Belly blueberry jelly bean made for Reagan
