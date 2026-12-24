@@ -1,0 +1,58 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+STA={"type":"station","trainCol":"#8a8a96"}
+TOWN={"type":"town","sign":"SHOES","window":"21 STYLES"}
+FAC={"type":"factory","col":"#c8352b","text":"HEINZ"}
+MARKET={"type":"supermarket","sign":"PICKLES","props":[{"type":"giftBox","at":[-2.4,-3.6]}]}
+DINER={"type":"diner"}
+beats=[
+ dict(part="hook",loc=MARKET,cam=C("mid",["henry","wife"],12,"push",focus="henry",dist=5.9),
+  cams=[["wrong",C("close","henry",-10,"in",focus="henry")]],
+  cast=[dict(id="henry",at=[-0.9,-2.6],pose="present",prop="ketchup",then=["proud","wrong"],face=1),
+        dict(id="wife",at=[0.9,-2.6],enter=[3,-1],pose="think",then=["confused","wrong"],face=-1)],
+  card=dict(big="57",sub="THE WRONG NUMBER",at=0,color="lemon"),
+  say="Heinz's famous fifty-seven was the wrong number."),
+ dict(part="setup",loc=STA,cam=C("wide",["henry","guy"],-10,"truckR",focus="henry",dist=7),
+  cams=[["train",C("mid",["henry","guy"],10,"in",focus="henry",dist=6.1)]],
+  cast=[dict(id="henry",at=[-0.8,-1.6],enter=[-5,0],pose="point",then=["surprised","train"],face=1),
+        dict(id="guy",at=[1.0,-1.6],enter=[5,0],pose="idle",prop="newspaper" if False else "paper",then=["wave","train"],face=-1)],
+  card=dict(big="1896",sub="NEW YORK CITY",at="eighteen",color="mint"),
+  say="In eighteen ninety-six, Henry Heinz was riding a train in New York City, when he saw an ad in the window of a shoe store."),
+ dict(part="esc1",level=1,loc=TOWN,cam=C("mid",["henry","guy"],12,"in",focus="henry",dist=6.5),
+  cams=[["styles",C("close","henry",-12,"in",focus="henry")]],
+  cast=[dict(id="henry",at=[-0.8,-1.6],pose="point",then=["excited","styles"],face=1),
+        dict(id="guy",at=[1.0,-1.6],pose="present",prop="shoe",then=["wink","styles"],face=-1)],
+  card=dict(big="21 STYLES",sub="SHOES",at="twenty",color="berry"),
+  say="It bragged about twenty-one styles of shoes. Henry loved it. A number sounds so smart."),
+ dict(part="esc2",level=2,loc=FAC,cam=C("mid",["henry","wife"],-10,"in",focus="henry",dist=6.1),
+  cams=[["lucky",C("close","henry",12,"in",focus="henry")]],
+  cast=[dict(id="henry",at=[-0.8,-2.6],pose="think",prop="jar:PICKLES",then=["present","lucky"],face=1),
+        dict(id="wife",at=[1.0,-2.6],enter=[5,-1],pose="excited",then=["wave","lucky"],face=-1)],
+  card=dict(big="5 + 7",sub="HIS LUCKY NUMBERS",at="lucky",color="lemon"),
+  say="So he picked fifty-seven. Five was his lucky number, and seven was his wife's."),
+ dict(part="mock",loc=MARKET,cam=C("mid",["henry","clerk"],12,"in",focus="clerk",dist=6.1),
+  cams=[["counted",C("close","clerk",-12,"in",focus="clerk")]],
+  cast=[dict(id="clerk",at=[-0.8,-2.6],pose="count",prop="paper",then=["shock","counted"],face=1),
+        dict(id="henry",at=[1.0,-2.6],pose="nervous",prop="jar:PICKLES",then=["shrug","counted"],face=-1)],
+  card=dict(big="60+",sub="PRODUCTS ALREADY",at="counted",color="berry"),
+  say="But there was a problem. If you counted everything he sold, it was already more than sixty products."),
+ dict(part="yousee",loc=DINER,cam=C("mid",["henry","wife"],-10,"in",focus="henry",dist=6.1),
+  cams=[["seven",C("close","wife",12,"in",focus="wife")]],
+  cast=[dict(id="henry",at=[-0.8,-2.4],pose="pitch",prop="ketchup",then=["smug","seven"],face=1),
+        dict(id="wife",at=[1.0,-2.4],pose="laugh",then=["clap","seven"],face=-1)],
+  card=dict(big="LOOKS SPECIAL",sub="HEINZ'S OWN REASON",at="seven",color="mint"),
+  say="You see, Henry did not care. He said the number seven just felt special to people of every age."),
+ dict(part="payoff",loc=MARKET,cam=C("wide",["henry","wife","clerk"],10,"push",focus="henry",dist=7),
+  cams=[["bottles",C("mid",["henry","wife"],-12,"in",focus="henry")]],
+  cast=[dict(id="henry",at=[-1.6,-2.6],pose="proud",prop="ketchup",then=["cheer","bottles"],face=1),
+        dict(id="wife",at=[0.0,-2.6],pose="clap",then=["dance","bottles"],face=-1),
+        dict(id="clerk",at=[1.6,-2.6],pose="facepalm",prop="paper",then=["laugh","bottles"],face=-1)],
+  card=dict(big="STILL ON BOTTLES",sub="THE WRONG COUNT",at="bottles",color="lemon"),
+  say="Today, the number fifty-seven is still printed on bottles all over the world, even though it was never the real count."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=MARKET,cam=C("mid",["henry","wife","clerk"],0,"out",dist=7.5),
+  cast=[dict(id="henry",at=[-1.6,-2.6],pose="wave",prop="ketchup",face=1),dict(id="wife",at=[0.0,-2.6],pose="wave",face=-1),dict(id="clerk",at=[1.6,-2.6],pose="wave",face=-1)],say="")
+]
+save('2027-06-17',{"style":"cine","slug":"heinz_57_was_the_wrong_number","length":"medium",
+ "highlight":["wrong number","twenty-one styles","lucky number","more than sixty","special","never the real count"],
+ "caps":[["eighteen ninety-six","1896"],["fifty-seven","57"]],
+ "cast":{"henry":{"preset":"ceo1","mustache":True,"beard":False},"wife":{"preset":"grandma1"},"guy":{"preset":"tourist1"},"clerk":{"preset":"clerk2"}},
+ "beats":beats})

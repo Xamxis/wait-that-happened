@@ -439,6 +439,26 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#8a5a3c'; x.save(); x.translate(18, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
     x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -95); x.quadraticCurveTo(-24 + w, -120, -12, -145); x.moveTo(6, -95); x.quadraticCurveTo(-4 - w, -120, 8, -145); x.stroke();
   }
+  else if (name === 'moth') {   // 2026-12-24 (first computer bug story): logbook page with a big moth taped on it, wings flutter; arg 'live' = just the fluttering moth
+    const live = arg === 'live', fl = Math.sin(t * 14) * .35; x.rotate(-.05);
+    if (!live) { x.fillStyle = '#f4efe2'; rr(x, -85, -185, 170, 190, 6); x.fill(); x.stroke(); x.lineWidth = 3; x.strokeStyle = 'rgba(60,70,120,.6)'; for (let y = -165; y < -10; y += 22) { x.beginPath(); x.moveTo(-70, y); x.lineTo(70, y); x.stroke(); } x.strokeStyle = INK; x.lineWidth = 7; x.fillStyle = 'rgba(255,240,170,.9)'; x.fillRect(-26, -128, 52, 16); x.strokeRect(-26, -128, 52, 16); }
+    x.save(); x.translate(0, live ? -90 : -70);
+    x.fillStyle = '#b89a78'; for (const s of [-1, 1]) { x.save(); x.rotate(s * (.25 + fl)); x.beginPath(); x.ellipse(s * 34, -14, 38, 22, s * -.4, 0, Math.PI * 2); x.fill(); x.stroke(); x.beginPath(); x.ellipse(s * 28, 22, 26, 16, s * .5, 0, Math.PI * 2); x.fill(); x.stroke(); x.restore(); }
+    x.fillStyle = '#6e5a44'; ellipse(x, 0, 4, 9, 34); x.fill(); x.stroke(); ellipse(x, 0, -30, 9, 9); x.fill(); x.stroke();
+    x.lineWidth = 4; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(s * 4, -38); x.quadraticCurveTo(s * 18, -62, s * 28, -58); x.stroke(); } x.restore();
+  }
+  else if (name === 'penguin') {   // 2026-12-24 (Sir Nils Olav story): held king penguin (black back, white belly, orange cheek patches, yellow beak); arg 'medal' = gold medals on chest, 'hat' = red guard cap
+    const fl = Math.sin(t * 3) * .18; x.rotate(Math.sin(t * 2) * .04);
+    x.fillStyle = '#1f2430'; ellipse(x, 0, -80, 46, 82); x.fill(); x.stroke();
+    x.fillStyle = '#f4f1e8'; ellipse(x, 0, -70, 30, 64); x.fill();
+    for (const s of [-1, 1]) { x.fillStyle = '#1f2430'; x.save(); x.translate(s * 44, -100); x.rotate(s * (.35 + fl)); ellipse(x, 0, 20, 12, 36); x.fill(); x.stroke(); x.restore(); }
+    x.fillStyle = '#ffb02e'; ellipse(x, -16, -150, 10, 12); x.fill(); ellipse(x, 16, -150, 10, 12); x.fill();
+    x.fillStyle = '#ffb02e'; ellipse(x, 0, 6, 28, 10); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; ellipse(x, -12, -158, 6, 6); x.fill(); ellipse(x, 12, -158, 6, 6); x.fill(); x.fillStyle = INK; ellipse(x, -11, -157, 3, 3); x.fill(); ellipse(x, 13, -157, 3, 3); x.fill();
+    x.fillStyle = '#ffd23f'; x.beginPath(); x.moveTo(-8, -148); x.lineTo(0, -126); x.lineTo(8, -148); x.closePath(); x.fill(); x.stroke();
+    if (arg === 'medal') { x.fillStyle = '#ffd23f'; for (const [dx, dy] of [[-12, -94], [6, -88], [-2, -72]]) { ellipse(x, dx, dy, 7, 7); x.fill(); x.stroke(); } }
+    if (arg === 'hat') { x.fillStyle = '#c0392b'; rr(x, -26, -196, 52, 26, 6); x.fill(); x.stroke(); x.fillStyle = '#1f2430'; x.fillRect(-26, -176, 52, 8); }
+  }
   else if (name === 'bread') {   // 2026-12-24 (sliced bread story): loaf of bread; arg 'sliced' = cut into slices
     x.rotate(-.04); const sl = arg === 'sliced';
     x.fillStyle = '#e9c27a'; rr(x, -70, -70, 140, 62, 10); x.fill(); x.stroke();
