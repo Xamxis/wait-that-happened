@@ -28,3 +28,6 @@ Neue lange Videos (Mi/So nach 31.01.), die später in topics.md auftauchen: nimm
 
 ## Fortschritt A
 - 13.01. t1/t2/t3 schon fertig (vom Mars-Thread), nichts zu tun.
+
+## Fortschritt B (24.12. ~01:15 Wien)
+- FERTIG in out/pending (je mp4+json): 24.01. t1/t2 + 25.01. t3 (Atari), 27.01. t1/t2 + 28.01. t3 (Walkman), 31.01. t1/t2 + 01.02. t3 (Simpsons). Builder: stories/2027-01-{24_atari_et,27_walkman,31_simpsons}_teasers_build.py. Nichts hochgeladen, Drive-Kopie nicht gemacht.
