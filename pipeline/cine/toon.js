@@ -723,6 +723,41 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.save(); if (facing < 0) x.scale(-1, 1); let f = 24; x.font = f + 'px Lucky'; while (x.measureText(txt).width > 82 && f > 12) { f -= 2; x.font = f + 'px Lucky'; } x.fillText(txt, 0, -52); x.restore();
     x.fillStyle = '#c89a5a'; for (const hx of [-30, 0, 30]) { ellipse(x, hx, -20, 6, 5); x.fill(); }
   }
+  else if (name === 'pan') {   // 2027-05 (Teflon story): black frying pan, handle to the right; arg 'egg' = fried egg slides around
+    x.rotate(-.08); x.scale(1.3, 1.3); const sl = Math.sin(t * 3) * 14;
+    x.fillStyle = '#3a3a40'; rr(x, 40, -76, 70, 12, 6); x.fill(); x.stroke();
+    x.fillStyle = '#4a4a52'; x.beginPath(); x.ellipse(0, -70, 58, 24, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    x.fillStyle = '#2b2b30'; x.beginPath(); x.ellipse(0, -74, 48, 17, 0, 0, Math.PI * 2); x.fill();
+    if (arg === 'egg') { x.fillStyle = '#fff'; x.beginPath(); x.ellipse(sl, -74, 30, 11, 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.fillStyle = '#ffc21a'; x.beginPath(); x.ellipse(sl + 3, -76, 9, 6, 0, 0, Math.PI * 2); x.fill(); }
+  }
+  else if (name === 'cylinder') {   // 2027-05 (Teflon story): grey gas cylinder with valve; arg 'powder' = white powder puffs out of the top
+    x.rotate(-.04); x.scale(1.3, 1.3);
+    x.fillStyle = '#9aa6b2'; rr(x, -28, -130, 56, 130, 16); x.fill(); x.stroke();
+    x.fillStyle = '#d8302a'; rr(x, -28, -80, 56, 16, 3); x.fill(); x.stroke();
+    x.fillStyle = '#6b7480'; rr(x, -10, -150, 20, 22, 4); x.fill(); x.stroke(); rr(x, -22, -158, 44, 10, 4); x.fill(); x.stroke();
+    if (arg === 'powder') { x.fillStyle = '#f6f2e8'; for (let i = 0; i < 6; i++) { const a = (t * 1.5 + i * 1.1) % 3; ellipse(x, Math.sin(i * 2) * 22, -165 - a * 14, 9 - a * 2, 7 - a * 1.5); x.fill(); x.stroke(); } }
+  }
+  else if (name === 'segway') {   // 2027-05 (Segway story): two-wheeled self-balancing scooter, tall handlebar; arg = body color; sways
+    x.rotate(Math.sin(t * 2) * .05); x.scale(1.2, 1.2); x.fillStyle = '#2d2d33';
+    for (const wx of [-62, 62]) { x.beginPath(); x.ellipse(wx, -38, 16, 38, 0, 0, Math.PI * 2); x.fill(); x.stroke(); }
+    x.fillStyle = arg || '#c9ccd4'; rr(x, -58, -52, 116, 16, 6); x.fill(); x.stroke();
+    rr(x, -8, -160, 16, 112, 6); x.fill(); x.stroke(); x.fillStyle = '#2d2d33'; rr(x, -34, -172, 68, 14, 7); x.fill(); x.stroke();
+  }
+  else if (name === 'ezoven') {   // 2027-05 (Easy-Bake story): toy oven with glowing bulb window and a cake; arg = body color
+    x.rotate(-.04); x.scale(1.3, 1.3); const gl = .75 + Math.sin(t * 6) * .2;
+    x.fillStyle = arg || '#3fc7c1'; rr(x, -62, -100, 124, 100, 12); x.fill(); x.stroke();
+    x.fillStyle = '#f8f4ea'; rr(x, -46, -86, 70, 56, 8); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,214,90,' + gl + ')'; rr(x, -40, -80, 58, 44, 6); x.fill();
+    x.fillStyle = '#d99a52'; rr(x, -30, -62, 38, 20, 6); x.fill(); x.stroke(); x.fillStyle = '#ff4f7b'; ellipse(x, -11, -66, 6, 5); x.fill();
+    x.fillStyle = '#ffd23f'; for (const ky of [-76, -52]) { ellipse(x, 42, ky, 8, 8); x.fill(); x.stroke(); }
+  }
+  else if (name === 'beanjar') {   // 2027-05 (Jelly Belly story): glass jar full of colorful jelly beans, blue lid
+    x.rotate(-.05); x.scale(1.3, 1.3);
+    x.fillStyle = '#3a6fd8'; rr(x, -40, -128, 80, 24, 7); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(235,245,255,.92)'; rr(x, -52, -106, 104, 106, 16); x.fill(); x.stroke();
+    const cols = ['#e63946', '#ffffff', '#3a6fd8', '#ffd23f', '#2fd6a3', '#ff8a3d', '#ff4f7b', '#6b4de6'];
+    for (let r = 0; r < 5; r++) for (let c = 0; c < 4; c++) { x.fillStyle = cols[(r * 3 + c * 2 + (r > 2 ? 1 : 0)) % cols.length]; x.beginPath(); x.ellipse(-33 + c * 22 + (r % 2) * 8, -14 - r * 18 + Math.sin(t * 3 + c) * .8, 9, 6.5, (r + c) * .6, 0, Math.PI * 2); x.fill(); x.stroke(); }
+  }
   else if (name === 'soldier') {   // 2026-12-10 (G.I. Joe story): 12-inch toy soldier action figure, jointed arms/legs wiggle, helmet; arg = uniform color
     const c = arg || '#5f7a3a', w = Math.sin(t * 5) * .35; x.rotate(-.05); x.scale(1.45, 1.45);
     const limb = (ax, ay, len, ang, col) => { x.save(); x.translate(ax, ay); x.rotate(ang); x.fillStyle = col; rr(x, -9, 0, 18, len, 8); x.fill(); x.stroke(); x.restore(); };
