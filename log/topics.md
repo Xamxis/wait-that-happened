@@ -202,3 +202,4 @@
 - 2027-06-25: RESERVIERT (Vorrat Reserve Batch J) Nachos invented by Ignacio 'Nacho' Anaya (Piedras Negras, 1940s) from leftovers for hungry guests
 
 - 2027-03-14: RESERVIERT (long, Vorrat, Thread "Produce new long video G") Disneyland: Walt Disney's "cheap amusement park" idea, banks/investors/Roy doubtful, ABC TV deal, opening day 17 July 1955 "Black Sunday" (counterfeit tickets, soft asphalt, dry fountains, ride closures), then 1 million visitors in weeks; Teaser t1/t2 14.03. + t3 15.03.
+- 2027-03-10: RESERVIERT (long, Vorrat, Thread "Produce new long video F") Google for sale: Stanford students Page+Brin (BackRub, Lego server 1996), Excite said no to $1M/$750K (1999, per Khosla), Yahoo talks 2002 no deal, Bechtolsheim $100,000 cheque 1998, IPO 19 Aug 2004 $85; Teaser t1/t2 10.03. + t3 11.03.
