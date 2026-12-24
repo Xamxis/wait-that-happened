@@ -182,12 +182,12 @@
 - 2027-05-20: (Vorrat Reserve Batch F) Oreo vs Hydrox: Hydrox 1908 (name from hydrogen + oxygen), Oreo 1912 (Nabisco), Oreo became best-selling cookie in the world, many now think Hydrox is the copy though it came first (Wikipedia, NPR/KCUR)
 - 2027-05-21: (Vorrat Reserve Batch F) Cheerios were Cheerioats: General Mills 1941, Quaker Oats (own oat cereal that month) objected to 'oats', renamed Cheerios 1945, old name on special boxes 2021 for 80th birthday (Wikipedia, The Daily Meal)
 - 2027-05-22: (Vorrat Reserve Batch F) Tomato legally a vegetable: Tariff Act 1883 (10% on vegetables, not fruit), Nix family vs port collector Edward Hedden, dictionaries + produce merchants as witnesses, ~6 years, Supreme Court 10 May 1893 unanimous (Justice Gray): botanically fruit but eaten at dinner not dessert (Wikipedia, Smithsonian)
-- 2027-05-24: RESERVIERT (Vorrat Reserve Batch G) NASA space pen myth: NASA did not spend millions, Fisher built it himself
-- 2027-05-25: RESERVIERT (Vorrat Reserve Batch G) Froot Loops: all colors same flavor
-- 2027-05-27: RESERVIERT (Vorrat Reserve Batch G) Teflon discovered by accident (Plunkett 1938)
-- 2027-05-28: RESERVIERT (Vorrat Reserve Batch G) Segway hype ('as big as the PC') vs real sales
-- 2027-05-29: RESERVIERT (Vorrat Reserve Batch G) Easy-Bake Oven heated by a light bulb
-- 2027-05-31: RESERVIERT (Vorrat Reserve Batch G) Jelly Belly blueberry jelly bean made for Reagan
+- 2027-05-24: (Vorrat Reserve Batch G) Space pen myth: Paul Fisher built the pen with ~$1M of his own money, NASA bought ~400 later, Soviets bought them too, early astronauts used pencils too (Scientific American, Snopes)
+- 2027-05-25: (Vorrat Reserve Batch G) Froot Loops: per Kellogg's all loops same flavor ('Froot'), blind taste test found almost no difference (TIME, NBC, Wikipedia)
+- 2027-05-27: (Vorrat Reserve Batch G) Teflon: 6 Apr 1938 Roy Plunkett, tank gave no gas but same weight, cut open -> slippery white powder, first used in Manhattan Project, 1954 Marc Gregoire nonstick pans (Science History Institute, APS)
+- 2027-05-28: (Vorrat Reserve Batch G) Segway: 2001 reveal, Jobs 'as big a deal as the PC', Doerr 'bigger than the Internet', ~$5,000, Sept 2003 recall (low-battery falls), ~140,000 sold, production ended 2020, now tours (CSM, Wikipedia)
+- 2027-05-29: (Vorrat Reserve Batch G) Easy-Bake Oven: Kenner 1963 (Norman Shapiro, pretzel vendors), light bulb ~350F, 500,000 sold in year one, 2011 redesign with heating element as bulbs phased out (Smithsonian, Wikipedia)
+- 2027-05-31: (Vorrat Reserve Batch G) Reagan + jelly beans: ~2 dozen bags/month as governor, 720 bags/month as president, blueberry bean 1980 for red-white-blue, 3.5 tons to 1981 inauguration, beans on 1983 space shuttle (Reagan Library, TIME, Wikipedia)
 - 2027-06-10: RESERVIERT (Vorrat Reserve Batch I) Apollo 11 customs form: Armstrong/Collins/Aldrin filled in a US customs declaration on return (Jul 1969), 'Moon rock and moon dust samples'
 - 2027-06-11: RESERVIERT (Vorrat Reserve Batch I) Mount Everest is named after George Everest, who never saw it and objected (Waugh proposed 1856, Peak XV, RGS 1865; he feared Indians could not pronounce his name)
 - 2027-06-12: RESERVIERT (Vorrat Reserve Batch I) First computer 'bug' was a real moth (Harvard Mark II, 9 Sep 1947, Grace Hopper's team taped it into the logbook)
