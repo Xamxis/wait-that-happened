@@ -153,4 +153,5 @@
 - 2027-05-04: RESERVIERT (Vorrat Batch D) Uno: barber Merle Robbins sold it (1972)
 - 2027-05-06: RESERVIERT (Vorrat Batch D) Jenga: Leslie Scott, name means "build" in Swahili
 - 2027-02-28: RESERVIERT (long, Vorrat, Thread "Produce new long video C") Airbnb: air mattresses on the floor, investors said no, founders sold collectible cereal boxes (Obama O's / Cap'n McCain's) to stay afloat; Teaser t1/t2 28.02. + t3 01.03. (Teaser-Threads)
-- 2027-02-24: RESERVIERT (long, Vorrat, Thread "Produce new long video B") Flappy Bird: Dong Nguyen made it in a few days (2013), ignored for months, #1 in Jan 2014 (~$50K/day ads), he pulled it Feb 2014 because it was too addictive, phones with the game sold for thousands on eBay; Teaser t1/t2 24.02. + t3 25.02.
+
+- 2027-02-24: RESERVIERT (long, Vorrat, Thread "Produce new long video B") Pokemon Go: Google Maps April Fools 2014 Pokemon Challenge -> Niantic (Hanke) -> Ingress -> Pokemon Go July 2016 (servers crashed, 500M downloads), Nintendo stock jump then fall; Teaser t1/t2 24.02. + t3 25.02.
