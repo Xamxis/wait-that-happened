@@ -188,3 +188,9 @@
 - 2027-05-28: RESERVIERT (Vorrat Reserve Batch G) Segway hype ('as big as the PC') vs real sales
 - 2027-05-29: RESERVIERT (Vorrat Reserve Batch G) Easy-Bake Oven heated by a light bulb
 - 2027-05-31: RESERVIERT (Vorrat Reserve Batch G) Jelly Belly blueberry jelly bean made for Reagan
+- 2027-06-10: RESERVIERT (Vorrat Reserve Batch I) Apollo 11 customs form: Armstrong/Collins/Aldrin filled in a US customs declaration on return (Jul 1969), 'Moon rock and moon dust samples'
+- 2027-06-11: RESERVIERT (Vorrat Reserve Batch I) Marathon is 26.2 miles because of the 1908 London Olympics (start at Windsor Castle so royal children could watch, finish in front of royal box)
+- 2027-06-12: RESERVIERT (Vorrat Reserve Batch I) First computer 'bug' was a real moth (Harvard Mark II, 9 Sep 1947, Grace Hopper's team taped it into the logbook)
+- 2027-06-14: RESERVIERT (Vorrat Reserve Batch I) Winnie-the-Pooh was a real bear named Winnipeg (Canadian vet Harry Colebourn bought her for $20, 1914, London Zoo, Christopher Robin Milne)
+- 2027-06-15: RESERVIERT (Vorrat Reserve Batch I) Sir Nils Olav: Edinburgh Zoo penguin made colonel-in-chief/knighted by the Norwegian King's Guard (2008)
+- 2027-06-17: RESERVIERT (Vorrat Reserve Batch I) Pepsi traded syrup for Soviet warships/submarines (1989 deal, 'seventh largest navy')
