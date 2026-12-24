@@ -130,3 +130,4 @@
 - 2027-02-14: RESERVIERT (long, Vorrat, Thread "Produce new long video 5") Snow White: Hollywood called it "Disney's Folly" (1934-37, first full-length cartoon, budget ~$1.5M, Walt mortgaged house per legend, premiere 21 Dec 1937 standing ovation, ~$8M first run, special Oscar with 7 small statues); Teaser t1/t2 14.02. + t3 15.02. (Teaser-Threads)
 - 2027-01-17: (teaser, Vorrat Thread A) Shrek vs Disney teasers t1/t2 17.01. + t3 18.01. (Antz called cheap copy unseen; Shrek made to get back at Disney; Mike Myers redid all lines)
 - 2027-01-20: (teaser, Vorrat Thread A) Nintendo vs Sega teasers t1/t2 20.01. + t3 21.01. (Sonic plan called nuts; Senate hearing + ratings; Sonic built to beat Mario)
+- 2027-02-17: RESERVIERT (long, Vorrat, Thread "Produce new long video 7") Game Boy: Gunpei Yokoi's green-screen underdog beat the color rivals (Atari Lynx, Sega Game Gear), Tetris bundle, battery life, 1989; Teaser t1/t2 17.02. + t3 18.02. (Teaser-Threads)
