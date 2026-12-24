@@ -139,8 +139,8 @@
 - 2027-04-08: RESERVIERT (Vorrat Reserve Batch A) Amazon was almost named Cadabra (lawyer heard 'cadaver')
 - 2027-04-09: RESERVIERT (Vorrat Reserve Batch A) Ben & Jerry's: Ben could barely taste, so he added chunks
 - 2027-04-10: RESERVIERT (Vorrat Reserve Batch A) Instagram began as Burbn, a whiskey check-in app
-- 2027-04-20: RESERVIERT (Vorrat Batch C) WD-40: 40th attempt at a water-displacement formula (1953)
-- 2027-04-22: RESERVIERT (Vorrat Batch C) Flappy Bird: Dong Nguyen pulled it at its peak (2014)
+- 2027-04-20: (Vorrat Batch C) WD-40: Rocket Chemical Co. San Diego 1953, 40th try at a water-displacement formula (WD = Water Displacement), first used to protect Atlas missile skin from rust, aerosol cans, San Diego stores 1958
+- 2027-04-22: (Vorrat Batch C) Flappy Bird: Dong Nguyen (Vietnam), released May 2013, most downloaded app end of Jan 2014, ~$50,000/day from ads, tweeted 8 Feb 2014 'I cannot take this anymore' / ruins my simple life, removed ~9-10 Feb 2014, phones with the game listed for $1,499+ on eBay
 - 2027-04-23: RESERVIERT (Vorrat Batch C) Fidget spinner inventor Catherine Hettinger lost the patent (couldn't pay renewal fee)
 - 2027-04-24: RESERVIERT (Vorrat Batch C) Toy Story 2 almost deleted by a command, backup at home
 - 2027-04-26: RESERVIERT (Vorrat Batch C) Computer mouse: Engelbart's wooden mouse, named for its tail

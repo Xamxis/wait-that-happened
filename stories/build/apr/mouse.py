@@ -1,0 +1,58 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+LAB={"type":"lab","board":["POINT","AND","CLICK"],"props":[{"type":"mainframe","at":[-2.6,-4.2]},{"type":"workbench","at":[2.4,-3.8]}]}
+LAB2={"type":"lab","board":["2 WHEELS"],"props":[{"type":"workbench","at":[2.4,-3.8]},{"type":"toolbox","at":[-2.4,-3.4]}]}
+STAGE={"type":"town","sign":"COMPUTER SHOW"}
+STAGE2={"type":"town","sign":"COMPUTER SHOW"}
+CITY={"type":"town","sign":"PATENT OFFICE"}
+beats=[
+ dict(part="hook",loc=LAB2,cam=C("mid",["doug","bill"],10,"push",focus="doug",dist=5.6),
+  cams=[["wood",C("close","doug",-10,"in",focus="doug")]],
+  cast=[dict(id="doug",at=[-0.9,-3.0],pose="present",prop="cmouse",then=["proud","wood"],face=1),
+        dict(id="bill",at=[0.9,-3.0],enter=[7,-1],pose="cheer",then=["clap","wood"],face=-1)],
+  card=dict(big="MADE OF WOOD",sub="THE FIRST COMPUTER MOUSE",at=0,color="lemon"),
+  say="The first computer mouse was a block of wood."),
+ dict(part="setup",loc=LAB,cam=C("mid",["doug","bill"],-10,"in",focus="doug",dist=5.8),
+  cams=[["screen",C("mid","doug",10,"push",focus="doug",dist=5)]],
+  cast=[dict(id="doug",at=[-0.9,-3.0],pose="point",prop="paper",then=["think","screen","idea","point"],face=1),
+        dict(id="bill",at=[0.9,-3.0],enter=[7,-1],pose="nervous",then=["shrug","screen","type","point"],face=-1)],
+  card=dict(big="1960s",sub="DOUGLAS ENGELBART",at="nineteen",color="mint"),
+  say="In the nineteen sixties, inventor Douglas Engelbart wanted an easier way to point at things on a screen. Back then, computers only understood typed commands."),
+ dict(part="esc1",level=1,loc=LAB2,cam=C("mid",["doug","bill"],10,"in",focus="bill",dist=5.8),
+  cams=[["wheels",C("close","bill",-10,"in",focus="bill")]],
+  cast=[dict(id="doug",at=[-0.9,-3.0],pose="point",then=["excited","wheels"],face=1),
+        dict(id="bill",at=[0.9,-3.0],pose="present",prop="cmouse",then=["proud","wheels","wave","wheels"],face=-1)],
+  card=dict(big="WOODEN BOX",sub="TWO METAL WHEELS INSIDE",at="wooden",color="tang"),
+  say="His engineer, Bill English, built a wooden box with two metal wheels inside."),
+ dict(part="esc2",level=2,loc=LAB,cam=C("mid",["doug","bill"],-10,"in",focus="doug",dist=5.8),
+  cams=[["mouse",C("close","doug",10,"in",focus="doug")]],
+  cast=[dict(id="doug",at=[-0.9,-3.0],pose="laugh",prop="cmouse",then=["wink","mouse","cheer","tail"],face=1),
+        dict(id="bill",at=[0.9,-3.0],pose="point",then=["laugh","mouse","dance","tail"],face=-1)],
+  card=dict(big="MOUSE!",sub="THE CORD LOOKED LIKE A TAIL",at="mouse",color="mint"),
+  say="A cord came out the back, like a tail. So the team called it a mouse."),
+ dict(part="esc3",level=3,loc=STAGE,cam=C("mid",["doug","fan"],10,"in",focus="doug",dist=6),
+  cams=[["crowd",C("wide",["doug","fan","kid"],-14,"rise",focus="doug",dist=8)]],
+  cast=[dict(id="doug",at=[-1.0,-1.8],enter=[-7,0],pose="present",prop="cmouse",then=["pitch","crowd","proud","Francisco"],face=1),
+        dict(id="fan",at=[0.7,-1.8],enter=[7,0],pose="clap",then=["cheer","crowd","excited","Francisco"],face=-1),
+        dict(id="kid",at=[2.0,-1.8],enter=[8,0],pose="cheer",then=["clap","crowd","wave","Francisco"],face=-1)],
+  card=dict(big="1968",sub="BIG DEMO, SAN FRANCISCO",at="sixty-eight",color="lemon"),
+  say="In nineteen sixty-eight, Engelbart showed it to a big crowd in San Francisco."),
+ dict(part="esc3",level=3,loc=STAGE2,cam=C("mid",["doug","bill"],-10,"in",focus="doug",dist=5.8),
+  cams=[["typing",C("mid","bill",10,"in",focus="bill",dist=5)]],
+  cast=[dict(id="doug",at=[-0.9,-1.8],pose="pitch",prop="cmouse",then=["point","ninety","cheer","typing"],face=1),
+        dict(id="bill",at=[0.9,-1.8],enter=[7,0],pose="type",prop="laptop",then=["wave","ninety","excited","typing"],face=-1)],
+  card=dict(big="90 MINUTES",sub="VIDEO CALLS + TYPING ON SCREEN",at="ninety",color="mint"),
+  say="In ninety minutes, he also showed video calls and typing on a screen."),
+ dict(part="payoff",loc=CITY,cam=C("mid",["doug","bill"],10,"in",focus="doug",dist=5.8),
+  cams=[["click",C("close","doug",-10,"in",focus="doug")]],
+  cast=[dict(id="doug",at=[-0.9,-1.8],enter=[-7,0],pose="proud",prop="cmouse",then=["cheer","patent","dance","click"],face=1),
+        dict(id="bill",at=[0.9,-1.8],enter=[7,0],pose="clap",prop="paper",then=["cheer","patent","wave","click"],face=-1)],
+  card=dict(big="PATENT 1970",sub="A WOODEN BLOCK WITH A TAIL",at="patent",color="lemon"),
+  say="The patent came in nineteen seventy. A block of wood with a tail changed how we all click."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=CITY,cam=C("mid",["doug","bill"],0,"out",dist=6.2),
+  cast=[dict(id="doug",at=[-0.9,-1.8],pose="cheer",prop="cmouse",face=1),dict(id="bill",at=[0.9,-1.8],pose="wave",face=-1)],say="")
+]
+save('2027-04-26',{"style":"cine","slug":"computer_mouse_wooden_block","length":"medium",
+ "highlight":["block of wood","wooden box","two metal wheels","tail","mouse","nineteen sixty-eight","ninety minutes","patent","click"],
+ "caps":[["nineteen sixty-eight","1968"],["nineteen seventy","1970"],["nineteen sixties","1960s"]],
+ "cast":{"doug":{"preset":"inventor1","hairStyle":"slick","hair":"#4a3a2a","glasses":True},"bill":{"preset":"mechanic1","shirt":"#2a6fd8"},"fan":{"preset":"student1"},"kid":{"preset":"student2","shirt":"#ff8a3d"}},
+ "beats":beats})

@@ -1,0 +1,55 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+PARK={"type":"park","props":[{"type":"flowerBed","at":[-3,-3.6]}]}
+OFFICE={"type":"startup","sign":"HOME STUDIO","props":[{"type":"laptop3d","at":[2.6,-3.6]}]}
+OFFICE2={"type":"startup","sign":"HOME STUDIO","night":True,"props":[{"type":"lampFloor","at":[-2.6,-3.6]}]}
+TOWN={"type":"town","sign":"APP STORE"}
+STORE={"type":"supermarket","sign":"FOR SALE","props":[{"type":"giftBox","at":[-2.4,-3.6]}]}
+beats=[
+ dict(part="hook",loc=PARK,cam=C("mid",["dev","fan"],10,"push",focus="fan",dist=5.6),
+  cams=[["deleted",C("mid","dev",-10,"in",focus="dev",dist=5)]],
+  cast=[dict(id="fan",at=[-0.9,-2.4],pose="phone",prop="phone",then=["cheer","day"],face=1),
+        dict(id="dev",at=[0.9,-2.4],enter=[7,-1],pose="shock",prop="bird:#ffd23f",then=["sad","deleted"],face=-1)],
+  card=dict(big="$50,000 / DAY",sub="THEN HE DELETED IT",at=0,color="lemon"),
+  say="A game earned fifty thousand dollars a day, and its maker deleted it."),
+ dict(part="setup",loc=OFFICE,cam=C("mid",["dev"],12,"in",focus="dev",dist=5),
+  cams=[["bird",C("close","dev",-10,"push",focus="dev")]],
+  cast=[dict(id="dev",at=[-0.2,-3.0],pose="type",prop="laptop",then=["present","bird","proud","May"],face=1)],
+  card=dict(big="1 PERSON",sub="FLAPPY BIRD",at="One",color="mint"),
+  say="One developer in Vietnam made a simple game about a flapping bird. It came out in May twenty thirteen."),
+ dict(part="esc1",level=1,loc=TOWN,cam=C("wide",["fan","kid","dev"],12,"truckL",focus="fan",dist=7),
+  cams=[["most",C("mid",["fan","kid"],-10,"in",focus="kid",dist=5.4)]],
+  cast=[dict(id="fan",at=[-1.2,-1.8],enter=[-7,0],pose="phone",prop="phone",then=["excited","most"],face=1),
+        dict(id="kid",at=[0.4,-1.8],enter=[7,0],pose="cheer",prop="phone",then=["dance","most"],face=-1),
+        dict(id="dev",at=[1.8,-1.8],enter=[8,0],pose="wave",then=["proud","most"],face=-1)],
+  card=dict(big="#1 APP",sub="MOST DOWNLOADED",at="most",color="tang"),
+  say="By the end of January twenty fourteen, it was the most downloaded app in the App Store."),
+ dict(part="esc2",level=2,loc=OFFICE,cam=C("mid",["dev"],-12,"in",focus="dev",dist=5),
+  cams=[["fifty",C("close","dev",10,"in",focus="dev")]],
+  cast=[dict(id="dev",at=[-0.2,-3.0],pose="count",prop="money",then=["shock","fifty","cheer","day"],face=1)],
+  card=dict(big="$50,000",sub="FROM ADS, EVERY DAY",at="fifty",color="lemon"),
+  say="The ads inside it paid him about fifty thousand dollars every single day."),
+ dict(part="esc3",level=3,loc=OFFICE2,cam=C("mid",["dev"],10,"in",focus="dev",dist=5),
+  cams=[["simple",C("close","dev",-10,"push",focus="dev")]],
+  cast=[dict(id="dev",at=[-0.2,-3.0],pose="sad",prop="phone",then=["cry","anymore","facepalm","simple"],face=1)],
+  card=dict(big="ENOUGH!",sub="'RUINS MY SIMPLE LIFE'",at="anymore",color="berry"),
+  say="Then he tweeted: I cannot take this anymore. He said the fame ruined his simple life."),
+ dict(part="esc3",level=3,loc=TOWN,cam=C("mid",["fan","kid"],10,"in",focus="fan",dist=5.4),
+  cams=[["gone",C("close","kid",-10,"in",focus="kid")]],
+  cast=[dict(id="fan",at=[-0.9,-1.8],pose="phone",prop="phone",then=["confused","gone","shock","stores"],face=1),
+        dict(id="kid",at=[0.8,-1.8],pose="phone",prop="phone",then=["sad","gone","cry","stores"],face=-1)],
+  card=dict(big="GONE!",sub="REMOVED FROM THE STORES",at="gone",color="berry"),
+  say="Two days later, the bird was gone from the app stores."),
+ dict(part="payoff",loc=STORE,cam=C("mid",["fan","dev"],10,"in",focus="fan",dist=5.6),
+  cams=[["flown",C("mid","dev",-10,"in",focus="dev",dist=5)]],
+  cast=[dict(id="fan",at=[-0.9,-2.4],pose="present",prop="phone",then=["smug","thousand","laugh","flown"],face=1),
+        dict(id="dev",at=[0.9,-2.4],enter=[7,-1],pose="wave",prop="bird:#ffd23f",then=["proud","flown"],face=-1)],
+  card=dict(big="$1,000+",sub="PHONES WITH THE GAME",at="thousand",color="lemon"),
+  say="Some people even listed phones with the game on them for over a thousand dollars. The bird had flown away."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=STORE,cam=C("mid",["fan","dev"],0,"out",dist=6.2),
+  cast=[dict(id="fan",at=[-0.9,-2.4],pose="cheer",prop="phone",face=1),dict(id="dev",at=[0.9,-2.4],pose="wave",prop="bird:#ffd23f",face=-1)],say="")
+]
+save('2027-04-22',{"style":"cine","slug":"flappy_bird_deleted","length":"medium",
+ "highlight":["fifty thousand dollars","deleted","One developer","most downloaded","ads","cannot take this anymore","gone","thousand dollars","flown away"],
+ "caps":[["fifty thousand dollars","$50,000"],["May twenty thirteen","MAY 2013"],["January twenty fourteen","JAN 2014"]],
+ "cast":{"dev":{"preset":"coder1","outfit":"hoodie","shirt":"#3a3356","hair":"#1a1210"},"fan":{"preset":"gamer1"},"kid":{"preset":"student2","shirt":"#ff8a3d"}},
+ "beats":beats})

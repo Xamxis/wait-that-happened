@@ -1,0 +1,50 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+PARK={"type":"park","props":[{"type":"flowerBed","at":[-3,-3.6]}]}
+BOARD={"type":"boardroom","sign":"TOY COMPANY"}
+COURT={"type":"courtroom","props":[]}
+SCHOOL={"type":"school","board":["SPIN!"],"props":[]}
+beats=[
+ dict(part="hook",loc=SCHOOL,cam=C("mid",["cat","kid"],10,"push",focus="cat",dist=5.4),
+  cams=[["nothing",C("close","cat",-10,"in",focus="cat")]],
+  cast=[dict(id="cat",at=[-0.8,-3.4],pose="present",prop="fidget:#2fd6a3",then=["sad","nothing"],face=1),
+        dict(id="kid",at=[0.9,-3.4],enter=[7,-1],pose="excited",prop="fidget:#ff4f7b",then=["dance","nothing"],face=-1)],
+  card=dict(big="$0 EARNED",sub="A SPINNING TOY CRAZE",at=0,color="berry"),
+  say="Her spinning toy became a craze. She earned nothing."),
+ dict(part="setup",loc=PARK,cam=C("mid",["cat"],12,"in",focus="cat",dist=5),
+  cams=[["busy",C("close","cat",-10,"push",focus="cat")]],
+  cast=[dict(id="cat",at=[0.0,-2.4],enter=[-6,0],pose="present",prop="fidget:#2fd6a3",then=["proud","busy","wave","nineties"],face=1)],
+  card=dict(big="1990s",sub="FLORIDA ENGINEER",at="nineties",color="mint"),
+  say="Catherine Hettinger was a chemical engineer in Florida. In the nineteen nineties, she made a spinning toy to keep her young daughter busy."),
+ dict(part="esc1",level=1,loc=BOARD,cam=C("mid",["cat","ceo"],10,"in",focus="ceo",dist=5.6),
+  cams=[["shelved",C("close","ceo",-10,"in",focus="ceo")]],
+  cast=[dict(id="cat",at=[-0.9,-2.8],pose="pitch",prop="fidget:#2fd6a3",then=["present","tested","nervous","shelved"],face=1),
+        dict(id="ceo",at=[0.9,-2.8],enter=[7,-1],pose="think",prop="fidget:#2fd6a3",then=["shrug","tested","cross","shelved"],face=-1)],
+  card=dict(big="HASBRO",sub="TESTED IT, THEN SHELVED IT",at="Hasbro",color="tang"),
+  say="A huge toy company, Hasbro, was interested and tested it. Then it shelved the idea."),
+ dict(part="esc2",level=2,loc=COURT,cam=C("mid",["cat","clerk"],-10,"in",focus="cat",dist=5.6),
+  cams=[["fee",C("close","cat",10,"in",focus="cat")]],
+  cast=[dict(id="cat",at=[-0.9,-2.8],pose="write",prop="paper",then=["proud","patent","sad","fee"],face=1),
+        dict(id="clerk",at=[0.9,-2.8],enter=[7,-1],pose="shrug",prop="cheque:$400",then=["point","fee","cross","fee"],face=-1)],
+  card=dict(big="$400 FEE",sub="PATENT RENEWAL, 2005",at="four",color="berry"),
+  say="She got a patent in nineteen ninety-seven. But in two thousand five, she could not afford the four hundred dollar renewal fee."),
+ dict(part="esc3",level=3,loc=SCHOOL,cam=C("mid",["kid","kid2"],10,"in",focus="kid",dist=5.8),
+  cams=[["everywhere",C("mid",["kid2","teach"],-10,"in",focus="kid2",dist=5.8)]],
+  cast=[dict(id="kid",at=[-1.2,-3.4],pose="excited",prop="fidget:#ff4f7b",then=["dance","seventeen","cheer","everywhere"],face=1),
+        dict(id="kid2",at=[0.2,-3.4],enter=[7,-1],pose="cheer",prop="fidget:#ffd23f",then=["laugh","everywhere"],face=-1),
+        dict(id="teach",at=[1.6,-3.4],enter=[8,-1],pose="facepalm",then=["angry","everywhere"],face=-1)],
+  card=dict(big="2017",sub="SPINNERS EVERYWHERE",at="seventeen",color="lemon"),
+  say="So the patent ended. Twelve years later, in two thousand seventeen, spinners were everywhere. Today's versions look different, but the idea is the same."),
+ dict(part="payoff",loc=PARK,cam=C("mid",["cat"],10,"in",focus="cat",dist=5),
+  cams=[["dime",C("close","cat",-10,"in",focus="cat")]],
+  cast=[dict(id="cat",at=[0.0,-2.4],pose="shrug",prop="fidget:#2fd6a3",then=["sad","dime","facepalm","dime"],face=1)],
+  card=dict(big="$0",sub="NOT A DIME",at="dime",color="berry"),
+  say="Everyone had one. She says she never made a dime from it."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=PARK,cam=C("mid",["cat"],0,"out",dist=5.6),
+  cast=[dict(id="cat",at=[0.0,-2.4],pose="sad",prop="fidget:#2fd6a3",face=1)],say="")
+]
+save('2027-04-23',{"style":"cine","slug":"fidget_spinner_no_money","length":"medium",
+ "highlight":["spinning toy","craze","nothing","Hasbro","shelved","patent","four hundred dollar","everywhere","never made a dime"],
+ "caps":[["four hundred dollar","$400"],["nineteen ninety-seven","1997"],["two thousand five","2005"],["two thousand seventeen","2017"]],
+ "cast":{"cat":{"preset":"inventor2","hair":"#8a5a2a"},"kid":{"preset":"student1","shirt":"#3fb6a8"},"kid2":{"preset":"student2","shirt":"#ffd23f"},
+  "ceo":{"preset":"ceo1"},"clerk":{"preset":"clerk1"},"teach":{"preset":"teacher1"}},
+ "beats":beats})

@@ -781,6 +781,18 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = shade2(c, -.2); rr(x, -104, -14, 210, 24, 12); x.fill(); x.stroke();
     x.fillStyle = shade2(c, -.45); for (const [hx, hy] of [[-10, -70], [18, -66], [46, -56], [4, -48], [32, -40], [60, -34], [-22, -52]]) { ellipse(x, hx, hy, 6, 6); x.fill(); }
     x.strokeStyle = shade2(c, -.15); x.lineWidth = 12; x.beginPath(); x.arc(-70, -60, 32, Math.PI * .55, Math.PI * 1.35); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; ellipse(x, -40, -64, 8, 8); x.fillStyle = shade2(c, -.15); x.fill(); x.stroke(); }
+  else if (name === 'fidget') {   // 2027-04 Vorrat Batch C (fidget spinner story, own drawing): three-lobed spinner that spins fast; arg = color
+    const c = (arg && arg[0] === '#') ? arg : '#2fd6a3'; x.translate(0, -100); x.rotate(t * 9);
+    x.fillStyle = c; x.lineWidth = 7; for (let k = 0; k < 3; k++) { const a = k * Math.PI * 2 / 3; x.beginPath(); x.moveTo(0, 0); x.lineTo(Math.cos(a) * 52, Math.sin(a) * 52); x.strokeStyle = c; x.lineWidth = 40; x.stroke(); }
+    x.strokeStyle = INK; x.lineWidth = 7; for (let k = 0; k < 3; k++) { const a = k * Math.PI * 2 / 3; ellipse(x, Math.cos(a) * 52, Math.sin(a) * 52, 30, 30); x.fillStyle = c; x.fill(); x.stroke(); ellipse(x, Math.cos(a) * 52, Math.sin(a) * 52, 12, 12); x.fillStyle = '#e8e8f0'; x.fill(); x.stroke(); }
+    ellipse(x, 0, 0, 22, 22); x.fillStyle = '#c9c9d2'; x.fill(); x.stroke(); ellipse(x, 0, 0, 7, 7); x.fillStyle = INK; x.fill(); }
+  else if (name === 'cmouse') {   // 2027-04 Vorrat Batch C (computer mouse story, own drawing): chunky wooden block with a red button and a wiggly cord tail
+    x.rotate(-.04); const w = Math.sin(t * 3) * 10;
+    x.strokeStyle = INK; x.lineWidth = 14; x.beginPath(); x.moveTo(60, -50); x.bezierCurveTo(100, -50 + w, 90, -110 - w, 135, -100); x.stroke();
+    x.strokeStyle = '#d8d8e0'; x.lineWidth = 6; x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = '#b8844a'; rr(x, -66, -82, 132, 76, 14); x.fill(); x.stroke();
+    x.fillStyle = '#d9a868'; rr(x, -66, -82, 132, 36, 14); x.fill(); x.stroke();
+    x.fillStyle = '#e03a3a'; rr(x, -16, -80, 32, 22, 6); x.fill(); x.lineWidth = 5; x.stroke(); x.lineWidth = 7; }
   else if (name === 'hoop') {   // 2027-03 Vorrat Batch 2 (hula hoop story, own drawing): big plastic ring with moving stripes, wobbles; arg = color
     const c = (arg && arg[0] === '#') ? arg : '#ff4f7b'; x.rotate(Math.sin(t * 3) * .08);
     x.strokeStyle = INK; x.lineWidth = 36; ellipse(x, 0, -118, 108, 108); x.stroke();
