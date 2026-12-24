@@ -170,3 +170,9 @@
 - 2027-05-14: (Vorrat Reserve Batch E) US banned sliced bread 18 Jan 1943 (Wickard, wrapping + metal), mocked/ignored, repealed 8 Mar 1943 ('savings not as much as expected'); Rohwedder jeweler, 1917 fire, first sliced loaves Chillicothe 1928
 - 2027-02-21: (long, Vorrat, produced 24.12.) KFC / Colonel Sanders: 65-year-old lost his Corbin restaurant to a highway bypass, $105/month check, pressure cooker + 11 spices, 1952 Pete Harman (4 cents per chicken), 200->600+ restaurants 1960-63, sold 1964 for $2M, gravy "wallpaper paste", $122M countersuit settled for $1M, Tigers Colonel statue curse 1985-2023. "1,000 nos" only as legend. Teaser t1/t2 21.02. + t3 22.02. (Thread "Produce new long video A")
 - 2027-03-17: RESERVIERT (long, Vorrat, Thread "Produce long video H") Air Jordan: Jordan wanted Adidas, Nike $ offer, NBA banned the red-black shoe ($5,000 fine per game), Nike paid + made it an ad; ~$126M first year vs ~$3M plan; Teaser t1/t2 17.03. + t3 18.03.
+- 2027-06-01: RESERVIERT (Vorrat Reserve Batch H) Wright brothers coin toss (14 Dec 1903 Wilbur won, first try stalled; 17 Dec Orville 12 s flight)
+- 2027-06-03: RESERVIERT (Vorrat Reserve Batch H) Jaws shark 'Bruce' broke in salt water, film shot 159 days vs 55 planned, hidden shark scarier
+- 2027-06-04: RESERVIERT (Vorrat Reserve Batch H) Pizza Hut pizza delivered to space station (2001 rocket logo, cosmonaut Usachov)
+- 2027-06-05: RESERVIERT (Vorrat Reserve Batch H) 1992 rubber ducks fell off a ship, drifted for years (28,800 toys, Ebbesmeyer)
+- 2027-06-07: RESERVIERT (Vorrat Reserve Batch H) First text message 'Merry Christmas' 3 Dec 1992 Neil Papworth, nobody could reply
+- 2027-06-08: RESERVIERT (Vorrat Reserve Batch H) Starbucks name from Moby-Dick (first mate Starbuck), nearly 'Pequod'
