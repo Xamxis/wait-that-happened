@@ -431,6 +431,35 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.fillStyle = '#8a5a3c'; x.save(); x.translate(20, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
     x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -85); x.quadraticCurveTo(-24 + w, -110, -12, -135); x.moveTo(6, -85); x.quadraticCurveTo(-4 - w, -110, 8, -135); x.stroke();
   }
+  else if (name === 'noodles') {   // 2026-12-24 (ramen story): bowl of instant noodles, steam, chopsticks (arg = bowl color)
+    x.rotate(-.05); x.fillStyle = '#f2c94c'; x.strokeStyle = '#b8892a'; x.lineWidth = 4;
+    for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(-42 + i * 15, -70); x.quadraticCurveTo(-30 + i * 15, -92 - (i % 2) * 8, -20 + i * 15, -68); x.stroke(); }
+    x.strokeStyle = '#2a2438'; x.lineWidth = 5; x.fillStyle = arg || '#e03a3a'; x.beginPath(); x.moveTo(-56, -66); x.lineTo(56, -66); x.quadraticCurveTo(50, -6, 0, -4); x.quadraticCurveTo(-50, -6, -56, -66); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; x.beginPath(); x.ellipse(0, -66, 56, 10, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    x.fillStyle = '#8a5a3c'; x.save(); x.translate(18, -80); x.rotate(.5); x.fillRect(-4, -70, 8, 80); x.fillRect(10, -70, 8, 80); x.restore();
+    x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 5; const w = Math.sin(t * 4) * 7; x.beginPath(); x.moveTo(-14, -95); x.quadraticCurveTo(-24 + w, -120, -12, -145); x.moveTo(6, -95); x.quadraticCurveTo(-4 - w, -120, 8, -145); x.stroke();
+  }
+  else if (name === 'bread') {   // 2026-12-24 (sliced bread story): loaf of bread; arg 'sliced' = cut into slices
+    x.rotate(-.04); const sl = arg === 'sliced';
+    x.fillStyle = '#e9c27a'; rr(x, -70, -70, 140, 62, 10); x.fill(); x.stroke();
+    x.fillStyle = '#c98a3a'; x.beginPath(); x.moveTo(-76, -64); x.quadraticCurveTo(-78, -112, -40, -112); x.lineTo(40, -112); x.quadraticCurveTo(78, -112, 76, -64); x.closePath(); x.fill(); x.stroke();
+    if (sl) { x.lineWidth = 3; for (const sx of [-42, -14, 14, 42]) { x.beginPath(); x.moveTo(sx, -108); x.lineTo(sx, -10); x.stroke(); } }
+    else { x.fillStyle = '#b87a2e'; for (const sx of [-34, 0, 34]) { x.beginPath(); x.moveTo(sx - 8, -104); x.lineTo(sx + 8, -92); x.lineTo(sx + 2, -92); x.closePath(); x.fill(); } }
+  }
+  else if (name === 'poptart') {   // 2026-12-24 (Pop-Tarts story): toaster pastry, frosting + sprinkles (arg = frosting color)
+    x.rotate(Math.sin(t * 2.5) * .06 - .05);
+    x.fillStyle = '#e0a85a'; rr(x, -50, -120, 100, 120, 16); x.fill(); x.stroke();
+    x.fillStyle = arg || '#ff6fa0'; rr(x, -40, -110, 80, 100, 12); x.fill(); x.stroke();
+    x.fillStyle = '#fff'; for (const [dx, dy, r] of [[-22, -92, .5], [10, -88, 1.2], [24, -66, .2], [-12, -60, .9], [14, -36, 1.5], [-26, -30, .1], [0, -18, .7]]) { x.save(); x.translate(dx, dy); x.rotate(r); x.fillRect(-7, -2, 14, 4); x.restore(); }
+    x.fillStyle = '#e0a85a'; for (const dx of [-30, -15, 0, 15, 30]) { x.fillRect(dx - 2, -118, 4, 8); x.fillRect(dx - 2, -10, 4, 8); }
+  }
+  else if (name === 'zipper') {   // 2026-12-24 (zipper story): two cloth strips closed by a zipper with a metal pull (arg = cloth color)
+    x.rotate(.03 + Math.sin(t * 2) * .03); const c = arg || '#3a6ff0';
+    x.fillStyle = c; x.beginPath(); x.moveTo(-60, -150); x.lineTo(-4, -150); x.lineTo(-4, 0); x.lineTo(-60, 0); x.closePath(); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(4, -150); x.lineTo(60, -150); x.lineTo(60, 0); x.lineTo(4, 0); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = '#d6d6de'; x.lineWidth = 2; for (let y = -144; y < 0; y += 10) { x.fillRect(-9, y, 8, 6); x.strokeRect(-9, y, 8, 6); x.fillRect(1, y + 5, 8, 6); x.strokeRect(1, y + 5, 8, 6); }
+    x.lineWidth = 4; x.fillStyle = '#c9c9d6'; rr(x, -14, -112, 28, 30, 6); x.fill(); x.stroke(); x.fillStyle = '#f4d35e'; rr(x, -8, -78, 16, 36, 6); x.fill(); x.stroke();
+  }
   else if (name === 'popsicle') {   // 2026-12-10: ice pop on a wooden stick (arg color; 'twin' = double stick; 'glass' = frozen glass of soda with the stick in it)
     x.rotate(-.12 + Math.sin(t * 2.5) * .08); const c = (arg && arg[0] === '#') ? arg : '#ff4f7b';
     if (arg === 'glass') { x.fillStyle = 'rgba(200,230,255,.55)'; rr(x, -38, -120, 76, 120, 8); x.fill(); x.stroke(); x.fillStyle = '#c05a2a'; rr(x, -32, -90, 64, 84, 6); x.fill(); x.fillStyle = 'rgba(255,255,255,.7)'; for (const [dx, dy] of [[-18, -80], [10, -60], [-6, -30], [16, -24]]) { ellipse(x, dx, dy, 5, 3); x.fill(); } x.fillStyle = '#e0b878'; rr(x, -6, -190, 12, 110, 4); x.fill(); x.stroke(); }

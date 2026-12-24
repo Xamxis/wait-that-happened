@@ -1,0 +1,58 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+HQ={"type":"hq","sign":"BIG SOCIAL","props":[]}
+STU={"type":"startup","sign":"SNAP APP"}
+NEWS={"type":"lot"}
+PARK={"type":"park","props":[]}
+CON={"type":"startup","sign":"3 BILLION"}
+beats=[
+ dict(part="hook",loc=STU,cam=C("mid",["spi"],10,"push",focus="spi",dist=4.6),
+  cams=[["no",C("close","spi",-10,"in",focus="spi")]],
+  cast=[dict(id="spi",at=[-0.2,-3.0],pose="phone",prop="phone",then=["determined","no"],face=1)],
+  card=dict(big="$3 BILLION",sub="THE ANSWER: NO",at=0,color="lemon"),
+  say="Snapchat once said no to three billion dollars."),
+ dict(part="setup",loc=PARK,cam=C("mid",["spi","teen"],-12,"in",focus="spi",dist=5.6),
+  cams=[["vanish",C("close","teen",12,"in",focus="teen")]],
+  cast=[dict(id="spi",at=[-0.9,-2.6],enter=[-7,0],pose="present",prop="phone",then=["pitch","vanish"],face=1),
+        dict(id="teen",at=[1.0,-2.6],enter=[7,-1],pose="excited",prop="phone",then=["laugh","vanish"],face=-1)],
+  card=dict(big="AGE 23",sub="EVAN SPIEGEL",at="twenty",color="mint"),
+  say="In twenty thirteen, twenty-three-year-old Evan Spiegel ran an app where photos vanish after seconds."),
+ dict(part="mock",loc=HQ,cam=C("mid",["boss","spi"],10,"in",focus="boss",dist=6),
+  cams=[["cash",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.9,-2.8],pose="present",prop="cheque:$3 BILLION",then=["smug","cash","cross"],face=1),
+        dict(id="spi",at=[1.0,-2.8],enter=[7,-1],pose="think",then=["shock","cash"],face=-1)],
+  card=dict(big="ALL CASH",sub="FROM THE BIG SOCIAL SITE",at="Facebook",color="berry"),
+  say="A giant social network first offered one billion, then raised it to three billion dollars in cash."),
+ dict(part="esc1",level=1,loc=NEWS,cam=C("mid",["rep","host"],-10,"in",focus="rep",dist=6),
+  cams=[["hats",C("close","host",12,"in",focus="host")]],
+  cast=[dict(id="rep",at=[-0.9,-2.8],pose="point",prop="mic",then=["shrug","hats"],face=1),
+        dict(id="host",at=[1.0,-2.8],enter=[7,-1],pose="laugh",then=["smug","hats","cheer"],face=-1)],
+  card=dict(big="NO INCOME",sub="HOW WILL IT EARN?",at="money",color="tang"),
+  say="Reporters asked how it would ever make money. Online, people joked it could sell hats."),
+ dict(part="esc2",level=2,loc=STU,cam=C("mid",["spi","boss"],8,"in",focus="spi",dist=6),
+  cams=[["bigger",C("close","spi",-10,"in",focus="spi")]],
+  cast=[dict(id="spi",at=[-0.9,-3.0],pose="determined",then=["cross","bigger","smug"],face=1),
+        dict(id="boss",at=[1.0,-3.0],enter=[7,-1],pose="shock",prop="cheque:$3 BILLION",then=["facepalm","bigger"],face=-1)],
+  card=dict(big="WAIT FOR MORE",sub="AN EVEN BIGGER PRICE",at="bigger",color="lemon"),
+  say="Spiegel said no. He planned to wait until next year, when the app might be worth even more."),
+ dict(part="yousee",loc=PARK,cam=C("wide",["spi","teen","teen2"],-12,"rise",focus="spi",dist=8),
+  cams=[["teens",C("mid",["teen","teen2"],10,"in",focus="teen")]],
+  cast=[dict(id="spi",at=[-0.4,-2.4],pose="point",then=["proud","teens"],face=1),
+        dict(id="teen",at=[1.4,-2.4],enter=[7,-1],pose="excited",prop="phone",then=["laugh","teens","cheer"],face=-1),
+        dict(id="teen2",at=[-2.4,-2.4],enter=[-7,-1],pose="wink",prop="phone",then=["dance","teens"],face=1)],
+  card=dict(big="TEENS LOVED IT",sub="USERS GROWING FAST",at="teenagers",color="mint"),
+  say="You see, teenagers were already flocking to it, and its number of users kept growing fast."),
+ dict(part="payoff",loc=CON,cam=C("mid",["spi","boss"],10,"in",focus="spi",dist=6),
+  cams=[["keep",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="spi",at=[-0.9,-3.2],pose="cheer",prop="phone",then=["proud","keep"],face=1),
+        dict(id="boss",at=[1.0,-3.2],pose="sad",prop="cheque:$3 BILLION",then=["facepalm","keep","cry"],face=-1)],
+  card=dict(big="KEEP IT",sub="THANKS, NO",at="keep",color="lemon"),
+  say="So an app with no income told a giant to keep its three billion. Not today, thanks."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=CON,cam=C("mid",["spi","boss"],0,"out",dist=6.4),
+  cast=[dict(id="spi",at=[-0.9,-3.2],pose="cheer",prop="phone",face=1),dict(id="boss",at=[1.0,-3.2],pose="cry",face=-1)],say="")
+]
+save('2027-05-08',{"style":"cine","slug":"snapchat_said_no_3_billion","length":"medium",
+ "highlight":["three billion dollars","no","twenty-three","cash","hats","bigger price"],
+ "caps":[["three billion dollars","$3 BILLION"],["twenty thirteen","2013"],["twenty-three-year-old","23-YEAR-OLD"]],
+ "cast":{"spi":{"preset":"founder1","outfit":"hoodie"},"boss":{"preset":"ceo1"},"teen":{"preset":"student1"},"teen2":{"preset":"student2"},
+  "rep":{"preset":"reporter1"},"host":{"preset":"host1"}},
+ "beats":beats})

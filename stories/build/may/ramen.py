@@ -1,0 +1,55 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+SHED={"type":"garage","carCol":"#8a6b4a","props":[{"type":"toolbox","at":[2.4,-3.2]},{"type":"workbench","at":[-2.4,-3.8]}]}
+KIT={"type":"diner","props":[{"type":"toaster","at":[-2.4,-3.6]}]}
+SHOP={"type":"supermarket","sign":"NOODLE SHOP","props":[{"type":"giftBox","at":[-2.4,-3.6]}]}
+TOWN={"type":"town","sign":"NOODLES"}
+FACT={"type":"factory","col":"#d94f3a","text":"INSTANT","props":[]}
+beats=[
+ dict(part="hook",loc=SHED,cam=C("mid",["ando"],10,"push",focus="ando",dist=4.6),
+  cams=[["fresh",C("close","ando",-10,"in",focus="ando")]],
+  cast=[dict(id="ando",at=[-0.4,-3.0],pose="present",prop="noodles",then=["proud","fresh"],face=1)],
+  card=dict(big="6X PRICE",sub="INSTANT NOODLES",at=0,color="lemon"),
+  say="Instant noodles once cost six times more than fresh ones."),
+ dict(part="setup",loc=SHED,cam=C("mid",["ando"],-12,"in",focus="ando",dist=5.4),
+  cams=[["shed",C("wide",["ando"],14,"truckR",focus="ando",dist=7)]],
+  cast=[dict(id="ando",at=[-0.6,-3.0],enter=[-7,0],pose="write",prop="pen",then=["think","shed","nervous"],face=1)],
+  card=dict(big="1958",sub="JAPAN",at="Nineteen",color="mint"),
+  say="In nineteen fifty-eight in Japan, Momofuku Ando locked himself in a backyard shed for about a year."),
+ dict(part="mock",loc=SHOP,cam=C("mid",["ando","shop"],10,"in",focus="shop",dist=5.8),
+  cams=[["six",C("close","shop",-10,"in",focus="shop")]],
+  cast=[dict(id="ando",at=[-0.9,-2.4],enter=[-7,0],pose="present",prop="noodles",then=["pitch","six"],face=1),
+        dict(id="shop",at=[1.0,-2.4],pose="cross",then=["laugh","six","smug"],face=-1)],
+  card=dict(big="35 vs 6 YEN",sub="INSTANT VS FRESH",at="thirty",color="berry"),
+  say="Shops doubted it. Why pay thirty-five yen when fresh noodles cost about six?"),
+ dict(part="esc1",level=1,loc=KIT,cam=C("mid",["ando","wife"],-10,"in",focus="wife",dist=5.4),
+  cams=[["bubble",C("close","wife",12,"in",focus="wife")]],
+  cast=[dict(id="wife",at=[0.8,-3.0],pose="present",prop="chicken",then=["point","bubble"],face=-1),
+        dict(id="ando",at=[-0.9,-3.0],enter=[-7,0],pose="shock",then=["think","bubble"],face=1)],
+  card=dict(big="TEMPURA",sub="HIS WIFE'S KITCHEN",at="tempura",color="tang"),
+  say="His big idea came from his wife's kitchen. She fried tempura, and he saw the water bubble out of the batter."),
+ dict(part="esc2",level=2,loc=SHED,cam=C("mid",["ando"],10,"in",focus="ando",dist=5),
+  cams=[["hot",C("mid","ando",-10,"push",focus="ando",dist=4.4)]],
+  cast=[dict(id="ando",at=[-0.4,-3.0],pose="cheer",prop="noodles",then=["dance","hot","proud"],face=1)],
+  card=dict(big="FRY IT DRY",sub="WATER ESCAPES",at="fried",color="lemon"),
+  say="So he fried the noodles. The water escaped, and in hot water they woke up in two minutes."),
+ dict(part="esc3",level=3,loc=FACT,cam=C("mid",["ando","shop"],8,"in",focus="shop",dist=6.2),
+  cams=[["Trucks",C("wide",["ando","shop"],-12,"rise",focus="ando",dist=8)]],
+  cast=[dict(id="shop",at=[0.9,-2.6],enter=[7,-1],pose="shock",then=["excited","Trucks","cheer"],face=-1),
+        dict(id="ando",at=[-0.9,-2.6],pose="proud",prop="noodles",then=["wave","Trucks"],face=1)],
+  card=dict(big="TRUCKS LINED UP",sub="AT THE FACTORY",at="Trucks",color="mint"),
+  say="At first, wholesalers hesitated. Then people called it magic ramen, orders flooded in, and trucks lined up at his factory."),
+ dict(part="payoff",loc=TOWN,vehicles=[{"id":"t1","type":"truck","col":"#ff8a3d","from":[-45,4],"to":[45,4],"dur":7,"cruise":True}],
+  cam=C("mid",["ando","shop"],10,"in",focus="ando",dist=5.4),
+  cams=[["won",C("close","shop",-10,"in",focus="shop")]],
+  cast=[dict(id="ando",at=[-0.9,-2.0],pose="proud",prop="noodles",then=["cheer","won"],face=1),
+        dict(id="shop",at=[1.0,-2.0],enter=[7,-1],pose="shock",then=["facepalm","won","fall"],face=-1)],
+  card=dict(big="6X PRICE",sub="STILL SOLD OUT",at="cost",color="lemon"),
+  say="The noodles that cost six times more still won."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=TOWN,cam=C("mid",["ando","shop"],0,"out",dist=6),
+  cast=[dict(id="ando",at=[-0.9,-2.0],pose="cheer",prop="noodles",face=1),dict(id="shop",at=[1.0,-2.0],pose="facepalm",face=-1)],say="")
+]
+save('2027-05-07',{"style":"cine","slug":"instant_ramen_six_times_price","length":"medium",
+ "highlight":["six times","backyard shed","thirty-five yen","tempura","two minutes","trucks"],
+ "caps":[["nineteen fifty-eight","1958"],["thirty-five yen","35 YEN"],["six","6"]],
+ "cast":{"ando":{"preset":"inventor1","outfit":"labcoat"},"wife":{"preset":"chef2"},"shop":{"preset":"clerk1"}},
+ "beats":beats})

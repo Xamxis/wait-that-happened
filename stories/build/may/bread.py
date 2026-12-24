@@ -1,0 +1,56 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from common import *
+BAK={"type":"diner","props":[{"type":"toaster","at":[-2.4,-3.6]}]}
+HQ={"type":"hq","sign":"FOOD OFFICE","props":[]}
+SHOP={"type":"supermarket","sign":"BREAD","props":[{"type":"giftBox","at":[-2.4,-3.6]}]}
+FACT={"type":"factory","col":"#c98a3a","text":"BAKERY","props":[]}
+LIV={"type":"diner","props":[{"type":"toaster","at":[-2.4,-3.6]}]}
+beats=[
+ dict(part="hook",loc=BAK,cam=C("mid",["baker"],10,"push",focus="baker",dist=4.6),
+  cams=[["banned",C("close","baker",-10,"in",focus="baker")]],
+  cast=[dict(id="baker",at=[-0.2,-3.0],pose="present",prop="bread:sliced",then=["scared","banned"],face=1)],
+  card=dict(big="BANNED!",sub="SLICED BREAD",at=0,color="lemon"),
+  say="America once banned sliced bread."),
+ dict(part="setup",loc=HQ,cam=C("mid",["boss","baker"],-12,"in",focus="boss",dist=6),
+  cams=[["war",C("close","boss",12,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.9,-2.8],pose="slam",prop="paper",then=["point","war"],face=1),
+        dict(id="baker",at=[1.0,-2.8],enter=[7,-1],pose="shock",prop="bread:sliced",then=["scared","war"],face=-1)],
+  card=dict(big="JAN 1943",sub="WORLD WAR TWO",at="nineteen",color="mint"),
+  say="In nineteen forty-three, during World War Two, the food boss, Claude Wickard, ordered stores to stop selling sliced bread."),
+ dict(part="mock",loc=FACT,cam=C("mid",["boss","baker"],10,"in",focus="boss",dist=6),
+  cams=[["wrap",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.9,-2.6],pose="pitch",then=["smug","wrap","cross"],face=1),
+        dict(id="baker",at=[1.0,-2.6],pose="confused",prop="bread:sliced",then=["shrug","wrap"],face=-1)],
+  card=dict(big="SAVE WRAPPING",sub="AND STEEL FOR SLICERS",at="wrapping",color="tang"),
+  say="His reason: save wrapping paper and metal for the war."),
+ dict(part="esc1",level=1,loc=LIV,cam=C("mid",["mom","dad"],0,"in",focus="mom",dist=5.4),
+  cams=[["hand",C("close","mom",10,"in",focus="mom")]],
+  cast=[dict(id="mom",at=[-0.6,-2.8],pose="angry",prop="bread",then=["slam","hand","cry"],face=1),
+        dict(id="dad",at=[0.7,-3.7],enter=[6,-3],pose="laugh",then=["shock","hand"],face=-1)],
+  card=dict(big="SLICE BY HAND",sub="EVERY SINGLE DAY",at="hand",color="berry"),
+  say="Families were furious. They wrote angry letters about slicing every loaf by hand."),
+ dict(part="esc2",level=2,loc=SHOP,cam=C("mid",["clerk","mom"],8,"in",focus="clerk",dist=5.8),
+  cams=[["ignored",C("close","clerk",-10,"in",focus="clerk")]],
+  cast=[dict(id="clerk",at=[-0.9,-2.6],pose="shrug",prop="sign:NO SLICING",then=["laugh","ignored","wink"],face=1),
+        dict(id="mom",at=[1.0,-2.6],enter=[7,-1],pose="point",prop="bread:sliced",then=["smug","ignored"],face=-1)],
+  card=dict(big="MOCKED + IGNORED",sub="HARD TO ENFORCE",at="mocked",color="lemon"),
+  say="The ban was mocked, widely ignored, and hard to enforce. Plenty of people just kept slicing anyway."),
+ dict(part="yousee",loc=BAK,cam=C("mid",["jew","baker"],-8,"in",focus="jew",dist=5.6),
+  cams=[["fire",C("close","jew",10,"in",focus="jew")]],
+  cast=[dict(id="jew",at=[-0.9,-3.0],pose="write",prop="pen",then=["think","fire","shock"],face=1),
+        dict(id="baker",at=[0.9,-3.0],enter=[7,-1],pose="cheer",prop="bread:sliced",then=["wave","fire"],face=-1)],
+  card=dict(big="1917 FIRE",sub="BURNED HIS FIRST MACHINE",at="fire",color="mint"),
+  say="You see, jeweler Otto Rohwedder spent years inventing the bread slicer, and a fire destroyed his first machine."),
+ dict(part="payoff",loc=HQ,cam=C("mid",["boss","baker"],10,"in",focus="boss",dist=6),
+  cams=[["back",C("close","boss",-10,"in",focus="boss")]],
+  cast=[dict(id="boss",at=[-0.9,-2.8],pose="facepalm",prop="paper",then=["sad","back","shrug"],face=1),
+        dict(id="baker",at=[1.0,-2.8],enter=[7,-1],pose="cheer",prop="bread:sliced",then=["dance","back"],face=-1)],
+  card=dict(big="MARCH 8",sub="BAN OVER",at="March",color="lemon"),
+  say="Less than two months later, on March eighth, the ban ended. The boss admitted the savings were not as big as expected."),
+ dict(part="outro",endcard="NEW TRUE STORY TOMORROW",loc=HQ,cam=C("mid",["boss","baker"],0,"out",dist=6.4),
+  cast=[dict(id="boss",at=[-0.9,-2.8],pose="facepalm",face=1),dict(id="baker",at=[1.0,-2.8],pose="cheer",prop="bread:sliced",face=-1)],say="")
+]
+save('2027-05-14',{"style":"cine","slug":"sliced_bread_banned_1943","length":"medium",
+ "highlight":["banned sliced bread","wrapping paper","furious","mocked","ignored","fire","not as big"],
+ "caps":[["nineteen forty-three","1943"]],
+ "cast":{"baker":{"preset":"chef1"},"boss":{"preset":"ceo1"},"mom":{"preset":"grandma1"},"dad":{"preset":"farmer1"},"clerk":{"preset":"clerk2"},"jew":{"preset":"inventor1","outfit":"vest"}},
+ "beats":beats})
