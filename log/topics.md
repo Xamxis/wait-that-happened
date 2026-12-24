@@ -145,3 +145,4 @@
 - 2027-04-24: RESERVIERT (Vorrat Batch C) Toy Story 2 almost deleted by a command, backup at home
 - 2027-04-26: RESERVIERT (Vorrat Batch C) Computer mouse: Engelbart's wooden mouse, named for its tail
 - 2027-04-27: RESERVIERT (Vorrat Batch C) Wordle: made as a gift for partner, NYT bought it
+- 2027-03-07: RESERVIERT (long, Vorrat, Thread "Produce new long video E") Star Wars: Lucas gave up a $500K extra directing fee for merchandising + sequel rights, Fox agreed (thought toys worthless), Mego turned toys down, Kenner empty-box Christmas 1977, Lucasfilm sold to Disney $4.05B (2012); Teaser t1/t2 07.03. + t3 08.03.
