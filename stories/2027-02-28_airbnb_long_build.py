@@ -155,7 +155,7 @@ T('mock', CAFE, "Ten of them answer. Five agree to meet for coffee. Brian and Jo
   A('brian', [-1.2, -0.4], ['pitch', 'present', 'point', 'cheer'], prop=AB), A('inv1', [1.2, -0.4], ['suspicious', 'cross', 'confused'], face=-1, prop='coffee'),
   card={'big': '5 COFFEE MEETINGS', 'at': 'coffee', 'color': 'lemon'})
 T('mock', CAFE, "The investors look at each other. And they are not smiling. One of them even stands up in the middle of the meeting and walks out.",
-  A('inv1', [-1.2, -0.4], ['cross', 'angry', 'run'], face=1, move=[['walks', -6.0]]), A('brian', [1.2, -0.4], ['nervous', 'surprised', 'shock'], face=-1),
+  A('inv1', [-1.2, -0.4], ['cross', 'angry', 'run'], face=1, move=[['walks', [-6.0, -0.4]]]), A('brian', [1.2, -0.4], ['nervous', 'surprised', 'shock'], face=-1),
   card={'big': 'HE WALKED OUT', 'at': 'walks', 'color': 'berry'}, fx='shake')
 T('mock', CAFE, "He didn't even finish his smoothie, Brian said later. Poor smoothie. Poor Brian.",
   A('brian', [-1.2, -0.4], ['facepalm', 'sad', 'laugh', 'shrug'], prop='coffee'), A('joe', [1.2, -0.4], ['sad', 'laugh', 'clap'], face=-1, prop='sodaglass' if False else 'coffee'),
