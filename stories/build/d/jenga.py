@@ -3,7 +3,7 @@ LIV={"type":"living","tv":False,"props":[{"type":"armchair","at":[-2.8,-3.4]},{"
 LIV2={"type":"living","tv":False,"props":[{"type":"lampFloor","at":[-2.6,-4.2]},{"type":"armchair","at":[2.8,-3.4]}]}
 FOREST={"type":"park","props":[{"type":"log","at":[2.4,-3.0]},{"type":"stump","at":[-2.6,-3.2]}]}
 SHOP={"type":"workshop","props":[]} if False else {"type":"garage","props":[{"type":"workbench","at":[-2.4,-2.8]}]}
-BOARD={"type":"boardroom","sign":"TOYS","screen":"NEW NAME?"}
+BOARD={"type":"hq","sign":"TOYS"}
 TOWN={"type":"town","sign":"TOY SHOP","window":"JENGA"}
 PARK={"type":"park","props":[{"type":"flowerBed","at":[2.6,-3.0]},{"type":"sunflower","at":[-2.8,-3.2]}]}
 beats=[
@@ -15,26 +15,32 @@ beats=[
   say="Toy bosses hated the name Jenga."),
  dict(part="setup",loc=FOREST,cam=C("wide",["leslie","kid"],-10,"truckR",focus="leslie",dist=6),
   cams=[["blocks",C("mid","leslie",12,"in",focus="leslie")]],
-  cast=[dict(id="leslie",at=[-0.8,-1.2],enter=[-6,0],pose="point",prop="jenga",then=["present","blocks"],face=1),
-        dict(id="kid",at=[1.2,-1.2],enter=[6,0],pose="excited",prop="brick",then=["cheer","blocks"],face=-1)],
+  cast=[dict(id="leslie",at=[-0.8,-1.2],enter=[-3,0],pose="point",prop="jenga",then=["present","blocks"],face=1),
+        dict(id="kid",at=[1.2,-1.2],enter=[3,0],pose="excited",prop="jenga",then=["cheer","blocks"],face=-1)],
   card=dict(big="WOOD BLOCKS",sub="A FAMILY GAME",at="blocks",color="mint"),
   say="Leslie Scott grew up in Africa, where her family played a game with stacked wooden blocks."),
  dict(part="esc1",level=1,loc=SHOP,cam=C("mid",["leslie"],12,"in",focus="leslie",dist=4.6),
   cams=[["England",C("close","leslie",-12,"push",focus="leslie")]],
   cast=[dict(id="leslie",at=[0.0,-1.2],pose="idle",prop="jenga",then=["proud","England"],face=-1),
-        dict(id="kid",at=[-1.6,-1.4],enter=[-6,0],pose="clap",then=["cheer","England"],face=1)],
+        dict(id="kid",at=[-1.6,-1.4],enter=[-3,0],pose="clap",then=["cheer","England"],face=1)],
   card=dict(big="LEFTOVER WOOD",sub="HER OWN BLOCKS",at="leftover",color="berry"),
   say="She made her own blocks from leftover wood, and took the game to England, where her friends loved it."),
  dict(part="esc2",level=2,loc=LIV,cam=C("mid",["leslie","kid"],-12,"in",focus="leslie",dist=4.8),
   cams=[["Swahili",C("close","leslie",12,"in",focus="leslie")]],
   cast=[dict(id="leslie",at=[-0.7,-1.2],pose="present",prop="jenga",then=["pitch","Swahili"],face=1),
-        dict(id="kid",at=[1.0,-1.2],pose="think",prop="brick",then=["wink","Swahili"],face=-1)],
+        dict(id="kid",at=[1.0,-1.2],pose="think",prop="jenga",then=["wink","Swahili"],face=-1)],
   card=dict(big="JENGA",sub="SWAHILI: \"TO BUILD\"",at="Jenga",color="lemon"),
   say="She called it Jenga. That is Swahili for to build."),
+ dict(part="yousee",loc=LIV2,cam=C("mid",["leslie","kid"],12,"in",focus="kid",dist=4.6),
+  cams=[["wobbles",C("close","kid",-12,"push",focus="kid")]],
+  cast=[dict(id="kid",at=[-0.5,-1.2],pose="nervous",prop="jenga",then=["scared","wobbles"],face=1),
+        dict(id="leslie",at=[1.2,-1.2],pose="point",then=["laugh","wobbles"],face=-1)],
+  card=dict(big="PULL + STACK",sub="TAKE FROM THE BOTTOM",at="bottom",color="mint"),
+  say="You see, players pull blocks from the bottom and stack them on top. The tower wobbles more and more."),
  dict(part="mock",loc=BOARD,cam=C("mid",["boss","leslie"],12,"in",focus="boss",dist=4.8),
   cams=[["strange",C("close","boss",-12,"in",focus="boss")]],
   cast=[dict(id="boss",at=[-0.8,-1.2],pose="point",prop="jenga",then=["laugh","strange"],face=1),
-        dict(id="leslie",at=[1.0,-1.2],enter=[6,0],pose="nervous",then=["think","strange"],face=-1)],
+        dict(id="leslie",at=[1.0,-1.2],enter=[3,0],pose="nervous",then=["think","strange"],face=-1)],
   card=dict(big="TOO STRANGE",sub="A BIG TOY COMPANY",at="strange",color="berry"),
   say="A big toy company wanted to sell the game. But it asked her to change that strange name."),
  dict(part="esc3",level=3,loc=BOARD,cam=C("mid",["leslie"],10,"push",focus="leslie",dist=4.2),

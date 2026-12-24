@@ -3,7 +3,7 @@ SHOP={"type":"town","sign":"BARBER","window":"UNO"}
 LIV={"type":"living","tv":False,"props":[{"type":"armchair","at":[-2.8,-3.4]},{"type":"lampFloor","at":[2.6,-4.2]}]}
 LIV2={"type":"living","tv":False,"props":[{"type":"lampFloor","at":[-2.6,-4.2]},{"type":"armchair","at":[2.8,-3.4]}]}
 SCH={"type":"school","board":["CRAZY 8"],"props":[]}
-OFF={"type":"boardroom","sign":"GAMES","screen":"$50,000"}
+OFF={"type":"hq","sign":"GAMES"}
 PARK={"type":"park","props":[{"type":"flowerBed","at":[2.6,-3.0]},{"type":"sunflower","at":[-2.8,-3.2]}]}
 beats=[
  dict(part="hook",loc=SHOP,cam=C("mid",["merle","son"],12,"push",focus="merle",dist=4.8),
@@ -14,8 +14,8 @@ beats=[
   say="A barber invented UNO because of a fight over rules."),
  dict(part="setup",loc=LIV,cam=C("wide",["merle","son"],-10,"truckR",focus="merle",dist=6),
   cams=[["Crazy",C("mid","merle",12,"in",focus="merle")]],
-  cast=[dict(id="merle",at=[-0.8,-1.2],enter=[-6,0],pose="point",prop="cards",then=["angry","Crazy"],face=1),
-        dict(id="son",at=[1.2,-1.2],enter=[6,0],pose="slam",prop="cards",then=["shrug","Crazy"],face=-1)],
+  cast=[dict(id="merle",at=[-0.8,-1.2],enter=[-3,0],pose="point",prop="cards",then=["angry","Crazy"],face=1),
+        dict(id="son",at=[1.2,-1.2],enter=[3,0],pose="slam",prop="cards",then=["shrug","Crazy"],face=-1)],
   card=dict(big="OHIO 1971",sub="CRAZY EIGHTS RULES",at="nineteen",color="mint"),
   say="Merle Robbins cut hair in Ohio. In nineteen seventy-one, he argued with his son about the rules of Crazy Eights."),
  dict(part="esc1",level=1,loc=LIV2,cam=C("mid",["merle","son"],12,"in",focus="merle",dist=4.6),
@@ -27,7 +27,7 @@ beats=[
  dict(part="esc2",level=2,loc=SHOP,cam=C("mid",["merle","kid"],-12,"in",focus="merle",dist=4.8),
   cams=[["barbershop",C("close","kid",12,"in",focus="kid")]],
   cast=[dict(id="merle",at=[-0.8,-1.2],pose="present",prop="cards:uno",then=["pitch","barbershop"],face=1),
-        dict(id="kid",at=[1.0,-1.2],enter=[6,0],pose="excited",prop="cards:uno",then=["cheer","barbershop"],face=-1)],
+        dict(id="kid",at=[1.0,-1.2],enter=[3,0],pose="excited",prop="cards:uno",then=["cheer","barbershop"],face=-1)],
   card=dict(big="IN HIS SHOP",sub="THE FIRST DECKS",at="barbershop",color="lemon"),
   say="He sold the first decks right from his barbershop."),
  dict(part="esc3",level=3,loc=OFF,cam=C("mid",["merle","boss"],10,"push",focus="merle",dist=4.4),
@@ -41,7 +41,7 @@ beats=[
   cast=[dict(id="kid",at=[-0.4,-1.2],pose="cheer",prop="cards:uno",then=["laugh","million"],face=1),
         dict(id="son",at=[1.2,-1.2],pose="excited",prop="cards:uno",then=["dance","million"],face=-1)],
   card=dict(big="100 MILLION+",sub="DECKS SOLD",at="hundred",color="lemon"),
-  say="Today, more than one hundred million decks have been sold."),
+  say="Today, more than one hundred million decks have been sold, and families still argue while they play it."),
  dict(part="payoff",loc=LIV,cam=C("wide",["merle","son","kid"],8,"push",focus="merle",dist=6.6),
   cams=[["rules",C("mid","merle",-12,"in",focus="merle")]],
   cast=[dict(id="merle",at=[-1.6,-1.4],pose="laugh",prop="cards:uno",then=["proud","rules"],face=1),
