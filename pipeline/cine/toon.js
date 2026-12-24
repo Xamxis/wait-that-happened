@@ -749,6 +749,19 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     else { x.fillStyle = waf; x.beginPath(); x.moveTo(-44, -120); x.lineTo(44, -120); x.lineTo(0, 10); x.closePath(); x.fill(); x.stroke();
       x.save(); x.clip(); x.strokeStyle = dark; x.lineWidth = 4; for (let i = -4; i <= 4; i++) { x.beginPath(); x.moveTo(i * 20 - 60, -120); x.lineTo(i * 20 + 60, 10); x.moveTo(i * 20 + 60, -120); x.lineTo(i * 20 - 60, 10); x.stroke(); } x.restore(); x.strokeStyle = INK; x.lineWidth = 7;
       if (arg !== 'empty') { const c = arg || '#f6e7c8'; x.fillStyle = c; ellipse(x, 0, -150, 50, 44); x.fill(); x.stroke(); x.beginPath(); for (let i = 0; i <= 6; i++) x.lineTo(-48 + i * 16, -124 + (i % 2) * 12); x.lineTo(48, -118); x.lineTo(-48, -118); x.closePath(); x.fill(); x.fillStyle = '#d8302a'; ellipse(x, 6, -198, 12, 12); x.fill(); x.stroke(); x.fillStyle = 'rgba(255,255,255,.6)'; ellipse(x, -18, -165, 12, 8); x.fill(); } } }
+  else if (name === 'chicken') {   // 2027-02 Vorrat (KFC long video): arg '' = fried drumstick, 'bucket' = striped bucket full of drumsticks (no logo), 'cooker' = grey pressure cooker with steaming valve
+    x.rotate(Math.sin(t * 3) * .06);
+    const leg = (cx, cy, rot, sc) => { x.save(); x.translate(cx, cy); x.rotate(rot); x.scale(sc, sc); x.fillStyle = '#f3ead6'; x.beginPath(); x.moveTo(-6, 40); x.lineTo(-10, 60); x.arc(-16, 64, 8, 0, Math.PI * 2); x.arc(2, 62, 8, 0, Math.PI * 2); x.lineTo(6, 40); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = '#d58a2c'; x.beginPath(); x.moveTo(-8, 44); x.bezierCurveTo(-60, 30, -62, -50, -10, -70); x.bezierCurveTo(40, -86, 70, -30, 40, 20); x.bezierCurveTo(28, 40, 10, 46, -8, 44); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = '#e8a444'; x.beginPath(); x.ellipse(-8, -22, 18, 28, .3, 0, Math.PI * 2); x.fill(); x.fillStyle = '#9a5a16'; for (const [px, py] of [[10, -4], [22, 12], [-26, 6], [-4, 16], [14, -40]]) { x.beginPath(); x.arc(px, py, 4, 0, Math.PI * 2); x.fill(); } x.restore(); };
+    if (arg === 'bucket') { leg(-30, -150, -.35, .8); leg(30, -154, .3, .8); leg(0, -166, 0, .8);
+      x.beginPath(); x.moveTo(-62, -92); x.lineTo(62, -92); x.lineTo(48, 0); x.lineTo(-48, 0); x.closePath(); x.fillStyle = '#fff'; x.fill();
+      x.save(); x.clip(); x.fillStyle = '#d8302a'; for (let i = -3; i <= 3; i++) { x.fillRect(i * 28 - 7, -100, 14, 110); } x.restore();
+      x.beginPath(); x.moveTo(-62, -92); x.lineTo(62, -92); x.lineTo(48, 0); x.lineTo(-48, 0); x.closePath(); x.stroke(); x.fillStyle = '#d8302a'; ellipse(x, 0, -92, 66, 10); x.fill(); x.stroke(); }
+    else if (arg === 'cooker') { x.fillStyle = '#aab2bc'; rr(x, -60, -86, 120, 80, 14); x.fill(); x.stroke(); x.fillStyle = '#c9d0d8'; x.beginPath(); x.ellipse(0, -90, 66, 16, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+      x.fillStyle = '#222'; rr(x, -92, -64, 34, 12, 5); x.fill(); x.stroke(); rr(x, 58, -64, 34, 12, 5); x.fill(); x.stroke(); x.fillStyle = '#d8302a'; rr(x, -8, -118, 16, 26, 4); x.fill(); x.stroke();
+      x.strokeStyle = 'rgba(255,255,255,.8)'; x.lineWidth = 6; for (let i = 0; i < 3; i++) { const ph = (t * .9 + i / 3) % 1; x.globalAlpha = 1 - ph; ellipse(x, Math.sin(ph * 6 + i) * 10, -130 - ph * 70, 8 + ph * 8, 8 + ph * 8); x.stroke(); } x.globalAlpha = 1; x.strokeStyle = INK; x.lineWidth = 7; }
+    else leg(0, -100, -.2, 1.2); }
   else if (name === 'pizza') {   // 2027-02 Vorrat (Pac-Man story): round pizza held up flat-on, one slice missing (arg 'full' = whole pizza); the gap 'chomps'
     x.rotate(Math.sin(t * 3) * .05); const gap = arg === 'full' ? 0 : .42 + Math.sin(t * 7) * .08; const cy = -90;
     x.fillStyle = '#e0a050'; x.beginPath(); x.moveTo(0, cy); x.arc(0, cy, 86, gap, Math.PI * 2 - gap); x.closePath(); x.fill(); x.stroke();
