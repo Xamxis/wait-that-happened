@@ -173,9 +173,9 @@
 - 2027-06-01: (Vorrat Reserve Batch H) Wright brothers coin toss: Wilbur won it (14 Dec 1903), pulled the controls too hard, stalled and dove into the sand; 17 Dec Orville flew first (12 s, 120 ft, ~27 mph wind), Wilbur's last flight 852 ft / ~59 s (NPS, History.com)
 - 2027-06-03: (Vorrat Reserve Batch H) Jaws: three mechanical sharks nicknamed Bruce (Spielberg's lawyer), sank on day one, salt water ruined the motor, 55 planned days became 159, budget ~doubled, Spielberg hid the shark ('a godsend') (Mental Floss, Tom's Guide)
 - 2027-06-04: (Vorrat Reserve Batch H) Pizza Hut pizza in space 2001: reportedly ~$1M, Russian 60-day topping test (pepperoni grew mold -> salami), 6-inch vacuum-sealed, commander Yuri Usachov ate first (ABC News, Spaceflight Now)
-- 2027-06-05: RESERVIERT (Vorrat Reserve Batch H) 1992 rubber ducks fell off a ship, drifted for years (28,800 toys, Ebbesmeyer)
-- 2027-06-07: RESERVIERT (Vorrat Reserve Batch H) First text message 'Merry Christmas' 3 Dec 1992 Neil Papworth, nobody could reply
-- 2027-06-08: RESERVIERT (Vorrat Reserve Batch H) Starbucks name from Moby-Dick (first mate Starbuck), nearly 'Pequod'
+- 2027-06-05: (Vorrat Reserve Batch H) Friendly Floatees: 10 Jan 1992 storm, 28,800 bath toys (ducks, turtles, beavers, frogs) off the Ever Laurel, first ones in Alaska ~10 months later (~2,000 mi), oceanographers Ebbesmeyer + Ingraham tracked currents, some drifted through Arctic ice (Wikipedia, Scientific American)
+- 2027-06-07: (Vorrat Reserve Batch H) First SMS 3 Dec 1992: Neil Papworth sent 'Merry Christmas' from a PC to Vodafone's Richard Jarvis at a party, Orbitel 901 (>4.5 lb) could not send texts back, Papworth got a call instead (NPR, History.com)
+- 2027-06-08: (Vorrat Reserve Batch H) Starbucks: 1971 Seattle, Bowker wanted Pequod, Heckler objected ('Pee-kwod'), Cargo House rejected, mining town 'Starbo' on a map -> Starbuck, first mate in Moby-Dick (Starbucks history, Yahoo Lifestyle)
 - 2027-05-15: RESERVIERT (Vorrat Reserve Batch F) Twinkies: first filled with banana cream, WWII banana shortage -> vanilla
 - 2027-05-17: RESERVIERT (Vorrat Reserve Batch F) ICEE frozen soda: Omar Knedlik, Dairy Queen Coffeyville Kansas, no soda fountain -> froze bottles, customers loved it
 - 2027-05-18: RESERVIERT (Vorrat Reserve Batch F) Reese's Pieces / E.T.: Mars said no to the movie, Hershey said yes, sales jumped
