@@ -206,3 +206,9 @@
 
 - 2027-03-03: (teaser, Vorrat Thread D) Xbox t1 (Nintendo laughed an hour), t2 (lost money on every Xbox), t3 (04.03., Xbox was the bad-name example)
 - 2027-03-21: RESERVIERT (long, Vorrat, Thread "Produce new long video I") Super Mario Bros movie 1993 flop vs 2023 hit (topic in progress, facts being checked)
+- 2027-07-13: RESERVIERT (Vorrat Reserve Batch M) Eric the Eel (Eric Moussambani, 2000 Sydney Olympics): swam 100 m freestyle heat alone after rivals false-started, had never swum in a 50 m pool
+- 2027-07-15: RESERVIERT (Vorrat Reserve Batch M) Fosbury Flop: Dick Fosbury high jump backwards, 1968 Mexico City Olympics gold, laughed at
+- 2027-07-16: RESERVIERT (Vorrat Reserve Batch M) Isner vs Mahut Wimbledon 2010: 11 h 5 min match, scoreboard stopped at 47-47
+- 2027-07-17: RESERVIERT (Vorrat Reserve Batch M) Jamaican bobsled team Calgary 1988 (Cool Runnings): started from pushcart derby, crashed, carried sled across the line
+- 2027-07-19: RESERVIERT (Vorrat Reserve Batch M) Eddie the Eagle: Michael Edwards, British ski jumper Calgary 1988, last place, Eddie the Eagle rule
+- 2027-07-20: RESERVIERT (Vorrat Reserve Batch M) Charles Goodyear: rubber + sulfur dropped on hot stove, vulcanization 1839, laughed at
