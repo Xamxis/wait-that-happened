@@ -155,12 +155,12 @@
 - 2027-02-28: RESERVIERT (long, Vorrat, Thread "Produce new long video C") Airbnb: air mattresses on the floor, investors said no, founders sold collectible cereal boxes (Obama O's / Cap'n McCain's) to stay afloat; Teaser t1/t2 28.02. + t3 01.03. (Teaser-Threads)
 
 - 2027-02-24: RESERVIERT (long, Vorrat, Thread "Produce new long video B") Pokemon Go: Google Maps April Fools 2014 Pokemon Challenge -> Niantic (Hanke) -> Ingress -> Pokemon Go July 2016 (servers crashed, 500M downloads), Nintendo stock jump then fall; Teaser t1/t2 24.02. + t3 25.02.- 2027-02-21: RESERVIERT (long, Vorrat, Thread "Produce new long video A") KFC / Colonel Sanders: 65-year-old with a pressure-cooker chicken recipe, told no by (company says) 1,009 restaurants, first franchise 1952, sold 1964; Teaser t1/t2 21.02. + t3 22.02.
-- 2027-04-12: RESERVIERT (Vorrat Reserve Batch B) Bluetooth is named after a Viking king (Harald Bluetooth, Jim Kardach 1997 placeholder name)
-- 2027-04-13: RESERVIERT (Vorrat Reserve Batch B) Band-Aid: Earle Dickson made the first one for his clumsy wife (1920)
-- 2027-04-15: RESERVIERT (Vorrat Reserve Batch B) Scooby-Doo named after a Sinatra scat line (Fred Silverman, 1969)
-- 2027-04-16: RESERVIERT (Vorrat Reserve Batch B) Safety pin: Walter Hunt invented it to pay a $15 debt, sold patent for $400 (1849)
-- 2027-04-17: RESERVIERT (Vorrat Reserve Batch B) Yo-yo: Pedro Flores' toy bought by Donald Duncan (1929)
-- 2027-04-19: RESERVIERT (Vorrat Reserve Batch B) Wi-Fi does not stand for anything (name made up by Interbrand, 1999)
+- 2027-04-12: (Vorrat Reserve) Bluetooth is named after Viking king Harald Bluetooth (Denmark + Norway, dead blue tooth legend); Intel's Jim Kardach suggested it as a code name in the 1990s, RadioWire hit trademark problems, logo = his initials in runes
+- 2027-04-13: (Vorrat Reserve) Band-Aid: Earle Dickson (Johnson & Johnson) made it for his wife Josephine who nicked her fingers cooking (gauze pads on tape, crinoline), first year only ~$3,000 sold, machines + Boy Scout kits, he became vice president
+- 2027-04-15: (Vorrat Reserve) Scooby-Doo: 1968 pitch had a rock band + dog 'Too Much'; CBS president Stanton: too frightening; Fred Silverman made it funnier; writers say Sinatra's doo-be-doo gave the name; first episode 13 Sep 1969
+- 2027-04-16: (Vorrat Reserve) Safety pin: broke inventor Walter Hunt owed $15 (1849), twisted one wire into a pin in ~3 hours, sold the rights for $400, also invented rifle, fountain pen, early sewing machine
+- 2027-04-17: (Vorrat Reserve) Yo-yo: Pedro Flores (Philippines) opened factory in California 1928, 100,000+ made by early 1929, Donald Duncan raised $5,000 for first rights, owned rest incl. name by 1932
+- 2027-04-19: (Vorrat Reserve) Wi-Fi stands for nothing: 1999 old name IEEE 802.11b Direct Sequence, Interbrand gave 10 options, Wi-Fi like Hi-Fi, 'Wireless Fidelity' slogan later called a mistake by Phil Belanger
 - 2027-03-03: RESERVIERT (long, Vorrat, Thread "Produce new long video D") Xbox: Microsoft tried to buy Nintendo (~2000) and got laughed out of the room, Sony PS2 dominance, DirectX Box, Halo launch Nov 2001; Teaser t1/t2 03.03. + t3 04.03.
 - 2027-05-07: RESERVIERT (Vorrat Reserve Batch E) Instant ramen: Momofuku Ando, a year in a backyard shed, tempura idea, Chicken Ramen 25 Aug 1958, 35 yen vs ~6 yen fresh noodles, wholesalers reluctant then trucks lined up
 - 2027-05-08: RESERVIERT (Vorrat Reserve Batch E) Snapchat said no to Facebook's $3 billion cash offer (Nov 2013, Evan Spiegel 23, no revenue, people joked how it would make money)

@@ -809,6 +809,26 @@ function drawProp(x, pr, px, py, t, hands, facing = 1) {
     x.strokeStyle = c; x.lineWidth = 22; ellipse(x, 0, -118, 108, 108); x.stroke();
     x.strokeStyle = '#fff'; x.lineWidth = 22; x.setLineDash([34, 66]); x.lineDashOffset = -t * 90; ellipse(x, 0, -118, 108, 108); x.stroke(); x.setLineDash([]);
     x.strokeStyle = INK; x.lineWidth = 7; }
+  else if (name === 'bandaid') {   // 2027-04 Vorrat Reserve Batch B (Band-Aid story, own drawing): sticky bandage strip with gauze pad, no logo; wobbles
+    x.rotate(-.35 + Math.sin(t * 3) * .07); x.fillStyle = '#f2c28c';
+    x.beginPath(); x.roundRect(-70, -78, 140, 44, 20); x.fill(); x.stroke();
+    x.fillStyle = '#fbe6c8'; x.beginPath(); x.roundRect(-22, -78, 44, 44, 4); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(160,100,50,.55)'; for (const dx of [-50, -38, 38, 50]) for (const dy of [-64, -48]) { x.beginPath(); x.arc(dx, dy, 3, 0, 7); x.fill(); } }
+  else if (name === 'safetypin') {   // 2027-04 Vorrat Reserve Batch B (safety pin story, own drawing): big silver pin with coil and cap; arg = color
+    const c = (arg && arg[0] === '#') ? arg : '#c9ced6'; x.rotate(-.5 + Math.sin(t * 2.6) * .08);
+    x.strokeStyle = INK; x.lineWidth = 17; x.lineCap = 'round';
+    x.beginPath(); x.moveTo(-70, -50); x.lineTo(60, -50); x.moveTo(-70, -78); x.lineTo(60, -78); x.moveTo(-70, -50); x.arc(-70, -64, 14, Math.PI / 2, -Math.PI / 2, true); x.stroke();
+    x.beginPath(); x.arc(-70, -64, 14, Math.PI / 2, 3 * Math.PI / 2); x.stroke();
+    x.strokeStyle = c; x.lineWidth = 8;
+    x.beginPath(); x.moveTo(-70, -50); x.lineTo(60, -50); x.moveTo(-70, -78); x.lineTo(60, -78); x.stroke();
+    x.beginPath(); x.arc(-70, -64, 14, Math.PI / 2, 3 * Math.PI / 2); x.stroke();
+    x.fillStyle = c; x.strokeStyle = INK; x.lineWidth = 7; x.beginPath(); x.roundRect(48, -92, 30, 56, 8); x.fill(); x.stroke(); x.lineCap = 'butt'; }
+  else if (name === 'yoyo') {   // 2027-04 Vorrat Reserve Batch B (yo-yo story, own drawing): wooden yo-yo bobbing on a string; arg = color
+    const c = (arg && arg[0] === '#') ? arg : '#e04a4a'; const d = Math.abs(Math.sin(t * 3.2)) * 70;
+    x.strokeStyle = '#f4efe2'; x.lineWidth = 4; x.beginPath(); x.moveTo(0, -150); x.lineTo(0, -60 + d); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7;
+    x.fillStyle = c; ellipse(x, 0, -48 + d, 44, 44); x.fill(); x.stroke();
+    x.fillStyle = '#f4efe2'; ellipse(x, 0, -48 + d, 18, 18); x.fill(); x.stroke();
+    x.strokeStyle = 'rgba(255,255,255,.6)'; x.lineWidth = 5; x.beginPath(); x.arc(0, -48 + d, 32, 3.6, 4.6); x.stroke(); x.strokeStyle = INK; x.lineWidth = 7; }
   else if (name === 'grassblock') {   // 2027-03 Vorrat Batch 2 (Minecraft story, own drawing): chunky grass-and-dirt cube, no logo; wobbles
     x.rotate(Math.sin(t * 2.5) * .06); const top = '#5fbf4a', l = '#8a5a32', r = '#6e4626';
     x.fillStyle = l; x.beginPath(); x.moveTo(-70, -125); x.lineTo(0, -90); x.lineTo(0, -10); x.lineTo(-70, -45); x.closePath(); x.fill(); x.stroke();
