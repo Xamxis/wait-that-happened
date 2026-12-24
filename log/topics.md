@@ -212,6 +212,18 @@
 - 2027-07-01: RESERVIERT (Vorrat Reserve Batch K) Emoji: Shigetaka Kurita 1999, 176 emoji in 12x12 pixels
 - 2027-07-02: RESERVIERT (Vorrat Reserve Batch K) Whoopee cushion invention (check facts)
 - 2027-07-03: RESERVIERT (Vorrat Reserve Batch K) Sandwich named after Earl of Sandwich (disputed, 'according to')
+- 2027-07-13: RESERVIERT (Vorrat Reserve Batch M) Eric the Eel (Eric Moussambani, 2000 Sydney Olympics): swam 100 m freestyle heat alone after rivals false-started, had never swum in a 50 m pool
+- 2027-07-15: RESERVIERT (Vorrat Reserve Batch M) Fosbury Flop: Dick Fosbury high jump backwards, 1968 Mexico City Olympics gold, laughed at
+- 2027-07-16: RESERVIERT (Vorrat Reserve Batch M) Isner vs Mahut Wimbledon 2010: 11 h 5 min match, scoreboard stopped at 47-47
+- 2027-07-17: RESERVIERT (Vorrat Reserve Batch M) Jamaican bobsled team Calgary 1988 (Cool Runnings): started from pushcart derby, crashed, carried sled across the line
+- 2027-07-19: RESERVIERT (Vorrat Reserve Batch M) Eddie the Eagle: Michael Edwards, British ski jumper Calgary 1988, last place, Eddie the Eagle rule
+- 2027-07-20: RESERVIERT (Vorrat Reserve Batch M) Charles Goodyear: rubber + sulfur dropped on hot stove, vulcanization 1839, laughed at
+- 2027-06-26: (Vorrat Reserve Batch K) Jurassic Park sounds (1993, Gary Rydstrom): T. rex roar = big cat growl + alligator rumble + baby elephant scream, raptor sounds started with two tortoises at a marine park (NPR, /Film, No Film School)
+- 2027-06-28: (Vorrat Reserve Batch K) Saran Wrap: Ralph Wiley, Dow lab 1933, green film stuck in glass tubes, army used it first (rust/salt), clear Saran Wrap 1949 (Wikipedia, PlanSponsor)
+- 2027-06-29: (Vorrat Reserve Batch K) Kinder Surprise illegal in the USA: 1938 FD&C Act (non-nutritive object in candy), 2012 two Seattle men 6 eggs told up to $2,500 per egg, held ~2.5 h, Kinder Joy workaround (Wikipedia, Marketplace)
+- 2027-07-01: (Vorrat Reserve Batch K) First emoji: Shigetaka Kurita, NTT DoCoMo i-mode 1999, 176 emoji at 12x12 pixels (144 dots), MoMA collection 2016 (MoMA, Wikipedia)
+- 2027-07-02: (Vorrat Reserve Batch K) Whoopee cushion: JEM Rubber Co. Toronto early 1930s, S.S. Adams first declined (indelicate), Sawyer P. Lawrence sold it, Adams then made the razzberry cushion, name 1932 (Wikipedia, Mental Floss)
+- 2027-07-03: (Vorrat Reserve Batch K) Haribo gummy bear: Hans Riegel 1920 Bonn kitchen (copper pot, rolling pin, stove), name Hans Riegel Bonn, wife Gertrud first worker (bicycle), Dancing Bear 1922 (Smithsonian, Wikipedia)
 - 2027-03-24: RESERVIERT (long, Vorrat, Thread "Produce new long video J") Deep Blue vs Kasparov: champion said no computer would beat him, 1996 he won 4-2, 1997 rematch lost 3.5-2.5 (move-44 bug spooked him, game 2 resignation), accused IBM of cheating; Teaser t1/t2 24.03. + t3 25.03.
 - 2027-07-05: (Vorrat Reserve Batch L) Silly String: Leonard Fish + chemist Robert Cox wanted a spray-on instant cast for broken bones (patent 1972), tried ~500 nozzles, one shot string ~30 ft, Wham-O asked him to leave after he sprayed the office, then a telegram for 24 cans of 'Squibbly' (Wikipedia, Gizmodo/CNN)
 - 2027-07-06: (Vorrat Reserve Batch L) Magic 8 Ball: Albert Carter's Syco-Seer (inspired by his clairvoyant mother's slate), Alabe Crafts Cincinnati 1946, crystal ball flopped 1948, Brunswick Billiards asked for an 8 ball giveaway 1950, 20 answers (10 yes/5 maybe/5 no) by Dr. Lucien Cohen, ~1M sold per year (Wikipedia, Mental Floss)
