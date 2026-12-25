@@ -367,6 +367,7 @@ export const OBJ = {
     const n = cyl(g, .07, .7, nk, .36, .98, 0); n.rotation.z = -.3; sph(g, .1, nk, .52, 1.7, 0).scale.set(1.2, 1, .9); box(g, .16, .045, .07, M('#b8a070'), .64, 1.68, 0, { r: .02 });
     for (const sz of [-.06, .06]) sph(g, .025, dk, .56, 1.74, sz, { cast: false });
     for (const sz of [-.12, .12]) { const lx = sz > 0 ? .05 : -.05; const l = cyl(g, .05, .6, lg, lx, .08, sz); l.rotation.z = o.run ? (sz > 0 ? .5 : -.5) : 0; box(g, .24, .05, .09, lg, lx + .08 + (o.run ? (sz > 0 ? .16 : -.16) : 0), 0, sz, { r: .02 }); }
+    return put(p, g, x, z, o); },
   // 2027-07 Batch M: pool (swimming pool with tiled rim and lane ropes; o.w, o.d, o.lanes)
   pool(p, x, z, o = {}) { const g = G(), w = o.w || 9, d = o.d || 5, n = o.lanes || 4, tile = M('#e8f0f4', { rough: .6 });
     box(g, w + 1, .3, d + 1, tile, 0, 0, 0); box(g, w, .05, d, M('#2f9fd8', { rough: .05, metal: .2, env: 1.5 }), 0, .3, 0, { cast: false });
