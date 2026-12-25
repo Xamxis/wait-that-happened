@@ -41,3 +41,4 @@
 - 2026-12-20 [long]: 51 Games Flopped. Game #52 Was Angry Birds. → https://www.youtube.com/watch?v=zfE10xcGxo4 (nachgetragen 21.12.)
 - 2026-12-20 [t1]: 51 Games Flopped. Then Came Angry Birds. #shorts → https://www.youtube.com/watch?v=pXBSNrAXp-0 (nachgetragen 21.12.)
 - 2026-12-21 [1]: The Chocolate Chip Cookie Recipe Was Sold for $1 #shorts → https://www.youtube.com/watch?v=ys6b2vAr8a8 (Fehlupload zuerst auf Deep Record, dort privat gestellt: pMy71cP_V3Y)
+- 2026-12-25 [1]: Rudolph Was Invented to Make You Shop?! #shorts → https://www.youtube.com/watch?v=eNL7vISg178
