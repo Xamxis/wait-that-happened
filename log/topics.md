@@ -204,7 +204,7 @@
 - 2027-03-10: RESERVIERT (long, Vorrat, Thread "Produce new long video F") Google for sale: Stanford students Page+Brin (BackRub, Lego server 1996), Excite said no to $1M/$750K (1999, per Khosla), Yahoo talks 2002 no deal, Bechtolsheim $100,000 cheque 1998, IPO 19 Aug 2004 $85; Teaser t1/t2 10.03. + t3 11.03.
 
 - 2027-03-03: (teaser, Vorrat Thread D) Xbox t1 (Nintendo laughed an hour), t2 (lost money on every Xbox), t3 (04.03., Xbox was the bad-name example)
-- 2027-03-21: RESERVIERT (long, Vorrat, Thread "Produce new long video I") Super Mario Bros movie 1993 flop vs 2023 hit (topic in progress, facts being checked)
+- 2027-03-21: (long, Vorrat, produced 25.12., Thread "Produce new long video I") Super Mario Bros. movie: 1993 live-action flop (Joffé's tea visits, ~$2M rights, Nintendo hands-off, Dinohattan, tiny-head Goombas, 9+ writers, 10->15 weeks, $8.5M opening 4th place behind Cliffhanger, Jurassic Park 2 weeks later, ~$39M worldwide vs $40M+ cost, star: 'worst thing I ever did') then Nintendo wary, Miyamoto 'only licensed', 2017 Illumination deal, Miyamoto hands-on producer, 5 Apr 2023 cartoon >$1.3B (30x). Teaser t1/t2 21.03. (Goombas tiny heads; flop vs billion) + t3 22.03. (producer's tea). (Sonic movie redesign is already a Short on 11.03.)
 - 2027-07-13: RESERVIERT (Vorrat Reserve Batch M) Eric the Eel (Eric Moussambani, 2000 Sydney Olympics): swam 100 m freestyle heat alone after rivals false-started, had never swum in a 50 m pool
 - 2027-07-15: RESERVIERT (Vorrat Reserve Batch M) Fosbury Flop: Dick Fosbury high jump backwards, 1968 Mexico City Olympics gold, laughed at
 - 2027-07-16: RESERVIERT (Vorrat Reserve Batch M) Isner vs Mahut Wimbledon 2010: 11 h 5 min match, scoreboard stopped at 47-47
