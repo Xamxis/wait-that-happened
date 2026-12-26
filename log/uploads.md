@@ -42,3 +42,4 @@
 - 2026-12-20 [t1]: 51 Games Flopped. Then Came Angry Birds. #shorts → https://www.youtube.com/watch?v=pXBSNrAXp-0 (nachgetragen 21.12.)
 - 2026-12-21 [1]: The Chocolate Chip Cookie Recipe Was Sold for $1 #shorts → https://www.youtube.com/watch?v=ys6b2vAr8a8 (Fehlupload zuerst auf Deep Record, dort privat gestellt: pMy71cP_V3Y)
 - 2026-12-25 [1]: Rudolph Was Invented to Make You Shop?! #shorts → https://www.youtube.com/watch?v=eNL7vISg178
+- 2026-12-23 [long][t1][t2]: Rubik's Cube long + 2 teasers FEHLUPLOAD auf Deep Record (Default-Verbindung), dort von Timon gelöscht, NICHT auf WTH online. Neu geplant: Long + t1/t2 am 2027-03-31, t3 am 2027-04-01 (out/reserve). t3 vom 24.12. wurde nie hochgeladen.
