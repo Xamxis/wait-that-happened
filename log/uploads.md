@@ -44,3 +44,4 @@
 - 2026-12-25 [1]: Rudolph Was Invented to Make You Shop?! #shorts → https://www.youtube.com/watch?v=eNL7vISg178
 - 2026-12-23 [long][t1][t2]: Rubik's Cube long + 2 teasers FEHLUPLOAD auf Deep Record (Default-Verbindung), dort von Timon gelöscht, NICHT auf WTH online. Neu geplant: Long + t1/t2 am 2027-03-31, t3 am 2027-04-01 (out/reserve). t3 vom 24.12. wurde nie hochgeladen.
 - 2026-12-26 [1]: Why Did Spies Ban the Furby? #shorts → https://www.youtube.com/watch?v=mJ9P47LFGKI
+- 2026-12-29 [1]: Spider-Man Almost Didn't Happen Because of Spiders? #shorts → https://www.youtube.com/watch?v=ywvmTOS7OAA
