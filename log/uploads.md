@@ -45,3 +45,6 @@
 - 2026-12-23 [long][t1][t2]: Rubik's Cube long + 2 teasers FEHLUPLOAD auf Deep Record (Default-Verbindung), dort von Timon gelöscht, NICHT auf WTH online. Neu geplant: Long + t1/t2 am 2027-03-31, t3 am 2027-04-01 (out/reserve). t3 vom 24.12. wurde nie hochgeladen.
 - 2026-12-26 [1]: Why Did Spies Ban the Furby? #shorts → https://www.youtube.com/watch?v=mJ9P47LFGKI
 - 2026-12-29 [1]: Spider-Man Almost Didn't Happen Because of Spiders? #shorts → https://www.youtube.com/watch?v=ywvmTOS7OAA
+- 2026-12-30 [long]: 'Plastic Will Never Replace Wood' - Then LEGO Became #1 → https://www.youtube.com/watch?v=TmEWybKlnYw (Thumbnail per API abgelehnt, manuell in Studio setzen)
+- 2026-12-30 [t1]: LEGO Bricks Were Sent Back by Shops #shorts → https://www.youtube.com/watch?v=9UPW8l1RjWA
+- 2026-12-30 [t2]: LEGO Was Almost Bankrupt. 10 Years Later: #1 #shorts → https://www.youtube.com/watch?v=3d4eKAe0eM4
