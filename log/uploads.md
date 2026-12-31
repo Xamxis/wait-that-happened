@@ -48,3 +48,5 @@
 - 2026-12-30 [long]: 'Plastic Will Never Replace Wood' - Then LEGO Became #1 → https://www.youtube.com/watch?v=TmEWybKlnYw (Thumbnail per API abgelehnt, manuell in Studio setzen)
 - 2026-12-30 [t1]: LEGO Bricks Were Sent Back by Shops #shorts → https://www.youtube.com/watch?v=9UPW8l1RjWA
 - 2026-12-30 [t2]: LEGO Was Almost Bankrupt. 10 Years Later: #1 #shorts → https://www.youtube.com/watch?v=3d4eKAe0eM4
+- 2026-12-31 [1]: Silly Putty Was a Failed Fake Rubber?! #shorts → https://www.youtube.com/watch?v=lNVNPEmGqo4
+- 2026-12-31 [t3]: LEGO's Founder Made His Son Repaint the Ducks #shorts → https://www.youtube.com/watch?v=GTN9BneJZoE
