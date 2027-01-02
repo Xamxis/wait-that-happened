@@ -51,3 +51,4 @@
 - 2026-12-31 [1]: Silly Putty Was a Failed Fake Rubber?! #shorts → https://www.youtube.com/watch?v=lNVNPEmGqo4
 - 2026-12-31 [t3]: LEGO's Founder Made His Son Repaint the Ducks #shorts → https://www.youtube.com/watch?v=GTN9BneJZoE
 - 2027-01-01 [1]: Ketchup Was Once Sold as Medicine?! #shorts → https://www.youtube.com/watch?v=zGg2IjZmhuY
+- 2027-01-02 [1]: Nintendo Once Sold Instant Rice and Ran Taxis?! #shorts → https://www.youtube.com/watch?v=YXik-KtDsCw
